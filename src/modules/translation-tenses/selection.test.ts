@@ -2,26 +2,7 @@ import type { Db } from "@/lib/db/client";
 import { attempt } from "@/lib/db/schema";
 import { createTestDb, createTestUser } from "../../../tests/helpers/db";
 import { bankItemId, importBank, type BankItem } from "./bank";
-import { pickNextExercise, pickWeighted, tenseWeight } from "./selection";
-
-describe("tenseWeight", () => {
-  it("prefers new and weak tenses", () => {
-    expect(tenseWeight(undefined)).toBe(3);
-    expect(tenseWeight({ tenseId: "x", attempts: 10, correct: 10 })).toBe(1);
-    expect(tenseWeight({ tenseId: "x", attempts: 10, correct: 0 })).toBe(3);
-    expect(tenseWeight({ tenseId: "x", attempts: 2, correct: 2 })).toBe(2);
-  });
-});
-
-describe("pickWeighted", () => {
-  it("picks proportionally to weight", () => {
-    const items = ["a", "b"];
-    const w = (x: string) => (x === "a" ? 1 : 3);
-    expect(pickWeighted(items, w, () => 0.1)).toBe("a");
-    expect(pickWeighted(items, w, () => 0.5)).toBe("b");
-    expect(pickWeighted(items, w, () => 0.999)).toBe("b");
-  });
-});
+import { pickNextExercise } from "./selection";
 
 describe("pickNextExercise", () => {
   const items: BankItem[] = [
@@ -39,11 +20,11 @@ describe("pickNextExercise", () => {
   });
 
   it("returns null when no tenses are selected", async () => {
-    expect(await pickNextExercise(db, { userId, tenseIds: [], locale: "ru" })).toBeNull();
+    expect(await pickNextExercise(db, { userId, tenseIds: [], locale: "ru" })).toEqual({ exercise: null, focus: [] });
   });
 
   it("returns the source text in the requested locale", async () => {
-    const ex = await pickNextExercise(db, { userId, tenseIds: ["future_simple"], locale: "uk" });
+    const { exercise: ex } = await pickNextExercise(db, { userId, tenseIds: ["future_simple"], locale: "uk" });
     expect(ex).toMatchObject({ tenseId: "future_simple", sourceText: "Я прийду." });
   });
 
@@ -61,31 +42,54 @@ describe("pickNextExercise", () => {
       checkedBy: "exact",
     });
     for (let i = 0; i < 10; i++) {
-      const ex = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru" });
+      const { exercise: ex } = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru" });
       expect(ex!.id).toBe(bankItemId(items[1]!));
     }
   });
 
   it("brings a solved sentence back when its interval is over, marked as a repetition", async () => {
     const tomorrow = new Date(Date.now() + 25 * 3600 * 1000);
-    const ex = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru", now: tomorrow, random: () => 0 });
-    expect(ex).toMatchObject({ id: bankItemId(items[0]!), review: true });
-    const fresh = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru", now: tomorrow, random: () => 0.9 });
-    expect(fresh).toMatchObject({ id: bankItemId(items[1]!), review: false });
+    const { exercise: ex } = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru", now: tomorrow, random: () => 0 });
+    expect(ex).toMatchObject({ id: bankItemId(items[0]!), reason: { kind: "review" } });
   });
 
   it("does not repeat the sentence on the screen while there is another one", async () => {
     for (let i = 0; i < 10; i++) {
-      const ex = await pickNextExercise(db, { userId: "nobody", tenseIds: ["past_simple"], locale: "ru", excludeId: bankItemId(items[1]!) });
+      const { exercise: ex } = await pickNextExercise(db, { userId: "nobody", tenseIds: ["past_simple"], locale: "ru", excludeIds: [bankItemId(items[1]!)] });
       expect(ex!.id).toBe(bankItemId(items[0]!));
     }
     // The only sentence of a tense is still better than nothing.
     const only = bankItemId(items[2]!);
-    expect(await pickNextExercise(db, { userId: "nobody", tenseIds: ["future_simple"], locale: "ru", excludeId: only })).toMatchObject({ id: only });
+    expect(await pickNextExercise(db, { userId: "nobody", tenseIds: ["future_simple"], locale: "ru", excludeIds: [only] })).toMatchObject({ exercise: { id: only } });
   });
 
   it("falls back to solved exercises when nothing else is left", async () => {
-    const ex = await pickNextExercise(db, { userId: "nobody", tenseIds: ["future_simple"], locale: "ru" });
+    const { exercise: ex } = await pickNextExercise(db, { userId: "nobody", tenseIds: ["future_simple"], locale: "ru" });
     expect(ex).not.toBeNull();
+  });
+
+  it("reports a repeated mistake right after the answers that show it", async () => {
+    const id = await createTestUser(db, "habit");
+    const answer = (n: number, itemIndex: number, guessed?: string) =>
+      db.insert(attempt).values({
+        id: `h${n}`,
+        userId: id,
+        exerciseId: bankItemId(items[itemIndex]!),
+        tenseId: items[itemIndex]!.tenseId,
+        answer: "x",
+        normalizedAnswer: "x",
+        isCorrect: Boolean(guessed),
+        errorTypes: guessed ? [] : ["wrong_tense"],
+        feedback: guessed ? { used_tense: "past_simple", guessed_tense: guessed } : { used_tense: "present_perfect" },
+        feedbackLocale: "ru",
+        checkedBy: "ai",
+        createdAt: new Date(Date.now() - 60_000 + n * 1000),
+      });
+    await answer(1, 0);
+    expect((await pickNextExercise(db, { userId: id, tenseIds: ["past_simple"], locale: "ru" })).focus).toEqual([]);
+    // Naming the wrong tense in the mixed mode counts even though the translation was right.
+    await answer(2, 1, "present_perfect");
+    const { focus } = await pickNextExercise(db, { userId: id, tenseIds: ["past_simple"], locale: "ru" });
+    expect(focus).toMatchObject([{ kind: "confusion", tenses: ["past_simple", "present_perfect"], count: 2 }]);
   });
 });

@@ -10,7 +10,11 @@ import { pickNextExercise } from "@/modules/translation-tenses/selection";
 
 const QuerySchema = z.object({
   locale: z.enum(LOCALES),
-  exclude: z.string().min(1).max(100).optional(),
+  exclude: z
+    .string()
+    .max(1000)
+    .transform((s) => s.split(",").filter(Boolean))
+    .optional(),
   tenses: z
     .string()
     .transform((s) => s.split(",").filter(Boolean))
@@ -25,7 +29,7 @@ export const GET = withErrorHandling(async (request: NextRequest) => {
     userId: user.id,
     tenseIds: query.tenses,
     locale: query.locale,
-    excludeId: query.exclude,
+    excludeIds: query.exclude,
   });
-  return NextResponse.json({ exercise: next }, { headers: { "Cache-Control": "no-store" } });
+  return NextResponse.json(next, { headers: { "Cache-Control": "no-store" } });
 });

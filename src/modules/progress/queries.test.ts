@@ -1,5 +1,5 @@
 import type { Db } from "@/lib/db/client";
-import { attempt, userTenseStats, userWord, wordReview } from "@/lib/db/schema";
+import { attempt, topicTest, userTenseStats, userWord, wordReview } from "@/lib/db/schema";
 import { bankItemId, importBank, type BankItem } from "@/modules/translation-tenses/bank";
 import { importWords, wordId } from "@/modules/words/list";
 import { setUserLevel } from "@/modules/words/service";
@@ -92,7 +92,10 @@ describe("getProgressData", () => {
     expect(data.heatmap.some((d) => d.day === "2025-01-10")).toBe(false);
     expect(data.records).toEqual({ longestStreak: 3, activeDays: 4, bestDay: { day: "2026-12-20", count: 2 }, answers: 4, reviews: 2 });
 
-    expect(data.tenses.find((t) => t.tenseId === "past_simple")).toMatchObject({ group: "past", aspect: "simple", level: "mastered" });
+    expect(data.tenses.find((t) => t.tenseId === "past_simple")).toMatchObject({ group: "past", aspect: "simple", level: "learning" });
+    await db.insert(topicTest).values({ id: "t1", userId, pageId: "past_simple", locale: "ru", questions: [], passed: true });
+    const after = await getProgressData(db, { userId, now });
+    expect(after.tenses.find((t) => t.tenseId === "past_simple")).toMatchObject({ level: "mastered" });
     // A type counts once per answer; unknown types are ignored; "other" is never on top.
     expect(data.mistakes).toEqual([{ type: "wrong_tense", count: 2 }, { type: "article", count: 1 }, { type: "other", count: 1 }]);
     expect(data.mistakesFrom).toBe(2);

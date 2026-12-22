@@ -8,6 +8,7 @@ import { BlockView, RichText } from "./Blocks";
 import { LevelBadge } from "./LevelBadge";
 import { Contents, localTitle, Pager } from "./PageNav";
 import { ReadTracker } from "./ReadTracker";
+import { TestInvite } from "@/modules/topic-test/ui/TopicStatus";
 
 export async function TopicArticle({ locale, id, article }: { locale: Locale; id: TopicId; article: TopicReference }) {
   const t = await getTranslations("reference");
@@ -71,6 +72,7 @@ export async function TopicArticle({ locale, id, article }: { locale: Locale; id
       </section>
 
       <ReadTracker page={id} />
+      <TestInvite topic={id} />
 
       {related.length > 0 && (
         <section className="mt-12">

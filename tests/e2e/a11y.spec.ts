@@ -7,7 +7,7 @@ test.describe.configure({ mode: "parallel" });
 const GROUPS = [
   { name: "public pages", signedIn: false, paths: ["", "/sign-in", "/forgot-password", "/privacy", "/offline", "/nope"] },
   { name: "reference", signedIn: false, paths: ["/reference", "/reference/present_perfect", "/reference/to_be"] },
-  { name: "learner's pages", signedIn: true, paths: ["/dashboard", "/train", "/words", "/words/my", "/progress"] },
+  { name: "learner's pages", signedIn: true, paths: ["/dashboard", "/train", "/reference/to_be/test", "/words", "/words/my", "/progress"] },
 ];
 
 async function violations(page: Page, path: string): Promise<string[]> {

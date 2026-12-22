@@ -3,19 +3,19 @@
 import { motion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
-import { MASTERY_MIN_ATTEMPTS } from "../mastery";
+import { ENOUGH_ATTEMPTS } from "../mastery";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
 /**
- * Progress toward mastery in one bar.
- * Width: answers so far against the 10 needed (full once there are enough).
+ * Practice in one bar.
+ * Width: answers so far against the 10 needed to judge accuracy.
  * Fill: split into correct and wrong answers, so "1 answer, 100%" no longer looks done
  * and "4 answers, 0%" no longer looks like nothing happened.
  */
 export function MasteryBar({ attempts, correct, className }: { attempts: number; correct: number; className?: string }) {
   const t = useTranslations("dashboard");
-  const filled = Math.min(1, attempts / MASTERY_MIN_ATTEMPTS);
+  const filled = Math.min(1, attempts / ENOUGH_ATTEMPTS);
   const correctShare = attempts ? correct / attempts : 0;
   return (
     <div

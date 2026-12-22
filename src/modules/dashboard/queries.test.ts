@@ -13,11 +13,10 @@ import {
 } from "./queries";
 
 describe("masteryLevel", () => {
-  it("classifies by attempts and accuracy", () => {
-    expect(masteryLevel(0, 0)).toBe("new");
-    expect(masteryLevel(5, 5)).toBe("learning");
-    expect(masteryLevel(10, 7)).toBe("learning");
-    expect(masteryLevel(10, 8)).toBe("mastered");
+  it("needs a passed test, not just answers", () => {
+    expect(masteryLevel(0, false)).toBe("new");
+    expect(masteryLevel(500, false)).toBe("learning");
+    expect(masteryLevel(0, true)).toBe("mastered");
   });
 });
 

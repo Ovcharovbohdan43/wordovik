@@ -2,12 +2,12 @@
 
 /** Answers per day that count as "goal reached". A per-user setting later. */
 export const DAILY_GOAL = 20;
-export const MASTERY_MIN_ATTEMPTS = 10;
-export const MASTERY_MIN_ACCURACY = 0.8;
+/** Answers enough to judge accuracy: until then bars and map cells stay pale. */
+export const ENOUGH_ATTEMPTS = 10;
 
 export type MasteryLevel = "new" | "learning" | "mastered";
 
-export function masteryLevel(attempts: number, correct: number): MasteryLevel {
-  if (attempts === 0) return "new";
-  return attempts >= MASTERY_MIN_ATTEMPTS && correct / attempts >= MASTERY_MIN_ACCURACY ? "mastered" : "learning";
+/** Only a passed topic test makes a tense mastered; training alone keeps it in progress. */
+export function masteryLevel(attempts: number, testPassed: boolean): MasteryLevel {
+  return testPassed ? "mastered" : attempts > 0 ? "learning" : "new";
 }

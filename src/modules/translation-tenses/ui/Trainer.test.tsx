@@ -20,7 +20,7 @@ function setup() {
   );
 }
 
-const exercise = { id: "e1", tenseId: "past_simple", level: "A1", sourceText: "Я пришёл." };
+const exercise = { id: "e1", tenseId: "past_simple", level: "A1", sourceText: "Я пришёл.", reason: { kind: "new" } };
 
 beforeEach(() => {
   window.localStorage.clear();
@@ -29,7 +29,7 @@ beforeEach(() => {
 });
 
 it("loads an exercise, checks the answer and shows feedback", async () => {
-  api.fetchNextExercise.mockResolvedValue({ exercise });
+  api.fetchNextExercise.mockResolvedValue({ exercise, focus: [] });
   api.submitAttempt.mockResolvedValue({
     attemptId: "a1",
     isCorrect: true,
@@ -41,17 +41,17 @@ it("loads an exercise, checks the answer and shows feedback", async () => {
   fireEvent.click(screen.getByRole("button", { name: "Начать" }));
   expect(await screen.findByTestId("source-text")).toHaveTextContent("Я пришёл.");
   expect(screen.queryByTestId("trainer-intro")).not.toBeInTheDocument();
-  expect(api.fetchNextExercise).toHaveBeenCalledWith(["past_simple"], "ru");
+  expect(api.fetchNextExercise).toHaveBeenCalledWith(["past_simple"], "ru", []);
 
   fireEvent.change(screen.getByLabelText("Ваш перевод"), { target: { value: "I came" } });
   fireEvent.click(screen.getByRole("button", { name: "Проверить" }));
   expect(await screen.findByTestId("feedback")).toHaveTextContent("Верно!");
-  expect(api.submitAttempt).toHaveBeenCalledWith("e1", "I came", "ru");
+  expect(api.submitAttempt).toHaveBeenCalledWith("e1", "I came", "ru", undefined);
   expect(screen.getByRole("button", { name: "Следующее предложение" })).toBeInTheDocument();
 });
 
 it("shows a localized error message for API error codes", async () => {
-  api.fetchNextExercise.mockResolvedValue({ exercise });
+  api.fetchNextExercise.mockResolvedValue({ exercise, focus: [] });
   api.submitAttempt.mockRejectedValue(new ApiError("quota_exceeded"));
   setup();
   fireEvent.click(screen.getByRole("button", { name: "Начать" }));
@@ -61,7 +61,7 @@ it("shows a localized error message for API error codes", async () => {
 });
 
 it("tells the user when there are no exercises or no tenses", async () => {
-  api.fetchNextExercise.mockResolvedValue({ exercise: null });
+  api.fetchNextExercise.mockResolvedValue({ exercise: null, focus: [] });
   setup();
   fireEvent.click(screen.getByRole("button", { name: "Начать" }));
   expect(await screen.findByText(ru.train.noExercises)).toBeInTheDocument();
@@ -72,7 +72,7 @@ it("tells the user when there are no exercises or no tenses", async () => {
 
 it("tracks the session, moves on with Enter after feedback and can skip", async () => {
   const second = { ...exercise, id: "e2", sourceText: "Я ушёл." };
-  api.fetchNextExercise.mockResolvedValueOnce({ exercise }).mockResolvedValueOnce({ exercise: second }).mockResolvedValueOnce({ exercise });
+  api.fetchNextExercise.mockResolvedValueOnce({ exercise, focus: [] }).mockResolvedValueOnce({ exercise: second, focus: [] }).mockResolvedValueOnce({ exercise, focus: [] });
   api.submitAttempt.mockResolvedValue({
     attemptId: "a1",
     isCorrect: false,
@@ -101,7 +101,7 @@ it("tracks the session, moves on with Enter after feedback and can skip", async 
 });
 
 it("hides the target tense until the hint is requested, and resets it for the next sentence", async () => {
-  api.fetchNextExercise.mockResolvedValue({ exercise });
+  api.fetchNextExercise.mockResolvedValue({ exercise, focus: [] });
   setup();
   fireEvent.click(screen.getByRole("button", { name: "Начать" }));
   await screen.findByTestId("source-text");
@@ -125,7 +125,7 @@ describe("coming back", () => {
     );
 
   it("keeps today's results and offers to continue instead of the introduction", async () => {
-    api.fetchNextExercise.mockResolvedValue({ exercise });
+    api.fetchNextExercise.mockResolvedValue({ exercise, focus: [] });
     renderWith({ initialState: { totalAnswers: 40, today: [true, false, true, true], recentTenses: ["past_simple"] } });
     expect(screen.queryByTestId("trainer-intro")).not.toBeInTheDocument();
     expect(screen.getByTestId("trainer-welcome")).toHaveTextContent("Сегодня 4 ответа, верно 3");
@@ -158,7 +158,7 @@ describe("coming back", () => {
 });
 
 it("mixed mode asks for the tense first and explains a wrong guess", async () => {
-  api.fetchNextExercise.mockResolvedValue({ exercise });
+  api.fetchNextExercise.mockResolvedValue({ exercise, focus: [] });
   setup();
   fireEvent.click(screen.getByRole("button", { name: "Смешанный" }));
   fireEvent.click(screen.getByRole("button", { name: "Начать" }));

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ChevronRight, Clock } from "lucide-react";
-import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/locales";
-import { catalogByLevel, GRAMMAR_LEVELS } from "@/modules/grammar/catalog";
+import { CATALOG, catalogByLevel, GRAMMAR_LEVELS } from "@/modules/grammar/catalog";
 import { publicPage } from "@/lib/seo";
 import { SaveOffline } from "@/modules/grammar/ui/SaveOffline";
 import { LevelBadge } from "@/modules/grammar/ui/LevelBadge";
 import { localTitle } from "@/modules/grammar/ui/PageNav";
+import { StatusSummary, TopicLink, TopicStatusLabel, TopicStatusProvider } from "@/modules/topic-test/ui/TopicStatus";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/reference">): Promise<Metadata> {
   const { locale } = await params;
@@ -29,9 +29,10 @@ export default async function ReferenceIndexPage({ params }: PageProps<"/[locale
   const paths = [`/${locale}/reference`, ...levels.flatMap((l) => l.entries.filter((e) => e.title).map((e) => `/${locale}/reference/${e.entry.id}`))];
 
   return (
-    <>
+    <TopicStatusProvider>
       <h1 className="text-3xl font-extrabold">{t("title")}</h1>
       <p className="mt-2 max-w-2xl text-muted-foreground">{t("intro")}</p>
+      <StatusSummary total={CATALOG.length} />
       <SaveOffline paths={paths} />
 
       <nav aria-label={t("levelsNav")} className="sticky top-16 z-10 -mx-4 mt-6 flex gap-2 overflow-x-auto bg-background/85 px-4 py-3 backdrop-blur sm:mx-0 sm:px-0">
@@ -55,9 +56,9 @@ export default async function ReferenceIndexPage({ params }: PageProps<"/[locale
             <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {entries.map(({ entry, title }) =>
                 title ? (
-                  <Link
+                  <TopicLink
                     key={entry.id}
-                    href={`/reference/${entry.id}`}
+                    topic={entry.id}
                     className="group flex items-center justify-between gap-3 rounded-2xl border bg-card p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
                   >
                     <div className="min-w-0">
@@ -66,9 +67,10 @@ export default async function ReferenceIndexPage({ params }: PageProps<"/[locale
                         <span lang="en">{entry.name}</span>
                       </div>
                       <div className="text-sm text-muted-foreground">{title}</div>
+                      <TopicStatusLabel topic={entry.id} />
                     </div>
                     <ChevronRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
-                  </Link>
+                  </TopicLink>
                 ) : (
                   <div key={entry.id} className="flex items-center justify-between gap-3 rounded-2xl border border-dashed p-4 text-muted-foreground" aria-disabled="true">
                     <span lang="en" className="font-bold">
@@ -82,6 +84,6 @@ export default async function ReferenceIndexPage({ params }: PageProps<"/[locale
           </section>
         ))}
       </div>
-    </>
+    </TopicStatusProvider>
   );
 }

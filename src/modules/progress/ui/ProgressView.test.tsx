@@ -7,7 +7,7 @@ import { tensesByLearningOrder } from "@/modules/tenses/tenses";
 import type { ProgressData } from "../types";
 import { stepFor } from "./ActivityHeatmap";
 import { weakestTense } from "./MistakesChart";
-import { cellFill, masteryHint } from "./TenseMap";
+import { cellFill } from "./TenseMap";
 import { ProgressView } from "./ProgressView";
 
 vi.mock("@/i18n/navigation", () => ({
@@ -131,13 +131,9 @@ it("does not let a couple of lucky answers look like mastery", () => {
   expect(cellFill(1, 2)).toBe("color-mix(in oklab, var(--chart-2) 20%, var(--card))");
   expect(cellFill(1, 10)).toBe("color-mix(in oklab, var(--chart-2) 60%, var(--card))");
   expect(cellFill(0, 10)).toBe("color-mix(in oklab, var(--chart-2) 10%, var(--card))");
-  expect(masteryHint({ attempts: 2, accuracy: 1, level: "learning" })).toEqual({ kind: "more", count: 8 });
-  expect(masteryHint({ attempts: 12, accuracy: 0.5, level: "learning" })).toEqual({ kind: "accuracy" });
-  expect(masteryHint({ attempts: 12, accuracy: 0.9, level: "mastered" })).toBeNull();
-  expect(masteryHint({ attempts: 0, accuracy: null, level: "new" })).toBeNull();
 
   setup(data);
-  expect(screen.getByTestId("tense-cell-present_perfect")).toHaveTextContent("ещё 5 ответов до оценки");
-  expect(screen.getByTestId("tense-cell-past_simple")).not.toHaveTextContent("до оценки");
-  expect(screen.getByText(/после 10 ответов с точностью от 80%/)).toBeInTheDocument();
+  expect(screen.getByTestId("tense-cell-present_perfect")).toHaveTextContent("для кубка сдайте тест");
+  expect(screen.getByTestId("tense-cell-past_simple")).not.toHaveTextContent("сдайте тест");
+  expect(screen.getByText(/когда сдан тест в справочнике/)).toBeInTheDocument();
 });

@@ -1,11 +1,22 @@
-import { and, desc, eq, inArray } from "drizzle-orm";
+import { and, desc, eq, inArray, sql } from "drizzle-orm";
 import type { Db } from "@/lib/db/client";
 import { attempt } from "@/lib/db/schema";
 import { TENSE_IDS, type TenseId } from "@/modules/tenses/tenses";
 import { INITIAL_SRS, schedule, type SrsState } from "@/modules/words/srs";
 
 /** Newest answers used to rebuild the schedule: months of daily practice, still one cheap indexed read. */
-const HISTORY_LIMIT = 3000;
+export const HISTORY_LIMIT = 3000;
+
+/** Everything the learner model needs from one answer. */
+export const eventColumns = {
+  exerciseId: attempt.exerciseId,
+  tenseId: attempt.tenseId,
+  isCorrect: attempt.isCorrect,
+  createdAt: attempt.createdAt,
+  errorTypes: attempt.errorTypes,
+  usedTense: sql<string | null>`${attempt.feedback}->>'used_tense'`,
+  guessedTense: sql<string | null>`${attempt.feedback}->>'guessed_tense'`,
+};
 
 export interface AnswerRow {
   exerciseId: string;

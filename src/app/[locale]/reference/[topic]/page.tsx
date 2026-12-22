@@ -11,6 +11,7 @@ import { publicPage } from "@/lib/seo";
 import { LevelBadge } from "@/modules/grammar/ui/LevelBadge";
 import { ReadTracker } from "@/modules/grammar/ui/ReadTracker";
 import { TopicArticle } from "@/modules/grammar/ui/TopicArticle";
+import { TestInvite } from "@/modules/topic-test/ui/TopicStatus";
 import { Contents, Pager } from "@/modules/grammar/ui/PageNav";
 import { getTense, isTenseId, REFERENCE_SECTIONS, type TenseId } from "@/modules/tenses/tenses";
 
@@ -153,8 +154,9 @@ async function TenseReferencePage({ locale, tense }: { locale: Locale; tense: Te
       </section>
 
       <ReadTracker page={tense} />
+      <TestInvite topic={tense} />
 
-      <Button asChild size="lg" className="mt-10 rounded-full px-8">
+      <Button asChild size="lg" variant="outline" className="mt-6 rounded-full px-8">
         <Link href={`/train?tenses=${tense}`}>{t("trainThis")}</Link>
       </Button>
       <Pager locale={locale} id={tense} />

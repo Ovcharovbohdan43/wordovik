@@ -82,6 +82,15 @@ describe("GET /api/exercises/next", () => {
     expect((await res.json()).exercise).toMatchObject({ sourceText: "Я прийшов." });
   });
 
+  it("says why the sentence was chosen and does not repeat the ones just shown", async () => {
+    session.user = { id: "u1" };
+    const body = await (await get("tenses=past_simple&locale=ru")).json();
+    expect(body.exercise.reason.kind).toEqual(expect.any(String));
+    expect(body.focus).toEqual(expect.any(Array));
+    // Everything was just shown: the only sentence is better than nothing.
+    expect((await (await get(`tenses=past_simple&locale=ru&exclude=x,${body.exercise.id}`)).json()).exercise).not.toBeNull();
+  });
+
   it("rejects unknown tenses", async () => {
     session.user = { id: "u1" };
     expect((await get("tenses=bogus&locale=ru")).status).toBe(400);

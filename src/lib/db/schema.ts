@@ -311,6 +311,31 @@ export const referenceRead = pgTable(
   (t) => [primaryKey({ columns: [t.userId, t.pageId, t.day] }), index("reference_read_user_day_idx").on(t.userId, t.day)],
 );
 
+/**
+ * One run of a reference topic's test. Questions are stored with their answers, so grading never trusts
+ * the browser. A topic counts as learned once a run is passed.
+ */
+export const topicTest = pgTable(
+  "topic_test",
+  {
+    id: text("id").primaryKey(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    /** Tense or topic id from the grammar catalog. */
+    pageId: text("page_id").notNull(),
+    locale: text("locale").notNull(),
+    questions: jsonb("questions").$type<Record<string, unknown>[]>().notNull(),
+    /** Right or wrong for every question answered so far, in order. */
+    results: jsonb("results").$type<boolean[]>().notNull().default([]),
+    answered: integer("answered").notNull().default(0),
+    passed: boolean("passed").notNull().default(false),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    finishedAt: timestamp("finished_at", { withTimezone: true }),
+  },
+  (t) => [index("topic_test_user_page_idx").on(t.userId, t.pageId, t.createdAt)],
+);
+
 export const schema = {
   user,
   session,
@@ -327,4 +352,5 @@ export const schema = {
   weeklyReport,
   wordReport,
   referenceRead,
+  topicTest,
 };

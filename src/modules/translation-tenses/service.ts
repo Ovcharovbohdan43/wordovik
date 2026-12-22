@@ -7,7 +7,7 @@ import { ZERO_USAGE, type TokenUsage } from "@/lib/ai/pricing";
 import { AppError } from "@/lib/errors";
 import type { KeyValueStore, RateLimiter } from "@/lib/kv/types";
 import type { Locale } from "@/i18n/locales";
-import { isTenseId } from "@/modules/tenses/tenses";
+import { isTenseId, type TenseId } from "@/modules/tenses/tenses";
 import type { AnswerChecker } from "./checker";
 import { matchesAccepted, MAX_ANSWER_LENGTH, normalizeAnswer } from "./normalize";
 import { CHECKER_PROMPT_VERSION } from "./prompt";
@@ -31,6 +31,8 @@ export interface CheckAttemptInput {
   exerciseId: string;
   answer: string;
   locale: Locale;
+  /** Mixed mode: the tense the learner named before translating. */
+  guessedTense?: TenseId;
 }
 
 export type CheckedBy = "exact" | "cache" | "ai";
@@ -109,7 +111,7 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
     normalizedAnswer: normalized,
     isCorrect: feedback.is_correct,
     errorTypes: feedback.errors.map((e) => e.type),
-    feedback,
+    feedback: input.guessedTense ? { ...feedback, guessed_tense: input.guessedTense } : feedback,
     feedbackLocale: input.locale,
     checkedBy,
     tokensIn: usage.inputTokens + usage.cacheReadTokens + usage.cacheWriteTokens,

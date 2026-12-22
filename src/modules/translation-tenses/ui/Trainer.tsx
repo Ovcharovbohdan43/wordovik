@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import { Check, Flame, Lightbulb, Loader2, Repeat, SkipForward, Target } from "lucide-react";
+import { Check, Flame, Lightbulb, Loader2, SkipForward, Target } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
 import { ErrorNotice } from "@/components/ErrorNotice";
@@ -17,10 +17,12 @@ import { Textarea } from "@/components/ui/textarea";
 import type { Locale } from "@/i18n/locales";
 import { cn } from "@/lib/utils";
 import { getTense, isTenseId, tensesByLearningOrder, type TenseGroup, type TenseId, type TenseMeta } from "@/modules/tenses/tenses";
+import type { Pattern } from "../learner";
 import type { NextExercise } from "../selection";
 import type { CheckAttemptOutput } from "../service";
 import { ApiError, fetchNextExercise, submitAttempt } from "./api";
 import { FeedbackCard } from "./FeedbackCard";
+import { FocusPanel, ReasonBadge } from "./Coach";
 import type { TrainerState } from "../trainer-state";
 import { tenseOptions } from "../tense-quiz";
 import { TenseQuiz } from "./TenseQuiz";
@@ -28,6 +30,8 @@ import { TenseQuiz } from "./TenseQuiz";
 const ALL = tensesByLearningOrder();
 const GROUPS: TenseGroup[] = ["present", "past", "future"];
 const HISTORY_DOTS = 12;
+/** Sentences shown lately are not served again right after skipping. */
+const REMEMBER_SHOWN = 5;
 const SELECTION_KEY = "wordovik:train-tenses";
 const MODE_KEY = "wordovik:train-mode";
 type Mode = "focus" | "mixed";
@@ -74,6 +78,8 @@ export function Trainer({
   const [options, setOptions] = useState<TenseMeta[] | null>(null);
   const [guess, setGuess] = useState<TenseId | null>(null);
   const [guesses, setGuesses] = useState({ right: 0, total: 0 });
+  const [focus, setFocus] = useState<Pattern[]>([]);
+  const shown = useRef<string[]>([]);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const guessing = options !== null && guess === null;
 
@@ -141,9 +147,11 @@ export function Trainer({
   }
 
   async function loadNext() {
-    const data = await run(() => (exercise ? fetchNextExercise(selected, locale, exercise.id) : fetchNextExercise(selected, locale)));
+    const data = await run(() => fetchNextExercise(selected, locale, shown.current));
     if (!data) return;
     setExercise(data.exercise);
+    setFocus(data.focus);
+    if (data.exercise) shown.current = [...shown.current.filter((id) => id !== data.exercise!.id), data.exercise.id].slice(-REMEMBER_SHOWN);
     setEmpty(!data.exercise);
     setAnswer("");
     setResult(null);
@@ -155,7 +163,7 @@ export function Trainer({
   async function check(e: React.FormEvent) {
     e.preventDefault();
     if (!exercise || !answer.trim() || busy) return;
-    const data = await run(() => submitAttempt(exercise.id, answer, locale));
+    const data = await run(() => submitAttempt(exercise.id, answer, locale, guess ?? undefined));
     if (!data) return;
     setResult(data);
     setHistory((h) => [...h, data.feedback.is_correct]);
@@ -246,6 +254,8 @@ export function Trainer({
       <section className="min-w-0">
         <SessionBar answered={history.length} correct={correctCount} streak={streak} history={history} />
 
+        {exercise && <FocusPanel patterns={focus} />}
+
         {error && <ErrorNotice {...error} className="mb-4" />}
         {selected.length === 0 && (
           <Alert className="mb-4">
@@ -316,11 +326,7 @@ export function Trainer({
                   <div className="flex items-center justify-between gap-2">
                     <p className="text-sm font-medium text-muted-foreground">{t("translate")}</p>
                     <div className="flex items-center gap-1.5">
-                      {exercise.review && (
-                        <Badge variant="outline" className="h-6">
-                          <Repeat aria-hidden="true" /> {t("review")}
-                        </Badge>
-                      )}
+                      <ReasonBadge reason={exercise.reason} />
                       <AnimatePresence mode="popLayout" initial={false}>
                         {guessing ? null : hintShown || result || guess ? (
                           <motion.span

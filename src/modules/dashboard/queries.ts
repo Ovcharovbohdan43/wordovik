@@ -6,9 +6,10 @@ import { tensesByLearningOrder, type TenseGroup, type TenseId } from "@/modules/
 import { isDue, loadReviews } from "@/modules/translation-tenses/review";
 import { NEW_WORDS_PER_DAY } from "@/modules/words/srs";
 
+import { loadLearnedPages } from "@/modules/topic-test/service";
 import { DAILY_GOAL, masteryLevel, type MasteryLevel } from "./mastery";
 
-export { DAILY_GOAL, MASTERY_MIN_ACCURACY, MASTERY_MIN_ATTEMPTS, masteryLevel, type MasteryLevel } from "./mastery";
+export { DAILY_GOAL, masteryLevel, type MasteryLevel } from "./mastery";
 const WEEK_DAYS = 7;
 const STREAK_LOOKBACK_DAYS = 366;
 
@@ -100,7 +101,7 @@ export async function getDashboardData(
   const dayExpr = sql<string>`to_char(${attempt.createdAt} at time zone 'UTC', 'YYYY-MM-DD')`;
 
   const dayStart = new Date(`${today}T00:00:00Z`);
-  const [stats, daily, recentRows, [introduced], [reviewed], [dueWords], reviews] = await Promise.all([
+  const [stats, daily, recentRows, [introduced], [reviewed], [dueWords], reviews, learned] = await Promise.all([
     db.select().from(userTenseStats).where(eq(userTenseStats.userId, params.userId)),
     db
       .select({
@@ -139,6 +140,7 @@ export async function getDashboardData(
       .from(userWord)
       .where(and(eq(userWord.userId, params.userId), lte(userWord.dueAt, now))),
     loadReviews(db, params.userId),
+    loadLearnedPages(db, params.userId),
   ]);
   const dueSentences = reviews.filter((r) => isDue(r, now));
 
@@ -154,7 +156,7 @@ export async function getDashboardData(
       attempts,
       correct,
       accuracy: attempts ? correct / attempts : null,
-      level: masteryLevel(attempts, correct),
+      level: masteryLevel(attempts, learned.has(t.id)),
     };
   });
 

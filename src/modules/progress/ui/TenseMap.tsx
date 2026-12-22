@@ -3,7 +3,7 @@
 import { Trophy } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { MASTERY_MIN_ACCURACY, MASTERY_MIN_ATTEMPTS } from "@/modules/dashboard/mastery";
+import { ENOUGH_ATTEMPTS } from "@/modules/dashboard/mastery";
 import { cn } from "@/lib/utils";
 import type { TenseAspect, TenseGroup } from "@/modules/tenses/tenses";
 import type { TenseCell } from "../types";
@@ -22,15 +22,8 @@ const ASPECT_NAMES: Record<TenseAspect, string> = {
  * judge, the fill stays pale, so two lucky answers do not look like mastery.
  */
 export function cellFill(accuracy: number, attempts: number): string {
-  const confidence = Math.min(1, attempts / MASTERY_MIN_ATTEMPTS);
+  const confidence = Math.min(1, attempts / ENOUGH_ATTEMPTS);
   return `color-mix(in oklab, var(--chart-2) ${Math.round(10 + accuracy * confidence * 50)}%, var(--card))`;
-}
-
-/** What is left before a tense counts as mastered. */
-export function masteryHint(c: Pick<TenseCell, "attempts" | "accuracy" | "level">): { kind: "more"; count: number } | { kind: "accuracy" } | null {
-  if (c.level === "mastered" || c.accuracy === null) return null;
-  if (c.attempts < MASTERY_MIN_ATTEMPTS) return { kind: "more", count: MASTERY_MIN_ATTEMPTS - c.attempts };
-  return c.accuracy < MASTERY_MIN_ACCURACY ? { kind: "accuracy" } : null;
 }
 
 /** The 12 tenses laid out as the classic table: time (rows) by aspect (columns). */
@@ -63,7 +56,6 @@ export function TenseMap({ tenses }: { tenses: TenseCell[] }) {
                 const c = cell(g, a);
                 if (!c) return <td key={a} />;
                 const started = c.accuracy !== null;
-                const hint = masteryHint(c);
                 return (
                   <td key={a} className="p-0">
                     <Link
@@ -85,11 +77,7 @@ export function TenseMap({ tenses }: { tenses: TenseCell[] }) {
                       {/* On a filled cell grey text loses contrast: use the text color, slightly softened. */}
                       <span className={cn("text-xs leading-tight", started ? "text-foreground/80" : "text-muted-foreground")}>
                         {started ? t("answers", { count: c.attempts }) : t("notStarted")}
-                        {hint && (
-                          <span className="block text-[11px]">
-                            {hint.kind === "more" ? t("moreToMaster", { count: hint.count }) : t("needAccuracy", { percent: MASTERY_MIN_ACCURACY * 100 })}
-                          </span>
-                        )}
+                        {started && c.level !== "mastered" && <span className="block text-[11px]">{t("needTest")}</span>}
                       </span>
                     </Link>
                   </td>

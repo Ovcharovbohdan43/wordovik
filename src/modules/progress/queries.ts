@@ -4,6 +4,7 @@ import { attempt, user, userTenseStats, userWord, word, wordReview } from "@/lib
 import { masteryLevel } from "@/modules/dashboard/mastery";
 import { tensesByLearningOrder } from "@/modules/tenses/tenses";
 import { ERROR_TYPES, type ErrorType } from "@/modules/translation-tenses/schema";
+import { loadLearnedPages } from "@/modules/topic-test/service";
 import { isWordLevel, WORD_LEVELS, type WordLevel } from "@/modules/words/levels";
 import { LEARNED_STAGE } from "@/modules/words/srs";
 import type { HeatmapDay, LevelCoverage, ProgressData, ProgressRecords } from "./types";
@@ -57,7 +58,7 @@ export async function getProgressData(db: Db, params: { userId: string; now?: Da
   const reviewDay = sql<string>`to_char(${wordReview.createdAt} at time zone 'UTC', 'YYYY-MM-DD')`;
   const mine = eq(userWord.userId, userId);
 
-  const [answerDays, reviewDays, stats, wrong, memoryRows, levelRows, [profile]] = await Promise.all([
+  const [answerDays, reviewDays, stats, wrong, memoryRows, levelRows, [profile], learned] = await Promise.all([
     db.select({ day: attemptDay, n: sql<number>`count(*)::int` }).from(attempt).where(eq(attempt.userId, userId)).groupBy(attemptDay),
     db.select({ day: reviewDay, n: sql<number>`count(*)::int` }).from(wordReview).where(eq(wordReview.userId, userId)).groupBy(reviewDay),
     db.select().from(userTenseStats).where(eq(userTenseStats.userId, userId)),
@@ -88,6 +89,7 @@ export async function getProgressData(db: Db, params: { userId: string; now?: Da
       .where(ne(word.source, "user"))
       .groupBy(word.level),
     db.select({ level: user.englishLevel }).from(user).where(eq(user.id, userId)).limit(1),
+    loadLearnedPages(db, userId),
   ]);
 
   const answersByDay = new Map(answerDays.map((r) => [r.day, r.n]));
@@ -109,7 +111,7 @@ export async function getProgressData(db: Db, params: { userId: string; now?: Da
       aspect: t.aspect,
       attempts,
       accuracy: attempts ? correct / attempts : null,
-      level: masteryLevel(attempts, correct),
+      level: masteryLevel(attempts, learned.has(t.id)),
     };
   });
 

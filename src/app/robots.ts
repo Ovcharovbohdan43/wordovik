@@ -5,7 +5,7 @@ const PRIVATE = ["dashboard", "train", "words", "progress", "reports", "offline"
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: "*", allow: "/", disallow: ["/api/", ...PRIVATE.map((p) => `/*/${p}`)] },
+    rules: { userAgent: "*", allow: "/", disallow: ["/api/", "/*/reference/*/test", ...PRIVATE.map((p) => `/*/${p}`)] },
     sitemap: `${siteUrl()}/sitemap.xml`,
   };
 }

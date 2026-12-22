@@ -5,7 +5,6 @@ import { useFormatter, useTranslations } from "next-intl";
 import { Stagger, StaggerItem } from "@/components/motion";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
-import { MASTERY_MIN_ACCURACY, MASTERY_MIN_ATTEMPTS } from "@/modules/dashboard/mastery";
 import type { ProgressData } from "../types";
 import { ActivityHeatmap } from "./ActivityHeatmap";
 import { MistakesChart, WeakSpot, weakestTense } from "./MistakesChart";
@@ -74,7 +73,7 @@ export function ProgressView({ data }: { data: ProgressData }) {
           <Card className="h-full rounded-3xl">
             <CardHeader>
               <CardTitle>{t("tenses.title")}</CardTitle>
-              <CardDescription>{t("tenses.subtitle", { min: MASTERY_MIN_ATTEMPTS, percent: MASTERY_MIN_ACCURACY * 100 })}</CardDescription>
+              <CardDescription>{t("tenses.subtitle")}</CardDescription>
             </CardHeader>
             <CardContent>
               <TenseMap tenses={data.tenses} />
