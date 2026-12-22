@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useEffectEvent, useState, type FormEvent } from "react";
-import { ArrowRight, CircleCheck, CircleX, Flame, Keyboard, Loader2, Plus, RotateCcw, Sprout, TrendingUp } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Loader2, Plus, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
 import { ErrorNotice } from "@/components/ErrorNotice";
@@ -166,7 +166,7 @@ export function WordSession({
     <div className="mx-auto max-w-2xl">
       {data.levelUp && index === 0 && (
         <Alert className="mb-4 rounded-2xl" data-testid="level-up">
-          <TrendingUp aria-hidden="true" />
+          <ArrowUpRight aria-hidden="true" />
           <AlertDescription>{t("levelUpNotice", { level: data.levelUp })}</AlertDescription>
         </Alert>
       )}
@@ -183,9 +183,8 @@ export function WordSession({
         </div>
         <span className="text-sm tabular-nums text-muted-foreground">{t("progress", { done: index, total: queue.length })}</span>
         <span className="flex items-center gap-1 text-sm font-semibold" aria-label={`${t("combo")}: ${stats.combo}`}>
-          <Flame className={cn("size-4", stats.combo > 0 ? "text-brand" : "text-muted-foreground")} aria-hidden="true" />
           <motion.span key={stats.combo} initial={{ scale: 1.6 }} animate={{ scale: 1 }} className="tabular-nums">
-            {stats.combo}
+            ×{stats.combo}
           </motion.span>
         </span>
       </div>
@@ -217,7 +216,7 @@ function IntroCard({ word, onNext }: { word: WordSessionData["words"][string]; o
     <Card className="rounded-3xl" data-testid="word-intro">
       <CardContent className="flex flex-col items-center gap-6 py-4">
         <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-foreground">
-          <Sprout className="size-3.5" aria-hidden="true" /> {t("newWord")}
+          {t("newWord")}
         </span>
         <WordHeader word={word} />
         <motion.p
@@ -308,8 +307,8 @@ function QuizCard({
                     {i + 1}
                   </kbd>
                   <span className="flex-1">{option}</span>
-                  {answered && isAnswer && <CircleCheck className="size-5" aria-hidden="true" />}
-                  {answered && isPicked && !isAnswer && <CircleX className="size-5" aria-hidden="true" />}
+                  {answered && isAnswer && <Check className="size-5" aria-hidden="true" />}
+                  {answered && isPicked && !isAnswer && <X className="size-5" aria-hidden="true" />}
                 </motion.button>
               );
             })}
@@ -368,7 +367,7 @@ function TypedCard({
       >
         <CardContent className="flex flex-col items-center gap-6 py-4">
           <p className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground">
-            <Keyboard className="size-4" aria-hidden="true" /> {t("typeWord")}
+            {t("typeWord")}
           </p>
           <p className="text-center text-3xl font-extrabold" data-testid="word-prompt">
             {word.translations.join(", ")}
@@ -457,7 +456,7 @@ function Summary({ stats, newCount, onFinish, onMore }: { stats: Stats; newCount
           </dl>
           <div className="flex flex-wrap justify-center gap-3">
             <Button size="lg" className="rounded-full px-8" onClick={onFinish} autoFocus>
-              <RotateCcw /> {t("backToWords")}
+              {t("backToWords")}
             </Button>
             {onMore && (
               <Button size="lg" variant="outline" className="rounded-full px-6" onClick={onMore}>

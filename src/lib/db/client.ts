@@ -33,7 +33,9 @@ export async function createPostgresDb(url: string): Promise<Db> {
   const { default: postgres } = await import("postgres");
   const { drizzle } = await import("drizzle-orm/postgres-js");
   // `prepare: false` keeps compatibility with transaction-mode poolers (pgbouncer, Supavisor).
-  const client = postgres(url, { max: 10, prepare: false });
+  // `max_pipeline: 1` sends the next query only after the last one is answered: such poolers lose
+  // pipelined queries, and a page that runs many at once then waits for ever on its skeleton.
+  const client = postgres(url, { max: 10, prepare: false, max_pipeline: 1 });
   return drizzle(client, { schema }) as unknown as Db;
 }
 

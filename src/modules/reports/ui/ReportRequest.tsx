@@ -1,6 +1,6 @@
 "use client";
 
-import { Loader2, TrendingUp } from "lucide-react";
+import { Loader2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { useRequestReport } from "./useRequestReport";
@@ -12,10 +12,7 @@ export function ReportRequest() {
   const { run, pending, error } = useRequestReport();
   return (
     <section className="mx-auto max-w-lg rounded-3xl border bg-card p-8 text-center shadow-sm">
-      <span className="mx-auto flex size-12 items-center justify-center rounded-2xl bg-accent">
-        <TrendingUp className="size-6 text-primary" aria-hidden="true" />
-      </span>
-      <h1 className="mt-4 text-2xl font-extrabold">{t("prompt.question")}</h1>
+      <h1 className="text-2xl font-extrabold">{t("prompt.question")}</h1>
       <p className="mt-2 text-muted-foreground">{t("prompt.note")}</p>
       {error && (
         <p role="alert" className="mt-3 text-sm text-destructive">

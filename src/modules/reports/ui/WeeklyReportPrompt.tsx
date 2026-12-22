@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { Loader2, TrendingUp, X } from "lucide-react";
+import { Loader2, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { usePathname } from "@/i18n/navigation";
@@ -69,9 +69,6 @@ export function WeeklyReportPrompt() {
             <X className="size-4" />
           </button>
           <div className="flex gap-3.5 pr-6">
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-2xl bg-accent">
-              <TrendingUp className="size-5 text-primary" aria-hidden="true" />
-            </span>
             <div>
               <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{t("title")}</p>
               <h2 id="weekly-report-title" className="mt-0.5 font-bold leading-snug">

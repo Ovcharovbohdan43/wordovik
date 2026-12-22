@@ -1,4 +1,4 @@
-import { ChevronRight, NotebookText } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { getFormatter, getTranslations } from "next-intl/server";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
@@ -15,7 +15,7 @@ export async function ReportsList({ reports }: { reports: ReportSummary[] }) {
     <Card className="mt-6 rounded-3xl" data-testid="reports-list">
       <CardHeader>
         <CardTitle className="flex items-center gap-2 text-lg">
-          <NotebookText className="size-5 text-primary" aria-hidden="true" /> {t("list")}
+          {t("list")}
         </CardTitle>
       </CardHeader>
       <CardContent>

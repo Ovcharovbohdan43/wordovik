@@ -9,6 +9,7 @@ import type { KeyValueStore, RateLimiter } from "@/lib/kv/types";
 import type { Locale } from "@/i18n/locales";
 import { isTenseId, type TenseId } from "@/modules/tenses/tenses";
 import type { AnswerChecker } from "./checker";
+import { inLearnersLanguage } from "./feedback-language";
 import { matchesAccepted, MAX_ANSWER_LENGTH, normalizeAnswer } from "./normalize";
 import { CHECKER_PROMPT_VERSION } from "./prompt";
 import { CheckResultSchema, type CheckResult } from "./schema";
@@ -87,7 +88,7 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
     const cached = CheckResultSchema.safeParse(await deps.store.get(cacheKey));
     if (cached.success) {
       checkedBy = "cache";
-      feedback = cached.data;
+      feedback = inLearnersLanguage(cached.data, input.locale);
     } else {
       await enforceAiLimits(deps, input.userId, now());
       const outcome = await deps.checker.check({
@@ -98,7 +99,7 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
         answer,
       });
       checkedBy = "ai";
-      feedback = outcome.result;
+      feedback = inLearnersLanguage(outcome.result, input.locale);
       usage = outcome.usage;
       await deps.store.set(cacheKey, feedback, CHECK_CACHE_TTL_SECONDS);
       await recordAiUsage(deps.db, deps.store, input.userId, outcome.model, usage, now());

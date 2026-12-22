@@ -32,6 +32,7 @@
     "words:examples": "tsx scripts/words/generate-examples.ts",
     "words:audit": "tsx scripts/words/audit-translations.ts",
     "words:reports": "tsx scripts/words/reports.ts",
+    "talks:voice": "tsx scripts/voice-talks.ts",
     "report:preview": "tsx scripts/report-preview.ts"
   },
   "dependencies": {

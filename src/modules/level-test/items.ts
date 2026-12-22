@@ -1,88 +1,118 @@
-import type { CefrLevel } from "./levels";
+import type { GrammarPageId } from "@/modules/grammar/catalog";
+import { GRAMMAR } from "./bank/grammar";
+import { CLIPS, type Clip } from "./bank/listening";
+import { PASSAGES } from "./bank/reading";
+import { TALK_RECORDINGS, TALKS } from "./bank/talks";
+import { VOCABULARY } from "./bank/vocabulary";
+import { CLOZE, REWRITE } from "./bank/writing";
+import { CEFR_LEVELS, type CefrLevel } from "./levels";
+import type { Skill, TaskKind } from "./skills";
+
+/** Items that can stand in for each other in the plan of the test. */
+export type Pool = "grammar" | "vocabulary" | "passage" | "clip" | "talk" | "dictation" | "cloze" | "rewrite";
 
 export interface LevelItem {
   id: string;
   level: CefrLevel;
-  /** English sentence with one gap. */
+  skill: Skill;
+  pool: Pool;
+  kind: TaskKind;
+  /** Question or sentence with a gap; for a dictation, the words to write down. */
   text: string;
   answer: string;
-  wrong: readonly [string, string, string];
+  wrong: readonly string[];
+  /** All answers that count when typed. */
+  accepted: readonly string[];
+  /** Sentence to say another way, and the word that must be used. */
+  given?: string;
+  keyword?: string;
+  passage?: { title: string; text: string };
+  /** The recording and exactly what is said in it. */
+  clip?: Pick<Clip, "file" | "seconds" | "text">;
+  /** A longer recording with several questions. */
+  talk?: { title: string };
+  /** Questions about one passage or talk: they are asked together. */
+  group?: string;
+  /** For the review: where to read about it, what it means, what in the text proves it. */
+  topic?: GrammarPageId;
+  gloss?: { ru: string; uk: string };
+  proof?: string;
+  /** Item response model, see ability.ts. */
+  difficulty: number;
+  steepness: number;
+  guess: number;
 }
 
-export const GAP = "___";
-
-type Row = readonly [text: string, answer: string, ...wrong: [string, string, string]];
+/** Chance to hit the right one of four without knowing it ("I don't know" makes it rarer than 1 in 4). */
+const GUESS = 0.2;
+/** Nobody types the right word by accident, but sometimes a wrong rule gives it. */
+const GUESS_TYPED = 0.02;
 
 /**
- * Written by hand: one typical grammar point of the level each, with exactly one possible answer.
- * Variants that are right in some kind of English (American subjunctive, mixed conditionals) are left out.
+ * How far below the middle of its level the item sits: a learner in the middle of a level does about four
+ * choice items of five there. Recalling a word is harder than recognising it, hence less for typed ones.
  */
-const ROWS: Record<CefrLevel, readonly Row[]> = {
-  A1: [
-    ["She ___ a doctor.", "is", "are", "am", "be"],
-    ["I ___ coffee every morning.", "drink", "drinks", "drinking", "am drink"],
-    ["There ___ two cats in the garden.", "are", "is", "be", "has"],
-    ["He ___ like fish.", "doesn't", "don't", "isn't", "not"],
-    ["___ you speak English?", "Can", "Are", "Does", "Is"],
-    ["This is my brother. ___ name is Tom.", "His", "He", "Him", "Her"],
-    ["I have ___ apple in my bag.", "an", "a", "two", "many"],
-    ["Look! It ___.", "is raining", "raining", "rain", "are raining"],
-  ],
-  A2: [
-    ["We ___ to the beach yesterday.", "went", "go", "have gone", "gone"],
-    ["This bag is ___ than that one.", "cheaper", "cheap", "cheapest", "more cheap"],
-    ["How ___ water do you drink every day?", "much", "many", "few", "lot"],
-    ["She ___ TV when I came home.", "was watching", "is watching", "watches", "has watched"],
-    ["I'm going ___ a new phone next week.", "to buy", "buy", "bought", "to buying"],
-    ["You ___ smoke in the hospital. It is not allowed.", "mustn't", "don't have to", "needn't", "should"],
-    ["Have you ever ___ sushi?", "eaten", "ate", "eat", "eating"],
-    ["My birthday is ___ May.", "in", "on", "at", "to"],
-  ],
-  B1: [
-    ["I have lived here ___ 2015.", "since", "for", "from", "during"],
-    ["If it rains tomorrow, we ___ at home.", "will stay", "stayed", "would stay", "had stayed"],
-    ["This bridge ___ in 1932.", "was built", "built", "is built", "has been built"],
-    ["The man ___ lives next door is a pilot.", "who", "which", "whose", "whom"],
-    ["He told me that he ___ ill the week before.", "had been", "has been", "is", "will be"],
-    ["I used to ___ football when I was a child.", "play", "playing", "played", "plays"],
-    ["How long ___ English? Since 2020.", "have you been learning", "are you learning", "do you learn", "did you learn"],
-    ["He is good ___ solving problems.", "at", "in", "on", "for"],
-  ],
-  B2: [
-    ["If you ___ me earlier, I would have helped you.", "had called", "have called", "would call", "call"],
-    ["By the time we arrived, the film ___.", "had already started", "has already started", "already starts", "will already start"],
-    ["I wish I ___ speak Italian.", "could", "can", "will", "may"],
-    ["She suggested ___ a taxi.", "taking", "to take", "to taking", "took"],
-    ["He must ___ the keys at home: they are not in his bag.", "have left", "left", "had left", "be left"],
-    ["I'm not used to ___ up so early.", "getting", "get", "got", "gets"],
-    ["___ the bad weather, the match went ahead.", "Despite", "Although", "However", "Even"],
-    ["I had my car ___ last week.", "repaired", "repair", "to repair", "repairs"],
-  ],
-  C1: [
-    ["Hardly ___ the house when it started to rain.", "had I left", "I had left", "I left", "have I left"],
-    ["It's high time you ___ to bed.", "went", "will go", "have gone", "are going"],
-    ["I'd rather you ___ anyone about this.", "didn't tell", "won't tell", "haven't told", "not telling"],
-    ["The committee recommended that he ___ immediately.", "resign", "to resign", "resigning", "has resigned"],
-    ["___ I known about the delay, I would have taken the train.", "Had", "If", "Have", "Should"],
-    ["Not only ___ late, but he also forgot the documents.", "was he", "he was", "did he", "he did"],
-    ["She denied ___ the money.", "having taken", "to take", "to have taken", "take"],
-    ["The manager insisted on ___ informed about every change.", "being", "be", "to be", "been"],
-  ],
-  C2: [
-    ["Little ___ that the decision would change his life.", "did he know", "he knew", "he did know", "has he known"],
-    ["Were it not ___ your help, I would have given up.", "for", "of", "with", "to"],
-    ["So ___ the noise that we could not hear each other.", "loud was", "was loud", "loud it was", "it was loud"],
-    ["Try as he ___, he could not open the door.", "might", "must", "ought", "shall"],
-    ["Come what ___, we will finish on time.", "may", "will", "can", "must"],
-    ["The deal fell ___ at the last moment because nobody would pay for it.", "through", "out", "off", "down"],
-    ["I would ___ have stayed at home than gone to that party.", "sooner", "better", "prefer", "earlier"],
-    ["___ he to apologise, I might forgive him.", "Were", "Had", "If", "Should"],
-  ],
-};
+const EASE: Record<Pool, number> = { grammar: 0.8, vocabulary: 0.8, passage: 0.8, clip: 0.7, talk: 0.7, cloze: 0.6, rewrite: 0.5, dictation: 0.6 };
+/** How sharply an item separates those who are above its level from those below. */
+const STEEPNESS: Record<Pool, number> = { grammar: 1.6, vocabulary: 1.5, passage: 1.3, clip: 1.4, talk: 1.3, cloze: 1.6, rewrite: 1.7, dictation: 1.8 };
+/** Words per second of calm speech, and how much each extra word per second adds to a clip. */
+const CALM_SPEECH = 2.6;
+const SPEED_WEIGHT = 0.25;
 
-export const LEVEL_ITEMS: readonly LevelItem[] = Object.entries(ROWS).flatMap(([level, rows]) =>
-  rows.map(([text, answer, ...wrong], i) => ({ id: `${level.toLowerCase()}-${i + 1}`, level: level as CefrLevel, text, answer, wrong })),
-);
+const slug = (level: CefrLevel) => level.toLowerCase();
+type Draft = Omit<LevelItem, "difficulty" | "steepness" | "guess" | "wrong" | "accepted"> & Partial<Pick<LevelItem, "wrong" | "accepted">>;
+
+function make(draft: Draft, harder = 0): LevelItem {
+  const { level, pool, kind, answer } = draft;
+  return {
+    wrong: [],
+    accepted: [answer],
+    ...draft,
+    difficulty: CEFR_LEVELS.indexOf(level) + 0.5 - EASE[pool] + harder,
+    steepness: STEEPNESS[pool],
+    guess: kind === "choice" ? GUESS : GUESS_TYPED,
+  };
+}
+
+/** Fast speech is harder at any level; the limits keep one clip from leaving its level. */
+const speedPenalty = (clip: Pick<Clip, "seconds" | "text">) => Math.max(-0.2, Math.min(0.4, (clip.text.split(" ").length / Math.max(1, clip.seconds - 0.4) - CALM_SPEECH) * SPEED_WEIGHT));
+
+const levelItems = (level: CefrLevel): LevelItem[] => [
+  // The numbers without a prefix are those of the first version of the test: saved runs refer to them.
+  ...GRAMMAR[level].map(([text, answer, wrong, topic], i) =>
+    make({ id: `${slug(level)}-${i + 1}`, level, skill: "language", pool: "grammar", kind: "choice", text, answer, wrong, topic: topic ?? undefined }),
+  ),
+  ...VOCABULARY[level].map(([text, answer, wrong, gloss], i) =>
+    make({ id: `v-${slug(level)}-${i + 1}`, level, skill: "language", pool: "vocabulary", kind: "choice", text, answer, wrong, gloss }),
+  ),
+  ...PASSAGES[level].flatMap(({ title, text: body, questions }, i) => {
+    const group = `r-${slug(level)}-${i + 1}`;
+    const passage = { title, text: body };
+    return questions.map((q, n) =>
+      make({ id: `${group}-${n + 1}`, level, skill: "reading", pool: "passage", kind: "choice", group, passage, text: q.text, answer: q.answer, wrong: q.wrong, proof: q.proof }),
+    );
+  }),
+  ...CLIPS[level].map((clip) => {
+    const base = { id: `l-${clip.file}`, level, skill: "listening" as const, clip };
+    return clip.question
+      ? make({ ...base, pool: "clip", kind: "choice", ...clip.question }, speedPenalty(clip))
+      : make({ ...base, pool: "dictation", kind: "dictation", text: clip.text, answer: clip.text }, speedPenalty(clip));
+  }),
+  ...TALKS[level].flatMap(({ id, title, questions }) => {
+    const clip = TALK_RECORDINGS[id]!;
+    return questions.map((q, n) =>
+      make({ id: `t-${id}-${n + 1}`, level, skill: "listening", pool: "talk", kind: "choice", group: `t-${id}`, talk: { title }, clip, text: q.text, answer: q.answer, wrong: q.wrong, proof: q.proof }, speedPenalty(clip)),
+    );
+  }),
+  ...CLOZE[level].map(([text, accepted, topic], i) =>
+    make({ id: `c-${slug(level)}-${i + 1}`, level, skill: "writing", pool: "cloze", kind: "cloze", text, answer: accepted[0]!, accepted, topic }),
+  ),
+  ...REWRITE[level].map(([given, text, keyword, accepted, topic], i) =>
+    make({ id: `w-${slug(level)}-${i + 1}`, level, skill: "writing", pool: "rewrite", kind: "rewrite", given, text, keyword, answer: accepted[0]!, accepted, topic }),
+  ),
+];
+
+export const LEVEL_ITEMS: readonly LevelItem[] = CEFR_LEVELS.flatMap(levelItems);
 
 const byId = new Map(LEVEL_ITEMS.map((i) => [i.id, i]));
 export const getLevelItem = (id: string) => byId.get(id);

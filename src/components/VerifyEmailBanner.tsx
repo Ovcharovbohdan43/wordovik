@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { MailCheck } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
@@ -18,7 +17,6 @@ export function VerifyEmailBanner({ email }: { email: string }) {
   }
   return (
     <Alert className="mb-6 rounded-2xl">
-      <MailCheck aria-hidden="true" />
       <AlertDescription className="flex flex-wrap items-center gap-x-4 gap-y-2">
         <span role="status">{state === "sent" ? t("verifySent", { email }) : state === "failed" ? t("resetRequestFailed") : t("verifyText", { email })}</span>
         {state !== "sent" && (

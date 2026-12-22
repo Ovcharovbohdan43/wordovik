@@ -25,12 +25,12 @@ const out = {
 
 it("sends compact numbers with the language and caches the instructions", async () => {
   const w = new ClaudeReportWriter(client({ stop_reason: "end_turn", usage, parsed_output: out }), "m");
-  const res = await w.write("uk", stats);
+  const res = await w.write("ru", stats);
   const req = calls.at(-1) as { model: string; system: { cache_control: unknown; text: string }[]; messages: { content: string }[] };
   expect(req.model).toBe("m");
   expect(req.system[0]).toMatchObject({ text: REPORT_SYSTEM_PROMPT, cache_control: { type: "ephemeral" } });
   const input = JSON.parse(req.messages[0]!.content);
-  expect(input.language).toMatch(/Ukrainian/);
+  expect(input.language).toMatch(/Russian/);
   expect(input.mistakes).toEqual({ auxiliary: 2 });
   expect(input.meanings.auxiliary).toMatch(/auxiliary/);
 
@@ -39,6 +39,12 @@ it("sends compact numbers with the language and caches the instructions", async 
   expect(res.content.strengths).toHaveLength(3);
   expect(res.content.nextWeek).toHaveLength(3);
   expect(res.usage.inputTokens).toBe(900);
+});
+
+it("does not show a Ukrainian learner a report in Russian", async () => {
+  const w = new ClaudeReportWriter(client({ stop_reason: "end_turn", usage, parsed_output: out }), "m");
+  await expect(w.write("uk", stats)).rejects.toMatchObject({ code: "ai_unavailable" });
+  expect(reportInput("uk", stats).language).toMatch(/Ukrainian/);
 });
 
 it("never tells the learner it is generated", () => {

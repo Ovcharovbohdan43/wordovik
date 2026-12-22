@@ -1,7 +1,7 @@
 "use client";
 
 import { useId, useState, type FormEvent } from "react";
-import { CircleCheck, Flag, Loader2 } from "lucide-react";
+import { Check, Loader2 } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
@@ -35,7 +35,7 @@ export function ReportMistake({ wordId }: { wordId: string }) {
   if (state === "sent") {
     return (
       <p className="inline-flex items-center gap-1.5 text-xs text-success" role="status" data-testid="report-thanks">
-        <CircleCheck className="size-3.5" aria-hidden="true" /> {t("thanks")}
+        <Check className="size-3.5" aria-hidden="true" /> {t("thanks")}
       </p>
     );
   }
@@ -48,7 +48,7 @@ export function ReportMistake({ wordId }: { wordId: string }) {
         className="inline-flex items-center gap-1 rounded-full px-2 py-1 text-xs text-muted-foreground transition-colors hover:text-foreground"
         data-testid="report-open"
       >
-        <Flag className="size-3.5" aria-hidden="true" /> {t("open")}
+        {t("open")}
       </button>
     );
   }

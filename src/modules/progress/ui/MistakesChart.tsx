@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, Dumbbell, Target } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
 import { useFormatter, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
@@ -19,7 +19,7 @@ export function WeakSpot({ tense }: { tense: TenseCell }) {
   return (
     <div className="rounded-2xl bg-muted/60 p-4" data-testid="weak-spot">
       <div className="flex items-center gap-2 text-sm font-semibold">
-        <Target className="size-4 text-brand" aria-hidden="true" /> {t("title")}
+        {t("title")}
       </div>
       <p className="mt-1 text-sm text-muted-foreground">
         {t("text", { tense: tense.name, accuracy: format.number(tense.accuracy!, { style: "percent" }), count: tense.attempts })}
@@ -27,12 +27,12 @@ export function WeakSpot({ tense }: { tense: TenseCell }) {
       <div className="mt-3 flex flex-wrap gap-2">
         <Button asChild size="sm" className="rounded-full">
           <Link href={`/train?tenses=${tense.tenseId}`}>
-            <Dumbbell /> {t("train")}
+            {t("train")} <ArrowRight aria-hidden="true" />
           </Link>
         </Button>
         <Button asChild size="sm" variant="outline" className="rounded-full">
           <Link href={`/reference/${tense.tenseId}`}>
-            <BookOpen /> {t("rule")}
+            {t("rule")}
           </Link>
         </Button>
       </div>

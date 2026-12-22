@@ -1,10 +1,8 @@
 "use client";
 
-import { CalendarDays, Layers, Medal, TrendingUp } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 import { Stagger, StaggerItem } from "@/components/motion";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { cn } from "@/lib/utils";
 import type { ProgressData } from "../types";
 import { ActivityHeatmap } from "./ActivityHeatmap";
 import { MistakesChart, WeakSpot, weakestTense } from "./MistakesChart";
@@ -17,11 +15,9 @@ export function ProgressView({ data }: { data: ProgressData }) {
   const r = data.records;
   const weak = weakestTense(data.tenses);
   const records = [
-    { icon: Medal, tone: "text-warning", label: t("records.longestStreak"), value: t("records.days", { count: r.longestStreak }) },
-    { icon: CalendarDays, tone: "text-brand-blue", label: t("records.activeDays"), value: format.number(r.activeDays) },
+    { label: t("records.longestStreak"), value: t("records.days", { count: r.longestStreak }) },
+    { label: t("records.activeDays"), value: format.number(r.activeDays) },
     {
-      icon: TrendingUp,
-      tone: "text-success",
       label: t("records.bestDay"),
       value: r.bestDay ? format.number(r.bestDay.count) : "0",
       note: r.bestDay
@@ -29,8 +25,6 @@ export function ProgressView({ data }: { data: ProgressData }) {
         : t("records.noBestDay"),
     },
     {
-      icon: Layers,
-      tone: "text-brand",
       label: t("records.total"),
       value: format.number(r.answers + r.reviews),
       note: t("records.totalNote", { answers: r.answers, reviews: r.reviews }),
@@ -45,7 +39,6 @@ export function ProgressView({ data }: { data: ProgressData }) {
             <Card key={rec.label} className="rounded-2xl">
               <CardContent className="flex flex-col gap-2">
                 <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-                  <rec.icon className={cn("size-4", rec.tone)} aria-hidden="true" />
                   {rec.label}
                 </div>
                 <div className="text-2xl font-extrabold tabular-nums sm:text-3xl">{rec.value}</div>

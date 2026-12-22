@@ -1,14 +1,14 @@
 "use client";
 
-import { CircleCheck, TrendingUp, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Check, type LucideIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils";
 import type { MasteryLevel } from "../mastery";
 
 const STYLE: Record<MasteryLevel, { icon: LucideIcon | null; className: string; key: "levelNew" | "levelLearning" | "levelMastered" }> = {
   new: { icon: null, className: "bg-muted text-muted-foreground", key: "levelNew" },
-  learning: { icon: TrendingUp, className: "bg-warning/15 text-foreground", key: "levelLearning" },
-  mastered: { icon: CircleCheck, className: "bg-success-soft text-success", key: "levelMastered" },
+  learning: { icon: ArrowUpRight, className: "bg-warning/15 text-foreground", key: "levelLearning" },
+  mastered: { icon: Check, className: "bg-success-soft text-success", key: "levelMastered" },
 };
 
 /** State is always named in text; "learning" and "mastered" add an icon. */

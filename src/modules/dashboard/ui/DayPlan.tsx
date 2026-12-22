@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, CircleCheck } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -71,7 +71,7 @@ export function DayPlan({ data, theory }: { data: Pick<DashboardData, "today" | 
                 <span className="block font-bold">{s.title}</span>
                 {s.left === 0 ? (
                   <span className="mt-0.5 flex items-center gap-1 text-sm font-semibold text-success">
-                    <CircleCheck className="size-4" aria-hidden="true" /> {t("planDone")}
+                    <Check className="size-4" aria-hidden="true" /> {t("planDone")}
                   </span>
                 ) : (
                   <span className="mt-0.5 block text-sm">{s.text}</span>

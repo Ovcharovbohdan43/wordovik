@@ -175,17 +175,17 @@
           "steps": [
             {
               "condition": "Описуємо, як виконується дія",
-              "result": "наречие (well, quickly)",
+              "result": "прислівник (well, quickly)",
               "exampleEn": "He plays football well."
             },
             {
               "condition": "Після be, look, feel, sound, smell, taste, seem",
-              "result": "прилагательное (good, nice)",
+              "result": "прикметник (good, nice)",
               "exampleEn": "This soup smells good."
             },
             {
               "condition": "Говоримо про здоров'я: «я добре почуваюся»",
-              "result": "well (здесь это прилагательное «здоров»)",
+              "result": "well (тут це прикметник «здоровий»)",
               "exampleEn": "I'm not very well today."
             }
           ]

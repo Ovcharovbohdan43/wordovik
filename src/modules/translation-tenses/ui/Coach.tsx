@@ -1,6 +1,6 @@
 "use client";
 
-import { CircleCheck, Crosshair, Repeat, TrendingDown, TrendingUp, type LucideIcon } from "lucide-react";
+import { ArrowDownRight, ArrowRight, ArrowUpRight, Check, type LucideIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "@/i18n/navigation";
@@ -9,12 +9,12 @@ import type { Fixed, Pattern } from "../learner";
 import type { PickReason } from "../policy";
 
 const ICON: Record<PickReason["kind"], LucideIcon | null> = {
-  retry: Repeat,
-  review: Repeat,
-  error: Crosshair,
-  confusion: Crosshair,
-  easier: TrendingDown,
-  harder: TrendingUp,
+  retry: ArrowRight,
+  review: ArrowRight,
+  error: ArrowRight,
+  confusion: ArrowRight,
+  easier: ArrowDownRight,
+  harder: ArrowUpRight,
   new: null,
 };
 
@@ -42,7 +42,6 @@ export function FocusPanel({ patterns, fixed = [] }: { patterns: readonly Patter
       {patterns.length > 0 && (
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
           <span className="flex items-center gap-1.5 font-semibold">
-            <Crosshair className="size-4 text-brand-blue dark:text-sky-300" aria-hidden="true" />
             {t("focusTitle")}
           </span>
           {patterns.map((p) =>
@@ -68,7 +67,7 @@ export function FocusPanel({ patterns, fixed = [] }: { patterns: readonly Patter
       {fixed.length > 0 && (
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5" data-testid="fixed-mistakes">
           <span className="flex items-center gap-1.5 font-semibold">
-            <CircleCheck className="size-4 text-success" aria-hidden="true" />
+            <Check className="size-4 text-success" aria-hidden="true" />
             {t("fixedTitle")}
           </span>
           {fixed.map((f) => (f.kind === "error" ? <span key={f.type}>{te(f.type).toLowerCase()}</span> : <Pair key={f.tenses.join()} tenses={f.tenses} />))}

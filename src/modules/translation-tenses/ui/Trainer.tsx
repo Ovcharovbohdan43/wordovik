@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
-import { Check, ChevronDown, Flame, Lightbulb, Loader2, SkipForward, Target } from "lucide-react";
+import { ArrowRight, ChevronDown, Loader2 } from "lucide-react";
 import { motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
 import { ErrorNotice } from "@/components/ErrorNotice";
@@ -488,7 +488,7 @@ export function Trainer({
                           {t("check")}
                         </Button>
                         <Button type="button" variant="ghost" size="lg" className="rounded-full" disabled={!canLoad} onClick={() => void loadNext()}>
-                          <SkipForward /> {t("skip")}
+                          {t("skip")} <ArrowRight aria-hidden="true" />
                         </Button>
                         <KeyHints items={[["Enter", t("hintCheck")], ["Shift + Enter", t("hintNewline")]]} />
                       </div>
@@ -531,7 +531,7 @@ function HintRow({ steps, open, hints, tense, onMore }: { steps: HintStep[]; ope
       </ul>
       {open < steps.length && (
         <Button type="button" variant="outline" size="sm" className="h-7 rounded-full px-3 text-xs" onClick={onMore}>
-          <Lightbulb className="size-3.5" /> {t(open ? "more" : "first")}
+          {t(open ? "more" : "first")}
         </Button>
       )}
     </div>
@@ -557,20 +557,19 @@ function SessionBar({ answered, correct, streak, set }: { answered: number; corr
       </div>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
         <span className="text-muted-foreground">{t("today")}</span>
-        <SessionStat icon={Target} label={t("sessionAnswers")} value={answered} />
-        <SessionStat icon={Check} label={t("sessionCorrect")} value={correct} tone="text-success" />
-        <SessionStat icon={Flame} label={t("sessionStreak")} value={streak} tone="text-brand" />
+        <SessionStat label={t("sessionAnswers")} value={answered} />
+        <SessionStat label={t("sessionCorrect")} value={correct} tone="text-success" />
+        <SessionStat label={t("sessionStreak")} value={streak} tone="text-brand" />
       </div>
     </div>
   );
 }
 
-function SessionStat({ icon: Icon, label, value, tone }: { icon: typeof Target; label: string; value: number; tone?: string }) {
+function SessionStat({ label, value, tone }: { label: string; value: number; tone?: string }) {
   return (
     <div className="flex items-center gap-1.5">
-      <Icon className={cn("size-4 text-muted-foreground", tone)} aria-hidden="true" />
       <span className="text-muted-foreground">{label}</span>
-      <motion.span key={value} initial={{ y: -6, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="font-bold tabular-nums">
+      <motion.span key={value} initial={{ y: -6, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className={cn("font-bold tabular-nums", tone)}>
         {value}
       </motion.span>
     </div>

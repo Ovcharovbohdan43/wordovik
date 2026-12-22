@@ -1,4 +1,10 @@
-import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Page } from "@playwright/test";
+
+async function expectAccessible(page: Page) {
+  const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).exclude("nextjs-portal").analyze();
+  expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.html).join(" ")}`)).toEqual([]);
+}
 
 test("try three sentences without an account", async ({ page }) => {
   await page.goto("/ru");
@@ -23,13 +29,52 @@ test("the level test ends with a level that is shown across the app", async ({ p
   await page.goto("/ru/dashboard");
   await page.getByTestId("level-invite").click();
   await page.getByRole("button", { name: "Начать тест" }).click();
-  for (let i = 1; i <= 12; i++) {
-    await expect(page.getByText(`${i} из 12`)).toBeVisible();
-    await page.getByRole("button", { name: "Не знаю" }).click();
-  }
   const result = page.getByTestId("level-result");
+  const task = page.getByTestId("level-question");
+  const kinds = new Set<string>();
+  let talks = 0;
+  for (let i = 1; i <= 48; i++) {
+    await expect(page.getByText(new RegExp(`^${i} из \\d+$`)).or(result)).toBeVisible();
+    if (await result.isVisible()) break;
+    const kind = (await task.getAttribute("data-kind"))!;
+    if (!kinds.has(kind)) await expectAccessible(page);
+    if (kind === "dictation" && !kinds.has(kind)) {
+      // The recording really loads and plays.
+      await task.getByRole("button", { name: "Послушать" }).click();
+      await expect(task.getByText("Осталось 1 прослушивание")).toBeVisible();
+      await expect.poll(() => task.locator("audio").evaluate((a: HTMLAudioElement) => a.duration)).toBeGreaterThan(1);
+      await task.getByRole("textbox").fill("zzz");
+      await task.getByRole("button", { name: "Дальше" }).click();
+    } else {
+      const player = task.getByRole("button", { name: "Послушать" });
+      if (kind === "choice" && (await task.getByRole("heading", { level: 3 }).count()) && (await player.count()) && !talks++) {
+        // A talk may be heard three times, counted over all its questions.
+        await expectAccessible(page);
+        await player.click();
+        await expect(task.getByText("Осталось 2 прослушивания")).toBeVisible();
+        await expect.poll(() => task.locator("audio").evaluate((a: HTMLAudioElement) => a.duration)).toBeGreaterThan(15);
+        await page.screenshot({ path: process.env.SHOT_DIR ? `${process.env.SHOT_DIR}/talk.png` : test.info().outputPath("talk.png") });
+        await task.getByRole("button", { name: "Не знаю" }).click();
+        await expect(task.getByText("Осталось 2 прослушивания")).toBeVisible();
+        continue;
+      }
+      await task.getByRole("button", { name: "Не знаю" }).click();
+    }
+    kinds.add(kind);
+  }
+  expect(talks).toBeGreaterThan(0);
+  expect([...kinds].sort()).toEqual(["choice", "cloze", "dictation", "rewrite"]);
   await expect(result).toContainText("Ваш уровень: A1");
   await expect(result.locator('[data-fox="levels-A1"]')).toBeVisible();
+
+  await expect(page.getByTestId("mistake").filter({ hasText: "zzz" })).toBeVisible();
+  const mistakes = await page.getByTestId("mistake").count();
+  expect(mistakes).toBeGreaterThanOrEqual(36);
+  await page.waitForTimeout(500);
+  await expectAccessible(page);
+  // The review is still there after coming back.
+  await page.reload();
+  await expect(page.getByTestId("mistake")).toHaveCount(mistakes);
 
   await result.getByRole("link", { name: "На главную" }).click();
   await expect(page.getByTestId("user-level")).toContainText("A1, начальный");

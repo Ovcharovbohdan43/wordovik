@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { BookOpen, Repeat } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Mascot } from "@/components/Mascot";
 import { Button } from "@/components/ui/button";
@@ -50,8 +50,8 @@ export function SetSummaryCard({ answers, busy, onMore }: { answers: readonly Se
           )}
         </dl>
         {s.right < s.total && (
-          <p className="mt-4 flex gap-2 text-sm text-muted-foreground">
-            <Repeat className="mt-0.5 size-4 shrink-0" aria-hidden="true" /> {t("later", { count: s.total - s.right })}
+          <p className="mt-4 text-sm text-muted-foreground">
+            {t("later", { count: s.total - s.right })}
           </p>
         )}
         <div className="mt-5 flex flex-wrap gap-3">
@@ -70,7 +70,7 @@ export function SetSummaryCard({ answers, busy, onMore }: { answers: readonly Se
 function TenseLink({ id }: { id: TenseId }) {
   return (
     <Link href={`/reference/${id}`} className="inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">
-      <BookOpen className="size-4" aria-hidden="true" /> {getTense(id).name}
+      {getTense(id).name} <ArrowRight className="size-4" aria-hidden="true" />
     </Link>
   );
 }

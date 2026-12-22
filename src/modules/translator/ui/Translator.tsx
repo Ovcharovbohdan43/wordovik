@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { Check, Copy, Languages, Loader2, Plus, Volume2, X } from "lucide-react";
+import { Check, Copy, Loader2, Plus, Volume2, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
@@ -159,7 +159,7 @@ function TranslatorPanel() {
             className="fixed z-[60] flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-foreground px-3 py-1.5 text-xs font-semibold text-background shadow-lg"
             data-testid="translate-selection"
           >
-            <Languages className="size-3.5" aria-hidden="true" /> {t("selection")}
+            {t("selection")}
           </motion.button>
         )}
       </AnimatePresence>
@@ -178,7 +178,7 @@ function TranslatorPanel() {
           >
             <div className="flex items-center justify-between">
               <h2 id="translator-title" className="flex items-center gap-2 text-base font-bold">
-                <Languages className="size-4 text-primary" aria-hidden="true" /> {t("title")}
+                {t("title")}
               </h2>
               <button
                 type="button"

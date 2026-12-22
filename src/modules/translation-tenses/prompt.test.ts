@@ -16,6 +16,8 @@ describe("checker prompt", () => {
       answer: "I watch film",
     });
     expect(msg).toContain("feedback_language: Ukrainian");
+    expect(msg).toContain("source_language: Ukrainian");
+    expect(msg).toContain("лише українською мовою");
     expect(msg).toContain("target_tense: past_simple");
     expect(msg).toContain("- I watched a film yesterday.");
     expect(msg).toContain("<student_answer>I watch film</student_answer>");

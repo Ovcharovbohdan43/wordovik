@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CircleCheck } from "lucide-react";
+import { Check } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { SpeakButton } from "@/components/SpeakButton";
 import { Button } from "@/components/ui/button";
@@ -43,7 +43,7 @@ export function FixAnswer({
     return (
       <div role="status" data-testid="fixed" className="mt-4 rounded-2xl border border-success/40 bg-success-soft/60 p-4">
         <p className="flex items-center gap-2 font-bold text-success">
-          <CircleCheck className="size-5" aria-hidden="true" /> {t("done")}
+          <Check className="size-5" aria-hidden="true" /> {t("done")}
         </p>
         <div className="mt-1 flex items-center gap-1">
           <p lang="en" className="font-semibold">{text}</p>

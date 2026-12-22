@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, CircleCheck, CircleX } from "lucide-react";
+import { ArrowRight, Check, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Mascot } from "@/components/Mascot";
 import { SpeakButton } from "@/components/SpeakButton";
@@ -53,7 +53,7 @@ export function TryIt() {
                 <div className="mt-5 border-t pt-4">
                   <div role="status" data-testid="try-verdict">
                     <p className={cn("flex items-center gap-2 text-lg font-bold", ok ? "text-success" : "text-destructive")}>
-                      {ok ? <CircleCheck className="size-5" aria-hidden="true" /> : <CircleX className="size-5" aria-hidden="true" />}
+                      {ok ? <Check className="size-5" aria-hidden="true" /> : <X className="size-5" aria-hidden="true" />}
                       {t(ok ? "right" : "wrong")}
                     </p>
                     <p className="mt-1 flex items-center gap-1 font-semibold">

@@ -5,6 +5,7 @@ import { MemoryKeyValueStore, WindowRateLimiter } from "@/lib/kv/memory";
 import { createTestDb, createTestUser } from "../../../tests/helpers/db";
 import { bankItemId, importBank, type BankItem } from "./bank";
 import { FakeAnswerChecker } from "./checker";
+import type { CheckResult } from "./schema";
 import { checkAttempt, checkCacheKey, type CheckDeps } from "./service";
 
 const item: BankItem = {
@@ -62,6 +63,29 @@ describe("checkAttempt", () => {
 
     const usage = await db.select().from(aiUsageDaily).where(eq(aiUsageDaily.userId, userId));
     expect(usage[0]).toMatchObject({ day: "2026-12-20", requests: 1, tokensIn: 100, tokensOut: 50 });
+  });
+
+  it("never shows a Ukrainian learner Russian explanations, neither fresh nor cached", async () => {
+    const russian: CheckResult = {
+      is_correct: false,
+      used_tense: "present_perfect",
+      corrected_answer: "I have already read this book.",
+      summary: "Грамматическая форма выбрана верно, но есть ошибка.",
+      errors: [
+        { type: "spelling", fragment: "alredy", correct_form: "already", explanation: "В слове пропущена буква, это описка.", rule_tense: null, rule_section: null },
+        { type: "article", fragment: "book", correct_form: "this book", explanation: "Тут потрібне слово «this».", rule_tense: null, rule_section: null },
+      ],
+    };
+    const deps = makeDeps();
+    vi.spyOn(deps.checker, "check").mockResolvedValue({ result: russian, usage: { inputTokens: 1, outputTokens: 1, cacheReadTokens: 0, cacheWriteTokens: 0 }, model: "fake" });
+    const answer = "I have alredy read book";
+    const fresh = await checkAttempt(deps, { userId, exerciseId, answer, locale: "uk" });
+    expect(fresh.feedback.summary).toBe("");
+    expect(fresh.feedback.errors.map((e) => e.explanation)).toEqual(["Помилка в написанні: замість «alredy» потрібно «already».", "Тут потрібне слово «this»."]);
+    await deps.store.set(checkCacheKey(exerciseId, "uk", "i have alredy read book"), russian, 60);
+    const cached = await checkAttempt(deps, { userId, exerciseId, answer, locale: "uk" });
+    expect(cached).toMatchObject({ checkedBy: "cache", feedback: fresh.feedback });
+    expect(deps.checker.check).toHaveBeenCalledTimes(1);
   });
 
   it("does not share cached feedback across feedback languages", () => {

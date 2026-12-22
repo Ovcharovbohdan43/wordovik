@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ChevronRight, Clock } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import type { Locale } from "@/i18n/locales";
 import { CATALOG, catalogByLevel, GRAMMAR_LEVELS } from "@/modules/grammar/catalog";
 import { publicPage } from "@/lib/seo";
@@ -63,7 +63,7 @@ export default async function ReferenceIndexPage({ params }: PageProps<"/[locale
                   >
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5 font-bold">
-                        {entry.kind === "tense" && <Clock className="size-3.5 shrink-0 text-brand-blue" aria-label={t("tense")} />}
+                        {entry.kind === "tense" && <span className="size-2 shrink-0 rounded-full bg-brand-blue" role="img" aria-label={t("tense")} />}
                         <span lang="en">{entry.name}</span>
                       </div>
                       <div className="text-sm text-muted-foreground">{title}</div>

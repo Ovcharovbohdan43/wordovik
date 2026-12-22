@@ -133,7 +133,7 @@ it("does not let a couple of lucky answers look like mastery", () => {
   expect(cellFill(0, 10)).toBe("color-mix(in oklab, var(--chart-2) 10%, var(--card))");
 
   setup(data);
-  expect(screen.getByTestId("tense-cell-present_perfect")).toHaveTextContent("для кубка сдайте тест");
+  expect(screen.getByTestId("tense-cell-present_perfect")).toHaveTextContent("чтобы освоить, сдайте тест");
   expect(screen.getByTestId("tense-cell-past_simple")).not.toHaveTextContent("сдайте тест");
   expect(screen.getByText(/когда сдан тест в справочнике/)).toBeInTheDocument();
 });

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
-import { BookOpen, CircleCheck, CircleX } from "lucide-react";
+import { ArrowRight, Check, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { SpeakButton } from "@/components/SpeakButton";
 import { Badge } from "@/components/ui/badge";
@@ -23,7 +23,7 @@ export function FeedbackCard({ feedback, answer, hideAnswer = false }: { feedbac
       data-testid="feedback"
     >
       <h2 role="status" className={cn("flex items-center gap-2 text-lg font-bold", ok ? "text-success" : "text-destructive")}>
-        {ok ? <CircleCheck className="size-6" aria-hidden="true" /> : <CircleX className="size-6" aria-hidden="true" />}
+        {ok ? <Check className="size-6" aria-hidden="true" /> : <X className="size-6" aria-hidden="true" />}
         {ok ? t("correct") : t("incorrect")}
       </h2>
       {ok && (
@@ -75,8 +75,8 @@ export function FeedbackCard({ feedback, answer, hideAnswer = false }: { feedbac
                   href={`/reference/${e.rule_tense}${e.rule_section ? `#${e.rule_section}` : ""}`}
                   target="_blank"
                 >
-                  <BookOpen className="size-4" aria-hidden="true" />
                   {t("openRule")}
+                  <ArrowRight className="size-4" aria-hidden="true" />
                 </Link>
               )}
             </li>

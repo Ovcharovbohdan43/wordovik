@@ -1,6 +1,6 @@
 "use client";
 
-import { ChartNoAxesColumn, House, LogOut } from "lucide-react";
+import { LogOut } from "lucide-react";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
@@ -66,12 +66,12 @@ export function UserMenu({ user }: { user: { name: string; email: string } | nul
         )}
         <DropdownMenuItem asChild>
           <Link href="/dashboard">
-            <House /> {t("dashboard")}
+            {t("dashboard")}
           </Link>
         </DropdownMenuItem>
         <DropdownMenuItem asChild>
           <Link href="/progress">
-            <ChartNoAxesColumn /> {t("progress")}
+            {t("progress")}
           </Link>
         </DropdownMenuItem>
         <DropdownMenuSeparator />

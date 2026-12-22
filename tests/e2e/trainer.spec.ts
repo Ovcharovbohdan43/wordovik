@@ -16,14 +16,18 @@ test("sign up, train, get feedback with a rule link, open the rule", async ({ pa
   await page.goto("/ru");
   await expect(page).toHaveURL(/\/ru\/dashboard/);
 
+  let tense: string | undefined;
+  page.on("response", async (r) => {
+    if (r.url().includes("/api/exercises/next")) tense = (await r.json()).exercise?.tenseId;
+  });
   await page.goto("/ru/train");
 
   // The first sentence is there at once; choosing another tense replaces it.
   await expect(page.getByTestId("source-text")).not.toBeEmpty();
   await page.getByRole("button", { name: "Сбросить" }).click();
-  const next = page.waitForResponse((r) => r.url().includes("tenses=past_simple&"));
   await page.getByLabel("Past Simple").check();
-  await next;
+  // The first sentence stays if it happens to be in this tense already.
+  await expect.poll(() => tense).toBe("past_simple");
 
   await page.getByLabel("Ваш перевод").fill("I go there");
   await page.getByRole("button", { name: "Проверить" }).click();

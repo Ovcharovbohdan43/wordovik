@@ -2,16 +2,16 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { publicPage } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowRight, BookOpen, Languages, MessageSquareText } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { TryIt } from "@/modules/demo/TryIt";
 import { Stagger, StaggerItem } from "@/components/motion";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 
 const FEATURES = [
-  { icon: Languages, title: "featureTranslateTitle", text: "featureTranslateText" },
-  { icon: MessageSquareText, title: "featureFeedbackTitle", text: "featureFeedbackText" },
-  { icon: BookOpen, title: "featureReferenceTitle", text: "featureReferenceText" },
+  { title: "featureTranslateTitle", text: "featureTranslateText" },
+  { title: "featureFeedbackTitle", text: "featureFeedbackText" },
+  { title: "featureReferenceTitle", text: "featureReferenceText" },
 ] as const;
 
 export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
@@ -56,10 +56,7 @@ export default async function LandingPage({ params }: PageProps<"/[locale]">) {
         {FEATURES.map((f) => (
           <StaggerItem key={f.title}>
             <div className="h-full rounded-3xl border bg-card p-6 shadow-sm">
-              <span className="flex size-11 items-center justify-center rounded-2xl bg-accent">
-                <f.icon className="size-5 text-primary" aria-hidden="true" />
-              </span>
-              <h2 className="mt-4 text-lg font-bold">{t(f.title)}</h2>
+              <h2 className="text-lg font-bold">{t(f.title)}</h2>
               <p className="mt-1.5 text-sm text-muted-foreground">{t(f.text)}</p>
             </div>
           </StaggerItem>

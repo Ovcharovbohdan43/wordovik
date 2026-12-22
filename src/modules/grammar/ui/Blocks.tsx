@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { ArrowDown, ArrowRight, CircleAlert, Info, Lightbulb } from "lucide-react";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import type { Block } from "@/content/reference";
 import { cn } from "@/lib/utils";
@@ -160,16 +160,15 @@ export async function BlockView({ block }: { block: Block }) {
 }
 
 const TONE = {
-  tip: { icon: Lightbulb, className: "border-success/40 bg-success-soft/40 [&_svg]:text-success" },
-  warning: { icon: CircleAlert, className: "border-warning/50 bg-warning/10 [&_svg]:text-warning" },
-  note: { icon: Info, className: "border-brand-blue/40 bg-brand-blue/10 [&_svg]:text-brand-blue" },
+  tip: { className: "border-success/40 bg-success-soft/40" },
+  warning: { className: "border-warning/50 bg-warning/10" },
+  note: { className: "border-brand-blue/40 bg-brand-blue/10" },
 } as const;
 
 function Callout({ tone, label, text }: { tone: keyof typeof TONE; label: string; text: string }) {
-  const { icon: Icon, className } = TONE[tone];
+  const { className } = TONE[tone];
   return (
-    <aside className={cn("flex gap-3 rounded-2xl border p-4", className)}>
-      <Icon className="mt-0.5 size-5 shrink-0" aria-hidden="true" />
+    <aside className={cn("rounded-2xl border p-4", className)}>
       <div>
         <div className="text-sm font-bold">{label}</div>
         <p className="mt-0.5 text-sm leading-relaxed">

@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, CalendarDays, Dumbbell, Layers, Lightbulb, ListChecks, Target, ThumbsUp, Trophy } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 import { Stagger, StaggerItem } from "@/components/motion";
 import { Button } from "@/components/ui/button";
@@ -30,29 +30,21 @@ export function ReportView({ report }: { report: WeeklyReportView }) {
 
   const tiles = [
     {
-      icon: Layers,
-      tone: "text-brand",
       label: t("stats.answers"),
       value: format.number(s.answers),
       note: compare(s.previous.answers ? s.answers - s.previous.answers : null),
     },
     {
-      icon: Target,
-      tone: "text-success",
       label: t("stats.accuracy"),
       value: accuracy === null ? "0%" : `${accuracy}%`,
       note: compare(accuracy !== null && prevAccuracy !== null ? accuracy - prevAccuracy : null, t("stats.points")),
     },
     {
-      icon: CalendarDays,
-      tone: "text-brand-blue",
       label: t("stats.activeDays"),
       value: t("stats.activeOf", { count: s.activeDays }),
       note: t("stats.bestRun", { count: s.bestRun }),
     },
     {
-      icon: Trophy,
-      tone: "text-warning",
       label: t("stats.words"),
       value: format.number(s.words.reviews),
       note: t("stats.wordsNote", { introduced: s.words.introduced, strong: s.words.strong }),
@@ -75,7 +67,6 @@ export function ReportView({ report }: { report: WeeklyReportView }) {
           {tiles.map((tile) => (
             <div key={tile.label} className="rounded-3xl border bg-card p-5 shadow-sm">
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                <tile.icon className={cn("size-4", tile.tone)} aria-hidden="true" />
                 {tile.label}
               </div>
               <p className="mt-2 text-3xl font-extrabold tabular-nums">{tile.value}</p>
@@ -90,7 +81,7 @@ export function ReportView({ report }: { report: WeeklyReportView }) {
           <Card className="rounded-3xl" data-testid="strengths">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg">
-                <ThumbsUp className="size-5 text-success" aria-hidden="true" /> {t("strengths")}
+                {t("strengths")}
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -108,7 +99,7 @@ export function ReportView({ report }: { report: WeeklyReportView }) {
           <Card className="rounded-3xl" data-testid="weaknesses">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg">
-                <Target className="size-5 text-warning" aria-hidden="true" /> {t("weaknesses")}
+                {t("weaknesses")}
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -118,7 +109,7 @@ export function ReportView({ report }: { report: WeeklyReportView }) {
                     <p className="font-semibold">{p.title}</p>
                     <p className="mt-0.5 text-sm text-muted-foreground">{p.detail}</p>
                     <p className="mt-2 flex gap-2 rounded-2xl bg-muted/60 px-3 py-2 text-sm">
-                      <Lightbulb className="mt-0.5 size-4 shrink-0 text-warning" aria-hidden="true" />
+                      <ArrowRight className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                       <span>
                         <span className="sr-only">{t("tip")}: </span>
                         {p.tip}
@@ -161,7 +152,7 @@ export function ReportView({ report }: { report: WeeklyReportView }) {
                       </div>
                       <Button asChild size="icon" variant="ghost" className="size-8 rounded-full">
                         <Link href={`/train?tenses=${tense.tenseId}`} aria-label={t("train", { tense: tense.name })}>
-                          <Dumbbell className="size-4" />
+                          <ArrowRight className="size-4" />
                         </Link>
                       </Button>
                     </li>
@@ -210,7 +201,7 @@ export function ReportView({ report }: { report: WeeklyReportView }) {
             <Card className="rounded-3xl" data-testid="next-week">
               <CardHeader>
                 <CardTitle className="flex items-center gap-2 text-lg">
-                  <ListChecks className="size-5 text-primary" aria-hidden="true" /> {t("nextWeek")}
+                  {t("nextWeek")}
                 </CardTitle>
               </CardHeader>
               <CardContent>

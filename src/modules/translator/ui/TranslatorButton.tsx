@@ -1,6 +1,6 @@
 "use client";
 
-import { Languages } from "lucide-react";
+import { ArrowLeftRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
@@ -12,7 +12,7 @@ export function TranslatorButton() {
     <Tooltip>
       <TooltipTrigger asChild>
         <Button variant="ghost" size="icon" className="rounded-full" aria-label={t("open")} onClick={() => openTranslator()}>
-          <Languages className="size-[18px]" />
+          <ArrowLeftRight className="size-[18px]" />
         </Button>
       </TooltipTrigger>
       <TooltipContent>{t("openHint")}</TooltipContent>

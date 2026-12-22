@@ -1,6 +1,6 @@
 "use client";
 
-import { Trophy } from "lucide-react";
+import { Check } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { ENOUGH_ATTEMPTS } from "@/modules/dashboard/mastery";
@@ -72,7 +72,7 @@ export function TenseMap({ tenses }: { tenses: TenseCell[] }) {
                         <span className="text-lg font-extrabold tabular-nums">
                           {started ? format.number(c.accuracy!, { style: "percent" }) : ""}
                         </span>
-                        {c.level === "mastered" && <Trophy className="size-4 text-warning" aria-hidden="true" />}
+                        {c.level === "mastered" && <Check className="size-4 text-success" aria-hidden="true" />}
                       </span>
                       {/* On a filled cell grey text loses contrast: use the text color, slightly softened. */}
                       <span className={cn("text-xs leading-tight", started ? "text-foreground/80" : "text-muted-foreground")}>

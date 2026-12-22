@@ -5,7 +5,7 @@ import type { TenseId } from "@/modules/tenses/tenses";
  * Bump when the prompt or result schema changes: it is part of the check-cache key,
  * so stale cached feedback is never served after a prompt change.
  */
-export const CHECKER_PROMPT_VERSION = 2;
+export const CHECKER_PROMPT_VERSION = 3;
 
 /**
  * Static system prompt. It must stay byte-identical across requests (no dates,
@@ -54,6 +54,12 @@ Tense reference (use it to explain mistakes):
 Common learner mistakes: missing auxiliary (do/does/did/have/be), V2 after did ("did went"), third person -s, will after if/when,
 Present Simple instead of Present Perfect (Continuous) for "since/for", Present Perfect with a finished past time, word order in questions.`;
 
+/** Said in the language itself: a small model follows this better than an English instruction. */
+const WRITE_IN: Record<Locale, string> = {
+  ru: "Пиши все пояснения и итог только на русском языке.",
+  uk: "Пиши всі пояснення та підсумок лише українською мовою, жодного слова російською.",
+};
+
 export interface CheckerTask {
   feedbackLocale: Locale;
   targetTense: TenseId;
@@ -68,12 +74,13 @@ export function buildCheckerUserMessage(task: CheckerTask): string {
   return `<task>
 feedback_language: ${PROMPT_LANGUAGE_NAME[task.feedbackLocale]}
 target_tense: ${task.targetTense}
+source_language: ${PROMPT_LANGUAGE_NAME[task.feedbackLocale]}
 source_sentence: ${task.sourceText}
 reference_translations:
 ${references}
 </task>
 <student_answer>${escapeTags(task.answer)}</student_answer>
-Write every explanation and the summary in ${PROMPT_LANGUAGE_NAME[task.feedbackLocale]}.`;
+Write every explanation and the summary in ${PROMPT_LANGUAGE_NAME[task.feedbackLocale]}. ${WRITE_IN[task.feedbackLocale]}`;
 }
 
 /** Prevents the student from closing the data tag and injecting instructions. */

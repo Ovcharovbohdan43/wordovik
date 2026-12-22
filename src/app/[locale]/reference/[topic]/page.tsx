@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ChevronLeft, CircleCheck, CircleX } from "lucide-react";
+import { Check, ChevronLeft, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { LOCALES, type Locale } from "@/i18n/locales";
@@ -126,11 +126,11 @@ async function TenseReferencePage({ locale, tense }: { locale: Locale; tense: Te
           {ref.mistakes.map((m) => (
             <div key={m.wrong} className="rounded-2xl border bg-card p-4">
               <div className="flex items-start gap-2 text-destructive">
-                <CircleX className="mt-0.5 size-4 shrink-0" aria-label={t("wrong")} />
+                <X className="mt-0.5 size-4 shrink-0" aria-label={t("wrong")} />
                 <s lang="en">{m.wrong}</s>
               </div>
               <div className="mt-1 flex items-start gap-2 font-semibold text-success">
-                <CircleCheck className="mt-0.5 size-4 shrink-0" aria-label={t("right")} />
+                <Check className="mt-0.5 size-4 shrink-0" aria-label={t("right")} />
                 <span lang="en">{m.right}</span>
               </div>
               <p className="mt-2 text-sm text-muted-foreground">{m.explanation}</p>

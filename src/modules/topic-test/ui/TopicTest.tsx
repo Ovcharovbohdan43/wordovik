@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { CircleCheck, CircleX, Loader2, RotateCcw } from "lucide-react";
+import { Check, Loader2, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { ErrorNotice } from "@/components/ErrorNotice";
 import { Mascot } from "@/components/Mascot";
@@ -104,7 +104,7 @@ export function TopicTest({ topic }: { topic: GrammarPageId }) {
           <div className="flex flex-wrap justify-center gap-3">
             {!outcome && (
               <Button size="lg" className="rounded-full px-6" onClick={start} disabled={busy}>
-                <RotateCcw /> {t("retry")}
+                {t("retry")}
               </Button>
             )}
             <Button asChild size="lg" variant={outcome ? "default" : "outline"} className="rounded-full px-6">
@@ -148,7 +148,7 @@ export function TopicTest({ topic }: { topic: GrammarPageId }) {
             <div className="mt-5 border-t pt-4" data-testid="test-verdict">
               <div role="status">
                 <p className={cn("flex items-center gap-2 text-lg font-bold", verdict.correct ? "text-success" : "text-destructive")}>
-                  {verdict.correct ? <CircleCheck className="size-5" aria-hidden="true" /> : <CircleX className="size-5" aria-hidden="true" />}
+                  {verdict.correct ? <Check className="size-5" aria-hidden="true" /> : <X className="size-5" aria-hidden="true" />}
                   {t(verdict.correct ? "right" : "wrong")}
                 </p>
                 {verdict.correction ? (

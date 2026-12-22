@@ -86,17 +86,17 @@
           "steps": [
             {
               "condition": "Відповідь на питання: той, хто діє (хто? що? у ролі підмета)",
-              "result": "Без do/does/did: Who/What + глагол",
+              "result": "Без do/does/did: Who/What + дієслово",
               "exampleEn": "Who made this cake?"
             },
             {
               "condition": "Відповідь: той, кого чи що зачепила дія (кого? кому? що?)",
-              "result": "С do/does/did: Who/What + do/does/did + S + V",
+              "result": "З do/does/did: Who/What + do/does/did + S + V",
               "exampleEn": "Who did you meet?"
             },
             {
               "condition": "У питанні є be, can, will тощо",
-              "result": "К подлежащему: обычный порядок; к дополнению: инверсия",
+              "result": "До підмета: звичайний порядок; до додатка: інверсія",
               "exampleEn": "Who can help me? / Who can you see?"
             }
           ]

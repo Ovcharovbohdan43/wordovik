@@ -344,8 +344,8 @@ export const levelTest = pgTable(
     userId: text("user_id")
       .notNull()
       .references(() => user.id, { onDelete: "cascade" }),
-    /** Questions asked so far, each with its result once answered. */
-    items: jsonb("items").$type<Array<{ id: string; options: string[]; correct?: boolean }>>().notNull(),
+    /** Tasks shown so far, each with the answer and its score (0..1) once answered. `correct` is from older runs. */
+    items: jsonb("items").$type<Array<{ id: string; options: string[]; given?: string | null; score?: number; skipped?: boolean; correct?: boolean }>>().notNull(),
     answered: integer("answered").notNull().default(0),
     /** CEFR level (A1..C2), set when finished. */
     level: text("level"),

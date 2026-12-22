@@ -35,7 +35,7 @@ export function MobileNav({ items }: { items: NavItem[] }) {
                 isActive(pathname, item.href) ? "bg-secondary text-foreground" : "text-muted-foreground hover:bg-muted",
               )}
             >
-              <item.icon className="size-4" /> {t(item.labelKey)}
+              {t(item.labelKey)}
             </Link>
           ))}
         </nav>

@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useEffect, useState, type ComponentProps, type ReactNode } from "react";
-import { BookOpen, CircleCheck, ClipboardCheck } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
@@ -45,7 +45,7 @@ const FRAME = {
 
 export function StatusLabel({ status, className }: { status: Exclude<TopicStatus, null>; className?: string }) {
   const t = useTranslations("reference.status");
-  const Icon = status === "learned" ? CircleCheck : BookOpen;
+  const Icon = status === "learned" ? Check : ArrowUpRight;
   return (
     <span className={cn("flex items-center gap-1 text-xs font-semibold", status === "learned" ? "text-success" : "text-brand-blue dark:text-sky-300", className)}>
       <Icon className="size-3.5" aria-hidden="true" /> {t(status)}
@@ -109,7 +109,7 @@ function Invite({ topic }: { topic: GrammarPageId }) {
       </div>
       <Button asChild size="lg" variant={status === "learned" ? "outline" : "default"} className="shrink-0 rounded-full px-8">
         <Link href={`/reference/${topic}/test`} prefetch={false}>
-          <ClipboardCheck /> {t(status === "learned" ? "again" : "start")}
+          {t(status === "learned" ? "again" : "start")} <ArrowRight aria-hidden="true" />
         </Link>
       </Button>
     </section>

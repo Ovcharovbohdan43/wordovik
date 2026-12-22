@@ -1,6 +1,6 @@
 "use client";
 
-import { CircleCheck, CircleX } from "lucide-react";
+import { Check, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
@@ -36,7 +36,7 @@ export function TenseQuiz({
     );
   }
   const right = guess === target;
-  const Icon = right ? CircleCheck : CircleX;
+  const Icon = right ? Check : X;
   return (
     <div role="status" className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm" data-testid="tense-verdict">
       <span className={`flex items-center gap-1.5 font-semibold ${right ? "text-success" : "text-destructive"}`}>

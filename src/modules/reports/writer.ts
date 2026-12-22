@@ -4,6 +4,7 @@ import { z } from "zod";
 import { toTokenUsage, ZERO_USAGE, type TokenUsage } from "@/lib/ai/pricing";
 import { AppError } from "@/lib/errors";
 import type { Locale } from "@/i18n/locales";
+import { isWrittenIn } from "@/i18n/written-in";
 import type { ReportContent, WeekStats } from "./types";
 
 export interface WriteOutcome {
@@ -112,6 +113,8 @@ export class ClaudeReportWriter implements ReportWriter {
     if (response.stop_reason === "refusal" || response.stop_reason === "max_tokens" || !out || !out.headline.trim()) {
       throw new AppError("ai_unavailable", `Report writer returned no result (stop_reason=${response.stop_reason})`);
     }
+    const texts = [out.headline, out.summary, ...out.next_week, ...[...out.strengths, ...out.weaknesses].flatMap((p) => Object.values(p))];
+    if (!isWrittenIn(texts.join(" "), locale)) throw new AppError("ai_unavailable", `Report is not written in ${locale}`);
     return {
       model: this.model,
       usage: toTokenUsage(response.usage),

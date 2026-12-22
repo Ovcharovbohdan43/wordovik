@@ -1,5 +1,6 @@
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
+import { availableParallelism } from "node:os";
 import path from "node:path";
 
 export default defineConfig({
@@ -11,6 +12,8 @@ export default defineConfig({
     include: ["src/**/*.test.{ts,tsx}", "tests/{unit,integration}/**/*.test.{ts,tsx}"],
     setupFiles: ["./tests/setup.ts"],
     testTimeout: 30_000,
+    // Every database test starts its own Postgres in WebAssembly: more at once only makes them time out.
+    maxWorkers: Math.min(8, availableParallelism()),
     coverage: {
       provider: "v8",
       include: ["src/lib/**", "src/modules/**", "src/content/**", "src/components/theme/**"],

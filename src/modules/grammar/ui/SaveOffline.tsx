@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { CircleCheck, Download, Loader2 } from "lucide-react";
+import { Check, Download, Loader2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 
@@ -56,7 +56,7 @@ export function SaveOffline({ paths }: { paths: string[] }) {
   if (state === "saved") {
     return (
       <p role="status" className="mt-4 flex items-center gap-2 text-sm font-medium text-success">
-        <CircleCheck className="size-4" aria-hidden="true" /> {t("offlineSaved")}
+        <Check className="size-4" aria-hidden="true" /> {t("offlineSaved")}
       </p>
     );
   }

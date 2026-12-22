@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, BookCheck, BookOpen, CalendarCheck, Flame, Library, Plus, Repeat, Sprout, TrendingUp } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatedNumber, Stagger, StaggerItem } from "@/components/motion";
 import { Mascot } from "@/components/Mascot";
@@ -100,13 +100,13 @@ export function WordsHome({ overview }: { overview: WordsOverview | null }) {
                 </Button>
                 <Button asChild variant="ghost" size="sm" className="rounded-full">
                   <Link href="/words/my">
-                    <BookOpen /> {t("myWords")}
+                    {t("myWords")} <ArrowRight aria-hidden="true" />
                   </Link>
                 </Button>
               </div>
               {o.levelComplete && (
                 <p className="mt-4 inline-flex items-center gap-2 rounded-2xl bg-success-soft px-3 py-2 text-sm font-medium text-success" data-testid="level-complete">
-                  <TrendingUp className="size-4" aria-hidden="true" />
+                  <ArrowUpRight className="size-4" aria-hidden="true" />
                   {o.nextLevel ? `${t("levelComplete")}. ${t("levelCompleteText", { level: o.nextLevel })}` : t("allLevelsDone")}
                 </p>
               )}
@@ -146,17 +146,17 @@ export function WordsHome({ overview }: { overview: WordsOverview | null }) {
 
       <StaggerItem>
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4 [&>*]:min-w-0">
-          <Tile icon={Flame} tone="text-brand" label={t("statStreak")}>
+          <Tile label={t("statStreak")}>
             <AnimatedNumber value={o.streak} format={(n) => t("streakDays", { count: Math.round(n) })} />
           </Tile>
-          <Tile icon={Repeat} tone="text-brand-blue" label={t("statDue")}>
+          <Tile label={t("statDue")}>
             <AnimatedNumber value={o.dueCount} />
           </Tile>
-          <Tile icon={Sprout} tone="text-success" label={t("statNew")}>
+          <Tile label={t("statNew")}>
             <AnimatedNumber value={o.newLeftToday} />
             <span className="ml-1.5 text-base font-semibold text-muted-foreground">{t("newOf", { total: o.newPerDay })}</span>
           </Tile>
-          <Tile icon={CalendarCheck} tone="text-warning" label={t("statReviewedToday")}>
+          <Tile label={t("statReviewedToday")}>
             <AnimatedNumber value={o.reviewedToday} />
           </Tile>
         </div>
@@ -179,7 +179,7 @@ function VocabularyCounter({ overview: o }: { overview: WordsOverview }) {
         <div className="grid gap-6 sm:grid-cols-2">
           <div>
             <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-              <BookCheck className="size-4 text-success" aria-hidden="true" /> {t("learned")}
+              {t("learned")}
             </div>
             <div className="mt-1 text-4xl font-extrabold tabular-nums" data-testid="counter-learned">
               <AnimatedNumber value={o.learnedCount} format={fmt} />
@@ -188,7 +188,7 @@ function VocabularyCounter({ overview: o }: { overview: WordsOverview }) {
           </div>
           <div>
             <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-              <Library className="size-4 text-brand-blue" aria-hidden="true" /> {t("total")}
+              {t("total")}
             </div>
             <div className="mt-1 text-4xl font-extrabold tabular-nums" data-testid="counter-total">
               <AnimatedNumber value={o.totalWords} format={fmt} />
@@ -227,16 +227,11 @@ function VocabularyCounter({ overview: o }: { overview: WordsOverview }) {
   );
 }
 
-function Tile({ icon: Icon, tone, label, children }: { icon: typeof Flame; tone: string; label: string; children: React.ReactNode }) {
+function Tile({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <Card className="rounded-2xl">
       <CardContent className="flex flex-col gap-3">
-        <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-          <span className="flex size-8 items-center justify-center rounded-full bg-muted">
-            <Icon className={cn("size-4", tone)} aria-hidden="true" />
-          </span>
-          {label}
-        </div>
+        <div className="text-sm font-medium text-muted-foreground">{label}</div>
         <div className="flex items-baseline text-2xl font-extrabold sm:text-3xl">{children}</div>
       </CardContent>
     </Card>

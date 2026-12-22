@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { NextIntlClientProvider } from "next-intl";
 import ru from "../../../../messages/ru.json";
+import type { LevelResult, LevelTask } from "../types";
 import { LevelTest } from "./LevelTest";
 
 const api = vi.hoisted(() => ({ startLevelTest: vi.fn(), answerLevelQuestion: vi.fn() }));
@@ -12,43 +13,115 @@ vi.mock("@/i18n/navigation", () => ({
   useRouter: () => ({ refresh }),
 }));
 
-const setup = (current: "B1" | null) =>
+const setup = (last: LevelResult | null = null) =>
   render(
     <NextIntlClientProvider locale="ru" messages={ru}>
-      <LevelTest current={current} />
+      <LevelTest length={36} last={last} />
     </NextIntlClientProvider>,
   );
-const question = (level: string) => ({ level, text: "She ___ a doctor.", options: ["is", "are", "am", "be"] });
 
-it("asks with the fox of the question's level and ends with the level and its fox", async () => {
-  api.startLevelTest.mockResolvedValue({ id: "t", answered: 0, total: 2, question: question("A2"), result: null });
+const choice: LevelTask = { skill: "language", kind: "choice", level: "A2", text: "She ___ a doctor.", options: ["is", "are", "am", "be"], extra: false };
+const dictation: LevelTask = { skill: "listening", kind: "dictation", level: "C1", text: "", options: [], audio: "/audio/level/x.mp3", extra: false };
+const rewrite: LevelTask = { skill: "writing", kind: "rewrite", level: "B1", text: "This school ___ in 1990.", given: "They built this school in 1990.", keyword: "WAS", options: [], extra: true };
+const reading: LevelTask = { skill: "reading", kind: "choice", level: "A1", text: "Where is she?", options: ["Here", "There", "Away", "Home"], passage: { title: "A day", text: "She is here." }, extra: false };
+
+const result: LevelResult = {
+  level: "C2",
+  position: 5.4,
+  confidence: 0.83,
+  skills: [
+    { skill: "language", position: 5.2, level: "C2" },
+    { skill: "reading", position: 5.5, level: "C2" },
+    { skill: "listening", position: null, level: null },
+    { skill: "writing", position: 4.4, level: "C1" },
+  ],
+  right: 29,
+  total: 33,
+  review: [
+    { id: "1", skill: "language", kind: "choice", level: "A1", text: "He ___ like fish.", yours: "don't", answer: "doesn't", topic: { id: "present_simple", name: "Present Simple" } },
+    { id: "2", skill: "reading", kind: "choice", level: "A1", text: "Where is she?", yours: null, answer: "Here", proof: "She is here", passage: { title: "A day", text: "She is here." } },
+    { id: "3", skill: "listening", kind: "dictation", level: "A1", text: "", yours: "he put the book", answer: "He put a book", marks: [true, true, false, true], audio: "/a.mp3", transcript: "He put a book" },
+    { id: "4", skill: "language", kind: "choice", level: "A1", text: "In ___ it is cold.", yours: "summer", answer: "winter", gloss: { ru: "зима", uk: "зима" } },
+  ],
+};
+
+it("goes through all kinds of tasks and ends with the level, the skills and the mistakes", async () => {
+  const state = (answered: number, task: LevelTask | null, end: LevelResult | null = null) => ({ id: "t", answered, total: 4, task, result: end });
+  api.startLevelTest.mockResolvedValue(state(0, choice));
   api.answerLevelQuestion
-    .mockResolvedValueOnce({ id: "t", answered: 1, total: 2, question: question("C1"), result: null })
-    .mockResolvedValueOnce({ id: "t", answered: 2, total: 2, question: null, result: { level: "C2", right: 1, mistakes: [{ text: "He ___ like fish.", answer: "doesn't" }] } });
-  const { container } = setup(null);
+    .mockResolvedValueOnce(state(1, reading))
+    .mockResolvedValueOnce(state(2, dictation))
+    .mockResolvedValueOnce(state(3, rewrite))
+    .mockResolvedValueOnce(state(4, null, result));
+  const { container } = setup();
   fireEvent.click(screen.getByRole("button", { name: ru.level.begin }));
-  expect(await screen.findByText("1 из 2")).toBeInTheDocument();
+
+  expect(await screen.findByText("1 из 4")).toBeInTheDocument();
   expect(container.querySelector('[data-fox="test-A2"]')).toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: "is" }));
-  expect(await screen.findByText("2 из 2")).toBeInTheDocument();
-  expect(api.answerLevelQuestion).toHaveBeenLastCalledWith("t", 0, "is");
-  expect(container.querySelector('[data-fox="test-C1"]')).toBeInTheDocument();
-  await waitFor(() => expect(screen.getByRole("button", { name: ru.level.dontKnow })).toBeEnabled());
+
+  expect(await screen.findByTestId("passage")).toHaveTextContent("She is here.");
+  expect(api.answerLevelQuestion).toHaveBeenLastCalledWith("t", 0, "is", undefined);
   fireEvent.click(screen.getByRole("button", { name: ru.level.dontKnow }));
-  const result = await screen.findByTestId("level-result");
-  expect(api.answerLevelQuestion).toHaveBeenLastCalledWith("t", 1, null);
-  expect(result).toHaveTextContent("Ваш уровень: C2");
+
+  const box = await screen.findByRole("textbox", { name: ru.level.answerLabel });
+  expect(api.answerLevelQuestion).toHaveBeenLastCalledWith("t", 1, null, undefined);
+  expect(box).toHaveAttribute("spellcheck", "false");
+  const next = screen.getByRole("button", { name: ru.level.next });
+  expect(next).toBeDisabled();
+  fireEvent.change(box, { target: { value: "He put it" } });
+  fireEvent.click(next);
+
+  expect(await screen.findByText("They built this school in 1990.")).toBeInTheDocument();
+  expect(screen.getByText("WAS")).toBeInTheDocument();
+  expect(screen.getByText(ru.level.extra)).toHaveAttribute("aria-current", "step");
+  const field = screen.getByRole("textbox", { name: ru.level.answerLabel });
+  // Nothing is left from the last task.
+  expect(field).toHaveValue("");
+  fireEvent.change(field, { target: { value: "was built" } });
+  fireEvent.submit(field.closest("form")!);
+
+  const card = await screen.findByTestId("level-result");
+  expect(api.answerLevelQuestion).toHaveBeenLastCalledWith("t", 3, "was built", undefined);
+  expect(card).toHaveTextContent("Ваш уровень: C2");
+  expect(card).toHaveTextContent(/83\s%/);
   // Word lists end at C1.
-  expect(result).toHaveTextContent("подбираются от уровня C1");
-  expect(container.querySelector('[data-fox="levels-C2"]')).toBeInTheDocument();
-  expect(screen.getByText("doesn't")).toBeInTheDocument();
+  expect(card).toHaveTextContent("подбираются от уровня C1");
+  expect(screen.getByTestId("skill-writing")).toHaveTextContent("C1");
+  expect(screen.getByTestId("skill-listening")).toHaveTextContent(ru.level.notTested);
   expect(refresh).toHaveBeenCalled();
 });
 
-it("shows the known level and a way to retake the test, and reports errors", async () => {
+it("shows the last result with every mistake explained, and a way to retake the test", async () => {
   api.startLevelTest.mockRejectedValue(new Error("x"));
-  setup("B1");
-  expect(screen.getByTestId("current-level")).toHaveTextContent("B1, средний");
+  setup(result);
+  const [grammar, words, read, heard] = screen.getAllByTestId("mistake");
+  expect(grammar).toHaveTextContent("He doesn't like fish.");
+  expect(grammar).toHaveTextContent("Ваш ответdon't");
+  expect(within(grammar!).getByRole("link")).toHaveAttribute("href", "/reference/present_simple");
+  expect(words).toHaveTextContent("зима");
+  expect(read).toHaveTextContent(ru.level.dontKnow);
+  expect(read).toHaveTextContent("She is here");
+  expect(within(heard!).getByText("a", { exact: false, selector: ".text-destructive.underline" })).toHaveTextContent("пропущено или неверно");
+  expect(screen.queryByText(ru.level.shortRun)).not.toBeInTheDocument();
+
   fireEvent.click(screen.getByRole("button", { name: ru.level.again }));
   expect(await screen.findByRole("alert")).toBeInTheDocument();
+});
+
+it("lets a recording be heard twice and the listening be skipped", async () => {
+  const play = vi.spyOn(HTMLMediaElement.prototype, "play").mockResolvedValue();
+  api.startLevelTest.mockResolvedValue({ id: "t", answered: 0, total: 9, task: dictation, result: null });
+  api.answerLevelQuestion.mockResolvedValue({ id: "t", answered: 1, total: 3, task: choice, result: null });
+  setup();
+  fireEvent.click(screen.getByRole("button", { name: ru.level.begin }));
+  const listen = await screen.findByRole("button", { name: ru.level.listen });
+  fireEvent.click(listen);
+  expect(await screen.findByText("Осталось 1 прослушивание")).toBeInTheDocument();
+  fireEvent.click(listen);
+  expect(await screen.findByText("Прослушиваний больше нет")).toBeInTheDocument();
+  expect(listen).toBeDisabled();
+  expect(play).toHaveBeenCalledTimes(2);
+  fireEvent.click(screen.getByRole("button", { name: ru.level.skipListening }));
+  await waitFor(() => expect(api.answerLevelQuestion).toHaveBeenLastCalledWith("t", 0, null, true));
 });

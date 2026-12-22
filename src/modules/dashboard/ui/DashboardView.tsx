@@ -1,13 +1,12 @@
 "use client";
 
-import { ArrowRight, BookOpen, CircleCheck, CircleX, Flame, Target, Trophy, MessageSquareText } from "lucide-react";
+import { ArrowRight, Check, X } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 import { AnimatedNumber, Stagger, StaggerItem } from "@/components/motion";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
-import { cn } from "@/lib/utils";
 import { TENSES, type TenseGroup } from "@/modules/tenses/tenses";
 import type { TheoryProgress } from "@/modules/grammar/reading";
 import type { DashboardData } from "../queries";
@@ -65,7 +64,7 @@ export function DashboardView({ name, data, level, theory, now }: Props) {
                   </Button>
                   <Button asChild size="lg" variant="outline" className="rounded-full px-6">
                     <Link href="/reference">
-                      <BookOpen /> {tr("title")}
+                      {tr("title")}
                     </Link>
                   </Button>
                 </div>
@@ -97,16 +96,16 @@ export function DashboardView({ name, data, level, theory, now }: Props) {
           {/* Stat tiles */}
           <StaggerItem>
             <div className="grid grid-cols-2 gap-4 lg:grid-cols-4 [&>*]:min-w-0">
-              <StatTile icon={Flame} tone="text-brand" label={t("statStreak")}>
+              <StatTile label={t("statStreak")}>
                 <AnimatedNumber value={data.streak} format={(n) => t("streakDays", { count: Math.round(n) })} />
               </StatTile>
-              <StatTile icon={MessageSquareText} tone="text-brand-blue" label={t("statAnswers")}>
+              <StatTile label={t("statAnswers")}>
                 <AnimatedNumber value={data.totals.attempts} format={(n) => format.number(Math.round(n))} />
               </StatTile>
-              <StatTile icon={Target} tone="text-success" label={t("statAccuracy")}>
+              <StatTile label={t("statAccuracy")}>
                 <AnimatedNumber value={(data.totals.accuracy ?? 0) * 100} format={percent} />
               </StatTile>
-              <StatTile icon={Trophy} tone="text-warning" label={t("statMastered")}>
+              <StatTile label={t("statMastered")}>
                 <AnimatedNumber value={data.masteredCount} />
                 <span className="ml-1.5 text-base font-semibold text-muted-foreground">
                   {t("masteredOf", { total: data.tenses.length })}
@@ -145,9 +144,9 @@ export function DashboardView({ name, data, level, theory, now }: Props) {
                     {data.recent.map((r) => (
                       <li key={r.id} className="flex items-start gap-3 rounded-xl p-2 hover:bg-muted/60">
                         {r.isCorrect ? (
-                          <CircleCheck className="mt-0.5 size-5 shrink-0 text-success" aria-label={t("correct")} />
+                          <Check className="mt-0.5 size-5 shrink-0 text-success" aria-label={t("correct")} />
                         ) : (
-                          <CircleX className="mt-0.5 size-5 shrink-0 text-destructive" aria-label={t("incorrect")} />
+                          <X className="mt-0.5 size-5 shrink-0 text-destructive" aria-label={t("incorrect")} />
                         )}
                         <div className="min-w-0 flex-1">
                           <p className="truncate text-sm font-medium" lang="en">
@@ -222,25 +221,16 @@ export function DashboardView({ name, data, level, theory, now }: Props) {
 }
 
 function StatTile({
-  icon: Icon,
-  tone,
   label,
   children,
 }: {
-  icon: typeof Flame;
-  tone: string;
   label: string;
   children: React.ReactNode;
 }) {
   return (
     <Card className="rounded-2xl">
-      <CardContent className="flex flex-col gap-3">
-        <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-          <span className="flex size-8 items-center justify-center rounded-full bg-muted">
-            <Icon className={cn("size-4", tone)} aria-hidden="true" />
-          </span>
-          {label}
-        </div>
+      <CardContent className="flex flex-col gap-1.5">
+        <div className="text-sm font-medium text-muted-foreground">{label}</div>
         <div className="flex items-baseline text-2xl font-extrabold sm:text-3xl">{children}</div>
       </CardContent>
     </Card>
