@@ -1,0 +1,377 @@
+{
+  "localName": "Пунктуація та синтаксис",
+  "summary": "В англійській мові коми та інші знаки ставлять за змістом та інтонацією, а не за формальними правилами, як в українській. Одна кома може змінити значення речення, а зайва кома перед that або між двома реченнями одразу видає іноземця. Тут розібрано найтонші місця: означальні підрядні, крапку з комою, двокрапку, тире, вставні елементи, Oxford comma і помилку comma splice.",
+  "sections": [
+    {
+      "heading": "Defining і non-defining: кома змінює зміст",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Defining clause** (без ком) звужує коло: вказує, про який саме предмет ідеться. **Non-defining clause** (у комах) додає побіжну інформацію про предмет, який і так зрозумілий. Тому коми тут не формальність, а частина змісту."
+        },
+        {
+          "type": "transform",
+          "title": "Одне речення, два значення",
+          "items": [
+            {
+              "from": "My brother who lives in London is a doctor.",
+              "to": "My brother, who lives in London, is a doctor.",
+              "note": "Без ком: у мене кілька братів, і йдеться про того, що живе в Лондоні. З комами: брат один, а Лондон просто додатковий факт."
+            },
+            {
+              "from": "The students who had finished the test left early.",
+              "to": "The students, who had finished the test, left early.",
+              "note": "Без ком: пішли лише ті, хто закінчив. З комами: закінчили й пішли всі студенти."
+            },
+            {
+              "from": "The passengers who were injured were taken to hospital.",
+              "to": "The passengers, who were injured, were taken to hospital.",
+              "note": "Без ком: частина пасажирів. З комами: постраждали всі пасажири."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Формальні ознаки двох типів",
+          "headers": [
+            "Ознака",
+            "Defining",
+            "Non-defining"
+          ],
+          "rows": [
+            [
+              "Коми",
+              "немає",
+              "обов'язкові з обох боків"
+            ],
+            [
+              "that замість which/who",
+              "можливо",
+              "неможливо"
+            ],
+            [
+              "Пропуск займенника-додатка",
+              "можливий: the book (that) I read",
+              "неможливий"
+            ],
+            [
+              "Інтонація в усному мовленні",
+              "єдиний потік",
+              "паузи, пониження тону"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Та сама різниця діє для прикладок (appositives). **My friend John** означає одного з кількох друзів; **my wife, Anna,** означає єдину дружину, а ім'я додано як пояснення. Без ком my wife Anna натякало б на кількох дружин."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Non-defining clause посеред речення закривається другою комою. Забута кома в кінці звороту (My boss, who rarely smiles was laughing) вважається грубою помилкою у відредагованому тексті."
+        }
+      ]
+    },
+    {
+      "heading": "Вставні елементи: коми, дужки чи тире",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Parenthetical element (вставку) можна прибрати без шкоди для граматики. Її виділяють трьома способами, і вибір знака визначає, наскільки помітною буде вставка."
+        },
+        {
+          "type": "table",
+          "caption": "Три рівні виділення вставки",
+          "headers": [
+            "Знак",
+            "Ефект",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "Коми",
+              "нейтрально, вставка вплетена в текст",
+              "The proposal, in my view, needs more work."
+            ],
+            [
+              "Дужки",
+              "приглушено, як репліка вбік",
+              "The proposal (which nobody had read) was approved."
+            ],
+            [
+              "Пара тире",
+              "підкреслено, драматично, розмовно",
+              "те саме речення з тире замість дужок звучить різкіше й емоційніше"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The results, however, were inconclusive.",
+              "translation": "Результати, однак, виявилися неоднозначними."
+            },
+            {
+              "en": "Her latest novel (her fifth in as many years) received mixed reviews.",
+              "translation": "Її останній роман (п'ятий за п'ять років) отримав неоднозначні відгуки."
+            },
+            {
+              "en": "The decision was, to put it mildly, controversial.",
+              "translation": "Рішення було, м'яко кажучи, суперечливим."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Якщо вставка в дужках стоїть усередині речення, крапку ставлять після дужки. Якщо в дужках ціле самостійне речення, крапка стоїть усередині: (This was later disputed.)"
+        }
+      ]
+    },
+    {
+      "heading": "Крапка з комою",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Semicolon** поєднує два самостійні речення, тісно пов'язані за змістом, коли крапка надто різко розриває думку, а сполучника немає. У сучасній англійській це знак радше писемного, офіційного регістру."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Два пов'язані речення",
+              "formula": "Clause 1; clause 2.",
+              "exampleEn": "Some people thrive under pressure; others fall apart.",
+              "exampleTranslation": "Одні розквітають під тиском, інші ламаються."
+            },
+            {
+              "label": "Із прислівником-зв'язкою",
+              "formula": "Clause 1; however / therefore / moreover, clause 2.",
+              "exampleEn": "The results were promising; however, further research is needed.",
+              "exampleTranslation": "Результати обнадійливі, однак потрібні подальші дослідження."
+            },
+            {
+              "label": "Складний перелік",
+              "formula": "A, detail; B, detail; and C, detail.",
+              "exampleEn": "The panel included Jane Doe, the chair; Mark Lee, the treasurer; and Ann Ford, the secretary.",
+              "exampleTranslation": "До комісії увійшли Джейн Доу (голова), Марк Лі (скарбник) і Енн Форд (секретар)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після крапки з комою має стояти повноцінне речення (крім складних переліків). Помилка: I missed the bus; because it was late. Тут потрібна кома або жодного знака."
+        }
+      ]
+    },
+    {
+      "heading": "Двокрапка",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Colon** обіцяє: далі буде те, що розкриває сказане (пояснення, висновок, перелік, цитата). Перед двокрапкою в охайному тексті стоїть закінчене речення."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "There was only one explanation: someone had lied.",
+              "translation": "Пояснення було лише одне: хтось збрехав."
+            },
+            {
+              "en": "You will need three documents: a passport, a visa and proof of funds.",
+              "translation": "Вам знадобляться три документи: паспорт, віза й підтвердження коштів."
+            },
+            {
+              "en": "Her advice was simple: never sign anything you haven't read.",
+              "translation": "Її порада була проста: ніколи не підписуй того, чого не прочитав."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не ставте двокрапку між дієсловом і його додатком: The ingredients are: flour, eggs and milk. Правильно без двокрапки або із закінченим реченням перед нею: You need the following: flour, eggs and milk."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Велика літера після двокрапки: у британській практиці зазвичай мала (крім власних назв); в американській часто велика, якщо далі йде повне речення."
+        }
+      ]
+    },
+    {
+      "heading": "Тире в англійській типографіці",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В англійській є два види тире. **Em dash** (довге, завширшки з літеру M) використовують для вставок, різкого повороту думки, пояснення в кінці речення. **En dash** (середнє, завширшки з літеру N) насамперед позначає діапазони (сторінки з 10 по 20, роки, години) і відношення на кшталт маршруту London to Paris."
+        },
+        {
+          "type": "table",
+          "caption": "Американська та британська традиції",
+          "headers": [
+            "",
+            "US",
+            "UK"
+          ],
+          "rows": [
+            [
+              "Знак для вставок",
+              "em dash",
+              "en dash"
+            ],
+            [
+              "Пробіли навколо",
+              "без пробілів, разом зі словами",
+              "з пробілами з обох боків"
+            ],
+            [
+              "Діапазони",
+              "en dash без пробілів",
+              "en dash без пробілів"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В англійській тире трапляється помітно рідше, ніж в українській. В українській тире ставлять між підметом і присудком, вираженими іменниками (у реченні «Київ» плюс «столиця» дієслова немає зовсім), або на місці пропущеного дієслова. В англійській таких функцій у тире немає, дієслово завжди на місці: Kyiv is the capital."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В офіційному академічному стилі велика кількість тире виглядає розмовно; там віддають перевагу комам, дужкам, двокрапці. Дефіс (hyphen) не тире: він з'єднує частини слова (well-known, twenty-one) і ніколи не оточується пробілами."
+        }
+      ]
+    },
+    {
+      "heading": "Oxford comma",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Oxford (serial) comma** це кома перед and або or у переліку з трьох і більше елементів: red, white, and blue. Вона обов'язкова за стилем Chicago та APA і в більшості американських видань; британська преса та AP style її зазвичай пропускають."
+        },
+        {
+          "type": "transform",
+          "title": "Коли кома знімає двозначність",
+          "items": [
+            {
+              "from": "I'd like to thank my parents, Ayn Rand and God.",
+              "to": "I'd like to thank my parents, Ayn Rand, and God.",
+              "note": "Без коми можна прочитати як прикладку: мої батьки, тобто Айн Ренд і Бог."
+            },
+            {
+              "from": "The menu offered soup, salad, macaroni and cheese.",
+              "to": "The menu offered soup, salad, and macaroni and cheese.",
+              "note": "Кома показує, що macaroni and cheese одна страва."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Головне правило: послідовність. Виберіть стиль і дотримуйтеся його в усьому тексті, а в сумнівному місці перебудуйте фразу так, щоб двозначність зникла."
+        }
+      ]
+    },
+    {
+      "heading": "Comma splice і run-on sentences",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Comma splice** означає два самостійні речення, з'єднані однією комою: It was late, we went home. **Run-on (fused) sentence** означає два речення взагалі без знака: It was late we went home. В українській безсполучникове поєднання через кому нормальне, в англійській це помилка."
+        },
+        {
+          "type": "steps",
+          "title": "Як виправити два склеєні речення?",
+          "steps": [
+            {
+              "condition": "Думки рівноправні й тісно пов'язані, хочеться офіційного тону",
+              "result": "semicolon",
+              "exampleEn": "It was late; we went home."
+            },
+            {
+              "condition": "Треба явно показати логічний зв'язок",
+              "result": "comma + and / but / so / yet / or",
+              "exampleEn": "It was late, so we went home."
+            },
+            {
+              "condition": "Одна думка головна, інша є причиною або умовою",
+              "result": "subordinating conjunction (because, since, although)",
+              "exampleEn": "Because it was late, we went home."
+            },
+            {
+              "condition": "Друга частина пояснює першу",
+              "result": "colon",
+              "exampleEn": "We had no choice: the last train had gone."
+            },
+            {
+              "condition": "Використовується however, therefore, otherwise",
+              "result": "semicolon or full stop + adverb + comma",
+              "exampleEn": "It was late; therefore, we went home."
+            },
+            {
+              "condition": "Речення довгі або самостійні",
+              "result": "full stop",
+              "exampleEn": "It was late. We went home."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У художній прозі короткі паралельні речення іноді навмисно з'єднують комою: I came, I saw, I conquered. Це стилістичний прийом; у діловому та академічному письмі він неприпустимий."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He said, that he was tired.",
+      "right": "He said that he was tired.",
+      "explanation": "В українській перед «що» завжди кома. В англійській перед that, яке вводить додаткове підрядне речення, кому не ставлять."
+    },
+    {
+      "wrong": "I was exhausted, I went straight to bed.",
+      "right": "I was exhausted, so I went straight to bed.",
+      "explanation": "Безсполучникове поєднання через кому в англійській вважається comma splice. Потрібен сполучник, крапка з комою або крапка."
+    },
+    {
+      "wrong": "The book, that I bought yesterday, is boring.",
+      "right": "The book that I bought yesterday is boring.",
+      "explanation": "That вводить лише defining clause, а її комами не виділяють. Якщо інформація додаткова, потрібне which із комами."
+    },
+    {
+      "wrong": "My mother who lives in Kyiv is coming to visit.",
+      "right": "My mother, who lives in Kyiv, is coming to visit.",
+      "explanation": "Мати одна, тому підрядне речення не уточнює, а додає відомості. Без ком виходить, що матерів кілька."
+    },
+    {
+      "wrong": "The prices rose, however demand stayed high.",
+      "right": "The prices rose; however, demand stayed high.",
+      "explanation": "However не сполучник, а прислівник-зв'язка. Перед ним потрібна крапка з комою або крапка, після нього кома."
+    },
+    {
+      "wrong": "What he told us, was completely untrue.",
+      "right": "What he told us was completely untrue.",
+      "explanation": "В англійській кома ніколи не відокремлює підмет від присудка, навіть якщо підмет виражений довгим підрядним реченням."
+    }
+  ],
+  "related": [
+    "relative_clauses",
+    "discourse_markers",
+    "registers",
+    "participle_clauses"
+  ]
+}

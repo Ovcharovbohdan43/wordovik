@@ -1,0 +1,167 @@
+{
+  "localName": "Будущее совершенное время",
+  "summary": "Future Perfect показывает, что действие будет уже завершено к определённому моменту в будущем. Нас интересует не сам процесс, а результат: к этому моменту дело будет сделано. Обычно рядом есть указание на этот момент: by Friday, by the time you come, by 2030. Также это время используется для уверенного предположения о том, что уже, скорее всего, произошло.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + will have + V3",
+      "example": {
+        "en": "By Friday, I will have finished the report.",
+        "translation": "К пятнице я закончу (уже закончу) отчёт."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + will not (won't) have + V3",
+      "example": {
+        "en": "She won't have arrived by 6 p.m.",
+        "translation": "К шести вечера она ещё не приедет."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Will + S + have + V3?",
+      "example": {
+        "en": "Will you have finished the project by Monday?",
+        "translation": "Ты закончишь проект к понедельнику?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "by tomorrow",
+      "translation": "к завтрашнему дню, до завтра"
+    },
+    {
+      "en": "by Monday",
+      "translation": "к понедельнику"
+    },
+    {
+      "en": "by the end of the month",
+      "translation": "к концу месяца"
+    },
+    {
+      "en": "by 2030",
+      "translation": "к 2030 году"
+    },
+    {
+      "en": "by then",
+      "translation": "к тому времени"
+    },
+    {
+      "en": "by the time you come",
+      "translation": "к тому времени, как ты придёшь"
+    },
+    {
+      "en": "before the meeting starts",
+      "translation": "до того, как начнётся собрание"
+    },
+    {
+      "en": "in five years",
+      "translation": "через пять лет"
+    },
+    {
+      "en": "already",
+      "translation": "уже"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Действие закончится к моменту в будущем",
+      "description": "Главное значение: к указанному времени действие будет уже выполнено. Момент обычно вводится словом by (к).",
+      "examples": [
+        {
+          "en": "By 10 p.m., I will have done all my homework.",
+          "translation": "К десяти вечера я сделаю всё домашнее задание."
+        },
+        {
+          "en": "They will have built the bridge by the end of next year.",
+          "translation": "Они построят мост к концу следующего года."
+        }
+      ]
+    },
+    {
+      "title": "Действие закончится раньше другого будущего действия",
+      "description": "Часто используется с by the time или before. Обратите внимание: во второй части (после by the time, before, when) стоит Present Simple, а не will.",
+      "examples": [
+        {
+          "en": "By the time you get home, I will have cooked dinner.",
+          "translation": "К тому времени, как ты вернёшься домой, я уже приготовлю ужин."
+        },
+        {
+          "en": "The film will have started by the time we arrive.",
+          "translation": "Фильм уже начнётся к тому времени, как мы приедем."
+        }
+      ]
+    },
+    {
+      "title": "Сколько времени пройдёт к моменту в будущем",
+      "description": "С for и глаголами состояния (be, know, have, live) показывает, сколько продлится состояние к определённому моменту. Удобно для годовщин и подведения итогов.",
+      "examples": [
+        {
+          "en": "Next month, we will have been married for ten years.",
+          "translation": "В следующем месяце будет десять лет, как мы женаты."
+        },
+        {
+          "en": "By June, she will have worked here for five years.",
+          "translation": "К июню она проработает здесь пять лет."
+        }
+      ]
+    },
+    {
+      "title": "Предположение о прошлом",
+      "description": "Will have + V3 может выражать уверенную догадку о том, что уже, скорее всего, случилось. По смыслу похоже на русское «наверное, уже».",
+      "examples": [
+        {
+          "en": "Don't call him now. He will have gone to bed.",
+          "translation": "Не звони ему сейчас. Он, наверное, уже лёг спать."
+        },
+        {
+          "en": "You will have heard the news already.",
+          "translation": "Ты, наверное, уже слышал новости."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "By the time you will come, I will have finished.",
+      "right": "By the time you come, I will have finished.",
+      "explanation": "В русском языке в обеих частях будущее время («когда ты придёшь»). В английском после by the time, when, before, after, until будущее выражается через Present Simple, will там не ставится."
+    },
+    {
+      "wrong": "By the time we get to the station, the train will leave.",
+      "right": "By the time we get to the station, the train will have left.",
+      "explanation": "Русское «поезд уйдёт» звучит одинаково в обоих смыслах. Но will leave означает, что поезд уйдёт в момент нашего прихода или после, а will have left: что он уйдёт раньше и мы его не застанем."
+    },
+    {
+      "wrong": "I will have finished the work until Monday.",
+      "right": "I will have finished the work by Monday.",
+      "explanation": "Русское «до понедельника» переводится по-разному. By значит «к, не позже», а until значит «вплоть до, всё это время». С Future Perfect нужен by."
+    },
+    {
+      "wrong": "She will has finished the book by tomorrow.",
+      "right": "She will have finished the book by tomorrow.",
+      "explanation": "После will глагол всегда в начальной форме, поэтому have не меняется на has даже с he, she, it."
+    },
+    {
+      "wrong": "I will have wrote the letter by noon.",
+      "right": "I will have written the letter by noon.",
+      "explanation": "После have нужна третья форма глагола (V3), а не вторая (V2). У неправильных глаголов они часто различаются: write, wrote, written."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "future_simple",
+      "explanation": "Future Simple просто сообщает, что действие произойдёт в будущем (I will finish the report tomorrow). Future Perfect подчёркивает, что к определённому моменту действие уже будет завершено (I will have finished the report by tomorrow). Если есть by или by the time, обычно нужен Future Perfect."
+    },
+    {
+      "tenseId": "future_perfect_continuous",
+      "explanation": "Future Perfect говорит о результате: что будет сделано (By June, I will have written three chapters). Future Perfect Continuous говорит о длительности процесса: как долго действие будет продолжаться к моменту (By June, I will have been writing this book for a year)."
+    },
+    {
+      "tenseId": "past_perfect",
+      "explanation": "Это «зеркальные» времена. Past Perfect показывает действие, завершённое до момента в прошлом (had + V3), а Future Perfect: до момента в будущем (will have + V3). Сравните: By 2020, I had moved; By 2030, I will have moved."
+    }
+  ]
+}

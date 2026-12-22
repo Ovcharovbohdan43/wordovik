@@ -1,0 +1,181 @@
+{
+  "localName": "Настоящее простое время",
+  "summary": "Present Simple описывает то, что происходит регулярно, обычно или всегда: привычки, распорядок дня, факты и общие истины. Это не действие «прямо сейчас», а то, что верно вообще. Также это время используется для расписаний и после слов when, if, before, after, когда речь идёт о будущем.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + V (he/she/it + V-s/-es)",
+      "example": {
+        "en": "She works in a bank.",
+        "translation": "Она работает в банке."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + do/does + not + V",
+      "example": {
+        "en": "I don't drink coffee.",
+        "translation": "Я не пью кофе."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Do/Does + S + V?",
+      "example": {
+        "en": "Does he speak English?",
+        "translation": "Он говорит по-английски?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "always",
+      "translation": "всегда"
+    },
+    {
+      "en": "usually",
+      "translation": "обычно"
+    },
+    {
+      "en": "often",
+      "translation": "часто"
+    },
+    {
+      "en": "sometimes",
+      "translation": "иногда"
+    },
+    {
+      "en": "rarely",
+      "translation": "редко"
+    },
+    {
+      "en": "never",
+      "translation": "никогда"
+    },
+    {
+      "en": "every day",
+      "translation": "каждый день"
+    },
+    {
+      "en": "on Mondays",
+      "translation": "по понедельникам"
+    },
+    {
+      "en": "once a week",
+      "translation": "раз в неделю"
+    },
+    {
+      "en": "in the morning",
+      "translation": "по утрам"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Привычки и регулярные действия",
+      "description": "То, что человек делает постоянно или повторяет время от времени.",
+      "examples": [
+        {
+          "en": "I get up at seven every day.",
+          "translation": "Я встаю в семь каждый день."
+        },
+        {
+          "en": "We go to the gym twice a week.",
+          "translation": "Мы ходим в спортзал два раза в неделю."
+        }
+      ]
+    },
+    {
+      "title": "Факты и общие истины",
+      "description": "То, что верно всегда или в целом, независимо от момента речи.",
+      "examples": [
+        {
+          "en": "Water boils at 100 degrees Celsius.",
+          "translation": "Вода кипит при 100 градусах по Цельсию."
+        },
+        {
+          "en": "The sun rises in the east.",
+          "translation": "Солнце встаёт на востоке."
+        }
+      ]
+    },
+    {
+      "title": "Состояния, чувства, мнения",
+      "description": "Глаголы вроде know, like, want, believe, understand обычно стоят в Present Simple, даже если речь идёт о данном моменте.",
+      "examples": [
+        {
+          "en": "I know his phone number.",
+          "translation": "Я знаю его номер телефона."
+        },
+        {
+          "en": "She likes chocolate.",
+          "translation": "Она любит шоколад."
+        }
+      ]
+    },
+    {
+      "title": "Расписания",
+      "description": "Поезда, фильмы, уроки и другие события по расписанию, даже если они в будущем.",
+      "examples": [
+        {
+          "en": "The train leaves at 6:30.",
+          "translation": "Поезд отправляется в 6:30."
+        },
+        {
+          "en": "The film starts at eight.",
+          "translation": "Фильм начинается в восемь."
+        }
+      ]
+    },
+    {
+      "title": "Будущее после when, if, before, after, until",
+      "description": "В придаточных времени и условия о будущем ставится Present Simple, а не will.",
+      "examples": [
+        {
+          "en": "When he comes, we'll start.",
+          "translation": "Когда он придёт, мы начнём."
+        },
+        {
+          "en": "If it rains, we'll stay at home.",
+          "translation": "Если пойдёт дождь, мы останемся дома."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He work in an office.",
+      "right": "He works in an office.",
+      "explanation": "С he, she, it к глаголу обязательно добавляется окончание -s или -es. В русском глагол тоже меняется по лицам, но в английском это единственное окончание, и его легко забыть."
+    },
+    {
+      "wrong": "She don't like milk.",
+      "right": "She doesn't like milk.",
+      "explanation": "С he, she, it в отрицании используется does not (doesn't), а не don't. При этом сам глагол остаётся без -s."
+    },
+    {
+      "wrong": "You speak English?",
+      "right": "Do you speak English?",
+      "explanation": "В русском вопрос можно задать одной интонацией. В английском нужен вспомогательный глагол do или does в начале предложения."
+    },
+    {
+      "wrong": "I am agree with you.",
+      "right": "I agree with you.",
+      "explanation": "Под влиянием «я согласен» добавляют am. Но agree уже глагол, ему не нужен be. То же с I am like, I am know: правильно I like, I know."
+    },
+    {
+      "wrong": "When he will come, we'll start.",
+      "right": "When he comes, we'll start.",
+      "explanation": "В русском говорят «когда он придёт» в будущем времени. В английском после when, if, before, after, until о будущем говорят в Present Simple."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_continuous",
+      "explanation": "Present Simple: то, что происходит обычно, регулярно (I work in a bank). Present Continuous: то, что происходит прямо сейчас или временно (I am working now). Подсказки: usually, every day для Simple; now, at the moment для Continuous."
+    },
+    {
+      "tenseId": "future_simple",
+      "explanation": "О будущем Present Simple используется только для расписаний (The bus leaves at 5) и после when, if и т.п. Решения, обещания и предсказания выражаются через will (I'll call you tomorrow)."
+    }
+  ]
+}

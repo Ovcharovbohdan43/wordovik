@@ -1,0 +1,177 @@
+{
+  "localName": "Майбутній тривалий час",
+  "summary": "Future Continuous показує, що дія триватиме (буде в процесі) в певний момент або проміжок часу в майбутньому. Ми ніби дивимося в майбутнє і бачимо людину посеред дії. Також цей час використовують для ввічливих запитань про чужі плани та для дій, які відбудуться самі собою, за звичайним плином подій.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + will be + V-ing",
+      "example": {
+        "en": "This time tomorrow I will be flying to London.",
+        "translation": "Завтра в цей час я летітиму до Лондона."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + will not (won't) be + V-ing",
+      "example": {
+        "en": "She won't be working tomorrow, so you can call her.",
+        "translation": "Завтра вона не працюватиме, тож можеш їй зателефонувати."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Will + S + be + V-ing?",
+      "example": {
+        "en": "Will you be using the car tonight?",
+        "translation": "Ти користуватимешся машиною сьогодні ввечері?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "this time tomorrow",
+      "translation": "завтра в цей час"
+    },
+    {
+      "en": "this time next week",
+      "translation": "наступного тижня в цей час"
+    },
+    {
+      "en": "at 5 o'clock tomorrow",
+      "translation": "завтра о п'ятій годині"
+    },
+    {
+      "en": "all day tomorrow",
+      "translation": "увесь завтрашній день"
+    },
+    {
+      "en": "all evening",
+      "translation": "увесь вечір"
+    },
+    {
+      "en": "from 6 to 8 tomorrow",
+      "translation": "завтра з шостої до восьмої"
+    },
+    {
+      "en": "when you arrive",
+      "translation": "коли ти приїдеш"
+    },
+    {
+      "en": "tomorrow at noon",
+      "translation": "завтра опівдні"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Дія в процесі в конкретний момент майбутнього",
+      "description": "Називаємо точний час у майбутньому і кажемо, що в цей момент дія триватиме.",
+      "examples": [
+        {
+          "en": "At 10 a.m. tomorrow I'll be sitting in a meeting.",
+          "translation": "Завтра о десятій ранку я сидітиму на нараді."
+        },
+        {
+          "en": "This time next week we'll be lying on the beach.",
+          "translation": "За тиждень у цей час ми лежатимемо на пляжі."
+        }
+      ]
+    },
+    {
+      "title": "Тло для іншої майбутньої дії",
+      "description": "Тривала дія вже відбуватиметься, коли станеться інша, коротка дія. Коротку дію після when ставимо в Present Simple.",
+      "examples": [
+        {
+          "en": "When you arrive, I'll be cooking dinner.",
+          "translation": "Коли ти приїдеш, я готуватиму вечерю."
+        },
+        {
+          "en": "I'll be waiting for you when you get off the train.",
+          "translation": "Я чекатиму на тебе, коли ти вийдеш з потяга."
+        }
+      ]
+    },
+    {
+      "title": "Дія, що триватиме весь проміжок часу",
+      "description": "Наголошуємо, що дія займе весь відрізок часу в майбутньому.",
+      "examples": [
+        {
+          "en": "I'll be working all day tomorrow.",
+          "translation": "Завтра я працюватиму цілий день."
+        },
+        {
+          "en": "They'll be travelling around Europe all summer.",
+          "translation": "Усе літо вони подорожуватимуть Європою."
+        }
+      ]
+    },
+    {
+      "title": "Ввічливе запитання про плани",
+      "description": "Так м'яко дізнаються про плани людини, не тиснучи на неї і не висловлюючи прямого прохання.",
+      "examples": [
+        {
+          "en": "Will you be staying for dinner?",
+          "translation": "Ви залишитеся на вечерю?"
+        },
+        {
+          "en": "Will you be using the printer this afternoon?",
+          "translation": "Ви користуватиметеся принтером сьогодні по обіді?"
+        }
+      ]
+    },
+    {
+      "title": "Дія, яка відбудеться сама собою",
+      "description": "Дія запланована або станеться за звичайним плином подій, без окремого рішення того, хто говорить.",
+      "examples": [
+        {
+          "en": "I'll be seeing Tom at work tomorrow, so I can give him the message.",
+          "translation": "Я завтра однаково побачу Тома на роботі, тож можу передати йому повідомлення."
+        },
+        {
+          "en": "We will shortly be landing at Heathrow.",
+          "translation": "Незабаром ми здійснимо посадку в аеропорту Гітроу."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Tomorrow at 5 I will work.",
+      "right": "Tomorrow at 5 I will be working.",
+      "explanation": "Українське «працюватиму» звучить однаково і для факту, і для процесу. Якщо йдеться про процес у конкретний момент майбутнього, потрібен Future Continuous, а не Future Simple."
+    },
+    {
+      "wrong": "I will working at 8 tonight.",
+      "right": "I will be working at 8 tonight.",
+      "explanation": "В українській мові «буду працювати» має лише одне допоміжне дієслово, тому be часто пропускають. В англійській потрібні обидва: will і be."
+    },
+    {
+      "wrong": "When you will come, I will be sleeping.",
+      "right": "When you come, I will be sleeping.",
+      "explanation": "В українській після «коли» вживаємо майбутній час («коли прийдеш»). В англійській після when, if, as soon as у значенні майбутнього вживаємо Present Simple."
+    },
+    {
+      "wrong": "Will be you working tomorrow?",
+      "right": "Will you be working tomorrow?",
+      "explanation": "У запитанні наперед виноситься лише will, а be залишається після підмета."
+    },
+    {
+      "wrong": "This time tomorrow I will be knowing the results.",
+      "right": "By this time tomorrow I will know the results.",
+      "explanation": "Дієслова стану (know, want, like, believe) зазвичай не вживаються в тривалих часах, навіть якщо українською хочеться сказати «знатиму»."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "future_simple",
+      "explanation": "Future Simple повідомляє факт, рішення чи обіцянку в майбутньому (I will call you). Future Continuous показує процес у певний момент майбутнього (At 8 I will be calling clients)."
+    },
+    {
+      "tenseId": "future_perfect",
+      "explanation": "Future Perfect означає, що дія вже буде завершена до певного моменту в майбутньому (By 6 I will have finished). Future Continuous означає, що в цей момент дія ще триватиме (At 6 I will be working)."
+    },
+    {
+      "tenseId": "present_continuous",
+      "explanation": "Present Continuous теж може говорити про майбутнє, але про особисту домовленість (I'm meeting Anna tomorrow). Future Continuous наголошує на процесі в момент майбутнього або на тому, що дія станеться сама собою."
+    }
+  ]
+}

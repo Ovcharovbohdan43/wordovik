@@ -1,0 +1,372 @@
+{
+  "localName": "Інверсія для підсилення (Never have I..., Hardly had I...)",
+  "summary": "Інверсія: це зворотний порядок слів (допоміжне дієслово перед підметом) після заперечних та обмежувальних прислівників, винесених на початок речення. Вона надає висловлюванню драматизму, підкреслює винятковість події і характерна для формального, академічного та літературного мовлення. У розмові її вживають рідко і зазвичай заради ефекту.",
+  "sections": [
+    {
+      "heading": "Як побудована інверсія",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо речення починається із заперечного або обмежувального виразу (never, rarely, not only, only then тощо), порядок слів стає **як у питанні**: спочатку допоміжне дієслово, потім підмет. Саме речення при цьому залишається стверджувальним, знака питання немає."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Загальна схема",
+              "formula": "Negative adverbial + auxiliary + S + V",
+              "exampleEn": "Never have I seen such a mess.",
+              "exampleTranslation": "Ніколи в житті не бачив такого безладу."
+            },
+            {
+              "label": "Present / Past Simple: потрібне do/does/did",
+              "formula": "Adverbial + do/does/did + S + V",
+              "exampleEn": "Rarely does she complain.",
+              "exampleTranslation": "Вона рідко скаржиться."
+            },
+            {
+              "label": "З to be: міняємо місцями be і підмет",
+              "formula": "Adverbial + am/is/are/was/were + S",
+              "exampleEn": "Seldom was he late for work.",
+              "exampleTranslation": "Він рідко запізнювався на роботу."
+            },
+            {
+              "label": "З модальним дієсловом",
+              "formula": "Adverbial + modal + S + V",
+              "exampleEn": "Under no circumstances should you open this door.",
+              "exampleTranslation": "За жодних обставин не відчиняйте ці двері."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Нейтральний порядок слів в інверсію",
+          "items": [
+            {
+              "from": "I have never heard such nonsense.",
+              "to": "Never have I heard such nonsense.",
+              "note": "never на початок, have перед I"
+            },
+            {
+              "from": "We rarely see such talent.",
+              "to": "Rarely do we see such talent.",
+              "note": "у Present Simple з'являється do"
+            },
+            {
+              "from": "She didn't realise the danger at all.",
+              "to": "Little did she realise the danger.",
+              "note": "didn't ... at all замінюється на little + did"
+            },
+            {
+              "from": "You must not leave the room on any account.",
+              "to": "On no account must you leave the room.",
+              "note": "заперечення переходить у прислівник, дієслово стає стверджувальним"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Заперечення виражається **один раз**: у прислівнику. Тому після Never, Rarely, Under no circumstances дієслово стоїть у стверджувальній формі: Never have I seen..., а не Never haven't I seen..."
+        }
+      ]
+    },
+    {
+      "heading": "Never, Rarely, Seldom, Little",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Never**, **rarely**, **seldom** підкреслюють, наскільки подія незвичайна. **Little** з дієсловами know, realise, suspect, imagine, think означає «і гадки не мав» і майже завжди стосується минулого: Little did I know..."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Never before had the company faced such a crisis.",
+              "translation": "Ніколи раніше компанія не стикалася з такою кризою."
+            },
+            {
+              "en": "Rarely do we find a solution that satisfies everyone.",
+              "translation": "Рідко вдається знайти рішення, яке влаштує всіх."
+            },
+            {
+              "en": "Seldom has a single discovery changed the field so profoundly.",
+              "translation": "Рідко одне відкриття так глибоко змінювало всю галузь."
+            },
+            {
+              "en": "Little did I know that this meeting would change my life.",
+              "translation": "Я й гадки не мав, що ця зустріч змінить моє життя."
+            },
+            {
+              "en": "Nowhere is this more evident than in modern cities.",
+              "translation": "Ніде це не виявляється так яскраво, як у сучасних містах."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Сюди ж належать **nowhere**, **at no time**, **in no way**, **not once**: At no time was the public informed. Not once did he apologise."
+        }
+      ]
+    },
+    {
+      "heading": "Hardly / Scarcely ... when, No sooner ... than",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Ці конструкції описують дві події, що відбулися **майже одночасно**: «щойно..., як...». Перша подія зазвичай стоїть у Past Perfect з інверсією, друга в Past Simple без інверсії."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Hardly / Scarcely",
+              "formula": "Hardly/Scarcely + had + S + V3 + when + Past Simple",
+              "exampleEn": "Hardly had I sat down when the phone rang.",
+              "exampleTranslation": "Не встиг я сісти, як задзвонив телефон."
+            },
+            {
+              "label": "No sooner",
+              "formula": "No sooner + had + S + V3 + than + Past Simple",
+              "exampleEn": "No sooner had we left than it started to rain.",
+              "exampleTranslation": "Щойно ми вийшли, як почався дощ."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Hardly had I sat down when the phone rang: друга подія відбувається одразу після першої",
+          "events": [
+            {
+              "label": "I had sat down",
+              "start": -4,
+              "end": -4
+            },
+            {
+              "label": "the phone rang",
+              "start": -3.5,
+              "end": -3.5
+            },
+            {
+              "label": "now",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте пари: **hardly / scarcely + when**, **no sooner + than**. No sooner містить вищий ступінь порівняння (sooner), тому після нього йде than, як після будь-якого порівняння."
+        }
+      ]
+    },
+    {
+      "heading": "Only ..., Not until ...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після **Only + обставина** (only then, only after, only when, only if, only by, only in this way) та **Not until** інверсія відбувається в **головному** реченні. Якщо після only стоїть підрядне речення, воно зберігає прямий порядок слів, а інверсія з'являється в другій частині."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Only + прислівник / прийменникова група",
+              "formula": "Only then / Only in this way + aux + S + V",
+              "exampleEn": "Only then did I understand what she meant.",
+              "exampleTranslation": "Тільки тоді я зрозумів, що вона мала на увазі."
+            },
+            {
+              "label": "Only + підрядне речення",
+              "formula": "Only after/when/if + S + V, aux + S + V",
+              "exampleEn": "Only after the results were published did the scale of the problem become clear.",
+              "exampleTranslation": "Лише після оприлюднення результатів стало зрозуміло, наскільки масштабна проблема."
+            },
+            {
+              "label": "Not until",
+              "formula": "Not until + S + V / time, aux + S + V",
+              "exampleEn": "Not until the 1990s did the theory gain wide acceptance.",
+              "exampleTranslation": "Лише в 1990-х роках теорія здобула широке визнання."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Якщо only стосується підмета, інверсії **немає**: Only Anna knew the answer (Тільки Анна знала відповідь). Інверсія потрібна лише тоді, коли only вводить обставину."
+        }
+      ]
+    },
+    {
+      "heading": "Not only ... but also; Under no circumstances та ін.",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У **Not only ... but also** інверсія є лише в першій частині, друга частина має звичайний порядок слів. Вирази з **no** (under no circumstances, on no account, in no way) звучать категорично і типові для правил, інструкцій та офіційних заяв."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Not only did he forget the meeting, but he also lost the documents.",
+              "translation": "Він не лише забув про зустріч, а ще й загубив документи."
+            },
+            {
+              "en": "Not only is the method cheaper, but it is also more reliable.",
+              "translation": "Цей метод не лише дешевший, а й надійніший."
+            },
+            {
+              "en": "Under no circumstances will refunds be given after 30 days.",
+              "translation": "Після 30 днів кошти за жодних обставин не повертаються."
+            },
+            {
+              "en": "On no account should passwords be shared with third parties.",
+              "translation": "У жодному разі не можна передавати паролі третім особам."
+            },
+            {
+              "en": "In no way does this decision reflect the views of the board.",
+              "translation": "Це рішення жодним чином не відображає позиції ради директорів."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Не плутайте **in no way** (жодним чином, з інверсією) та **in no time** (дуже швидко, без інверсії): In no time we were home."
+        }
+      ]
+    },
+    {
+      "heading": "Чи потрібна інверсія?",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Чи ставити допоміжне дієслово перед підметом?",
+          "steps": [
+            {
+              "condition": "Заперечний або обмежувальний прислівник стоїть на початку і стосується всієї дії",
+              "result": "Інверсія: aux + S + V",
+              "exampleEn": "Rarely do I eat out."
+            },
+            {
+              "condition": "Той самий прислівник стоїть у середині речення",
+              "result": "Звичайний порядок слів",
+              "exampleEn": "I rarely eat out."
+            },
+            {
+              "condition": "Only стосується підмета",
+              "result": "Без інверсії",
+              "exampleEn": "Only my brother came."
+            },
+            {
+              "condition": "Only + підрядне речення на початку",
+              "result": "Інверсія в головній частині",
+              "exampleEn": "Only when I arrived did I see the problem."
+            },
+            {
+              "condition": "Not only ... but also",
+              "result": "Інверсія лише в першій частині",
+              "exampleEn": "Not only did she win, but she also set a record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Регістр і стиль",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Де доречна інверсія",
+          "headers": [
+            "Конструкція",
+            "Регістр",
+            "Типовий контекст"
+          ],
+          "rows": [
+            [
+              "Never / Rarely / Seldom have I...",
+              "формальний, літературний",
+              "есе, промови, художній текст"
+            ],
+            [
+              "Little did I know...",
+              "нейтральний, оповідний",
+              "оповідання, спогади, блоги"
+            ],
+            [
+              "No sooner / Hardly had...",
+              "формальний, книжний",
+              "оповідь, екзаменаційні есе"
+            ],
+            [
+              "Under no circumstances / On no account",
+              "офіційний",
+              "правила, інструкції, договори"
+            ],
+            [
+              "Not only ... but also",
+              "формальний і нейтральний",
+              "академічні тексти, презентації"
+            ],
+            [
+              "Only then / Only after / Not until",
+              "формальний",
+              "академічний стиль, журналістика"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Одна-дві інверсії на есе мають ефектний вигляд, п'ять поспіль виглядають штучно. У звичайній розмові природніше сказати I've never seen anything like it, ніж Never have I seen anything like it, якщо ви не хочете навмисно прозвучати драматично чи іронічно."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Never I have seen such a beautiful view.",
+      "right": "Never have I seen such a beautiful view.",
+      "explanation": "В українській мові порядок слів після «ніколи» не змінюється, тому допоміжне дієслово забувають поставити перед підметом."
+    },
+    {
+      "wrong": "Rarely she complains about her job.",
+      "right": "Rarely does she complain about her job.",
+      "explanation": "У Present і Past Simple для інверсії потрібне do/does/did, а основне дієслово повертається у форму V."
+    },
+    {
+      "wrong": "Only after he left did I realised my mistake.",
+      "right": "Only after he left did I realise my mistake.",
+      "explanation": "Після did дієслово стоїть у початковій формі, минулий час уже виражено в did."
+    },
+    {
+      "wrong": "No sooner had we arrived when the show began.",
+      "right": "No sooner had we arrived than the show began.",
+      "explanation": "Українське «щойно..., як» спонукає змішувати пари. Правильно: no sooner ... than, hardly ... when."
+    },
+    {
+      "wrong": "Only when did I read the letter I understood everything.",
+      "right": "Only when I read the letter did I understand everything.",
+      "explanation": "Інверсія відбувається в головній частині, а підрядне речення після only when зберігає прямий порядок слів."
+    },
+    {
+      "wrong": "Not only he is clever, but also he is kind.",
+      "right": "Not only is he clever, but he is also kind.",
+      "explanation": "Після not only на початку потрібна інверсія, а also в другій частині зазвичай стоїть після підмета й допоміжного дієслова."
+    }
+  ],
+  "related": [
+    "cleft_sentences",
+    "conditionals_without_if",
+    "registers",
+    "past_perfect"
+  ]
+}

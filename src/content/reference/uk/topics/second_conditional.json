@@ -1,0 +1,265 @@
+{
+  "localName": "Другий тип умовних речень (Second Conditional)",
+  "summary": "Second Conditional допомагає говорити про уявні ситуації: про те, чого немає зараз, або про те, що навряд чи станеться в майбутньому. Це англійський відповідник українського «якби..., то...». За його допомогою також дають поради (If I were you...) і мріють уголос.",
+  "sections": [
+    {
+      "heading": "Форма: if + Past Simple, would + V",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У частині з **if** ставимо форму Past Simple, а в головній частині **would** + дієслово в початковій формі. Хоча дієслово стоїть у минулому часі, ідеться **про теперішнє або майбутнє**: минула форма тут показує нереальність, а не час."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "If + S + V2, S + would + V",
+              "exampleEn": "If I had more time, I would learn Spanish.",
+              "exampleTranslation": "Якби я мав більше часу, я б вивчив іспанську."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "If + S + didn't + V, S + wouldn't + V",
+              "exampleEn": "If he didn't work so much, he wouldn't be so tired.",
+              "exampleTranslation": "Якби він не працював так багато, він би не був такий утомлений."
+            },
+            {
+              "label": "Питання",
+              "formula": "What would + S + V if + S + V2?",
+              "exampleEn": "What would you do if you lost your job?",
+              "exampleTranslation": "Що б ти робив, якби втратив роботу?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Частини можна міняти місцями. Якщо **if** стоїть на початку, ставимо кому; якщо в середині, кома не потрібна: I would travel more if I had money. У мовленні would зазвичай скорочується: **I'd, you'd, she'd, wouldn't**."
+        }
+      ]
+    },
+    {
+      "heading": "Коли вживається",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Три основні ситуації",
+          "headers": [
+            "Ситуація",
+            "Приклад",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "Нереальне теперішнє (насправді все інакше)",
+              "If I lived near the sea, I would swim every day.",
+              "Якби я жив біля моря, я б плавав щодня. (Але я не живу біля моря.)"
+            ],
+            [
+              "Малоймовірне майбутнє",
+              "If I won the lottery, I'd buy a house.",
+              "Якби я виграв у лотерею, я б купив будинок."
+            ],
+            [
+              "Порада",
+              "If I were you, I'd call her.",
+              "На твоєму місці я б їй зателефонував."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If she knew the answer, she would tell us.",
+              "translation": "Якби вона знала відповідь, вона б нам сказала. (Вона не знає.)"
+            },
+            {
+              "en": "If we had a car, we wouldn't need to take the bus.",
+              "translation": "Якби в нас була машина, нам не треба було б їздити автобусом."
+            },
+            {
+              "en": "If aliens landed in your garden, what would you say?",
+              "translation": "Якби інопланетяни приземлилися у твоєму саду, що б ти сказав?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was чи were? І порада If I were you",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У Second Conditional після if для всіх осіб можна вживати **were**: If I were, if he were, if it were. Це правильніший, нейтрально-формальний варіант. У розмовному мовленні часто кажуть **was** (If I was rich...), і це теж припустимо."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Порада",
+              "formula": "If I were you, I would (not) + V",
+              "exampleEn": "If I were you, I wouldn't sign that contract.",
+              "exampleTranslation": "На твоєму місці я б не підписував цей договір."
+            },
+            {
+              "label": "Нереальний стан",
+              "formula": "If + S + were + ..., S + would + V",
+              "exampleEn": "If it were warmer, we could eat outside.",
+              "exampleTranslation": "Якби було тепліше, ми могли б поїсти надворі."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "У сталій фразі **If I were you** краще завжди казати were. Варіант «If I was you» трапляється в розмові, але на іспитах і в письмі його вважають помилкою або дуже неформальним."
+        }
+      ]
+    },
+    {
+      "heading": "Could і might замість would",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У головній частині замість would можна поставити **could** (зміг би, була б можливість) або **might** (можливо, мабуть). Це змінює відтінок значення."
+        },
+        {
+          "type": "table",
+          "caption": "Would, could, might у результаті",
+          "headers": [
+            "Модальне дієслово",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "would",
+              "упевнений результат",
+              "If I had a car, I would drive to work."
+            ],
+            [
+              "could",
+              "можливість, здатність",
+              "If I had a car, I could drive to work."
+            ],
+            [
+              "might",
+              "можливий, але не певний результат",
+              "If I had a car, I might drive to work."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Could буває і в частині з if, тоді це минула форма від can: If I **could** speak Chinese, I would work in Beijing. (Якби я вмів говорити китайською...)"
+        }
+      ]
+    },
+    {
+      "heading": "First чи Second Conditional?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Обидві конструкції можуть стосуватися майбутнього. Вибір залежить від того, наскільки **ймовірною** ви вважаєте ситуацію. First Conditional: реально, цілком може статися. Second Conditional: малоймовірно або неможливо."
+        },
+        {
+          "type": "steps",
+          "title": "Який тип обрати?",
+          "steps": [
+            {
+              "condition": "Ситуація реальна, ви вважаєте її цілком можливою",
+              "result": "First Conditional: If + Present Simple, will + V",
+              "exampleEn": "If it rains tomorrow, we'll stay at home."
+            },
+            {
+              "condition": "Ситуація в майбутньому малоймовірна, ви просто фантазуєте",
+              "result": "Second Conditional: If + Past Simple, would + V",
+              "exampleEn": "If I became president, I'd lower taxes."
+            },
+            {
+              "condition": "Ситуація суперечить дійсності в теперішньому",
+              "result": "Second Conditional",
+              "exampleEn": "If I spoke French, I'd move to Paris."
+            },
+            {
+              "condition": "Ви даєте пораду",
+              "result": "If I were you, I'd + V",
+              "exampleEn": "If I were you, I'd see a doctor."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Реальна умова й уявна",
+          "items": [
+            {
+              "from": "If I find a job, I'll rent a flat.",
+              "to": "If I found a job, I'd rent a flat.",
+              "note": "Перше: я активно шукаю і сподіваюся. Друге: шансів мало."
+            },
+            {
+              "from": "If you come to the party, you'll meet Tom.",
+              "to": "If you came to the party, you'd meet Tom.",
+              "note": "Другий варіант звучить так, ніби мовець не вірить, що ви прийдете."
+            },
+            {
+              "from": "If she calls, I'll tell her.",
+              "to": "If she called, I'd tell her.",
+              "note": "Другий варіант: дзвінок малоймовірний."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запитайте себе: «Це може справді статися?» Так: **will**. Радше ні або це мрія: **would**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would have money, I would buy a car.",
+      "right": "If I had money, I would buy a car.",
+      "explanation": "В українському «якби... б» частка «би» є в обох частинах, але в англійській would у частині з if не ставиться. Після if потрібен Past Simple."
+    },
+    {
+      "wrong": "If I have more time, I would help you.",
+      "right": "If I had more time, I would help you.",
+      "explanation": "Не можна змішувати форми: якщо в результаті would, то в умові Past Simple, а не Present Simple."
+    },
+    {
+      "wrong": "If I am you, I would apologise.",
+      "right": "If I were you, I would apologise.",
+      "explanation": "Порада «на твоєму місці» передається сталою фразою If I were you, з минулою формою were."
+    },
+    {
+      "wrong": "If I knew his number, I will call him.",
+      "right": "If I knew his number, I would call him.",
+      "explanation": "Past Simple в умові вимагає would (could, might) у головній частині, а не will."
+    },
+    {
+      "wrong": "I would go to the beach if the weather would be good.",
+      "right": "I would go to the beach if the weather were good.",
+      "explanation": "Навіть коли if стоїть у другій половині речення, would після нього не потрібен."
+    },
+    {
+      "wrong": "If I had a dog I walked it every day.",
+      "right": "If I had a dog, I would walk it every day.",
+      "explanation": "У головній частині обов'язково would + V: без нього речення звучить як розповідь про минуле. Також не забувайте кому після частини з if."
+    }
+  ],
+  "related": [
+    "zero_first_conditional",
+    "third_mixed_conditionals",
+    "wish_if_only",
+    "past_simple"
+  ]
+}

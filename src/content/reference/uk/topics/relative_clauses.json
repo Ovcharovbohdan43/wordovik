@@ -1,0 +1,306 @@
+{
+  "localName": "Означальні підрядні речення (Relative clauses)",
+  "summary": "Relative clauses допомагають уточнити, про кого чи про що йдеться, не починаючи нового речення: the man **who lives next door**, the book **that I bought**. В українській мові для цього слугують слова «який», «де», «чий», а в англійській треба вибрати правильне слово: who, which, that, where, whose або when.",
+  "sections": [
+    {
+      "heading": "Що таке relative clause",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Relative clause (означальне підрядне речення) стоїть одразу після іменника й пояснює, яку саме людину чи річ ми маємо на увазі. Воно починається з **relative pronoun**: who, which, that та інших."
+        },
+        {
+          "type": "transform",
+          "title": "Два речення в одне",
+          "items": [
+            {
+              "from": "I have a friend. She speaks four languages.",
+              "to": "I have a friend who speaks four languages.",
+              "note": "she замінюється на who"
+            },
+            {
+              "from": "This is the phone. I bought it yesterday.",
+              "to": "This is the phone that I bought yesterday.",
+              "note": "it замінюється на that і зникає з кінця"
+            },
+            {
+              "from": "That's the café. We met there.",
+              "to": "That's the café where we met.",
+              "note": "there замінюється на where"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Яке слово вибрати",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Основні relative pronouns",
+          "headers": [
+            "Слово",
+            "Для чого",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "who",
+              "люди",
+              "the woman who called you"
+            ],
+            [
+              "which",
+              "предмети, тварини",
+              "the car which broke down"
+            ],
+            [
+              "that",
+              "люди й предмети (у defining clauses)",
+              "the film that won the prize"
+            ],
+            [
+              "where",
+              "місця",
+              "the hotel where we stayed"
+            ],
+            [
+              "whose",
+              "належність (чий)",
+              "the boy whose bike was stolen"
+            ],
+            [
+              "when",
+              "час",
+              "the day when we arrived"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Who, which, that, where, whose чи when?",
+          "steps": [
+            {
+              "condition": "Ідеться про людину",
+              "result": "who (або that)",
+              "exampleEn": "The doctor who helped me was very kind."
+            },
+            {
+              "condition": "Ідеться про предмет або тварину",
+              "result": "which (або that)",
+              "exampleEn": "The dog which bit him belongs to my neighbour."
+            },
+            {
+              "condition": "Значення «чий», «у якого»",
+              "result": "whose",
+              "exampleEn": "I know a girl whose father is a pilot."
+            },
+            {
+              "condition": "Місце, де щось відбувається",
+              "result": "where",
+              "exampleEn": "This is the street where I grew up."
+            },
+            {
+              "condition": "Час, коли щось відбувається",
+              "result": "when",
+              "exampleEn": "I remember the summer when we went to Italy."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**That** універсальне для людей і предметів у розмовному мовленні. Якщо вагаєтеся між who та which у defining clause, that майже завжди підійде."
+        }
+      ]
+    },
+    {
+      "heading": "Defining clauses: без ком",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Defining clause** дає необхідну інформацію: без неї незрозуміло, про кого мова. Коми тут не ставляться, хоча в українській перед «який» кома обов'язкова."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "People who exercise regularly usually sleep better.",
+              "translation": "Люди, які регулярно займаються спортом, зазвичай краще сплять."
+            },
+            {
+              "en": "The bus that goes to the airport leaves every 20 minutes.",
+              "translation": "Автобус, що їде до аеропорту, відходить кожні 20 хвилин."
+            },
+            {
+              "en": "Do you know anyone whose car we could borrow?",
+              "translation": "Ти знаєш когось, у кого можна позичити машину?"
+            },
+            {
+              "en": "Saturday is the only day when I can relax.",
+              "translation": "Субота єдиний день, коли я можу відпочити."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Коли займенник можна пропустити",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо who, which або that є **додатком** (після нього йде інший підмет), його можна пропустити. Якщо він **підмет** (одразу після нього йде дієслово), пропускати не можна."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Займенник = підмет (не можна пропустити)",
+              "formula": "noun + who/which/that + V ...",
+              "exampleEn": "The man who lives upstairs is a musician.",
+              "exampleTranslation": "Чоловік, який живе поверхом вище, музикант."
+            },
+            {
+              "label": "Займенник = додаток (можна пропустити)",
+              "formula": "noun + (who/which/that) + S + V ...",
+              "exampleEn": "The man (that) I met yesterday is a musician.",
+              "exampleTranslation": "Чоловік, з яким я вчора познайомився, музикант."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Проста перевірка: подивіться на слово після who/which/that. Якщо це **I, you, she, my friend** тощо, займенник можна прибрати. Якщо це дієслово, залиште його."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Is this the book you were talking about?",
+              "translation": "Це та книжка, про яку ти говорив?"
+            },
+            {
+              "en": "Everything she said was true.",
+              "translation": "Усе, що вона сказала, було правдою."
+            },
+            {
+              "en": "The pizza we ordered was cold.",
+              "translation": "Піца, яку ми замовили, була холодна."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Прийменник у кінці: the city I live in",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В українській прийменник стоїть перед «який»: місто, **у якому** я живу. У розмовній англійській прийменник зазвичай переходить **у кінець** підрядного речення, а займенник часто пропускається."
+        },
+        {
+          "type": "table",
+          "caption": "Розмовний і формальний варіант",
+          "headers": [
+            "Розмовний (звичайний)",
+            "Формальний"
+          ],
+          "rows": [
+            [
+              "the city (that) I live in",
+              "the city in which I live"
+            ],
+            [
+              "the people I work with",
+              "the people with whom I work"
+            ],
+            [
+              "the job she applied for",
+              "the job for which she applied"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після прийменника не можна вживати that або who: кажуть **in which** і **with whom**, але не *in that* і не *with who*. Замість the city in which можна сказати просто **the city where I live**."
+        }
+      ]
+    },
+    {
+      "heading": "Non-defining clauses: з комами (вступ)",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Non-defining clause** додає зайву, необов'язкову інформацію про те, що вже зрозуміло. Воно виділяється **комами**, і в ньому не можна вживати that або пропускати займенник."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My mother, who is a teacher, lives in Kyiv.",
+              "translation": "Моя мама, яка працює вчителькою, живе в Києві."
+            },
+            {
+              "en": "We visited Rome, which is my favourite city.",
+              "translation": "Ми побували в Римі, моєму улюбленому місті."
+            },
+            {
+              "en": "He failed the exam, which surprised everyone.",
+              "translation": "Він провалив іспит, що всіх здивувало."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Порівняйте: My brother **who lives in London** is a doctor (у мене кілька братів, ідеться про того, що в Лондоні). My brother**,** who lives in London**,** is a doctor (брат один, Лондон лише додаткова деталь)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This is the book which I bought it yesterday.",
+      "right": "This is the book which I bought yesterday.",
+      "explanation": "Which уже замінює it. Повторювати займенник не можна; в українській «яку я купив її» звучить так само неправильно, але на письмі ця помилка часта."
+    },
+    {
+      "wrong": "The man which called you is my boss.",
+      "right": "The man who called you is my boss.",
+      "explanation": "Українське «який» підходить і для людей, і для предметів, а в англійській для людей потрібне who (або that), не which."
+    },
+    {
+      "wrong": "The city in that I live is very old.",
+      "right": "The city I live in is very old.",
+      "explanation": "Калька з «у якому». Після прийменника that неможливе; природніше перенести прийменник у кінець або сказати where I live."
+    },
+    {
+      "wrong": "The film, that we watched, was boring.",
+      "right": "The film that we watched was boring.",
+      "explanation": "В українській перед «який» завжди кома, а в англійській defining clause комами не виділяється. До того ж у non-defining clause не можна вживати that."
+    },
+    {
+      "wrong": "My sister, that lives in Lviv, is a nurse.",
+      "right": "My sister, who lives in Lviv, is a nurse.",
+      "explanation": "У non-defining clause (з комами) that не вживається: лише who або which."
+    },
+    {
+      "wrong": "I know a girl which father is a pilot.",
+      "right": "I know a girl whose father is a pilot.",
+      "explanation": "Значення «у якої», «чий» передається словом whose, а не which чи who."
+    }
+  ],
+  "related": [
+    "pronouns",
+    "question_words",
+    "participle_clauses",
+    "prepositions_place_time"
+  ]
+}

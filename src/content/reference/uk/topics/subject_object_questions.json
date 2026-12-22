@@ -1,0 +1,271 @@
+{
+  "localName": "Питання до підмета і до додатка",
+  "summary": "В англійській є два типи питань з who і what: питання про те, хто виконує дію (підмет), і питання про те, на кого чи на що дія спрямована (додаток). Від цього залежить, чи потрібне допоміжне дієслово do/does/did. Who called you? (Хто тобі телефонував?) і Who did you call? (Кому ти телефонував?) означають зовсім різне.",
+  "sections": [
+    {
+      "heading": "Два питання, два значення",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Візьмімо речення: **Anna** called **Tom**. Анна (підмет) телефонувала, Том (додаток) отримав дзвінок. Можна запитати про Анну, а можна про Тома."
+        },
+        {
+          "type": "transform",
+          "title": "Один факт, два питання",
+          "items": [
+            {
+              "from": "Anna called Tom.",
+              "to": "Who called Tom?",
+              "note": "Питаємо про підмет (Anna). Відповідь: Anna. Немає did, порядок слів як у ствердженні."
+            },
+            {
+              "from": "Anna called Tom.",
+              "to": "Who did Anna call?",
+              "note": "Питаємо про додаток (Tom). Відповідь: Tom. Потрібне did, дієслово в базовій формі."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Простий тест: замініть who на відповідь. Якщо вийшло нормальне речення (Anna called Tom), отже, це питання до підмета і do/does/did не потрібне."
+        }
+      ]
+    },
+    {
+      "heading": "Формули",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Питання до підмета (Past)",
+              "formula": "Who/What + V2 + O?",
+              "exampleEn": "Who broke the window?",
+              "exampleTranslation": "Хто розбив вікно?"
+            },
+            {
+              "label": "Питання до підмета (Present)",
+              "formula": "Who/What + V-s + O?",
+              "exampleEn": "Who lives next door?",
+              "exampleTranslation": "Хто живе по сусідству?"
+            },
+            {
+              "label": "Питання до додатка (Past)",
+              "formula": "Who/What + did + S + V?",
+              "exampleEn": "What did you buy?",
+              "exampleTranslation": "Що ти купив?"
+            },
+            {
+              "label": "Питання до додатка (Present)",
+              "formula": "Who/What + do/does + S + V?",
+              "exampleEn": "Who does she live with?",
+              "exampleTranslation": "З ким вона живе?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "У питанні до підмета в Present Simple дієслово стоїть у формі **третьої особи** (-s), навіть якщо відповідь у множині: Who **knows** the answer? (а не Who know)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Якщо в реченні вже є допоміжне чи модальне дієслово (is, can, will, has), різницю видно з порядку слів: Who **is** calling? (хто телефонує?) і Who **are you** calling? (кому ти телефонуєш?)."
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати форму",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Чи потрібне do/does/did?",
+          "steps": [
+            {
+              "condition": "Відповідь на питання: той, хто діє (хто? що? у ролі підмета)",
+              "result": "Без do/does/did: Who/What + глагол",
+              "exampleEn": "Who made this cake?"
+            },
+            {
+              "condition": "Відповідь: той, кого чи що зачепила дія (кого? кому? що?)",
+              "result": "С do/does/did: Who/What + do/does/did + S + V",
+              "exampleEn": "Who did you meet?"
+            },
+            {
+              "condition": "У питанні є be, can, will тощо",
+              "result": "К подлежащему: обычный порядок; к дополнению: инверсия",
+              "exampleEn": "Who can help me? / Who can you see?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What happened? та інші поширені питання",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**What happened?** це питання до підмета: щось сталося, і ми питаємо, що саме. Тому did тут не потрібне."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "What happened?",
+              "translation": "Що сталося?"
+            },
+            {
+              "en": "What's wrong?",
+              "translation": "Що не так?"
+            },
+            {
+              "en": "Who wants coffee?",
+              "translation": "Хто хоче кави?"
+            },
+            {
+              "en": "What makes you happy?",
+              "translation": "Що робить тебе щасливим?"
+            },
+            {
+              "en": "Who told you that?",
+              "translation": "Хто тобі це сказав?"
+            },
+            {
+              "en": "What did he tell you?",
+              "translation": "Що він тобі сказав?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте готові фрази: What happened? Who knows? Who cares? У жодній немає do/does/did."
+        }
+      ]
+    },
+    {
+      "heading": "Which і Whose",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Те саме правило діє з **which + іменник** і **whose + іменник**. Важливо, що саме стоїть після питального слова: підмет чи додаток."
+        },
+        {
+          "type": "table",
+          "caption": "Which і Whose: підмет чи додаток",
+          "headers": [
+            "Тип",
+            "Питання",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "До підмета",
+              "Which bus goes to the centre?",
+              "Який автобус їде до центру?"
+            ],
+            [
+              "До додатка",
+              "Which bus do you take?",
+              "Яким автобусом ти їздиш?"
+            ],
+            [
+              "До підмета",
+              "Whose dog bit you?",
+              "Чий собака тебе вкусив?"
+            ],
+            [
+              "До додатка",
+              "Whose car did you borrow?",
+              "Чию машину ти позичив?"
+            ],
+            [
+              "До підмета",
+              "Which team won?",
+              "Яка команда виграла?"
+            ],
+            [
+              "До додатка",
+              "Which team do you support?",
+              "За яку команду ти вболіваєш?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Питання з прийменником",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У розмовній англійській прийменник зазвичай стоїть **у кінці** питання до додатка. Це нормально і природно."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Who are you talking to?",
+              "translation": "З ким ти розмовляєш?"
+            },
+            {
+              "en": "What are you looking at?",
+              "translation": "На що ти дивишся?"
+            },
+            {
+              "en": "Who did you go with?",
+              "translation": "З ким ти ходив?"
+            },
+            {
+              "en": "What is this book about?",
+              "translation": "Про що ця книжка?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Who did call you?",
+      "right": "Who called you?",
+      "explanation": "Питання до підмета (хто телефонував), тому did не потрібне. Who did call звучить як особливе наголошення і для звичайного питання неправильне."
+    },
+    {
+      "wrong": "What did happen?",
+      "right": "What happened?",
+      "explanation": "What тут підмет (щось сталося). Дієслово одразу в минулій формі, без did."
+    },
+    {
+      "wrong": "Who you called?",
+      "right": "Who did you call?",
+      "explanation": "В українській порядок слів у питанні вільний (Кому ти телефонував?), а в англійській питання до додатка вимагає did та інверсії."
+    },
+    {
+      "wrong": "Who live in this house?",
+      "right": "Who lives in this house?",
+      "explanation": "Після who в ролі підмета дієслово в Present Simple стоїть у третій особі однини."
+    },
+    {
+      "wrong": "Which bus does go to the airport?",
+      "right": "Which bus goes to the airport?",
+      "explanation": "Which bus тут підмет (автобус їде), тому does не потрібне."
+    },
+    {
+      "wrong": "With who did you go?",
+      "right": "Who did you go with?",
+      "explanation": "Калька з української «З ким...». У розмовному мовленні прийменник ставлять у кінець питання."
+    }
+  ],
+  "related": [
+    "question_words",
+    "past_simple",
+    "present_simple",
+    "word_order"
+  ]
+}

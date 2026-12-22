@@ -1,0 +1,363 @@
+{
+  "localName": "Часи в контексті: розповідь про минуле і розмова про майбутнє",
+  "summary": "Коли ми розповідаємо історію або будуємо плани, одного часу замало: треба показати, що було раніше, що тривало на тлі, а що сталося в головний момент. Ця сторінка вчить поєднувати минулі часи в одній розповіді й обирати форму майбутнього залежно від того, з якої точки в часі ви дивитеся на подію.",
+  "sections": [
+    {
+      "heading": "Чотири минулі часи: ролі в розповіді",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В англійській розповіді кожен минулий час має свою роботу. **Past Simple** рухає сюжет уперед, **Past Continuous** змальовує тло, **Past Perfect** відсилає до того, що сталося раніше, а **Past Perfect Continuous** показує тривалий процес до певного моменту в минулому."
+        },
+        {
+          "type": "table",
+          "caption": "Хто за що відповідає в історії",
+          "headers": [
+            "Час",
+            "Роль у розповіді",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "Past Simple",
+              "головні події по черзі",
+              "I opened the door and switched on the light."
+            ],
+            [
+              "Past Continuous",
+              "тло, дія в процесі",
+              "Rain was falling and the wind was howling."
+            ],
+            [
+              "Past Perfect",
+              "подія, раніша за основну лінію",
+              "Someone had broken the window."
+            ],
+            [
+              "Past Perfect Continuous",
+              "процес, що тривав до моменту в минулому",
+              "I had been driving for six hours, so I was exhausted."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Історія: I had been waiting for an hour. The last bus had already left. I was walking home when it started to rain.",
+          "events": [
+            {
+              "label": "had been waiting (годину)",
+              "start": -9,
+              "end": -6
+            },
+            {
+              "label": "bus had left",
+              "start": -7,
+              "end": -7
+            },
+            {
+              "label": "was walking home",
+              "start": -5,
+              "end": -2
+            },
+            {
+              "label": "it started to rain",
+              "start": -3,
+              "end": -3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Як часи працюють разом",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Головна лінія розповіді майже завжди в Past Simple. Інші часи потрібні, щоб «відступити» від неї: назад у часі (Past Perfect) або вбік, до тла (Past Continuous)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "When I got to the station, the train had already left.",
+              "translation": "Коли я дістався до вокзалу, потяг уже поїхав."
+            },
+            {
+              "en": "When I got to the station, the train was leaving.",
+              "translation": "Коли я дістався до вокзалу, потяг саме відправлявся."
+            },
+            {
+              "en": "When I got to the station, the train left.",
+              "translation": "Щойно я дістався до вокзалу, потяг поїхав (одразу після мого приходу)."
+            },
+            {
+              "en": "She was tired because she had been working in the garden all morning.",
+              "translation": "Вона втомилася, бо весь ранок працювала в саду."
+            },
+            {
+              "en": "We were having dinner when the lights went out.",
+              "translation": "Ми вечеряли, коли згасло світло."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Який минулий час обрати?",
+          "steps": [
+            {
+              "condition": "Подія просуває сюжет, іде по черзі",
+              "result": "Past Simple",
+              "exampleEn": "He picked up the phone and dialled."
+            },
+            {
+              "condition": "Дія була в процесі в момент іншої події, це тло",
+              "result": "Past Continuous",
+              "exampleEn": "He was reading when the phone rang."
+            },
+            {
+              "condition": "Подія сталася раніше за іншу минулу подію, і порядок важливий",
+              "result": "Past Perfect",
+              "exampleEn": "He realised he had left his keys at work."
+            },
+            {
+              "condition": "Процес тривав до моменту в минулому, важлива тривалість або видимий результат",
+              "result": "Past Perfect Continuous",
+              "exampleEn": "His eyes were red: he had been crying."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Коли Past Perfect не потрібен",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Past Perfect не обов'язковий для всього, що було «давно». Якщо події йдуть у тому самому порядку, у якому відбулися, вистачить Past Simple. Past Perfect потрібен, коли ви **повертаєтеся назад** щодо вже названого моменту."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I finished my report, sent it and went home.",
+              "translation": "Я закінчив звіт, надіслав його й пішов додому."
+            },
+            {
+              "en": "After she left, I called Tom.",
+              "translation": "Після того як вона пішла, я зателефонував Томові."
+            },
+            {
+              "en": "I called Tom. She had left an hour before.",
+              "translation": "Я зателефонував Томові. Вона пішла за годину до того."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "З after і before порядок і так зрозумілий, тому Past Simple цілком природний. Past Perfect з after додає наголос на завершеності: After she had left, I called Tom."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не починайте кожне речення розповіді з Past Perfect. Зазвичай його вживають, щоб «увійти» в передісторію, а далі переходять на Past Simple: She had grown up in a small village. Her father worked on a farm..."
+        }
+      ]
+    },
+    {
+      "heading": "Майбутнє: одна ситуація, п'ять форм",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Візьмімо одну ситуацію: Анна завтра летить до Токіо. Рейс о 9:00, політ триває 12 годин. Залежно від того, що саме ми хочемо сказати, форма змінюється."
+        },
+        {
+          "type": "table",
+          "caption": "Анна та її рейс до Токіо",
+          "headers": [
+            "Форма",
+            "Що підкреслює",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "will",
+              "рішення в момент мовлення, обіцянка, прогноз-думка",
+              "I'll drive you to the airport, Anna."
+            ],
+            [
+              "going to",
+              "заздалегідь ухвалений план; прогноз за ознаками",
+              "She's going to fly to Tokyo tomorrow. Look at those clouds: the flight is going to be bumpy."
+            ],
+            [
+              "Future Continuous",
+              "дія в процесі в момент майбутнього",
+              "At noon tomorrow she'll be flying over Siberia."
+            ],
+            [
+              "Future Perfect",
+              "дія завершиться до моменту в майбутньому",
+              "By 9 p.m. she'll have landed in Tokyo."
+            ],
+            [
+              "Future Perfect Continuous",
+              "тривалість до моменту в майбутньому",
+              "By the time she lands, she'll have been flying for twelve hours."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Погляд на рейс Анни: 0 зараз, політ з 9:00 до 21:00 завтра",
+          "events": [
+            {
+              "label": "виліт о 9:00",
+              "start": 2,
+              "end": 2
+            },
+            {
+              "label": "will be flying (опівдні)",
+              "start": 2,
+              "end": 8
+            },
+            {
+              "label": "will have landed (до 21:00)",
+              "start": 8,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Точка огляду в часі",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Вибір форми залежить від того, де ви подумки стоїте. Якщо дивитеся із **зараз**, підходять will і going to. Якщо ставите себе в **точку майбутнього** й дивитеся звідти, потрібні Future Continuous (що відбуватиметься) або Future Perfect (що вже буде зроблено)."
+        },
+        {
+          "type": "steps",
+          "title": "Яке майбутнє обрати?",
+          "steps": [
+            {
+              "condition": "Вирішуєте просто зараз, обіцяєте, пропонуєте",
+              "result": "will",
+              "exampleEn": "It's cold. I'll close the window."
+            },
+            {
+              "condition": "Говорите про намір або бачите ознаки",
+              "result": "be going to",
+              "exampleEn": "I'm going to look for a new job."
+            },
+            {
+              "condition": "Уявляєте себе в моменті майбутнього, дія в процесі",
+              "result": "Future Continuous",
+              "exampleEn": "This time next week I'll be lying on a beach."
+            },
+            {
+              "condition": "Дія буде завершена до певного терміну (by, by the time)",
+              "result": "Future Perfect",
+              "exampleEn": "I'll have finished the project by Friday."
+            },
+            {
+              "condition": "Рахуєте, скільки часу триватиме процес до моменту в майбутньому",
+              "result": "Future Perfect Continuous",
+              "exampleEn": "In June I'll have been living here for ten years."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Future Perfect і Past Perfect влаштовані однаково: «вже» щодо певної точки. Тільки в Past Perfect точка в минулому, а у Future Perfect у майбутньому."
+        }
+      ]
+    },
+    {
+      "heading": "Тонкощі природного мовлення",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Future Continuous часто звучить як **ввічливе** запитання про плани: воно стосується природного перебігу подій, а не бажання. Will you be using the car tonight? м'якше, ніж Will you use the car tonight?, що може звучати як прохання або вимога."
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після when, as soon as, by the time, until, before, after у значенні майбутнього вживається **теперішній** час, хоча українською там майбутній. Це правило поширюється й на завершеність: by the time we arrive (не will arrive), when I've finished (не will have finished)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "By the time you get this letter, I'll have left the country.",
+              "translation": "Коли ти отримаєш цього листа, я вже виїду з країни."
+            },
+            {
+              "en": "Don't call me at eight: I'll be putting the kids to bed.",
+              "translation": "Не дзвони мені о восьмій: я вкладатиму дітей спати."
+            },
+            {
+              "en": "I'll text you as soon as I've landed.",
+              "translation": "Напишу тобі, щойно приземлюся."
+            },
+            {
+              "en": "Will you be coming to the meeting tomorrow?",
+              "translation": "Ви будете завтра на нараді?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У переказі майбутнє «зсувається» в минуле: He said he would call. They knew they were going to lose. By noon she would have finished everything (погляд із минулого на його майбутнє)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I came home, my parents already left.",
+      "right": "When I came home, my parents had already left.",
+      "explanation": "В українській немає окремої форми для «раніше за іншу минулу подію», тому її пропускають. Якщо батьки пішли до мого приходу, потрібен Past Perfect; без нього виходить, що вони пішли після."
+    },
+    {
+      "wrong": "I was living here for ten years when I met her.",
+      "right": "I had been living here for ten years when I met her.",
+      "explanation": "Тривалість до моменту в минулому (for ten years ... when) вимагає Past Perfect Continuous, а не Past Continuous."
+    },
+    {
+      "wrong": "Tomorrow at six I will work, so call me later.",
+      "right": "Tomorrow at six I'll be working, so call me later.",
+      "explanation": "Українське «працюватиму» позначає процес. Якщо йдеться про дію в процесі в конкретний момент майбутнього, потрібен Future Continuous."
+    },
+    {
+      "wrong": "I will finish the report by Monday, I promise. By then I will write all the chapters.",
+      "right": "I'll have finished the report by Monday, I promise. By then I'll have written all the chapters.",
+      "explanation": "З by + час у майбутньому, коли важливо, що дія вже буде завершена, вживають Future Perfect. Українське «напишу до понеділка» не підказує цієї форми."
+    },
+    {
+      "wrong": "I'll call you when I will arrive.",
+      "right": "I'll call you when I arrive.",
+      "explanation": "Після when, as soon as, by the time та інших сполучників часу майбутнє передається теперішнім часом, хоча українською стоїть «приїду»."
+    },
+    {
+      "wrong": "I'm tired, I'm going to sit down. Wait, the phone! I'm going to answer it.",
+      "right": "I'm tired, I'll sit down. Wait, the phone! I'll answer it.",
+      "explanation": "Рішення, ухвалене просто в момент мовлення, виражають через will. Going to передбачає, що намір був ще до розмови."
+    }
+  ],
+  "related": [
+    "past_perfect_continuous",
+    "future_perfect",
+    "future_continuous",
+    "future_forms"
+  ]
+}

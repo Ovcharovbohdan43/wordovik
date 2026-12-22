@@ -1,0 +1,167 @@
+{
+  "localName": "Будущее совершенное длительное время",
+  "summary": "Future Perfect Continuous показывает, что действие начнётся (или уже началось) раньше определённого момента в будущем и к этому моменту будет продолжаться уже какое-то время. Главное здесь: длительность, то есть «сколько времени» действие будет длиться к той точке в будущем. Это время довольно редкое, его используют, когда хотят подчеркнуть долгий процесс. В русском языке ему обычно соответствует будущее или настоящее время со словом «уже».",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + will have been + V-ing",
+      "example": {
+        "en": "By 6 p.m., she will have been working for ten hours.",
+        "translation": "К шести вечера она будет работать уже десять часов."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + will not (won't) have been + V-ing",
+      "example": {
+        "en": "By Christmas, they won't have been dating for long.",
+        "translation": "К Рождеству они будут встречаться ещё совсем недолго."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Will + S + have been + V-ing?",
+      "example": {
+        "en": "How long will you have been studying English by the end of this year?",
+        "translation": "Сколько времени ты будешь изучать английский к концу этого года?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "by the time",
+      "translation": "к тому времени, как"
+    },
+    {
+      "en": "by then",
+      "translation": "к тому времени"
+    },
+    {
+      "en": "by next year",
+      "translation": "к следующему году"
+    },
+    {
+      "en": "by the end of the month",
+      "translation": "к концу месяца"
+    },
+    {
+      "en": "by Friday",
+      "translation": "к пятнице"
+    },
+    {
+      "en": "by 2030",
+      "translation": "к 2030 году"
+    },
+    {
+      "en": "for two hours",
+      "translation": "(уже) два часа"
+    },
+    {
+      "en": "for a long time",
+      "translation": "(уже) долгое время"
+    },
+    {
+      "en": "how long",
+      "translation": "как долго, сколько времени"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Длительность действия к моменту в будущем",
+      "description": "Говорим, сколько времени действие будет продолжаться к определённой точке в будущем. Обычно есть «by + время» и «for + период».",
+      "examples": [
+        {
+          "en": "By June, I will have been working here for ten years.",
+          "translation": "К июню я буду работать здесь уже десять лет."
+        },
+        {
+          "en": "Next month, we will have been living in this city for five years.",
+          "translation": "В следующем месяце будет пять лет, как мы живём в этом городе."
+        }
+      ]
+    },
+    {
+      "title": "Действие, длящееся до другого будущего события",
+      "description": "Одно действие будет идти какое-то время, когда произойдёт другое. После «by the time» и «when» ставим Present Simple, а не will.",
+      "examples": [
+        {
+          "en": "By the time you arrive, I will have been waiting for an hour.",
+          "translation": "К тому времени, как ты приедешь, я буду ждать уже час."
+        },
+        {
+          "en": "When he retires, he will have been teaching for forty years.",
+          "translation": "Когда он выйдет на пенсию, он будет преподавать уже сорок лет."
+        }
+      ]
+    },
+    {
+      "title": "Причина состояния в будущем",
+      "description": "Объясняем, почему в будущем кто-то будет уставшим, голодным и т. п.: потому что долго что-то делал до этого момента.",
+      "examples": [
+        {
+          "en": "She will be exhausted tonight because she will have been driving all day.",
+          "translation": "Вечером она будет без сил, ведь она будет за рулём весь день."
+        },
+        {
+          "en": "The kids will be hungry, they will have been playing outside for hours.",
+          "translation": "Дети будут голодными, ведь они несколько часов будут играть на улице."
+        }
+      ]
+    },
+    {
+      "title": "Предположение о том, что, вероятно, происходило",
+      "description": "Иногда (особенно в британском английском) так выражают уверенное предположение о действии, которое, скорее всего, длилось до настоящего момента.",
+      "examples": [
+        {
+          "en": "Don't call him now, he will have been working all night.",
+          "translation": "Не звони ему сейчас, он, наверное, работал всю ночь."
+        },
+        {
+          "en": "You look tired. You'll have been studying for hours.",
+          "translation": "Ты выглядишь уставшим. Наверное, ты занимался несколько часов."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "By the time he will arrive, we will have been waiting for two hours.",
+      "right": "By the time he arrives, we will have been waiting for two hours.",
+      "explanation": "По-русски говорим «когда он приедет» (будущее время), но в английском после by the time, when, before, until будущее выражается через Present Simple."
+    },
+    {
+      "wrong": "By June, I will be working here for ten years.",
+      "right": "By June, I will have been working here for ten years.",
+      "explanation": "Русское «буду работать уже десять лет» хочется перевести через will be working. Но если важно, сколько времени к моменту прошло, нужен Future Perfect Continuous."
+    },
+    {
+      "wrong": "By next year, I will have been knowing her for five years.",
+      "right": "By next year, I will have known her for five years.",
+      "explanation": "Глаголы состояния (know, like, own, believe) не используются в длительных временах. С ними берём Future Perfect."
+    },
+    {
+      "wrong": "She will have working here for a year.",
+      "right": "She will have been working here for a year.",
+      "explanation": "В формуле обязательно есть been. В русском нет вспомогательных глаголов, поэтому их легко пропустить."
+    },
+    {
+      "wrong": "By May, we will have been studying English during three years.",
+      "right": "By May, we will have been studying English for three years.",
+      "explanation": "Русское «в течение трёх лет» или «уже три года» переводится через for, а не during. During используется с событием: during the lesson."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "future_perfect",
+      "explanation": "Future Perfect (will have done) подчёркивает результат: что будет сделано к моменту. Future Perfect Continuous подчёркивает процесс и его длительность. By May, I will have written the book (книга будет готова). By May, I will have been writing the book for a year (уже год пишу)."
+    },
+    {
+      "tenseId": "future_continuous",
+      "explanation": "Future Continuous (will be doing) показывает, что действие будет идти в момент в будущем, без указания, сколько оно уже длится. At 8 p.m., I will be working. Если добавляем «уже столько-то времени», нужен Future Perfect Continuous: By 8 p.m., I will have been working for twelve hours."
+    },
+    {
+      "tenseId": "present_perfect_continuous",
+      "explanation": "Present Perfect Continuous считает длительность до настоящего момента: I have been working here for five years (сейчас). Future Perfect Continuous считает её до момента в будущем: By June, I will have been working here for six years."
+    }
+  ]
+}

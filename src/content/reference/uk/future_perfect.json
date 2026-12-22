@@ -1,0 +1,167 @@
+{
+  "localName": "Майбутній доконаний час",
+  "summary": "Future Perfect показує, що дію буде вже завершено до певного моменту в майбутньому. Нас цікавить не сам процес, а результат: на той момент справу буде зроблено. Зазвичай поруч є вказівка на цей момент: by Friday, by the time you come, by 2030. Також цей час використовують для впевненого припущення про те, що, найімовірніше, вже сталося.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + will have + V3",
+      "example": {
+        "en": "By Friday, I will have finished the report.",
+        "translation": "До п'ятниці я закінчу (вже закінчу) звіт."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + will not (won't) have + V3",
+      "example": {
+        "en": "She won't have arrived by 6 p.m.",
+        "translation": "До шостої вечора вона ще не приїде."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Will + S + have + V3?",
+      "example": {
+        "en": "Will you have finished the project by Monday?",
+        "translation": "Ти закінчиш проєкт до понеділка?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "by tomorrow",
+      "translation": "до завтра"
+    },
+    {
+      "en": "by Monday",
+      "translation": "до понеділка"
+    },
+    {
+      "en": "by the end of the month",
+      "translation": "до кінця місяця"
+    },
+    {
+      "en": "by 2030",
+      "translation": "до 2030 року"
+    },
+    {
+      "en": "by then",
+      "translation": "на той час"
+    },
+    {
+      "en": "by the time you come",
+      "translation": "на той час, коли ти прийдеш"
+    },
+    {
+      "en": "before the meeting starts",
+      "translation": "до того, як почнеться збори"
+    },
+    {
+      "en": "in five years",
+      "translation": "через п'ять років"
+    },
+    {
+      "en": "already",
+      "translation": "вже"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Дія завершиться до моменту в майбутньому",
+      "description": "Основне значення: на вказаний час дію буде вже виконано. Момент зазвичай вводять словом by (до, не пізніше).",
+      "examples": [
+        {
+          "en": "By 10 p.m., I will have done all my homework.",
+          "translation": "До десятої вечора я зроблю все домашнє завдання."
+        },
+        {
+          "en": "They will have built the bridge by the end of next year.",
+          "translation": "Вони збудують міст до кінця наступного року."
+        }
+      ]
+    },
+    {
+      "title": "Дія завершиться раніше за іншу майбутню дію",
+      "description": "Часто вживається з by the time або before. Зверніть увагу: у другій частині (після by the time, before, when) стоїть Present Simple, а не will.",
+      "examples": [
+        {
+          "en": "By the time you get home, I will have cooked dinner.",
+          "translation": "На той час, коли ти повернешся додому, я вже приготую вечерю."
+        },
+        {
+          "en": "The film will have started by the time we arrive.",
+          "translation": "Фільм уже почнеться на той час, коли ми приїдемо."
+        }
+      ]
+    },
+    {
+      "title": "Скільки часу мине до моменту в майбутньому",
+      "description": "З for і дієсловами стану (be, know, have, live) показує, скільки триватиме стан до певного моменту. Зручно для річниць і підбиття підсумків.",
+      "examples": [
+        {
+          "en": "Next month, we will have been married for ten years.",
+          "translation": "Наступного місяця буде десять років, як ми одружені."
+        },
+        {
+          "en": "By June, she will have worked here for five years.",
+          "translation": "До червня вона пропрацює тут п'ять років."
+        }
+      ]
+    },
+    {
+      "title": "Припущення про минуле",
+      "description": "Will have + V3 може виражати впевнену здогадку про те, що, найімовірніше, вже сталося. За змістом схоже на українське «мабуть, уже».",
+      "examples": [
+        {
+          "en": "Don't call him now. He will have gone to bed.",
+          "translation": "Не телефонуй йому зараз. Він, мабуть, уже ліг спати."
+        },
+        {
+          "en": "You will have heard the news already.",
+          "translation": "Ти, мабуть, уже чув новини."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "By the time you will come, I will have finished.",
+      "right": "By the time you come, I will have finished.",
+      "explanation": "В українській мові в обох частинах майбутній час («коли ти прийдеш»). В англійській після by the time, when, before, after, until майбутнє передають через Present Simple, will там не ставлять."
+    },
+    {
+      "wrong": "By the time we get to the station, the train will leave.",
+      "right": "By the time we get to the station, the train will have left.",
+      "explanation": "Українське «потяг поїде» звучить однаково в обох значеннях. Але will leave означає, що потяг поїде тоді, коли ми прийдемо, або пізніше, а will have left: що він поїде раніше і ми його не застанемо."
+    },
+    {
+      "wrong": "I will have finished the work until Monday.",
+      "right": "I will have finished the work by Monday.",
+      "explanation": "Українське «до понеділка» перекладається по-різному. By означає «не пізніше ніж», а until означає «аж до, увесь цей час». З Future Perfect потрібен by."
+    },
+    {
+      "wrong": "She will has finished the book by tomorrow.",
+      "right": "She will have finished the book by tomorrow.",
+      "explanation": "Після will дієслово завжди в початковій формі, тому have не змінюється на has навіть із he, she, it."
+    },
+    {
+      "wrong": "I will have wrote the letter by noon.",
+      "right": "I will have written the letter by noon.",
+      "explanation": "Після have потрібна третя форма дієслова (V3), а не друга (V2). У неправильних дієслів вони часто різняться: write, wrote, written."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "future_simple",
+      "explanation": "Future Simple просто повідомляє, що дія відбудеться в майбутньому (I will finish the report tomorrow). Future Perfect підкреслює, що до певного моменту дію вже буде завершено (I will have finished the report by tomorrow). Якщо є by або by the time, зазвичай потрібен Future Perfect."
+    },
+    {
+      "tenseId": "future_perfect_continuous",
+      "explanation": "Future Perfect говорить про результат: що буде зроблено (By June, I will have written three chapters). Future Perfect Continuous говорить про тривалість процесу: як довго дія триватиме до певного моменту (By June, I will have been writing this book for a year)."
+    },
+    {
+      "tenseId": "past_perfect",
+      "explanation": "Це «дзеркальні» часи. Past Perfect показує дію, завершену до моменту в минулому (had + V3), а Future Perfect: до моменту в майбутньому (will have + V3). Порівняйте: By 2020, I had moved; By 2030, I will have moved."
+    }
+  ]
+}

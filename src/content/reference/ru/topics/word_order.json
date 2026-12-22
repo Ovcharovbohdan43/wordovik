@@ -1,0 +1,387 @@
+{
+  "localName": "Базовый порядок слов в предложении",
+  "summary": "В английском языке порядок слов почти всегда фиксированный: сначала кто действует, потом действие, потом что или кого, потом где и когда. В русском и украинском слова можно переставлять, а в английском именно место слова показывает его роль. Эта страница научит строить простые утвердительные предложения, ставить слова always, usually, never и задавать простые вопросы.",
+  "sections": [
+    {
+      "heading": "Главная схема: S + V + O",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Обычное английское предложение строится по схеме: **подлежащее** (кто?), затем **глагол** (что делает?), затем **дополнение** (что? кого?). Подлежащее и глагол есть почти в каждом предложении."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Базовое предложение",
+              "formula": "S + V + O",
+              "exampleEn": "I like coffee.",
+              "exampleTranslation": "Я люблю кофе."
+            },
+            {
+              "label": "Без дополнения",
+              "formula": "S + V",
+              "exampleEn": "She works.",
+              "exampleTranslation": "Она работает."
+            },
+            {
+              "label": "С глаголом to be",
+              "formula": "S + am/is/are + слово",
+              "exampleEn": "My brother is a doctor.",
+              "exampleTranslation": "Мой брат врач."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Tom reads books.",
+              "translation": "Том читает книги."
+            },
+            {
+              "en": "We speak English.",
+              "translation": "Мы говорим по-английски."
+            },
+            {
+              "en": "My mum cooks dinner.",
+              "translation": "Мама готовит ужин."
+            },
+            {
+              "en": "They play football.",
+              "translation": "Они играют в футбол."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В английском предложении **нельзя пропускать подлежащее**. По-русски можно сказать «Холодно» или «Идёт дождь», а по-английски нужно слово **it**: It is cold. It is raining."
+        }
+      ]
+    },
+    {
+      "heading": "Почему слова нельзя переставлять",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В русском языке роль слова показывают окончания: «Собака кусает мужчину» и «Мужчину кусает собака» значат одно и то же. В английском окончаний почти нет, поэтому роль слова показывает **его место**. Поменяли местами слова, и смысл изменился."
+        },
+        {
+          "type": "transform",
+          "title": "Меняем порядок: меняется смысл",
+          "items": [
+            {
+              "from": "The dog bites the man.",
+              "to": "The man bites the dog.",
+              "note": "Теперь кусает мужчина, а не собака."
+            },
+            {
+              "from": "Anna loves Max.",
+              "to": "Max loves Anna.",
+              "note": "Теперь любит Макс. Это уже другая история."
+            },
+            {
+              "from": "The cat sees the bird.",
+              "to": "The bird sees the cat.",
+              "note": "Тот, кто стоит перед глаголом, делает действие."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните: **кто делает, тот стоит перед глаголом**. Кого или что, стоит после глагола."
+        }
+      ]
+    },
+    {
+      "heading": "Где ставить место и время",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Слова о месте (где? куда?) и о времени (когда?) обычно идут **в конце** предложения. Сначала место, потом время."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Полная схема",
+              "formula": "S + V + O + место + время",
+              "exampleEn": "I drink coffee at work every day.",
+              "exampleTranslation": "Я каждый день пью кофе на работе."
+            },
+            {
+              "label": "Без дополнения",
+              "formula": "S + V + место + время",
+              "exampleEn": "She goes to school in the morning.",
+              "exampleTranslation": "Утром она ходит в школу."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Порядок слов в предложении",
+          "headers": [
+            "Кто?",
+            "Что делает?",
+            "Что? Кого?",
+            "Где? Куда?",
+            "Когда?"
+          ],
+          "rows": [
+            [
+              "I",
+              "meet",
+              "my friends",
+              "in the park",
+              "on Sundays."
+            ],
+            [
+              "We",
+              "watch",
+              "films",
+              "at home",
+              "in the evening."
+            ],
+            [
+              "He",
+              "buys",
+              "bread",
+              "at the shop",
+              "every morning."
+            ],
+            [
+              "They",
+              "go",
+              "",
+              "to work",
+              "at 8 o'clock."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Время можно поставить и **в самое начало**, если хотите его выделить: On Sundays I meet my friends. Но между глаголом и дополнением время ставить нельзя."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Нельзя разрывать глагол и дополнение: не «I drink every day coffee», а **I drink coffee every day**."
+        }
+      ]
+    },
+    {
+      "heading": "Слова always, usually, never",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Слова, которые показывают, как часто что-то происходит (always, usually, often, sometimes, never), стоят **перед обычным глаголом**, но **после глагола to be** (am, is, are)."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "С обычным глаголом",
+              "formula": "S + always/never + V",
+              "exampleEn": "I usually get up at 7.",
+              "exampleTranslation": "Я обычно встаю в 7."
+            },
+            {
+              "label": "С глаголом to be",
+              "formula": "S + am/is/are + always/never",
+              "exampleEn": "She is never late.",
+              "exampleTranslation": "Она никогда не опаздывает."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Как часто?",
+          "headers": [
+            "Слово",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "always",
+              "всегда",
+              "He always drinks tea."
+            ],
+            [
+              "usually",
+              "обычно",
+              "We usually walk to work."
+            ],
+            [
+              "often",
+              "часто",
+              "I often read in bed."
+            ],
+            [
+              "sometimes",
+              "иногда",
+              "They sometimes eat pizza."
+            ],
+            [
+              "never",
+              "никогда",
+              "She never smokes."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I am always tired on Mondays.",
+              "translation": "По понедельникам я всегда уставший."
+            },
+            {
+              "en": "My dad often cooks on Sundays.",
+              "translation": "Папа часто готовит по воскресеньям."
+            },
+            {
+              "en": "The bus is usually full.",
+              "translation": "Автобус обычно полный."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Слово never уже отрицательное. Говорим **I never eat meat**, без второго «не»: не «I don't never eat meat»."
+        }
+      ]
+    },
+    {
+      "heading": "Вопросы: вспомогательный глагол впереди",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "По-русски вопрос часто отличается только интонацией: «Ты любишь чай?». В английском нужно **изменить порядок слов**. С глаголом to be он просто переходит вперёд. С другими глаголами в начало ставим помощника **do** или **does**."
+        },
+        {
+          "type": "transform",
+          "title": "Утверждение в вопрос",
+          "items": [
+            {
+              "from": "You are a student.",
+              "to": "Are you a student?",
+              "note": "Глагол are встал перед подлежащим."
+            },
+            {
+              "from": "She is at home.",
+              "to": "Is she at home?",
+              "note": "Глагол is встал перед подлежащим."
+            },
+            {
+              "from": "You like tea.",
+              "to": "Do you like tea?",
+              "note": "Добавили do в начало, like остался на месте."
+            },
+            {
+              "from": "He works here.",
+              "to": "Does he work here?",
+              "note": "Добавили does, а works стал work без -s."
+            }
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Вопрос с to be",
+              "formula": "Am/Is/Are + S + ...?",
+              "exampleEn": "Is your sister a teacher?",
+              "exampleTranslation": "Твоя сестра учительница?"
+            },
+            {
+              "label": "Вопрос с обычным глаголом",
+              "formula": "Do/Does + S + V + O?",
+              "exampleEn": "Do they live in London?",
+              "exampleTranslation": "Они живут в Лондоне?"
+            },
+            {
+              "label": "Вопрос с вопросительным словом",
+              "formula": "Where/What/When + do/does + S + V?",
+              "exampleEn": "Where do you work?",
+              "exampleTranslation": "Где ты работаешь?"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Как начать вопрос?",
+          "steps": [
+            {
+              "condition": "В предложении есть am, is или are",
+              "result": "Поставьте am/is/are перед подлежащим",
+              "exampleEn": "Are you hungry?"
+            },
+            {
+              "condition": "Обычный глагол, подлежащее I, you, we, they",
+              "result": "Начните с Do",
+              "exampleEn": "Do you speak English?"
+            },
+            {
+              "condition": "Обычный глагол, подлежащее he, she, it",
+              "result": "Начните с Does, глагол без -s",
+              "exampleEn": "Does she drive?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Подробнее о вопросах и временах читайте на страницах про Present Simple и про вопросительные слова."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I drink every day coffee.",
+      "right": "I drink coffee every day.",
+      "explanation": "Время ставим в конец, после дополнения. Глагол и дополнение не разрываем."
+    },
+    {
+      "wrong": "Is cold today.",
+      "right": "It is cold today.",
+      "explanation": "В английском предложении всегда нужно подлежащее. Для погоды и времени используем it."
+    },
+    {
+      "wrong": "I always am late.",
+      "right": "I am always late.",
+      "explanation": "С глаголом to be слова always, never, usually стоят после am, is, are."
+    },
+    {
+      "wrong": "You like tea?",
+      "right": "Do you like tea?",
+      "explanation": "Одной интонации мало. В вопросе нужен вспомогательный глагол do или does в начале."
+    },
+    {
+      "wrong": "Where you live?",
+      "right": "Where do you live?",
+      "explanation": "После вопросительного слова тоже нужен do или does перед подлежащим."
+    },
+    {
+      "wrong": "Football play my brothers.",
+      "right": "My brothers play football.",
+      "explanation": "Порядок слов нельзя менять, как в русском: сначала кто, потом действие, потом что."
+    }
+  ],
+  "related": [
+    "present_simple",
+    "to_be",
+    "question_words",
+    "adverbs"
+  ]
+}

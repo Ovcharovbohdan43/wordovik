@@ -1,0 +1,346 @@
+{
+  "localName": "Условные предложения без if",
+  "summary": "В формальной речи и в документах условие часто выражают без if: с помощью инверсии (Should you require..., Were I to..., Had it not been for...) или союзов вроде provided that, unless, as long as, but for. Эти конструкции звучат сдержаннее и официальнее, а некоторые из них добавляют оттенки: строгое условие, гипотезу, вежливое предложение помощи.",
+  "sections": [
+    {
+      "heading": "Три инвертированных условия: Should, Were, Had",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В формальном английском if можно опустить, а вспомогательный глагол поставить перед подлежащим. Так работают только три слова: **should**, **were** и **had**. Смысл предложения не меняется, меняется регистр: фраза звучит книжно, официально, иногда подчеркнуто вежливо."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Маловероятное будущее (вместо First Conditional)",
+              "formula": "Should + S + V, ...",
+              "exampleEn": "Should you require any further information, please do not hesitate to contact me.",
+              "exampleTranslation": "Если вам понадобится дополнительная информация, пожалуйста, обращайтесь."
+            },
+            {
+              "label": "Гипотеза о настоящем или будущем (вместо Second Conditional)",
+              "formula": "Were + S + to V / Were + S + ..., S + would + V",
+              "exampleEn": "Were the government to raise taxes, consumer spending would fall sharply.",
+              "exampleTranslation": "Если бы правительство повысило налоги, потребительские расходы резко сократились бы."
+            },
+            {
+              "label": "Нереальное прошлое (вместо Third Conditional)",
+              "formula": "Had + S + V3, S + would have + V3",
+              "exampleEn": "Had we known about the delay, we would have rebooked our flights.",
+              "exampleTranslation": "Знай мы о задержке, мы бы поменяли билеты."
+            },
+            {
+              "label": "Смешанный тип",
+              "formula": "Had + S + V3, S + would + V",
+              "exampleEn": "Had I accepted that offer, I would be living in Berlin now.",
+              "exampleTranslation": "Прими я тогда то предложение, сейчас жил бы в Берлине."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "После инвертированного условия главная часть строится как обычно: will или повелительное наклонение после **Should**, would после **Were**, would have после **Had**. Инверсия бывает только в придаточной части."
+        }
+      ]
+    },
+    {
+      "heading": "Обзор: обычная форма и инверсия",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Как if-условия превращаются в инверсию",
+          "headers": [
+            "Тип",
+            "С if",
+            "Без if (инверсия)",
+            "Оттенок"
+          ],
+          "rows": [
+            [
+              "First",
+              "If you need help, call me.",
+              "Should you need help, call me.",
+              "Условие маловероятно, тон вежливый, сервисный"
+            ],
+            [
+              "Second (be)",
+              "If I were in your position, I would resign.",
+              "Were I in your position, I would resign.",
+              "Книжный, рассудительный"
+            ],
+            [
+              "Second (to + V)",
+              "If the deal fell through, we would lose millions.",
+              "Were the deal to fall through, we would lose millions.",
+              "Чисто гипотетический сценарий"
+            ],
+            [
+              "Third",
+              "If she had asked, I would have helped.",
+              "Had she asked, I would have helped.",
+              "Нейтрально-формальный, частый в прозе"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Инверсия невозможна с Past Simple обычных глаголов: нельзя сказать Did I know или Knew I. Используйте **Were I to know** (гипотеза) или **Had I known** (прошлое). Также не бывает Was I: только **Were I**, даже для I/he/she/it."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Should здесь не означает «следует»: это остаток старой условной формы, близкий к «вдруг», «если случится так, что». Отсюда частое сочетание с happen: Should you happen to see him, give him my regards."
+        }
+      ]
+    },
+    {
+      "heading": "Отрицание: Had it not been for... и Were it not for...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В отрицательной инверсии **not** ставится после подлежащего, и сокращения запрещены. Hadn't I known, Weren't it, Shouldn't you звучат неграмотно."
+        },
+        {
+          "type": "transform",
+          "title": "Нейтральный вариант → формальная инверсия",
+          "items": [
+            {
+              "from": "If it hadn't been for your support, the project would have failed.",
+              "to": "Had it not been for your support, the project would have failed.",
+              "note": "if исчезает, had выходит вперед, not остается после it без сокращения"
+            },
+            {
+              "from": "If it weren't for the language barrier, I would move abroad.",
+              "to": "Were it not for the language barrier, I would move abroad.",
+              "note": "«Если бы не...» о настоящем: Were it not for + существительное"
+            },
+            {
+              "from": "If you don't wish to receive our newsletter, click here.",
+              "to": "Should you not wish to receive our newsletter, click here.",
+              "note": "Should + S + not + V, без shouldn't"
+            },
+            {
+              "from": "If they hadn't intervened, the talks would have collapsed.",
+              "to": "Had they not intervened, the talks would have collapsed.",
+              "note": "Отрицание в Third Conditional"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните пару как формулу: **Were it not for** (сейчас) и **Had it not been for** (тогда). Обе означают «если бы не» и требуют после for существительного или герундия, а не придаточного."
+        }
+      ]
+    },
+    {
+      "heading": "But for и otherwise",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**But for** + существительное = Were it not for / Had it not been for, только короче и еще книжнее. **Otherwise** («иначе», «а то») отсылает к условию, высказанному раньше: «если этого не произойдет / если бы этого не было»."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "But for the timely intervention of the fire brigade, the whole building would have burnt down.",
+              "translation": "Если бы не своевременное вмешательство пожарных, сгорело бы все здание."
+            },
+            {
+              "en": "But for her, I would never have finished my thesis.",
+              "translation": "Если бы не она, я бы так и не закончил диссертацию."
+            },
+            {
+              "en": "Please reply by Friday; otherwise, we will assume you are not attending.",
+              "translation": "Пожалуйста, ответьте до пятницы, иначе мы будем считать, что вы не придете."
+            },
+            {
+              "en": "I was stuck in traffic. Otherwise, I would have been there on time.",
+              "translation": "Я застрял в пробке. Иначе я бы пришел вовремя."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После but for не может идти целое предложение с глаголом: не But for you helped me, а **But for your help**. Otherwise в разговорной речи часто употребляется с or: Hurry up, or (else) you'll be late, это менее формальный вариант."
+        }
+      ]
+    },
+    {
+      "heading": "Союзы условия: provided, on condition that, as long as, supposing, unless",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Союзы, заменяющие if",
+          "headers": [
+            "Союз",
+            "Значение",
+            "Регистр",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "provided (that) / providing (that)",
+              "при условии, что (только если)",
+              "нейтр.-формальный; provided чуть формальнее",
+              "You may borrow the car provided that you fill it up."
+            ],
+            [
+              "on condition that",
+              "при условии, что (строгое требование)",
+              "формальный, юридический",
+              "The loan was granted on condition that it be repaid within a year."
+            ],
+            [
+              "as long as / so long as",
+              "пока, лишь бы, при условии что",
+              "нейтральный, разговорный; so long as старомоднее",
+              "You can stay as long as you keep the noise down."
+            ],
+            [
+              "supposing / suppose (that)",
+              "предположим, что; а что если",
+              "разговорный, часто в вопросах",
+              "Supposing you lost your job, what would you do?"
+            ],
+            [
+              "unless",
+              "если не, разве что",
+              "любой",
+              "We'll go ahead unless the weather turns bad."
+            ],
+            [
+              "in the event that / in the event of + N",
+              "в случае, если / в случае + сущ.",
+              "официальный, договоры",
+              "In the event of fire, use the stairs."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После всех этих союзов, как и после if, будущее выражается Present Simple: **provided you pay**, а не provided you will pay. Will здесь ошибка даже в формальном тексте."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Unless не употребляется для нереальных условий о том, что уже произошло, и в значении «если бы не»: «Я был бы счастливее, если бы не переехал» = I'd be happier if I hadn't moved, а не unless I had moved. Также unless не ставится, когда главная часть описывает реакцию на отрицательный факт: I'll be upset if you don't come (не unless you come)."
+        }
+      ]
+    },
+    {
+      "heading": "Регистр и типичные контексты",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В деловых письмах **Should you...** стал клише вежливого финала. В договорах и регламентах доминируют Should + S + V, in the event that, provided that, unless otherwise agreed. В аналитических и публицистических текстах естественны Were + S + to V и Had + S + V3. В разговоре все это звучит натянуто: там уместнее if, as long as, supposing."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Should the Supplier fail to deliver the goods by the agreed date, the Buyer shall be entitled to terminate this Agreement.",
+              "translation": "В случае если Поставщик не поставит товар в согласованный срок, Покупатель вправе расторгнуть настоящий Договор."
+            },
+            {
+              "en": "The Tenant may sublet the premises, provided that prior written consent is obtained from the Landlord.",
+              "translation": "Арендатор вправе сдавать помещение в субаренду при условии получения предварительного письменного согласия Арендодателя."
+            },
+            {
+              "en": "Unless otherwise agreed in writing, all payments shall be made in euros.",
+              "translation": "Если иное не согласовано в письменной форме, все платежи производятся в евро."
+            },
+            {
+              "en": "Were the central bank to cut rates further, the currency would likely weaken.",
+              "translation": "Если бы центральный банк еще снизил ставки, валюта, скорее всего, ослабла бы."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Какую конструкцию выбрать?",
+          "steps": [
+            {
+              "condition": "Вежливое предложение помощи или пункт договора о возможной ситуации",
+              "result": "Should + S + V",
+              "exampleEn": "Should you have any questions, please contact us."
+            },
+            {
+              "condition": "Строгое условие, без которого разрешения нет",
+              "result": "provided (that) / on condition that",
+              "exampleEn": "You can attend provided you register in advance."
+            },
+            {
+              "condition": "Гипотетический сценарий в формальном тексте",
+              "result": "Were + S + to V",
+              "exampleEn": "Were he to resign, who would replace him?"
+            },
+            {
+              "condition": "Сожаление или анализ того, что не случилось",
+              "result": "Had + S + V3",
+              "exampleEn": "Had we left earlier, we would have caught the train."
+            },
+            {
+              "condition": "«Если бы не» + существительное",
+              "result": "But for / Were it not for / Had it not been for",
+              "exampleEn": "But for the rain, the event would have been a success."
+            },
+            {
+              "condition": "Исключение: «если только не»",
+              "result": "unless",
+              "exampleEn": "I won't call unless something urgent comes up."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Unless you don't pay the invoice, we will take legal action.",
+      "right": "Unless you pay the invoice, we will take legal action.",
+      "explanation": "Unless уже содержит отрицание (= if not). Русское «если не» провоцирует двойное отрицание, которое меняет смысл на противоположный."
+    },
+    {
+      "wrong": "Provided that you will submit the report on time, you will get a bonus.",
+      "right": "Provided that you submit the report on time, you will get a bonus.",
+      "explanation": "После provided, as long as, unless, on condition that будущее выражается Present Simple, как после if. Русское «если вы сдадите» не переводится через will."
+    },
+    {
+      "wrong": "Hadn't it been for your help, I would have failed.",
+      "right": "Had it not been for your help, I would have failed.",
+      "explanation": "В отрицательной условной инверсии сокращения невозможны: not ставится после подлежащего."
+    },
+    {
+      "wrong": "Did I know his number, I would call him.",
+      "right": "Were I to know his number, I would call him. / If I knew his number, I would call him.",
+      "explanation": "Инверсия в условии возможна только с should, were и had. Конструкция с did существует лишь в вопросах."
+    },
+    {
+      "wrong": "But for you helped me, I would have given up.",
+      "right": "But for your help, I would have given up.",
+      "explanation": "But for, как и «если бы не», требует существительного или местоимения, а не придаточного с глаголом."
+    },
+    {
+      "wrong": "In case it rains, the match will be cancelled.",
+      "right": "If it rains, the match will be cancelled.",
+      "explanation": "Русское «в случае, если» соблазняет перевести как in case, но в британском английском in case значит «на случай, если» (мера предосторожности): Take an umbrella in case it rains. Для настоящего условия нужно if или in the event that."
+    }
+  ],
+  "related": [
+    "inversion",
+    "third_mixed_conditionals",
+    "second_conditional",
+    "registers"
+  ]
+}

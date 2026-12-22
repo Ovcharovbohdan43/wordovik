@@ -1,0 +1,312 @@
+{
+  "localName": "Used to і would: звички в минулому",
+  "summary": "Конструкції used to і would допомагають розповісти про те, як було колись: що ви регулярно робили або якими були речі, а тепер усе інакше. Окремо розглянемо схожу, але зовсім іншу конструкцію be/get used to + -ing (звикнути до чогось).",
+  "sections": [
+    {
+      "heading": "Used to: як було раніше",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Used to + V** описує звичку або стан у минулому, яких тепер уже немає. Українською це зазвичай передаємо словами «раніше» або «бувало»."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + used to + V",
+              "exampleEn": "I used to play football every weekend.",
+              "exampleTranslation": "Раніше я грав у футбол щовихідних."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + didn't use to + V",
+              "exampleEn": "She didn't use to like coffee.",
+              "exampleTranslation": "Раніше вона не любила каву."
+            },
+            {
+              "label": "Питання",
+              "formula": "Did + S + use to + V?",
+              "exampleEn": "Did you use to live in Lviv?",
+              "exampleTranslation": "Ти раніше жив у Львові?"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "I used to play football (а тепер не граю)",
+          "events": [
+            {
+              "label": "used to play football",
+              "start": -8,
+              "end": -3
+            },
+            {
+              "label": "зараз: не граю",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після did пишемо **use to** без -d: didn't use to, did you use to. Закінчення -ed уже «забрало» допоміжне дієслово did, як у didn't play."
+        }
+      ]
+    },
+    {
+      "heading": "Звички та стани",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Used to підходить і для **повторюваних дій**, і для **станів** (be, have, live, like, know, believe). Це його головна відмінність від would."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We used to go to the seaside every summer.",
+              "translation": "Щоліта ми їздили на море."
+            },
+            {
+              "en": "He used to have long hair.",
+              "translation": "Раніше в нього було довге волосся."
+            },
+            {
+              "en": "There used to be a cinema on this street.",
+              "translation": "Колись на цій вулиці був кінотеатр."
+            },
+            {
+              "en": "I used to believe in Father Christmas.",
+              "translation": "Колись я вірив у Святого Миколая."
+            },
+            {
+              "en": "I never used to eat vegetables as a child.",
+              "translation": "У дитинстві я взагалі не їв овочів."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Замість didn't use to часто кажуть **never used to**: у розмові це звучить природніше."
+        }
+      ]
+    },
+    {
+      "heading": "Would: повторювані дії в розповіді",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Would + V** теж може описувати звичні дії в минулому, зазвичай у спогадах і розповідях. Але тільки **дії**, не стани."
+        },
+        {
+          "type": "table",
+          "caption": "Used to і would у значенні минулої звички",
+          "headers": [
+            "",
+            "used to",
+            "would"
+          ],
+          "rows": [
+            [
+              "Повторювані дії",
+              "He used to read to me.",
+              "He would read to me."
+            ],
+            [
+              "Стани (be, have, live, like)",
+              "We used to live in Kharkiv.",
+              "не можна: We would live in Kharkiv."
+            ],
+            [
+              "Чи потрібен контекст",
+              "Ні, розповідь можна почати з used to",
+              "Так, зазвичай уже зрозуміло, що йдеться про минуле"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "When I was a child, we used to visit my grandparents. My grandma would bake pies, and we would sit in the garden for hours.",
+              "translation": "У дитинстві ми їздили до бабусі й дідуся. Бабуся пекла пиріжки, а ми годинами сиділи в саду."
+            },
+            {
+              "en": "Every evening my dad would come home and tell us funny stories.",
+              "translation": "Щовечора тато приходив додому й розповідав нам кумедні історії."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Типова схема розповіді: почніть з **used to**, щоб задати час, а далі продовжуйте з **would**. Так текст звучить жваво й не одноманітно."
+        }
+      ]
+    },
+    {
+      "heading": "Used to, would чи Past Simple?",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Яку форму обрати?",
+          "steps": [
+            {
+              "condition": "Дія відбулася один раз або вказано, скільки разів і коли саме",
+              "result": "Past Simple",
+              "exampleEn": "I went to Paris in 2019."
+            },
+            {
+              "condition": "Стан у минулому, якого тепер немає",
+              "result": "used to",
+              "exampleEn": "I used to be shy."
+            },
+            {
+              "condition": "Повторювана дія, перша фраза розповіді",
+              "result": "used to",
+              "exampleEn": "We used to play chess after school."
+            },
+            {
+              "condition": "Повторювана дія, контекст минулого вже задано",
+              "result": "would (або used to)",
+              "exampleEn": "We would play for hours."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Used to не поєднується з точною кількістю повторень чи тривалістю: не I used to visit her three times, а **I visited her three times**."
+        }
+      ]
+    },
+    {
+      "heading": "Be used to і get used to: зовсім інше значення",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Be used to** означає «бути звиклим до чогось», а **get used to** означає «звикати». Тут used є прикметником, а to прийменником, тому після нього йде **іменник або V-ing**. Час може бути будь-який."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Уже звик",
+              "formula": "S + be used to + V-ing / noun",
+              "exampleEn": "I'm used to getting up early.",
+              "exampleTranslation": "Я звик рано вставати."
+            },
+            {
+              "label": "Звикаю, звикну",
+              "formula": "S + get used to + V-ing / noun",
+              "exampleEn": "You'll soon get used to the cold.",
+              "exampleTranslation": "Ти скоро звикнеш до холоду."
+            },
+            {
+              "label": "Не звик",
+              "formula": "S + be not used to + V-ing / noun",
+              "exampleEn": "She isn't used to driving on the left.",
+              "exampleTranslation": "Вона не звикла їздити лівим боком."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Порівняйте три конструкції",
+          "headers": [
+            "Конструкція",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "used to + V",
+              "раніше робив (тепер ні)",
+              "I used to work at night."
+            ],
+            [
+              "be used to + V-ing",
+              "звик (для мене це нормально)",
+              "I'm used to working at night."
+            ],
+            [
+              "get used to + V-ing",
+              "звикаю, звик поступово",
+              "I'm getting used to working at night."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Перевірка: якщо перед used стоїть **be** або **get**, ідеться про «звичку, звикання» і далі -ing. Якщо нічого немає, значення «раніше» і далі звичайне дієслово."
+        }
+      ]
+    },
+    {
+      "heading": "Тонкощі",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Для звичок у теперішньому used to не вживають. Натомість використовуйте Present Simple з usually: **I usually walk to work**."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Would у значенні звички легко сплутати з would в умовних реченнях. Зазвичай допомагає контекст: слова like when I was young, every summer, in those days."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Вимова: used to звучить як /ˈjuːstə/, з глухим [s]. У didn't use to вимова така сама, тому помилку з -d легко зробити на письмі."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I use to drink tea in the morning.",
+      "right": "I usually drink tea in the morning.",
+      "explanation": "Used to вживається лише для минулого. Для звичок у теперішньому потрібен Present Simple з usually."
+    },
+    {
+      "wrong": "I didn't used to like fish.",
+      "right": "I didn't use to like fish.",
+      "explanation": "Після did дієслово стоїть у базовій формі, тому use без -d."
+    },
+    {
+      "wrong": "When I was a child, I would have a dog.",
+      "right": "When I was a child, I used to have a dog.",
+      "explanation": "Have тут позначає стан, а would описує лише повторювані дії."
+    },
+    {
+      "wrong": "I'm used to get up at six.",
+      "right": "I'm used to getting up at six.",
+      "explanation": "У be used to частка to є прийменником, після неї потрібен V-ing, як в українському «звик до чого»."
+    },
+    {
+      "wrong": "I used to go to London last year.",
+      "right": "I went to London last year.",
+      "explanation": "Одну конкретну подію в минулому передає Past Simple. Українське «раніше їздив» не завжди відповідає used to."
+    },
+    {
+      "wrong": "I can't used to the new job.",
+      "right": "I can't get used to the new job.",
+      "explanation": "«Звикнути» англійською get used to: без get конструкція неправильна."
+    }
+  ],
+  "related": [
+    "past_simple",
+    "present_simple",
+    "verb_patterns_basic",
+    "adverbs"
+  ]
+}

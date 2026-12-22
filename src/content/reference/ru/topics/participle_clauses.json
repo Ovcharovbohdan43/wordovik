@@ -1,0 +1,351 @@
+{
+  "localName": "Причастные обороты (Participle clauses)",
+  "summary": "Причастные обороты позволяют сжать придаточное предложение до одной компактной конструкции: вместо «When I walked down the street, I...» пишут «Walking down the street, I...». Они делают текст плотнее и формальнее, поэтому особенно ценятся в академическом, деловом и художественном письме. Главное правило: подразумеваемое подлежащее оборота должно совпадать с подлежащим главного предложения.",
+  "sections": [
+    {
+      "heading": "Четыре формы причастия",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Причастный оборот (participle clause) не имеет своего подлежащего и личной формы глагола. Время и залог «считываются» из формы причастия и из главного предложения. По смыслу он часто соответствует русскому **деепричастному** или **причастному** обороту."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Present participle (активный, одновременно)",
+              "formula": "V-ing ..., S + V",
+              "exampleEn": "Walking down the street, I noticed a strange smell.",
+              "exampleTranslation": "Идя по улице, я почувствовал странный запах."
+            },
+            {
+              "label": "Past participle (пассивный смысл)",
+              "formula": "V3 ..., S + V",
+              "exampleEn": "Built in 1920, the house still has its original windows.",
+              "exampleTranslation": "Дом, построенный в 1920 году, до сих пор сохранил оригинальные окна."
+            },
+            {
+              "label": "Perfect participle (действие раньше)",
+              "formula": "Having + V3 ..., S + V",
+              "exampleEn": "Having finished the report, she went home.",
+              "exampleTranslation": "Закончив отчёт, она ушла домой."
+            },
+            {
+              "label": "Perfect passive (пассив, раньше)",
+              "formula": "Having been + V3 ..., S + V",
+              "exampleEn": "Having been warned twice, he had no excuse.",
+              "exampleTranslation": "Его предупредили дважды, так что оправданий у него не было."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "Not + V-ing / Not having + V3 ...",
+              "exampleEn": "Not knowing what to say, she remained silent.",
+              "exampleTranslation": "Не зная, что сказать, она промолчала."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Present participle: одновременность, причина, результат",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Оборот с **V-ing** описывает активное действие подлежащего. В зависимости от контекста он передаёт одновременность, причину или следствие. Союз при этом не нужен: связь понятна из смысла."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Looking out of the window, he saw the storm approaching.",
+              "translation": "Выглянув в окно, он увидел, что приближается гроза."
+            },
+            {
+              "en": "Being a doctor, she knew exactly what to do.",
+              "translation": "Будучи врачом, она точно знала, что делать."
+            },
+            {
+              "en": "Feeling unwell, I decided to stay at home.",
+              "translation": "Почувствовав себя плохо, я решил остаться дома."
+            },
+            {
+              "en": "The river burst its banks, flooding hundreds of homes.",
+              "translation": "Река вышла из берегов и затопила сотни домов."
+            },
+            {
+              "en": "Prices rose sharply in 2022, reaching a forty-year high.",
+              "translation": "В 2022 году цены резко выросли, достигнув максимума за сорок лет."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Оборот в конце предложения часто выражает **результат** первого действия (flooding, reaching). Это очень типично для академических текстов и новостей."
+        }
+      ]
+    },
+    {
+      "heading": "Past participle и perfect participle",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**V3** имеет пассивное значение: подлежащее не совершает действие, а подвергается ему. **Having V3** подчёркивает, что одно действие полностью завершилось до другого."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Written in plain language, the guide is easy to follow.",
+              "translation": "Руководство написано простым языком, поэтому ему легко следовать."
+            },
+            {
+              "en": "Asked about the delay, the spokesperson declined to comment.",
+              "translation": "Когда представителя спросили о задержке, он отказался от комментариев."
+            },
+            {
+              "en": "Having spent ten years abroad, she found it hard to readjust.",
+              "translation": "Проведя десять лет за границей, она с трудом привыкала заново."
+            },
+            {
+              "en": "Having been rejected by three publishers, the novel became a bestseller.",
+              "translation": "Роман, который отвергли три издательства, стал бестселлером."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Having finished the report, she went home: сначала отчёт, потом уход",
+          "events": [
+            {
+              "label": "finished the report",
+              "start": -6,
+              "end": -3
+            },
+            {
+              "label": "went home",
+              "start": -2,
+              "end": -2
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Какую форму причастия выбрать?",
+          "steps": [
+            {
+              "condition": "Подлежащее само делает действие, одновременно с главным",
+              "result": "V-ing",
+              "exampleEn": "Smiling, she opened the door."
+            },
+            {
+              "condition": "Подлежащее делает действие, и оно явно завершилось раньше",
+              "result": "Having + V3",
+              "exampleEn": "Having locked the door, she left."
+            },
+            {
+              "condition": "Над подлежащим совершают действие",
+              "result": "V3",
+              "exampleEn": "Shocked by the news, she sat down."
+            },
+            {
+              "condition": "Над подлежащим совершили действие раньше, важна последовательность",
+              "result": "Having been + V3",
+              "exampleEn": "Having been told the truth, she left."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Если два действия идут одно сразу за другим и очевидно, что первое короткое, часто хватает и V-ing: Opening the envelope, he took out a letter. **Having** нужен, когда первое действие длительное или последовательность нужно подчеркнуть."
+        }
+      ]
+    },
+    {
+      "heading": "Сокращённые относительные придаточные",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Придаточное с who/which/that можно сократить до причастия, если местоимение является подлежащим придаточного. Активный смысл даёт **V-ing**, пассивный даёт **V3**."
+        },
+        {
+          "type": "transform",
+          "title": "Relative clause → participle",
+          "items": [
+            {
+              "from": "The man who is sitting next to me is my boss.",
+              "to": "The man sitting next to me is my boss.",
+              "note": "убрали who is, осталось V-ing"
+            },
+            {
+              "from": "Applicants who wish to apply must register online.",
+              "to": "Applicants wishing to apply must register online.",
+              "note": "V-ing возможно даже для глаголов состояния"
+            },
+            {
+              "from": "The products that were made in this factory are exported.",
+              "to": "The products made in this factory are exported.",
+              "note": "пассив: убрали that were, осталось V3"
+            },
+            {
+              "from": "Any student who has completed the course receives a certificate.",
+              "to": "Any student having completed the course receives a certificate.",
+              "note": "возможно, но звучит тяжеловесно; чаще оставляют who has"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Сокращать нельзя, если местоимение является дополнением: The book that I bought ≠ The book buying. Также V-ing в сокращённой форме обычно не передаёт однократное прошедшее действие: The man who called yesterday, а не The man calling yesterday."
+        }
+      ]
+    },
+    {
+      "heading": "Ошибка «висячего» причастия (dangling participle)",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Подразумеваемое подлежащее оборота автоматически приравнивается к подлежащему главного предложения. Если они не совпадают, получается **dangling participle**: фраза становится нелогичной или комичной. В русском деепричастные обороты подчиняются тому же правилу («Подъезжая к станции, у меня слетела шляпа»), но в английском нарушение заметнее и считается грубой ошибкой в письме."
+        },
+        {
+          "type": "transform",
+          "title": "Исправление висячего причастия",
+          "items": [
+            {
+              "from": "Walking into the room, the lights went out.",
+              "to": "As I walked into the room, the lights went out.",
+              "note": "свет не входил в комнату; вернули придаточное с подлежащим"
+            },
+            {
+              "from": "Having finished dinner, the dishes were washed.",
+              "to": "Having finished dinner, we washed the dishes.",
+              "note": "подлежащее главного предложения теперь тот, кто ужинал"
+            },
+            {
+              "from": "Built in 1920, we bought the house last year.",
+              "to": "Built in 1920, the house was bought by us last year.",
+              "note": "или: We bought the house, which was built in 1920, last year"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Исключение составляют устойчивые обороты, где подлежащее не важно: generally speaking, considering, given, judging by, assuming, provided. Например: Judging by his accent, he is from Scotland."
+        }
+      ]
+    },
+    {
+      "heading": "Обороты в формальном и академическом стиле",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Продвинутые модели",
+          "headers": [
+            "Модель",
+            "Пример",
+            "Комментарий"
+          ],
+          "rows": [
+            [
+              "Союз + V-ing",
+              "While reviewing the data, we found an error.",
+              "when, while, after, before, since уточняют смысл"
+            ],
+            [
+              "Союз + V3",
+              "Once installed, the software updates automatically.",
+              "once, if, unless, although, when, as"
+            ],
+            [
+              "With + O + V-ing/V3",
+              "With prices rising, demand fell.",
+              "with вводит обстоятельство со своим подлежащим"
+            ],
+            [
+              "Absolute construction",
+              "The meeting over, the delegates left.",
+              "собственное подлежащее; очень книжно"
+            ],
+            [
+              "Устойчивые абсолютные обороты",
+              "Weather permitting, the event will take place outdoors.",
+              "all things considered, other things being equal"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If taken regularly, the medication can reduce symptoms significantly.",
+              "translation": "При регулярном приёме препарат может значительно облегчить симптомы."
+            },
+            {
+              "en": "Although widely criticised, the policy remained in place.",
+              "translation": "Несмотря на широкую критику, эта политика сохранилась."
+            },
+            {
+              "en": "All things considered, the project was a success.",
+              "translation": "В целом проект оказался успешным."
+            },
+            {
+              "en": "The results, taken together, suggest a clear trend.",
+              "translation": "В совокупности результаты указывают на явную тенденцию."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В разговорной речи причастные обороты звучат книжно: там проще сказать When I got home, I... Используйте их в эссе, отчётах и статьях, но не перегружайте ими каждое предложение."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Read the article, I understood the problem.",
+      "right": "Having read the article, I understood the problem.",
+      "explanation": "Русское «прочитав» передаётся через Having + V3. Голая форма read выглядит как повелительное наклонение или Past Simple."
+    },
+    {
+      "wrong": "Arrived at the station, we called a taxi.",
+      "right": "Having arrived at the station, we called a taxi.",
+      "explanation": "V3 без having имеет пассивное значение. Для активного действия, совершённого раньше, нужно Having arrived (или Arriving / On arriving)."
+    },
+    {
+      "wrong": "Writing in 1850, the novel describes rural life.",
+      "right": "Written in 1850, the novel describes rural life.",
+      "explanation": "Роман не писал сам себя: его написали. Пассивный смысл требует V3, а не V-ing."
+    },
+    {
+      "wrong": "Coming home, the phone started ringing.",
+      "right": "As I came home, the phone started ringing.",
+      "explanation": "Dangling participle: подлежащее главного предложения (the phone) не может «приходить домой». Подлежащие должны совпадать."
+    },
+    {
+      "wrong": "The woman was standing at the door is my aunt.",
+      "right": "The woman standing at the door is my aunt.",
+      "explanation": "При сокращении придаточного убирают и who, и was. Оставшийся was создаёт второе сказуемое и ломает предложение."
+    },
+    {
+      "wrong": "Not been invited, she stayed at home.",
+      "right": "Not having been invited, she stayed at home.",
+      "explanation": "В перфектном пассиве нужно having been + V3; not ставится в начало оборота."
+    }
+  ],
+  "related": [
+    "relative_clauses",
+    "passive_voice_advanced",
+    "discourse_markers",
+    "registers"
+  ]
+}

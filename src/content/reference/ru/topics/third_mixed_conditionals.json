@@ -1,0 +1,321 @@
+{
+  "localName": "Третий и смешанный тип условных предложений",
+  "summary": "Третий тип условных предложений нужен, чтобы говорить о прошлом, которое уже нельзя изменить: о сожалениях, упущенных шансах и воображаемых альтернативах. Смешанные условные соединяют разные времена: прошлое условие с результатом сейчас или постоянное условие с результатом в прошлом. В конце статьи есть сводная таблица всех типов.",
+  "sections": [
+    {
+      "heading": "Third Conditional: воображаемое прошлое",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Третий тип описывает ситуацию в прошлом, которая **не произошла**, и её воображаемый результат, тоже в прошлом. Всё уже случилось (или не случилось), поэтому изменить ничего нельзя: остаётся только представлять или сожалеть."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "If + S + had + V3, S + would have + V3",
+              "exampleEn": "If I had left earlier, I would have caught the train.",
+              "exampleTranslation": "Если бы я вышел раньше, я бы успел на поезд."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "If + S + hadn't + V3, S + wouldn't have + V3",
+              "exampleEn": "If she hadn't helped me, I wouldn't have passed the exam.",
+              "exampleTranslation": "Если бы она мне не помогла, я бы не сдал экзамен."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "What would + S + have + V3 + if + S + had + V3?",
+              "exampleEn": "What would you have done if you had lost your passport?",
+              "exampleTranslation": "Что бы ты сделал, если бы потерял паспорт?"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "If I had left earlier, I would have caught the train: и условие, и результат в прошлом",
+          "events": [
+            {
+              "label": "had left earlier (не было)",
+              "start": -7,
+              "end": -7
+            },
+            {
+              "label": "would have caught (не было)",
+              "start": -5,
+              "end": -5
+            },
+            {
+              "label": "сейчас: только сожаление",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В разговорной речи формы сокращаются: **I'd** = I had (в if-части) и I would (в главной части). **would have** звучит как would've [ˈwʊdəv]. Писать would of нельзя: это ошибка даже у носителей."
+        }
+      ]
+    },
+    {
+      "heading": "Варианты: could have, might have и порядок частей",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Вместо **would have** можно использовать **could have** (была бы возможность) или **might have** (возможно, произошло бы). Так результат звучит менее категорично."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If we had booked in advance, we could have got better seats.",
+              "translation": "Если бы мы забронировали заранее, мы могли бы взять места получше."
+            },
+            {
+              "en": "If he had apologised, she might have forgiven him.",
+              "translation": "Если бы он извинился, она, может быть, простила бы его."
+            },
+            {
+              "en": "I would have called you if I had known you were in town.",
+              "translation": "Я бы тебе позвонил, если бы знал, что ты в городе."
+            },
+            {
+              "en": "If it hadn't been for your advice, I would have made a terrible mistake.",
+              "translation": "Если бы не твой совет, я бы совершил ужасную ошибку."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Части можно менять местами. Если **if** стоит в начале, после условия ставится запятая; если в середине, запятая обычно не нужна."
+        }
+      ]
+    },
+    {
+      "heading": "Mixed Conditionals: прошлое и настоящее вместе",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Иногда условие и результат относятся к разному времени. Тогда части берутся из разных типов: время в каждой половине выбирается по смыслу этой половины."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Прошлое условие, результат сейчас",
+              "formula": "If + S + had + V3, S + would + V",
+              "exampleEn": "If I had taken that job, I would live in London now.",
+              "exampleTranslation": "Если бы я тогда согласился на ту работу, я бы сейчас жил в Лондоне."
+            },
+            {
+              "label": "Постоянное условие, результат в прошлом",
+              "formula": "If + S + V2 (were), S + would have + V3",
+              "exampleEn": "If I were more organised, I wouldn't have missed the deadline.",
+              "exampleTranslation": "Будь я организованнее, я бы не пропустил дедлайн."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "If I had taken that job, I would live in London now: событие в прошлом влияет на настоящее",
+          "events": [
+            {
+              "label": "had taken the job (не было)",
+              "start": -6,
+              "end": -6
+            },
+            {
+              "label": "would live in London",
+              "start": -1,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Второй вид смешанного условия описывает **черту характера или постоянный факт** (I'm not organised, she doesn't speak French), из-за которого что-то случилось или не случилось в прошлом."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If she spoke French, she would have understood the guide.",
+              "translation": "Если бы она знала французский, она бы поняла экскурсовода."
+            },
+            {
+              "en": "If you hadn't eaten all that cake, you wouldn't feel sick now.",
+              "translation": "Если бы ты не съел весь этот торт, тебя бы сейчас не тошнило."
+            },
+            {
+              "en": "If he weren't so shy, he would have asked her out ages ago.",
+              "translation": "Не будь он таким застенчивым, он бы давно пригласил её на свидание."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать тип",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какое условное предложение нужно?",
+          "steps": [
+            {
+              "condition": "Условие и результат в прошлом, всё уже не изменить",
+              "result": "Third: If + had V3, would have V3",
+              "exampleEn": "If I had studied, I would have passed."
+            },
+            {
+              "condition": "Условие в прошлом, результат виден сейчас",
+              "result": "Mixed: If + had V3, would + V",
+              "exampleEn": "If I had studied medicine, I would be a doctor now."
+            },
+            {
+              "condition": "Условие постоянное (характер, факт), результат в прошлом",
+              "result": "Mixed: If + V2, would have V3",
+              "exampleEn": "If I were braver, I would have said something."
+            },
+            {
+              "condition": "Нереальная ситуация сейчас или в будущем",
+              "result": "Second: If + V2, would + V",
+              "exampleEn": "If I had more time, I would travel."
+            },
+            {
+              "condition": "Реальная возможность в будущем",
+              "result": "First: If + Present Simple, will + V",
+              "exampleEn": "If it rains, we'll stay in."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "От факта к условному предложению",
+          "items": [
+            {
+              "from": "I didn't know about the party, so I didn't come.",
+              "to": "If I had known about the party, I would have come.",
+              "note": "Прошлый факт: оба глагола переходят в Third, утверждение и отрицание меняются местами."
+            },
+            {
+              "from": "I missed the flight, so I'm stuck at the airport.",
+              "to": "If I hadn't missed the flight, I wouldn't be stuck at the airport.",
+              "note": "Прошлое событие + текущий результат: Mixed."
+            },
+            {
+              "from": "I'm not good with numbers, so I made a mistake in the report.",
+              "to": "If I were better with numbers, I wouldn't have made a mistake in the report.",
+              "note": "Постоянный факт + прошлый результат: Mixed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Сводная таблица всех типов",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Условные предложения: формы и значения",
+          "headers": [
+            "Тип",
+            "If-часть",
+            "Главная часть",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "Zero",
+              "Present Simple",
+              "Present Simple",
+              "общие истины, законы",
+              "If you heat ice, it melts."
+            ],
+            [
+              "First",
+              "Present Simple",
+              "will + V",
+              "реальное будущее",
+              "If it rains, I'll take a taxi."
+            ],
+            [
+              "Second",
+              "Past Simple",
+              "would + V",
+              "нереальное настоящее или будущее",
+              "If I had a car, I'd drive to work."
+            ],
+            [
+              "Third",
+              "Past Perfect",
+              "would have + V3",
+              "нереальное прошлое",
+              "If I had seen you, I'd have said hello."
+            ],
+            [
+              "Mixed (прошлое → сейчас)",
+              "Past Perfect",
+              "would + V",
+              "прошлое влияет на настоящее",
+              "If I'd saved money, I'd be rich now."
+            ],
+            [
+              "Mixed (всегда → прошлое)",
+              "Past Simple",
+              "would have + V3",
+              "постоянный факт влияет на прошлое",
+              "If I were taller, I'd have joined the team."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Простое правило: **would** никогда не стоит в if-части. Время в главной части определяется тем, когда находится результат: сейчас (would + V) или в прошлом (would have + V3)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would have known, I would have helped you.",
+      "right": "If I had known, I would have helped you.",
+      "explanation": "В русском «если бы» и «бы» в главной части одинаковые, поэтому хочется поставить would в обе части. В английском в if-части нужен Past Perfect, would там не ставится."
+    },
+    {
+      "wrong": "If I knew about the meeting yesterday, I would come.",
+      "right": "If I had known about the meeting yesterday, I would have come.",
+      "explanation": "Русская форма «знал бы, пришёл бы» не показывает время. В английском для прошлого нужны had + V3 и would have + V3, иначе получится Second Conditional о настоящем."
+    },
+    {
+      "wrong": "If I had taken that job, I would have lived in London now.",
+      "right": "If I had taken that job, I would live in London now.",
+      "explanation": "Слово now указывает на результат в настоящем, поэтому нужен Mixed: would + V, а не would have + V3."
+    },
+    {
+      "wrong": "If she had came on time, we wouldn't have missed the start.",
+      "right": "If she had come on time, we wouldn't have missed the start.",
+      "explanation": "После had нужна третья форма (V3), а не вторая. У неправильных глаголов они часто различаются: came / come, went / gone, wrote / written."
+    },
+    {
+      "wrong": "I would of told you if I had seen him.",
+      "right": "I would have told you if I had seen him.",
+      "explanation": "Сокращение would've на слух похоже на would of, но писать нужно would have или would've."
+    }
+  ],
+  "related": [
+    "second_conditional",
+    "past_perfect",
+    "wish_if_only",
+    "modal_perfect"
+  ]
+}

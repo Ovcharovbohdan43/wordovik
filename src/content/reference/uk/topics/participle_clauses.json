@@ -1,0 +1,351 @@
+{
+  "localName": "Дієприкметникові звороти (Participle clauses)",
+  "summary": "Дієприкметникові звороти дають змогу стиснути підрядне речення до однієї компактної конструкції: замість «When I walked down the street, I...» пишуть «Walking down the street, I...». Вони роблять текст щільнішим і формальнішим, тому особливо цінуються в академічному, діловому та художньому письмі. Головне правило: мається на увазі той самий підмет, що й у головному реченні.",
+  "sections": [
+    {
+      "heading": "Чотири форми дієприкметника",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Дієприкметниковий зворот (participle clause) не має власного підмета й особової форми дієслова. Час і стан «зчитуються» з форми дієприкметника та з головного речення. За змістом він часто відповідає українському **дієприслівниковому** або **дієприкметниковому** звороту."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Present participle (активний, одночасно)",
+              "formula": "V-ing ..., S + V",
+              "exampleEn": "Walking down the street, I noticed a strange smell.",
+              "exampleTranslation": "Ідучи вулицею, я відчув дивний запах."
+            },
+            {
+              "label": "Past participle (пасивне значення)",
+              "formula": "V3 ..., S + V",
+              "exampleEn": "Built in 1920, the house still has its original windows.",
+              "exampleTranslation": "Будинок, збудований 1920 року, досі має оригінальні вікна."
+            },
+            {
+              "label": "Perfect participle (дія раніше)",
+              "formula": "Having + V3 ..., S + V",
+              "exampleEn": "Having finished the report, she went home.",
+              "exampleTranslation": "Закінчивши звіт, вона пішла додому."
+            },
+            {
+              "label": "Perfect passive (пасив, раніше)",
+              "formula": "Having been + V3 ..., S + V",
+              "exampleEn": "Having been warned twice, he had no excuse.",
+              "exampleTranslation": "Його попередили двічі, тож виправдань у нього не було."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "Not + V-ing / Not having + V3 ...",
+              "exampleEn": "Not knowing what to say, she remained silent.",
+              "exampleTranslation": "Не знаючи, що сказати, вона промовчала."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Present participle: одночасність, причина, результат",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Зворот із **V-ing** описує активну дію підмета. Залежно від контексту він передає одночасність, причину або наслідок. Сполучник при цьому не потрібен: зв'язок зрозумілий зі змісту."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Looking out of the window, he saw the storm approaching.",
+              "translation": "Визирнувши у вікно, він побачив, що насувається гроза."
+            },
+            {
+              "en": "Being a doctor, she knew exactly what to do.",
+              "translation": "Будучи лікаркою, вона точно знала, що робити."
+            },
+            {
+              "en": "Feeling unwell, I decided to stay at home.",
+              "translation": "Почуваючись погано, я вирішив залишитися вдома."
+            },
+            {
+              "en": "The river burst its banks, flooding hundreds of homes.",
+              "translation": "Річка вийшла з берегів і затопила сотні будинків."
+            },
+            {
+              "en": "Prices rose sharply in 2022, reaching a forty-year high.",
+              "translation": "2022 року ціни різко зросли, досягнувши максимуму за сорок років."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Зворот наприкінці речення часто виражає **результат** першої дії (flooding, reaching). Це дуже типово для академічних текстів і новин."
+        }
+      ]
+    },
+    {
+      "heading": "Past participle і perfect participle",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**V3** має пасивне значення: підмет не виконує дію, а зазнає її. **Having V3** підкреслює, що одна дія повністю завершилася до іншої."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Written in plain language, the guide is easy to follow.",
+              "translation": "Посібник написано простою мовою, тому ним легко користуватися."
+            },
+            {
+              "en": "Asked about the delay, the spokesperson declined to comment.",
+              "translation": "Коли речника запитали про затримку, він відмовився від коментарів."
+            },
+            {
+              "en": "Having spent ten years abroad, she found it hard to readjust.",
+              "translation": "Проживши десять років за кордоном, вона насилу звикала знову."
+            },
+            {
+              "en": "Having been rejected by three publishers, the novel became a bestseller.",
+              "translation": "Роман, який відхилили три видавництва, став бестселером."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Having finished the report, she went home: спочатку звіт, потім відхід",
+          "events": [
+            {
+              "label": "finished the report",
+              "start": -6,
+              "end": -3
+            },
+            {
+              "label": "went home",
+              "start": -2,
+              "end": -2
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Яку форму дієприкметника обрати?",
+          "steps": [
+            {
+              "condition": "Підмет сам виконує дію одночасно з головною",
+              "result": "V-ing",
+              "exampleEn": "Smiling, she opened the door."
+            },
+            {
+              "condition": "Підмет виконує дію, і вона явно завершилася раніше",
+              "result": "Having + V3",
+              "exampleEn": "Having locked the door, she left."
+            },
+            {
+              "condition": "Над підметом виконують дію",
+              "result": "V3",
+              "exampleEn": "Shocked by the news, she sat down."
+            },
+            {
+              "condition": "Над підметом виконали дію раніше, важлива послідовність",
+              "result": "Having been + V3",
+              "exampleEn": "Having been told the truth, she left."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Якщо дві дії йдуть одна відразу за одною і очевидно, що перша коротка, часто досить і V-ing: Opening the envelope, he took out a letter. **Having** потрібен, коли перша дія тривала або послідовність треба підкреслити."
+        }
+      ]
+    },
+    {
+      "heading": "Скорочені означальні підрядні речення",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Підрядне з who/which/that можна скоротити до дієприкметника, якщо займенник є підметом підрядного речення. Активне значення дає **V-ing**, пасивне дає **V3**."
+        },
+        {
+          "type": "transform",
+          "title": "Relative clause → participle",
+          "items": [
+            {
+              "from": "The man who is sitting next to me is my boss.",
+              "to": "The man sitting next to me is my boss.",
+              "note": "прибрали who is, лишилося V-ing"
+            },
+            {
+              "from": "Applicants who wish to apply must register online.",
+              "to": "Applicants wishing to apply must register online.",
+              "note": "V-ing можливе навіть для дієслів стану"
+            },
+            {
+              "from": "The products that were made in this factory are exported.",
+              "to": "The products made in this factory are exported.",
+              "note": "пасив: прибрали that were, лишилося V3"
+            },
+            {
+              "from": "Any student who has completed the course receives a certificate.",
+              "to": "Any student having completed the course receives a certificate.",
+              "note": "можливо, але звучить важко; частіше залишають who has"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Скорочувати не можна, якщо займенник є додатком: The book that I bought ≠ The book buying. Також V-ing у скороченій формі зазвичай не передає одноразову минулу дію: The man who called yesterday, а не The man calling yesterday."
+        }
+      ]
+    },
+    {
+      "heading": "Помилка «висячого» дієприкметника (dangling participle)",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Підмет, що мається на увазі у звороті, автоматично прирівнюється до підмета головного речення. Якщо вони не збігаються, виходить **dangling participle**: фраза стає нелогічною або кумедною. В українській дієприслівникові звороти підпорядковуються тому самому правилу («Під'їжджаючи до станції, у мене злетів капелюх» є помилкою), але в англійській порушення помітніше і вважається грубою помилкою на письмі."
+        },
+        {
+          "type": "transform",
+          "title": "Виправлення висячого дієприкметника",
+          "items": [
+            {
+              "from": "Walking into the room, the lights went out.",
+              "to": "As I walked into the room, the lights went out.",
+              "note": "світло не заходило до кімнати; повернули підрядне з підметом"
+            },
+            {
+              "from": "Having finished dinner, the dishes were washed.",
+              "to": "Having finished dinner, we washed the dishes.",
+              "note": "підмет головного речення тепер той, хто вечеряв"
+            },
+            {
+              "from": "Built in 1920, we bought the house last year.",
+              "to": "Built in 1920, the house was bought by us last year.",
+              "note": "або: We bought the house, which was built in 1920, last year"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Винятком є усталені звороти, де підмет неважливий: generally speaking, considering, given, judging by, assuming, provided. Наприклад: Judging by his accent, he is from Scotland."
+        }
+      ]
+    },
+    {
+      "heading": "Звороти у формальному та академічному стилі",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Просунуті моделі",
+          "headers": [
+            "Модель",
+            "Приклад",
+            "Коментар"
+          ],
+          "rows": [
+            [
+              "Сполучник + V-ing",
+              "While reviewing the data, we found an error.",
+              "when, while, after, before, since уточнюють зміст"
+            ],
+            [
+              "Сполучник + V3",
+              "Once installed, the software updates automatically.",
+              "once, if, unless, although, when, as"
+            ],
+            [
+              "With + O + V-ing/V3",
+              "With prices rising, demand fell.",
+              "with вводить обставину з власним підметом"
+            ],
+            [
+              "Absolute construction",
+              "The meeting over, the delegates left.",
+              "власний підмет; дуже книжно"
+            ],
+            [
+              "Усталені абсолютні звороти",
+              "Weather permitting, the event will take place outdoors.",
+              "all things considered, other things being equal"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If taken regularly, the medication can reduce symptoms significantly.",
+              "translation": "За регулярного приймання препарат може значно полегшити симптоми."
+            },
+            {
+              "en": "Although widely criticised, the policy remained in place.",
+              "translation": "Попри широку критику, ця політика залишилася чинною."
+            },
+            {
+              "en": "All things considered, the project was a success.",
+              "translation": "Загалом проєкт виявився успішним."
+            },
+            {
+              "en": "The results, taken together, suggest a clear trend.",
+              "translation": "У сукупності результати вказують на чітку тенденцію."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "У розмовному мовленні дієприкметникові звороти звучать книжно: там простіше сказати When I got home, I... Використовуйте їх в есе, звітах і статтях, але не перевантажуйте ними кожне речення."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Read the article, I understood the problem.",
+      "right": "Having read the article, I understood the problem.",
+      "explanation": "Українське «прочитавши» передається через Having + V3. Гола форма read виглядає як наказовий спосіб або Past Simple."
+    },
+    {
+      "wrong": "Arrived at the station, we called a taxi.",
+      "right": "Having arrived at the station, we called a taxi.",
+      "explanation": "V3 без having має пасивне значення. Для активної дії, виконаної раніше, потрібно Having arrived (або Arriving / On arriving)."
+    },
+    {
+      "wrong": "Writing in 1850, the novel describes rural life.",
+      "right": "Written in 1850, the novel describes rural life.",
+      "explanation": "Роман не писав сам себе: його написали. Пасивне значення вимагає V3, а не V-ing."
+    },
+    {
+      "wrong": "Coming home, the phone started ringing.",
+      "right": "As I came home, the phone started ringing.",
+      "explanation": "Dangling participle: підмет головного речення (the phone) не може «приходити додому». Підмети мають збігатися."
+    },
+    {
+      "wrong": "The woman was standing at the door is my aunt.",
+      "right": "The woman standing at the door is my aunt.",
+      "explanation": "Під час скорочення підрядного прибирають і who, і was. Залишене was створює другий присудок і руйнує речення."
+    },
+    {
+      "wrong": "Not been invited, she stayed at home.",
+      "right": "Not having been invited, she stayed at home.",
+      "explanation": "У перфектному пасиві потрібно having been + V3; not ставлять на початку звороту."
+    }
+  ],
+  "related": [
+    "relative_clauses",
+    "passive_voice_advanced",
+    "discourse_markers",
+    "registers"
+  ]
+}

@@ -1,0 +1,42 @@
+import { matchesAccepted, normalizeAnswer } from "./normalize";
+
+describe("normalizeAnswer", () => {
+  it("ignores case, spacing and final punctuation", () => {
+    expect(normalizeAnswer("  I   Have already READ this book. ")).toBe("i have already read this book");
+  });
+
+  it("unifies typographic apostrophes and expands unambiguous contractions", () => {
+    expect(normalizeAnswer("I’ve done it")).toBe("i have done it");
+    expect(normalizeAnswer("She doesn't know")).toBe("she does not know");
+    expect(normalizeAnswer("I won't go")).toBe("i will not go");
+    expect(normalizeAnswer("I can't")).toBe("i cannot");
+    expect(normalizeAnswer("I can not")).toBe("i cannot");
+    expect(normalizeAnswer("I'm here, they're there, we'll see")).toBe("i am here they are there we will see");
+  });
+
+  it("keeps ambiguous 's and 'd for the AI checker", () => {
+    expect(normalizeAnswer("He's gone")).toBe("he's gone");
+    expect(normalizeAnswer("I'd left")).toBe("i'd left");
+  });
+
+  it("drops commas and quotes", () => {
+    expect(normalizeAnswer('When he called, I was "busy"!')).toBe("when he called i was busy");
+  });
+});
+
+describe("matchesAccepted", () => {
+  const accepted = ["I have already read this book.", "I've already read this book."];
+
+  it("matches equivalent forms", () => {
+    expect(matchesAccepted("i've already read this book", accepted)).toBe(true);
+    expect(matchesAccepted("I have already read this book", accepted)).toBe(true);
+  });
+
+  it("rejects different grammar", () => {
+    expect(matchesAccepted("I already read this book", accepted)).toBe(false);
+  });
+
+  it("rejects empty answers", () => {
+    expect(matchesAccepted("  . ", accepted)).toBe(false);
+  });
+});

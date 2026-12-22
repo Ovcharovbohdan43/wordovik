@@ -1,0 +1,346 @@
+{
+  "localName": "Питальні слова",
+  "summary": "Питальні слова (What, Where, When, Who та інші) допомагають поставити запитання й дізнатися конкретну інформацію: що, де, коли, хто, чому. Головне правило: питальне слово стоїть на початку, після нього йде дієслово be або допоміжне do/does, і лише потім підмет.",
+  "sections": [
+    {
+      "heading": "Основні питальні слова",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Питальні слова та їхнє значення",
+          "headers": [
+            "Слово",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "What",
+              "що, який",
+              "What is your name?"
+            ],
+            [
+              "Where",
+              "де, куди",
+              "Where do you live?"
+            ],
+            [
+              "When",
+              "коли",
+              "When is your birthday?"
+            ],
+            [
+              "Who",
+              "хто",
+              "Who is that man?"
+            ],
+            [
+              "Why",
+              "чому, навіщо",
+              "Why are you sad?"
+            ],
+            [
+              "How",
+              "як",
+              "How are you?"
+            ],
+            [
+              "Which",
+              "котрий, який (з кількох)",
+              "Which bag is yours?"
+            ],
+            [
+              "Whose",
+              "чий",
+              "Whose phone is this?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Майже всі питальні слова починаються на **wh-**, тому такі запитання називають **wh-questions**. Виняток: **How**, але в ньому теж є літери w і h."
+        }
+      ]
+    },
+    {
+      "heading": "Запитання з дієсловом be",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо в реченні є **am / is / are**, запитання будується просто: питальне слово, потім be, потім підмет. Жодного do не потрібно."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Запитання з be",
+              "formula": "Wh-word + am/is/are + S + ...?",
+              "exampleEn": "Where is my key?",
+              "exampleTranslation": "Де мій ключ?"
+            },
+            {
+              "label": "Запитання з be (множина)",
+              "formula": "Wh-word + are + S + ...?",
+              "exampleEn": "Why are they late?",
+              "exampleTranslation": "Чому вони запізнюються?"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Ствердження в запитання з be",
+          "items": [
+            {
+              "from": "She is at home.",
+              "to": "Where is she?",
+              "note": "is стає перед she"
+            },
+            {
+              "from": "You are tired.",
+              "to": "Why are you tired?",
+              "note": "are стає перед you"
+            },
+            {
+              "from": "The party is on Friday.",
+              "to": "When is the party?",
+              "note": "is стає перед the party"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Запитання з do / does",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо в реченні звичайне дієслово (live, work, like), потрібен помічник **do** або **does**. Він стоїть після питального слова, а основне дієслово йде в початковій формі, без -s."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "I, you, we, they",
+              "formula": "Wh-word + do + S + V + ...?",
+              "exampleEn": "What do you like?",
+              "exampleTranslation": "Що тобі подобається?"
+            },
+            {
+              "label": "he, she, it",
+              "formula": "Wh-word + does + S + V + ...?",
+              "exampleEn": "Where does he work?",
+              "exampleTranslation": "Де він працює?"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Ствердження в запитання з do/does",
+          "items": [
+            {
+              "from": "They live in Kyiv.",
+              "to": "Where do they live?",
+              "note": "додали do"
+            },
+            {
+              "from": "She works in a bank.",
+              "to": "Where does she work?",
+              "note": "does забрав -s у дієслова: work, а не works"
+            },
+            {
+              "from": "He gets up at seven.",
+              "to": "When does he get up?",
+              "note": "does + get up"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після **does** дієслово без закінчення -s: Where does she **live**? (не lives)."
+        }
+      ]
+    },
+    {
+      "heading": "Be чи do? Як вибрати",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Який помічник потрібен у запитанні?",
+          "steps": [
+            {
+              "condition": "У реченні є am / is / are (без іншого дієслова)",
+              "result": "Wh-word + am/is/are + S",
+              "exampleEn": "How old is your sister?"
+            },
+            {
+              "condition": "Звичайне дієслово, підмет I, you, we, they",
+              "result": "Wh-word + do + S + V",
+              "exampleEn": "What time do you start work?"
+            },
+            {
+              "condition": "Звичайне дієслово, підмет he, she, it",
+              "result": "Wh-word + does + S + V",
+              "exampleEn": "What does your brother do?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How much, how many, how old, how long, how often",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Слово **How** часто поєднується з іншим словом, і виходить нове запитання."
+        },
+        {
+          "type": "table",
+          "caption": "Сполучення з How",
+          "headers": [
+            "Запитання",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "How much",
+              "скільки (незлічуване, ціна)",
+              "How much is this coat?"
+            ],
+            [
+              "How many",
+              "скільки (те, що можна порахувати)",
+              "How many children do you have?"
+            ],
+            [
+              "How old",
+              "скільки років",
+              "How old are you?"
+            ],
+            [
+              "How long",
+              "як довго, якої довжини",
+              "How long is the film?"
+            ],
+            [
+              "How often",
+              "як часто",
+              "How often do you go to the gym?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**How many** + іменник у множині (books, people). **How much** + незлічуваний іменник (water, money, time) або запитання про ціну."
+        }
+      ]
+    },
+    {
+      "heading": "What чи Which, Who чи Whose",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**What** вживаємо, коли вибір широкий або необмежений. **Which** вживаємо, коли обираємо з невеликої кількості варіантів, які бачимо або знаємо."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "What music do you like?",
+              "translation": "Яку музику ти любиш?"
+            },
+            {
+              "en": "Which colour do you want, red or blue?",
+              "translation": "Який колір ти хочеш, червоний чи синій?"
+            },
+            {
+              "en": "Who is your teacher?",
+              "translation": "Хто твій учитель?"
+            },
+            {
+              "en": "Whose bag is this?",
+              "translation": "Чия це сумка?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не плутайте **Whose** (чий) і **Who's** (= who is, хто). Звучать однаково, але означають різне."
+        }
+      ]
+    },
+    {
+      "heading": "Why і because",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "На запитання з **Why** зазвичай відповідаємо з **because** (тому що). У розмові можна відповісти коротко, починаючи одразу з because."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Why are you tired? Because I work a lot.",
+              "translation": "Чому ти втомився? Бо я багато працюю."
+            },
+            {
+              "en": "Why do you learn English? Because I need it for my job.",
+              "translation": "Навіщо ти вчиш англійську? Бо вона потрібна мені для роботи."
+            },
+            {
+              "en": "Why is she happy? Because it's her birthday.",
+              "translation": "Чому вона щаслива? Бо в неї день народження."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Where you live?",
+      "right": "Where do you live?",
+      "explanation": "В українській мові запитання будується інтонацією, а в англійській зі звичайним дієсловом потрібен помічник do/does."
+    },
+    {
+      "wrong": "Where she works?",
+      "right": "Where does she work?",
+      "explanation": "З he/she/it потрібен does, а дієслово втрачає закінчення -s."
+    },
+    {
+      "wrong": "Where does she lives?",
+      "right": "Where does she live?",
+      "explanation": "Закінчення -s уже є в does, удруге його не ставлять."
+    },
+    {
+      "wrong": "Where you are?",
+      "right": "Where are you?",
+      "explanation": "У запитанні з be дієслово am/is/are стоїть перед підметом, а не після нього."
+    },
+    {
+      "wrong": "How many money do you have?",
+      "right": "How much money do you have?",
+      "explanation": "Money незлічуване, тому How much, хоча українською в обох випадках «скільки»."
+    },
+    {
+      "wrong": "How old do you have?",
+      "right": "How old are you?",
+      "explanation": "Про вік питають із дієсловом be: дослівно «наскільки ти старий», а не «скільки років маєш»."
+    }
+  ],
+  "related": [
+    "to_be",
+    "present_simple",
+    "word_order",
+    "subject_object_questions"
+  ]
+}

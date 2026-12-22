@@ -1,0 +1,369 @@
+{
+  "localName": "Еліпсис і заміна (one, do, so, not)",
+  "summary": "Еліпсис (пропуск слів) і заміна (substitution) допомагають не повторювати вже сказане: замість цілої фрази англієць скаже one, do, so або просто залишить допоміжне дієслово. Українська мова охоче пропускає слова, але англійська вимагає залишити граматичний «слід»: I think so, I'd love to, So do I. Володіння цими прийомами робить мовлення природним, а письмовий текст стислим і зв'язним.",
+  "sections": [
+    {
+      "heading": "Загальна ідея: не повторювати, але залишити опору",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Українською ми спокійно кажемо: «Ти прийдеш? Прийду» або «Думаю, так». В англійській так не можна: реченню потрібна **опора**, яка показує, що саме пропущено. Це або слово-замінник (one, do, so, not), або допоміжне дієслово, або частка to."
+        },
+        {
+          "type": "table",
+          "caption": "Основні способи уникнути повтору",
+          "headers": [
+            "Що замінюємо",
+            "Чим",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "Злічуваний іменник",
+              "one / ones",
+              "I don't like this shirt. Have you got a blue one?"
+            ],
+            [
+              "Дієслово або дієслівну групу",
+              "do / does / did, do so",
+              "She plays chess better than I do."
+            ],
+            [
+              "Ціле підрядне речення після think, hope тощо",
+              "so / not",
+              "Will it rain? I hope not."
+            ],
+            [
+              "Дієслівну групу після модального чи допоміжного дієслова",
+              "еліпсис: can, have, will, be",
+              "I haven't read it yet, but I will."
+            ],
+            [
+              "Інфінітивну групу",
+              "еліпсис: to",
+              "Would you like to come? I'd love to."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "One та ones замість іменника",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Після прикметника",
+              "formula": "a / the + adjective + one(s)",
+              "exampleEn": "These boots are worn out. I need some new ones.",
+              "exampleTranslation": "Ці черевики зносилися. Мені потрібні нові."
+            },
+            {
+              "label": "З вказівним словом",
+              "formula": "this / that / which + one",
+              "exampleEn": "Which one would you recommend?",
+              "exampleTranslation": "Який би ви порадили?"
+            },
+            {
+              "label": "З уточненням",
+              "formula": "the one(s) + who / that / with / prepositional phrase",
+              "exampleEn": "The candidates who applied early are the ones we'll interview first.",
+              "exampleTranslation": "Кандидатів, які подали заявки раніше, ми запросимо на співбесіду першими."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "One замінює лише **злічувані** іменники. З незлічуваними прикметник просто залишається без іменника або іменник повторюють: I prefer white wine to red (не red one)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Після присвійних слів one зазвичай не вживають: не my one, а **mine**; не John's one, а **John's**. Сполучення a one без прикметника неможливе: замість I want a one кажуть I want one."
+        }
+      ]
+    },
+    {
+      "heading": "Do, does, did і do so замість дієслова",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо в попередній фразі було смислове дієслово в Present Simple або Past Simple, його замінюють формою **do / does / did**. Так будують порівняння, короткі відповіді та репліки-згоди."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She earns more than her husband does.",
+              "translation": "Вона заробляє більше, ніж її чоловік."
+            },
+            {
+              "en": "\"Who left the door open?\" \"I did, sorry.\"",
+              "translation": "«Хто залишив двері відчиненими?» «Я, вибач»."
+            },
+            {
+              "en": "You said you'd call him. Did you?",
+              "translation": "Ти казав, що зателефонуєш йому. Зателефонував?"
+            },
+            {
+              "en": "The committee was asked to review the policy, and it has since done so.",
+              "translation": "Комітет попросили переглянути політику, що він відтоді й зробив."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Do so** звучить формально й типове для академічних та офіційних текстів. Воно замінює дію, виконану навмисно: He promised to resign and did so the next day. З дієсловами стану (know, like, own) do so не вживають."
+        }
+      ]
+    },
+    {
+      "heading": "So і not після think, hope, expect",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Українське «думаю, так» чи «сподіваюся, ні» перекладається не через yes/no, а через **so** (ствердження) і **not** (заперечення). So і not замінюють ціле підрядне речення."
+        },
+        {
+          "type": "table",
+          "caption": "Ствердження і заперечення",
+          "headers": [
+            "Дієслово",
+            "Так",
+            "Ні (нейтрально)",
+            "Ні (формальніше / інакше)"
+          ],
+          "rows": [
+            [
+              "think",
+              "I think so.",
+              "I don't think so.",
+              "I think not. (книжно)"
+            ],
+            [
+              "expect / suppose / believe",
+              "I expect so.",
+              "I don't expect so.",
+              "I suppose not."
+            ],
+            [
+              "hope",
+              "I hope so.",
+              "I hope not.",
+              "(I don't hope so: помилка)"
+            ],
+            [
+              "be afraid",
+              "I'm afraid so.",
+              "I'm afraid not.",
+              "(I'm not afraid so: помилка)"
+            ],
+            [
+              "guess / imagine",
+              "I guess so.",
+              "I guess not.",
+              "I imagine not."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте пару дієслів, у яких заперечення завжди через not: **hope** і **be afraid**. I hope not, I'm afraid not. З think, expect, believe заперечення природніше переносити на саме дієслово: I don't think so."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Після know і be sure so не ставлять: «Він прийде?» «Я не знаю» буде I don't know, а «Я впевнений» буде I'm sure (he will). Також кажуть I told you so, So it seems, So I've heard."
+        }
+      ]
+    },
+    {
+      "heading": "So do I, Neither do I і So I do",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Згода зі ствердженням",
+              "formula": "So + auxiliary + S",
+              "exampleEn": "\"I've finished the report.\" \"So have I.\"",
+              "exampleTranslation": "«Я закінчив звіт». «Я теж»."
+            },
+            {
+              "label": "Згода із запереченням",
+              "formula": "Neither / Nor + auxiliary + S",
+              "exampleEn": "\"I can't stand jazz.\" \"Neither can I.\"",
+              "exampleTranslation": "«Терпіти не можу джаз». «Я теж»."
+            },
+            {
+              "label": "Здивоване підтвердження",
+              "formula": "So + S + auxiliary",
+              "exampleEn": "\"You're wearing odd socks.\" \"So I am!\"",
+              "exampleTranslation": "«У тебе різні шкарпетки». «І справді!»"
+            },
+            {
+              "label": "Незгода",
+              "formula": "S + auxiliary (з протилежним знаком)",
+              "exampleEn": "\"I don't eat meat.\" \"I do.\"",
+              "exampleTranslation": "«Я не їм м'яса». «А я їм»."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після So і Neither іде **інверсія**, а допоміжне дієслово береться з вихідної фрази: is → so am I, went → so did I, will → so will I. Після neither дієслово стоїть у стверджувальній формі: Neither do I, а не Neither don't I."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У розмові замість цих конструкцій часто кажуть Me too і Me neither (в американському варіанті також Me either). Вони нейтральні й неформальні, але в писемному мовленні краще повна форма."
+        }
+      ]
+    },
+    {
+      "heading": "Еліпсис після допоміжних дієслів і to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Дієслівну групу можна пропустити, залишивши **допоміжне чи модальне дієслово**. Якщо пропущено інфінітив, залишається частка **to**. Без цієї опори англійська фраза звучить обірваною."
+        },
+        {
+          "type": "transform",
+          "title": "Повна форма → еліпсис",
+          "items": [
+            {
+              "from": "I haven't replied to her yet, but I will reply to her.",
+              "to": "I haven't replied to her yet, but I will.",
+              "note": "Залишилося модальне will"
+            },
+            {
+              "from": "\"Are you coming tonight?\" \"I'd love to come tonight.\"",
+              "to": "\"Are you coming tonight?\" \"I'd love to.\"",
+              "note": "Залишається частка to"
+            },
+            {
+              "from": "You can borrow my car if you want to borrow it.",
+              "to": "You can borrow my car if you want (to).",
+              "note": "Після want і like у підрядних з if/when to можна пропустити"
+            },
+            {
+              "from": "He should have warned us, and he could have warned us.",
+              "to": "He should have warned us, and he could have.",
+              "note": "Зберігається весь ланцюжок допоміжних до дієприкметника"
+            },
+            {
+              "from": "She was told to leave, but she refused to leave.",
+              "to": "She was told to leave, but she refused to.",
+              "note": "Після refuse, try, need, mean, plan to обов'язкове"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Якщо пропущена частина стоїть після дієслова **be** як смислового, be треба залишити: She isn't ready, but I am. Не можна: but I."
+        }
+      ]
+    },
+    {
+      "heading": "Пропуск підмета в мовленні та if so / if not",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У неформальному мовленні й листуванні підмет і допоміжне дієслово на початку фрази часто пропускають, якщо зміст зрозумілий із ситуації. Це ознака **розмовного регістру**: в офіційному листі так не пишуть."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Sounds good. See you at eight.",
+              "translation": "Чудово. Побачимося о восьмій."
+            },
+            {
+              "en": "Can't remember his name.",
+              "translation": "Не пам'ятаю, як його звати."
+            },
+            {
+              "en": "Want some coffee?",
+              "translation": "Каву будеш?"
+            },
+            {
+              "en": "Been there, done that.",
+              "translation": "Знаємо, плавали."
+            }
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Умова «якщо так»",
+              "formula": "Question / statement. If so, + clause",
+              "exampleEn": "Do you need a visa? If so, apply at least six weeks in advance.",
+              "exampleTranslation": "Вам потрібна віза? Якщо так, подайте заяву щонайменше за шість тижнів."
+            },
+            {
+              "label": "Умова «якщо ні»",
+              "formula": "Question / statement. If not, + clause",
+              "exampleEn": "Check whether the data are complete; if not, the analysis must be repeated.",
+              "exampleTranslation": "Перевірте, чи повні дані; якщо ні, аналіз доведеться повторити."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "If so та if not нейтральні й чудово працюють у діловому та академічному писемному мовленні. Українське «якщо так» ніколи не перекладається як if yes: лише **if so**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "\"Will he agree?\" \"I think yes.\"",
+      "right": "\"Will he agree?\" \"I think so.\"",
+      "explanation": "Калька з «думаю, так». Після think, hope, expect підрядне речення замінює so, а не yes."
+    },
+    {
+      "wrong": "\"Is it going to rain?\" \"I don't hope so.\"",
+      "right": "\"Is it going to rain?\" \"I hope not.\"",
+      "explanation": "З hope і be afraid заперечення виражається лише через not після дієслова."
+    },
+    {
+      "wrong": "\"I don't like horror films.\" \"Me too.\"",
+      "right": "\"I don't like horror films.\" \"Neither do I.\" / \"Me neither.\"",
+      "explanation": "Українське «я теж» пасує до обох випадків, але в англійській згода із запереченням вимагає neither, nor або me neither."
+    },
+    {
+      "wrong": "\"Can you help me tomorrow?\" \"Yes, I'd love.\"",
+      "right": "\"Can you help me tomorrow?\" \"Yes, I'd love to.\"",
+      "explanation": "Коли пропускається інфінітив, частка to залишається. Порівняйте українське «Із задоволенням» зовсім без дієслова."
+    },
+    {
+      "wrong": "This dress is too short. Show me the longer.",
+      "right": "This dress is too short. Show me the longer one.",
+      "explanation": "Прикметник в англійській не може стояти замість злічуваного іменника: потрібна заміна one."
+    },
+    {
+      "wrong": "Do you need a receipt? If yes, please ask the cashier.",
+      "right": "Do you need a receipt? If so, please ask the cashier.",
+      "explanation": "Калька з «якщо так». Правильний вислів: if so (і if not для заперечення)."
+    }
+  ],
+  "related": [
+    "inversion",
+    "discourse_markers",
+    "registers",
+    "question_tags"
+  ]
+}

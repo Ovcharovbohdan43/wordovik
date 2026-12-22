@@ -1,0 +1,299 @@
+{
+  "localName": "Нулевое и первое условное предложение (Zero and First Conditional)",
+  "summary": "Условные предложения говорят, что происходит или произойдёт при каком-то условии. Zero Conditional описывает факты и общие истины (если нагреть лёд, он тает). First Conditional описывает реальные ситуации в будущем (если пойдёт дождь, я останусь дома).",
+  "sections": [
+    {
+      "heading": "Две части условного предложения",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Условное предложение состоит из двух частей: **условие** (часть с if) и **результат** (главная часть). Части можно менять местами, смысл не меняется."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If it rains, we stay at home.",
+              "translation": "Если идёт дождь, мы сидим дома."
+            },
+            {
+              "en": "We stay at home if it rains.",
+              "translation": "Мы сидим дома, если идёт дождь."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Zero Conditional: факты и общие истины",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Zero Conditional используют, когда результат **всегда** наступает при этом условии: законы природы, научные факты, привычки, правила. В обеих частях стоит **Present Simple**."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Факт или общая истина",
+              "formula": "If + S + Present Simple, S + Present Simple",
+              "exampleEn": "If you heat ice, it melts.",
+              "exampleTranslation": "Если нагреть лёд, он тает."
+            },
+            {
+              "label": "Привычка",
+              "formula": "If + S + Present Simple, S + Present Simple",
+              "exampleEn": "If I drink coffee at night, I can't sleep.",
+              "exampleTranslation": "Если я пью кофе вечером, я не могу уснуть."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В Zero Conditional if можно заменить на **when** (когда), и смысл почти не изменится: If you mix red and white, you get pink = When you mix red and white, you get pink."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If you don't water plants, they die.",
+              "translation": "Если не поливать растения, они погибают."
+            },
+            {
+              "en": "If my son is ill, he stays in bed all day.",
+              "translation": "Когда сын болеет, он весь день лежит в постели."
+            },
+            {
+              "en": "Water boils if you heat it to 100 degrees.",
+              "translation": "Вода кипит, если нагреть её до 100 градусов."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "First Conditional: реальное будущее",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "First Conditional говорит о **конкретной ситуации в будущем**, которая вполне может случиться. В части с if стоит **Present Simple**, а в главной части **will + V**."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "If + S + Present Simple, S + will + V",
+              "exampleEn": "If it rains tomorrow, I'll take a taxi.",
+              "exampleTranslation": "Если завтра будет дождь, я возьму такси."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "If + S + don't/doesn't + V, S + won't + V",
+              "exampleEn": "If you don't hurry, you'll miss the bus.",
+              "exampleTranslation": "Если не поторопишься, опоздаешь на автобус."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "What will + S + V + if + S + Present Simple?",
+              "exampleEn": "What will you do if the shop is closed?",
+              "exampleTranslation": "Что ты будешь делать, если магазин будет закрыт?"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "If I finish work early, I'll call you: условие и результат оба в будущем",
+          "events": [
+            {
+              "label": "Сейчас: говорим о планах",
+              "start": 0,
+              "end": 0
+            },
+            {
+              "label": "I finish work early",
+              "start": 3,
+              "end": 3
+            },
+            {
+              "label": "I'll call you",
+              "start": 5,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Вместо will в главной части можно использовать can, may, must или повелительное наклонение: If you see Anna, tell her to call me. (Если увидишь Анну, скажи ей позвонить мне.)"
+        }
+      ]
+    },
+    {
+      "heading": "Zero или First?",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Сравнение двух типов",
+          "headers": [
+            "",
+            "Zero Conditional",
+            "First Conditional"
+          ],
+          "rows": [
+            [
+              "Смысл",
+              "всегда так бывает",
+              "может случиться один раз в будущем"
+            ],
+            [
+              "Часть с if",
+              "Present Simple",
+              "Present Simple"
+            ],
+            [
+              "Главная часть",
+              "Present Simple",
+              "will + V"
+            ],
+            [
+              "Пример",
+              "If I'm tired, I go to bed early.",
+              "If I'm tired tonight, I'll go to bed early."
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Какой тип выбрать?",
+          "steps": [
+            {
+              "condition": "Это факт, закон природы или то, что бывает всегда",
+              "result": "Zero: Present Simple + Present Simple",
+              "exampleEn": "If you press this button, the light goes on."
+            },
+            {
+              "condition": "Это конкретная возможная ситуация в будущем",
+              "result": "First: Present Simple + will + V",
+              "exampleEn": "If you press this button, the alarm will start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Главное правило: никакого will после if",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В русском мы говорим «если завтра **будет** дождь», но в английском после if будущее время **не ставится**. Будущее показывает только главная часть: If it **rains** tomorrow, we**'ll** stay at home."
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "То же правило действует после слов времени и условия: **when** (когда), **as soon as** (как только), **unless** (если не), **before**, **after**, **until**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'll call you when I get home.",
+              "translation": "Я позвоню тебе, когда приду домой."
+            },
+            {
+              "en": "As soon as she arrives, we'll start dinner.",
+              "translation": "Как только она приедет, мы начнём ужинать."
+            },
+            {
+              "en": "We'll go to the beach unless it rains.",
+              "translation": "Мы пойдём на пляж, если не будет дождя."
+            },
+            {
+              "en": "I won't leave until you come back.",
+              "translation": "Я не уйду, пока ты не вернёшься."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Unless** = if not. Поэтому после unless глагол обычно утвердительный: unless you hurry = if you don't hurry."
+        }
+      ]
+    },
+    {
+      "heading": "Запятая",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если предложение **начинается с if** (или when, unless, as soon as), после этой части ставим **запятую**. Если if стоит в середине, запятая обычно не нужна."
+        },
+        {
+          "type": "transform",
+          "title": "Меняем порядок частей",
+          "items": [
+            {
+              "from": "If you're hungry, I'll make a sandwich.",
+              "to": "I'll make a sandwich if you're hungry.",
+              "note": "if в середине: запятая не нужна"
+            },
+            {
+              "from": "When the film ends, I'll go to bed.",
+              "to": "I'll go to bed when the film ends.",
+              "note": "when в середине: запятая не нужна"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В русском запятая стоит всегда, а в английском только когда if-часть идёт первой."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If it will rain tomorrow, I will stay at home.",
+      "right": "If it rains tomorrow, I will stay at home.",
+      "explanation": "После if нельзя использовать will, даже если речь о будущем. В русском «будет дождь», в английском Present Simple."
+    },
+    {
+      "wrong": "I'll text you when I will arrive.",
+      "right": "I'll text you when I arrive.",
+      "explanation": "После when, as soon as, before, until будущее тоже выражается через Present Simple."
+    },
+    {
+      "wrong": "Unless you don't study, you won't pass the exam.",
+      "right": "Unless you study, you won't pass the exam.",
+      "explanation": "Unless уже значит «если не», второе отрицание не нужно."
+    },
+    {
+      "wrong": "If you will heat water to 100 degrees, it will boil.",
+      "right": "If you heat water to 100 degrees, it boils.",
+      "explanation": "Это научный факт, поэтому используем Zero Conditional: Present Simple в обеих частях."
+    },
+    {
+      "wrong": "If he come, we will start.",
+      "right": "If he comes, we will start.",
+      "explanation": "В Present Simple с he, she, it нужно окончание -s."
+    },
+    {
+      "wrong": "I will be happy, if you come to my party.",
+      "right": "I will be happy if you come to my party.",
+      "explanation": "Когда if-часть стоит второй, запятая обычно не нужна (в отличие от русского)."
+    }
+  ],
+  "related": [
+    "present_simple",
+    "future_simple",
+    "second_conditional",
+    "future_forms"
+  ]
+}

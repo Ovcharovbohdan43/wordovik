@@ -1,0 +1,428 @@
+{
+  "localName": "Существительные: множественное число, исчисляемые и неисчисляемые",
+  "summary": "В английском почти все существительные получают окончание **-s** во множественном числе, но есть правила написания, произношения и несколько слов-исключений. Кроме того, одни существительные можно посчитать (one apple, two apples), а другие нельзя (water, money). Для них используют единицы: a bottle of water, a piece of advice.",
+  "sections": [
+    {
+      "heading": "Обычное множественное число: -s и -es",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Чтобы сказать «много», к существительному обычно добавляют **-s**: one book, two books. Если слово заканчивается на s, ss, sh, ch, x, z, добавляют **-es**, потому что так легче произнести."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Большинство слов",
+              "formula": "noun + s",
+              "exampleEn": "I have two cats.",
+              "exampleTranslation": "У меня две кошки."
+            },
+            {
+              "label": "После s, ss, sh, ch, x, z",
+              "formula": "noun + es",
+              "exampleEn": "There are three boxes on the table.",
+              "exampleTranslation": "На столе три коробки."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Правила написания",
+          "headers": [
+            "Слово заканчивается на",
+            "Что делаем",
+            "Примеры"
+          ],
+          "rows": [
+            [
+              "большинство букв",
+              "+ s",
+              "book → books, car → cars"
+            ],
+            [
+              "s, ss, sh, ch, x, z",
+              "+ es",
+              "bus → buses, dish → dishes, watch → watches"
+            ],
+            [
+              "согласная + y",
+              "y → ies",
+              "city → cities, baby → babies"
+            ],
+            [
+              "гласная + y",
+              "+ s",
+              "boy → boys, day → days"
+            ],
+            [
+              "f / fe",
+              "→ ves",
+              "leaf → leaves, knife → knives, wife → wives"
+            ],
+            [
+              "o (некоторые слова)",
+              "+ es",
+              "potato → potatoes, tomato → tomatoes"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Есть исключения: roof → roofs, photo → photos, piano → pianos. Если сомневаетесь, проверьте слово в словаре."
+        }
+      ]
+    },
+    {
+      "heading": "Как произносить окончание: /s/, /z/, /ɪz/",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Окончание пишется одинаково, но звучит по-разному. Всё зависит от последнего звука слова."
+        },
+        {
+          "type": "table",
+          "caption": "Три варианта произношения",
+          "headers": [
+            "Звук",
+            "Когда",
+            "Примеры"
+          ],
+          "rows": [
+            [
+              "/s/",
+              "после глухих звуков /p/, /t/, /k/, /f/",
+              "cups, cats, books, chiefs"
+            ],
+            [
+              "/z/",
+              "после звонких звуков и гласных",
+              "dogs, pens, days, trees"
+            ],
+            [
+              "/ɪz/",
+              "после /s/, /z/, /ʃ/, /tʃ/, /dʒ/",
+              "buses, boxes, watches, pages"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Слог **/ɪz/** добавляется, когда слово само кончается на шипящий или свистящий звук. Сравните: page (один слог), pages (два слога)."
+        }
+      ]
+    },
+    {
+      "heading": "Неправильное множественное число",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Некоторые частые слова меняются по-особому. Их нужно просто запомнить."
+        },
+        {
+          "type": "table",
+          "caption": "Самые нужные исключения",
+          "headers": [
+            "Один",
+            "Много",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "man",
+              "men",
+              "мужчина, мужчины"
+            ],
+            [
+              "woman",
+              "women",
+              "женщина, женщины"
+            ],
+            [
+              "child",
+              "children",
+              "ребёнок, дети"
+            ],
+            [
+              "person",
+              "people",
+              "человек, люди"
+            ],
+            [
+              "tooth",
+              "teeth",
+              "зуб, зубы"
+            ],
+            [
+              "foot",
+              "feet",
+              "ступня, ступни"
+            ],
+            [
+              "mouse",
+              "mice",
+              "мышь, мыши"
+            ],
+            [
+              "sheep",
+              "sheep",
+              "овца, овцы"
+            ],
+            [
+              "fish",
+              "fish",
+              "рыба, рыбы"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She has two children.",
+              "translation": "У неё двое детей."
+            },
+            {
+              "en": "There are five people in the room.",
+              "translation": "В комнате пять человек."
+            },
+            {
+              "en": "I can see ten sheep.",
+              "translation": "Я вижу десять овец."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В словах **women** первый слог звучит как /ɪ/: /ˈwɪmɪn/. А **people** уже значит «люди», поэтому peoples не говорят."
+        }
+      ]
+    },
+    {
+      "heading": "Исчисляемые и неисчисляемые существительные",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Исчисляемые** (countable) можно посчитать: an apple, two apples. **Неисчисляемые** (uncountable) посчитать нельзя: water, money, music. У них нет формы с -s и нельзя ставить a/an."
+        },
+        {
+          "type": "table",
+          "caption": "Сравнение",
+          "headers": [
+            "",
+            "Countable",
+            "Uncountable"
+          ],
+          "rows": [
+            [
+              "Примеры",
+              "apple, chair, idea, dollar",
+              "water, money, advice, information, furniture, bread"
+            ],
+            [
+              "a / an",
+              "an apple",
+              "нельзя: water, а не a water"
+            ],
+            [
+              "Множественное число",
+              "apples",
+              "нет: money, а не moneys"
+            ],
+            [
+              "Глагол",
+              "The apples are fresh.",
+              "The water is cold."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Русские «деньги», «советы», «мебель» не совпадают с английскими. **money, advice, information, furniture, news, hair** неисчисляемые, и глагол после них стоит в единственном числе: The money is on the table."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Money isn't everything.",
+              "translation": "Деньги не главное."
+            },
+            {
+              "en": "Thank you for the information.",
+              "translation": "Спасибо за информацию."
+            },
+            {
+              "en": "The furniture in this room is new.",
+              "translation": "Мебель в этой комнате новая."
+            },
+            {
+              "en": "Your hair is beautiful.",
+              "translation": "У тебя красивые волосы."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Как посчитать неисчисляемое: a piece of, a bottle of",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если нужно посчитать неисчисляемое, используйте слово-единицу: бутылка, чашка, кусок. Во множественное число ставится **единица**, а не само слово."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Одна порция",
+              "formula": "a + unit + of + noun",
+              "exampleEn": "Can I have a cup of tea?",
+              "exampleTranslation": "Можно мне чашку чая?"
+            },
+            {
+              "label": "Несколько порций",
+              "formula": "number + units + of + noun",
+              "exampleEn": "I buy two bottles of water every day.",
+              "exampleTranslation": "Я каждый день покупаю две бутылки воды."
+            },
+            {
+              "label": "Совет, информация, мебель",
+              "formula": "a piece of + noun",
+              "exampleEn": "He gave me a good piece of advice.",
+              "exampleTranslation": "Он дал мне хороший совет."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Частые единицы",
+          "headers": [
+            "Единица",
+            "С чем",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "a bottle of",
+              "water, milk, juice",
+              "бутылка"
+            ],
+            [
+              "a cup of",
+              "tea, coffee",
+              "чашка"
+            ],
+            [
+              "a glass of",
+              "water, milk, juice",
+              "стакан"
+            ],
+            [
+              "a piece of",
+              "advice, information, furniture, cake",
+              "штука, кусок (часто не переводится)"
+            ],
+            [
+              "a slice of",
+              "bread, pizza, cheese",
+              "ломтик, кусочек"
+            ],
+            [
+              "a loaf of",
+              "bread",
+              "буханка"
+            ],
+            [
+              "a kilo of",
+              "rice, sugar, apples",
+              "килограмм"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать форму",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Можно ли сказать a/an или добавить -s?",
+          "steps": [
+            {
+              "condition": "Предмет можно посчитать, и он один",
+              "result": "a / an + noun",
+              "exampleEn": "I have a car."
+            },
+            {
+              "condition": "Предмет можно посчитать, и их несколько",
+              "result": "noun + s / es (или особая форма)",
+              "exampleEn": "I have two cars."
+            },
+            {
+              "condition": "Предмет нельзя посчитать (жидкость, деньги, информация)",
+              "result": "noun без a/an и без -s",
+              "exampleEn": "I need water."
+            },
+            {
+              "condition": "Нужно посчитать неисчисляемое",
+              "result": "a bottle of / a piece of + noun",
+              "exampleEn": "I need a bottle of water."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Спросите себя: можно ли сказать «один, два, три»? Одна вода, две воды: странно. Значит, **water** неисчисляемое."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Can you give me some informations?",
+      "right": "Can you give me some information?",
+      "explanation": "Information неисчисляемое, окончания -s у него нет, хотя в русском бывает «сведения» во множественном числе."
+    },
+    {
+      "wrong": "She gave me a good advice.",
+      "right": "She gave me some good advice. / She gave me a good piece of advice.",
+      "explanation": "Advice неисчисляемое: нельзя a advice или advices. Один совет: a piece of advice."
+    },
+    {
+      "wrong": "The money are on the table.",
+      "right": "The money is on the table.",
+      "explanation": "В русском «деньги» во множественном числе, а money в английском неисчисляемое, поэтому глагол is."
+    },
+    {
+      "wrong": "We bought new furnitures.",
+      "right": "We bought new furniture.",
+      "explanation": "Furniture всегда без -s. Чтобы посчитать: a piece of furniture, two pieces of furniture."
+    },
+    {
+      "wrong": "I have two childs.",
+      "right": "I have two children.",
+      "explanation": "Child имеет особую форму множественного числа: children. Так же man/men, person/people."
+    },
+    {
+      "wrong": "I have three book.",
+      "right": "I have three books.",
+      "explanation": "После числа больше одного существительное всегда во множественном числе, даже если число уже показывает количество."
+    }
+  ],
+  "related": [
+    "articles_basics",
+    "quantifiers",
+    "there_is_there_are",
+    "to_be"
+  ]
+}

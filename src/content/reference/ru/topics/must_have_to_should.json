@@ -1,0 +1,311 @@
+{
+  "localName": "Must, have to, should: долженствование и советы",
+  "summary": "Эти глаголы помогают сказать, что нужно сделать, что запрещено и что лучше сделать. Must и have to выражают обязанность, mustn't означает запрет, don't have to говорит, что делать необязательно, а should нужен для советов.",
+  "sections": [
+    {
+      "heading": "Как строятся must, have to и should",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Must** и **should** не меняются: у них нет окончания -s, и после них идёт глагол без to. **Have to** ведёт себя как обычный глагол: has to с he/she/it, вопросы и отрицания с do/does."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Must",
+              "formula": "S + must + V",
+              "exampleEn": "I must call my mum tonight.",
+              "exampleTranslation": "Я должен позвонить маме сегодня вечером."
+            },
+            {
+              "label": "Have to",
+              "formula": "S + have to / has to + V",
+              "exampleEn": "She has to wear a uniform at work.",
+              "exampleTranslation": "Ей приходится носить форму на работе."
+            },
+            {
+              "label": "Should",
+              "formula": "S + should + V",
+              "exampleEn": "You should drink more water.",
+              "exampleTranslation": "Тебе стоит пить больше воды."
+            },
+            {
+              "label": "Вопрос с have to",
+              "formula": "Do/Does + S + have to + V?",
+              "exampleEn": "Do we have to pay for the bus?",
+              "exampleTranslation": "Нам нужно платить за автобус?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Формы в настоящем времени",
+          "headers": [
+            "",
+            "must",
+            "have to",
+            "should"
+          ],
+          "rows": [
+            [
+              "I / you / we / they",
+              "must go",
+              "have to go",
+              "should go"
+            ],
+            [
+              "he / she / it",
+              "must go",
+              "has to go",
+              "should go"
+            ],
+            [
+              "Отрицание",
+              "mustn't go",
+              "don't / doesn't have to go",
+              "shouldn't go"
+            ],
+            [
+              "Вопрос",
+              "Must I go?",
+              "Do I have to go?",
+              "Should I go?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Must или have to: чьё это правило?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В утверждениях оба глагола значат «должен», но есть разница. **Must** часто выражает мнение или решение говорящего: я сам считаю, что это нужно. **Have to** говорит о правиле извне: закон, работа, расписание, обстоятельства."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I must stop eating so much sugar.",
+              "translation": "Мне надо перестать есть столько сахара. (я сам так решил)"
+            },
+            {
+              "en": "You must see this film, it's great!",
+              "translation": "Ты обязательно должен посмотреть этот фильм, он отличный!"
+            },
+            {
+              "en": "I have to get up at six because my train leaves at seven.",
+              "translation": "Мне приходится вставать в шесть, потому что поезд уходит в семь."
+            },
+            {
+              "en": "In the UK, you have to drive on the left.",
+              "translation": "В Великобритании нужно ездить по левой стороне."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В разговорной речи **have to** звучит естественнее и встречается чаще. Must часто видно на письме: в правилах, объявлениях, инструкциях (Passengers must show their tickets)."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Подсказка: must похоже на «я считаю, надо», а have to на «приходится, так требуют»."
+        }
+      ]
+    },
+    {
+      "heading": "Главная ловушка: mustn't и don't have to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В отрицании эти глаголы расходятся полностью. **Mustn't** = нельзя, запрещено. **Don't have to** = не нужно, необязательно (можно, но не обязательно)."
+        },
+        {
+          "type": "table",
+          "caption": "Сравните значения",
+          "headers": [
+            "Форма",
+            "Значение",
+            "Пример",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "mustn't",
+              "нельзя, запрещено",
+              "You mustn't smoke here.",
+              "Здесь нельзя курить."
+            ],
+            [
+              "don't have to",
+              "не обязательно",
+              "You don't have to come early.",
+              "Тебе не обязательно приходить рано."
+            ],
+            [
+              "shouldn't",
+              "не стоит (совет)",
+              "You shouldn't eat so late.",
+              "Тебе не стоит есть так поздно."
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Какое отрицание выбрать?",
+          "steps": [
+            {
+              "condition": "Это запрещено, делать нельзя",
+              "result": "mustn't",
+              "exampleEn": "You mustn't use your phone in the exam."
+            },
+            {
+              "condition": "Можно делать, но нет необходимости",
+              "result": "don't / doesn't have to",
+              "exampleEn": "It's Sunday, so I don't have to work."
+            },
+            {
+              "condition": "Это плохая идея, я советую не делать",
+              "result": "shouldn't",
+              "exampleEn": "You shouldn't stay up so late."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Should и shouldn't: советы",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Should** мягче, чем must и have to. Это не обязанность, а совет или мнение: «стоит», «следует», «лучше бы». Чтобы попросить совета, используйте вопрос Should I...?"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You look tired. You should go to bed.",
+              "translation": "Ты выглядишь усталым. Тебе стоит лечь спать."
+            },
+            {
+              "en": "You shouldn't drive so fast.",
+              "translation": "Не стоит ездить так быстро."
+            },
+            {
+              "en": "What should I wear to the party?",
+              "translation": "Что мне надеть на вечеринку?"
+            },
+            {
+              "en": "I think we should take a taxi.",
+              "translation": "Думаю, нам лучше взять такси."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Шкала силы: should (совет) < have to / must (обязанность). Чтобы смягчить совет, добавьте I think: I think you should see a doctor."
+        }
+      ]
+    },
+    {
+      "heading": "Прошлое: had to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У must нет формы прошедшего времени. Для прошлого и must, и have to используем **had to**. Отрицание: didn't have to (не нужно было), вопрос: Did you have to...?"
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "S + had to + V",
+              "exampleEn": "I had to work late yesterday.",
+              "exampleTranslation": "Вчера мне пришлось работать допоздна."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + didn't have to + V",
+              "exampleEn": "We didn't have to wait long.",
+              "exampleTranslation": "Нам не пришлось долго ждать."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "Did + S + have to + V?",
+              "exampleEn": "Did you have to show your passport?",
+              "exampleTranslation": "Тебе пришлось показывать паспорт?"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Настоящее в прошлое",
+          "items": [
+            {
+              "from": "I must finish this report.",
+              "to": "I had to finish the report.",
+              "note": "must → had to"
+            },
+            {
+              "from": "She has to take the bus.",
+              "to": "She had to take the bus.",
+              "note": "has to → had to"
+            },
+            {
+              "from": "We don't have to pay.",
+              "to": "We didn't have to pay.",
+              "note": "don't have to → didn't have to"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You don't have to smoke here, it's a hospital.",
+      "right": "You mustn't smoke here, it's a hospital.",
+      "explanation": "«Нельзя» по-английски mustn't. Don't have to значит «не обязательно», это совсем другой смысл."
+    },
+    {
+      "wrong": "You mustn't bring food, we have a lot.",
+      "right": "You don't have to bring food, we have a lot.",
+      "explanation": "Русское «не надо» здесь значит «нет необходимости», поэтому нужно don't have to, а не запрет mustn't."
+    },
+    {
+      "wrong": "She musts go now.",
+      "right": "She must go now.",
+      "explanation": "Must и should не получают окончание -s. Зато have to меняется: she has to."
+    },
+    {
+      "wrong": "You should to see a doctor.",
+      "right": "You should see a doctor.",
+      "explanation": "После must и should глагол идёт без to, в отличие от have to."
+    },
+    {
+      "wrong": "Yesterday I must stay at home.",
+      "right": "Yesterday I had to stay at home.",
+      "explanation": "У must нет прошедшей формы. В прошлом используйте had to."
+    },
+    {
+      "wrong": "Have you to work on Saturday?",
+      "right": "Do you have to work on Saturday?",
+      "explanation": "Have to образует вопросы и отрицания через do/does/did, как обычный глагол."
+    }
+  ],
+  "related": [
+    "can_cant",
+    "imperative",
+    "present_simple",
+    "past_simple"
+  ]
+}

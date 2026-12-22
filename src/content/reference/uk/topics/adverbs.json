@@ -1,0 +1,346 @@
+{
+  "localName": "Прислівники способу дії та частотності",
+  "summary": "Прислівники способу дії відповідають на питання «як?» (quickly, well, hard), а прислівники частотності на питання «як часто?» (always, usually, never). Тут ви дізнаєтеся, як утворити прислівник від прикметника, чим відрізняється good від well і де ставити always та never у реченні.",
+  "sections": [
+    {
+      "heading": "Як утворити прислівник: -ly",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Прикметник описує предмет або людину (a **quick** answer), а прислівник описує дію (answer **quickly**). Найчастіше прислівник утворюється так: прикметник + **-ly**."
+        },
+        {
+          "type": "table",
+          "caption": "Правила написання -ly",
+          "headers": [
+            "Прикметник",
+            "Правило",
+            "Прислівник"
+          ],
+          "rows": [
+            [
+              "slow, quiet, careful",
+              "просто + -ly",
+              "slowly, quietly, carefully"
+            ],
+            [
+              "easy, happy, noisy",
+              "приголосна + y: y змінюється на i + ly",
+              "easily, happily, noisily"
+            ],
+            [
+              "gentle, terrible, possible",
+              "-le: e змінюється на y",
+              "gently, terribly, possibly"
+            ],
+            [
+              "automatic, basic",
+              "-ic: + ally",
+              "automatically, basically"
+            ],
+            [
+              "true, full",
+              "винятки",
+              "truly, fully"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Please speak slowly.",
+              "translation": "Будь ласка, говоріть повільно."
+            },
+            {
+              "en": "She passed the test easily.",
+              "translation": "Вона легко склала тест."
+            },
+            {
+              "en": "He closed the door quietly.",
+              "translation": "Він тихо зачинив двері."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Не кожне слово на -ly є прислівником: **friendly, lovely, lonely, ugly** це прикметники. Не можна сказати «friendlily», кажуть **in a friendly way**."
+        }
+      ]
+    },
+    {
+      "heading": "Неправильні прислівники: fast, hard, well",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У деяких прислівників форма збігається з прикметником: **fast, hard, early, late**. А прислівник від good зовсім інше слово: **well**."
+        },
+        {
+          "type": "table",
+          "caption": "Прикметник і прислівник",
+          "headers": [
+            "Прикметник",
+            "Прислівник",
+            "Приклад із прислівником"
+          ],
+          "rows": [
+            [
+              "good",
+              "well",
+              "She sings well."
+            ],
+            [
+              "fast",
+              "fast",
+              "He drives fast."
+            ],
+            [
+              "hard",
+              "hard",
+              "They work hard."
+            ],
+            [
+              "early",
+              "early",
+              "I get up early."
+            ],
+            [
+              "late",
+              "late",
+              "The bus came late."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Слів «fastly» і «goodly» в англійській немає. Кажемо просто **fast** і **well**."
+        }
+      ]
+    },
+    {
+      "heading": "Hard чи hardly, late чи lately",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Іноді -ly повністю змінює значення. **Hard** означає «старанно, сильно», а **hardly** означає «ледве, майже не». **Late** означає «пізно», а **lately** означає «останнім часом»."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I work hard every day.",
+              "translation": "Я старанно працюю щодня."
+            },
+            {
+              "en": "I can hardly hear you.",
+              "translation": "Я тебе майже не чую."
+            },
+            {
+              "en": "She hardly eats meat.",
+              "translation": "Вона майже не їсть м'яса."
+            },
+            {
+              "en": "He came home late.",
+              "translation": "Він прийшов додому пізно."
+            },
+            {
+              "en": "I haven't seen him lately.",
+              "translation": "Останнім часом я його не бачив."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Hardly вже звучить як заперечення, тому **not** із ним не потрібне: I can hardly hear, а не «I can't hardly hear»."
+        }
+      ]
+    },
+    {
+      "heading": "Прикметник чи прислівник після дієслова",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після звичайних дієслів дії (play, speak, drive, work) ставимо **прислівник**. Але після дієслів стану та сприйняття (**be, look, feel, sound, smell, taste, seem, become**) ставимо **прикметник**, бо він описує підмет, а не дію."
+        },
+        {
+          "type": "steps",
+          "title": "Good чи well?",
+          "steps": [
+            {
+              "condition": "Описуємо, як виконується дія",
+              "result": "наречие (well, quickly)",
+              "exampleEn": "He plays football well."
+            },
+            {
+              "condition": "Після be, look, feel, sound, smell, taste, seem",
+              "result": "прилагательное (good, nice)",
+              "exampleEn": "This soup smells good."
+            },
+            {
+              "condition": "Говоримо про здоров'я: «я добре почуваюся»",
+              "result": "well (здесь это прилагательное «здоров»)",
+              "exampleEn": "I'm not very well today."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You look great!",
+              "translation": "Ти чудово виглядаєш!"
+            },
+            {
+              "en": "That sounds interesting.",
+              "translation": "Звучить цікаво."
+            },
+            {
+              "en": "She speaks English fluently.",
+              "translation": "Вона вільно розмовляє англійською."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Українською ми кажемо «виглядає добре», «пахне смачно» (прислівник), а англійською потрібен прикметник: **looks good**, **smells delicious**."
+        }
+      ]
+    },
+    {
+      "heading": "Прислівники частотності",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Ці прислівники показують, як часто щось відбувається. Зазвичай їх уживають із Present Simple, коли йдеться про звички."
+        },
+        {
+          "type": "table",
+          "caption": "Від «завжди» до «ніколи»",
+          "headers": [
+            "Прислівник",
+            "Переклад",
+            "Приблизно"
+          ],
+          "rows": [
+            [
+              "always",
+              "завжди",
+              "100%"
+            ],
+            [
+              "usually",
+              "зазвичай",
+              "90%"
+            ],
+            [
+              "often",
+              "часто",
+              "70%"
+            ],
+            [
+              "sometimes",
+              "іноді",
+              "50%"
+            ],
+            [
+              "rarely / seldom",
+              "рідко",
+              "10%"
+            ],
+            [
+              "never",
+              "ніколи",
+              "0%"
+            ]
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Зі звичайним дієсловом: перед дієсловом",
+              "formula": "S + always/never + V",
+              "exampleEn": "I usually walk to work.",
+              "exampleTranslation": "Я зазвичай ходжу на роботу пішки."
+            },
+            {
+              "label": "З to be: після am/is/are",
+              "formula": "S + am/is/are + always/never",
+              "exampleEn": "She is always late.",
+              "exampleTranslation": "Вона завжди запізнюється."
+            },
+            {
+              "label": "З допоміжним або модальним дієсловом: після нього",
+              "formula": "S + don't/can/will + often + V",
+              "exampleEn": "I don't often eat out.",
+              "exampleTranslation": "Я нечасто їм поза домом."
+            },
+            {
+              "label": "Питання",
+              "formula": "Do/Does + S + ever/often + V?",
+              "exampleEn": "Do you ever play tennis?",
+              "exampleTranslation": "Ти колись граєш у теніс?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте: **перед** звичайним дієсловом, але **після** be. Sometimes і usually можна також поставити на початок: Sometimes I cook dinner."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Never вже заперечне: I never drink coffee (не «I don't never drink»). Такі вирази, як **every day, once a week, twice a month**, ставляться в кінець речення: I go swimming twice a week."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He speaks English very good.",
+      "right": "He speaks English very well.",
+      "explanation": "Speak це дієслово дії, тому потрібен прислівник well, а не прикметник good."
+    },
+    {
+      "wrong": "You look very well in this dress.",
+      "right": "You look very good in this dress.",
+      "explanation": "Після look ставимо прикметник, хоча українською кажемо «виглядаєш добре»."
+    },
+    {
+      "wrong": "I always am tired after work.",
+      "right": "I am always tired after work.",
+      "explanation": "З дієсловом to be прислівник частотності стоїть після нього."
+    },
+    {
+      "wrong": "I go always to the gym on Monday.",
+      "right": "I always go to the gym on Monday.",
+      "explanation": "В українській порядок слів вільний, а в англійській прислівник частотності ставиться перед звичайним дієсловом."
+    },
+    {
+      "wrong": "He works hardly, he is very tired.",
+      "right": "He works hard, he is very tired.",
+      "explanation": "Hardly означає «майже не». «Старанно працювати» це work hard."
+    },
+    {
+      "wrong": "I don't never eat fast food.",
+      "right": "I never eat fast food.",
+      "explanation": "В англійській лише одне заперечення: never вже заперечне, don't не потрібне."
+    }
+  ],
+  "related": [
+    "present_simple",
+    "word_order",
+    "comparison_of_adjectives",
+    "to_be"
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "localName": "Умовні речення без if",
+  "summary": "В офіційному мовленні та в документах умову часто виражають без if: за допомогою інверсії (Should you require..., Were I to..., Had it not been for...) або сполучників на кшталт provided that, unless, as long as, but for. Такі конструкції звучать стриманіше й офіційніше, а деякі з них додають відтінки: суворої умови, гіпотези, ввічливої пропозиції допомоги.",
+  "sections": [
+    {
+      "heading": "Три умови з інверсією: Should, Were, Had",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В офіційній англійській if можна пропустити, а допоміжне дієслово поставити перед підметом. Так працюють лише три слова: **should**, **were** і **had**. Зміст речення не змінюється, змінюється регістр: фраза звучить книжно, офіційно, іноді підкреслено ввічливо."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Малоймовірне майбутнє (замість First Conditional)",
+              "formula": "Should + S + V, ...",
+              "exampleEn": "Should you require any further information, please do not hesitate to contact me.",
+              "exampleTranslation": "Якщо вам знадобиться додаткова інформація, будь ласка, звертайтеся."
+            },
+            {
+              "label": "Гіпотеза про теперішнє чи майбутнє (замість Second Conditional)",
+              "formula": "Were + S + to V / Were + S + ..., S + would + V",
+              "exampleEn": "Were the government to raise taxes, consumer spending would fall sharply.",
+              "exampleTranslation": "Якби уряд підвищив податки, споживчі витрати різко скоротилися б."
+            },
+            {
+              "label": "Нереальне минуле (замість Third Conditional)",
+              "formula": "Had + S + V3, S + would have + V3",
+              "exampleEn": "Had we known about the delay, we would have rebooked our flights.",
+              "exampleTranslation": "Якби ми знали про затримку, ми б поміняли квитки."
+            },
+            {
+              "label": "Змішаний тип",
+              "formula": "Had + S + V3, S + would + V",
+              "exampleEn": "Had I accepted that offer, I would be living in Berlin now.",
+              "exampleTranslation": "Якби я тоді прийняв ту пропозицію, зараз жив би в Берліні."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Після умови з інверсією головна частина будується як звичайно: will або наказовий спосіб після **Should**, would після **Were**, would have після **Had**. Інверсія буває лише в підрядній частині."
+        }
+      ]
+    },
+    {
+      "heading": "Огляд: звичайна форма та інверсія",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Як умови з if перетворюються на інверсію",
+          "headers": [
+            "Тип",
+            "З if",
+            "Без if (інверсія)",
+            "Відтінок"
+          ],
+          "rows": [
+            [
+              "First",
+              "If you need help, call me.",
+              "Should you need help, call me.",
+              "Умова малоймовірна, тон ввічливий, сервісний"
+            ],
+            [
+              "Second (be)",
+              "If I were in your position, I would resign.",
+              "Were I in your position, I would resign.",
+              "Книжний, розважливий"
+            ],
+            [
+              "Second (to + V)",
+              "If the deal fell through, we would lose millions.",
+              "Were the deal to fall through, we would lose millions.",
+              "Суто гіпотетичний сценарій"
+            ],
+            [
+              "Third",
+              "If she had asked, I would have helped.",
+              "Had she asked, I would have helped.",
+              "Нейтрально-офіційний, частий у прозі"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Інверсія неможлива з Past Simple звичайних дієслів: не можна сказати Did I know чи Knew I. Використовуйте **Were I to know** (гіпотеза) або **Had I known** (минуле). Також не буває Was I: лише **Were I**, навіть для I/he/she/it."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Should тут не означає «слід»: це залишок давньої умовної форми, близький до «раптом», «якщо станеться так, що». Звідси часте поєднання з happen: Should you happen to see him, give him my regards."
+        }
+      ]
+    },
+    {
+      "heading": "Заперечення: Had it not been for... і Were it not for...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У заперечній інверсії **not** ставиться після підмета, а скорочення заборонені. Hadn't I known, Weren't it, Shouldn't you звучать неграмотно."
+        },
+        {
+          "type": "transform",
+          "title": "Нейтральний варіант → офіційна інверсія",
+          "items": [
+            {
+              "from": "If it hadn't been for your support, the project would have failed.",
+              "to": "Had it not been for your support, the project would have failed.",
+              "note": "if зникає, had виходить наперед, not лишається після it без скорочення"
+            },
+            {
+              "from": "If it weren't for the language barrier, I would move abroad.",
+              "to": "Were it not for the language barrier, I would move abroad.",
+              "note": "«Якби не...» про теперішнє: Were it not for + іменник"
+            },
+            {
+              "from": "If you don't wish to receive our newsletter, click here.",
+              "to": "Should you not wish to receive our newsletter, click here.",
+              "note": "Should + S + not + V, без shouldn't"
+            },
+            {
+              "from": "If they hadn't intervened, the talks would have collapsed.",
+              "to": "Had they not intervened, the talks would have collapsed.",
+              "note": "Заперечення в Third Conditional"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте пару як формулу: **Were it not for** (зараз) і **Had it not been for** (тоді). Обидві означають «якби не» і потребують після for іменника або герундія, а не підрядного речення."
+        }
+      ]
+    },
+    {
+      "heading": "But for і otherwise",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**But for** + іменник = Were it not for / Had it not been for, тільки коротше й ще книжніше. **Otherwise** («інакше», «а то») відсилає до умови, висловленої раніше: «якщо цього не станеться / якби цього не було»."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "But for the timely intervention of the fire brigade, the whole building would have burnt down.",
+              "translation": "Якби не своєчасне втручання пожежників, згоріла б уся будівля."
+            },
+            {
+              "en": "But for her, I would never have finished my thesis.",
+              "translation": "Якби не вона, я б так і не закінчив дисертацію."
+            },
+            {
+              "en": "Please reply by Friday; otherwise, we will assume you are not attending.",
+              "translation": "Будь ласка, дайте відповідь до п'ятниці, інакше ми вважатимемо, що ви не прийдете."
+            },
+            {
+              "en": "I was stuck in traffic. Otherwise, I would have been there on time.",
+              "translation": "Я застряг у заторі. Інакше я прийшов би вчасно."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після but for не може стояти ціле речення з дієсловом: не But for you helped me, а **But for your help**. Otherwise у розмовному мовленні часто замінюють на or: Hurry up, or (else) you'll be late, це менш офіційний варіант."
+        }
+      ]
+    },
+    {
+      "heading": "Сполучники умови: provided, on condition that, as long as, supposing, unless",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Сполучники, що замінюють if",
+          "headers": [
+            "Сполучник",
+            "Значення",
+            "Регістр",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "provided (that) / providing (that)",
+              "за умови, що (лише якщо)",
+              "нейтр.-офіційний; provided трохи офіційніший",
+              "You may borrow the car provided that you fill it up."
+            ],
+            [
+              "on condition that",
+              "за умови, що (сувора вимога)",
+              "офіційний, юридичний",
+              "The loan was granted on condition that it be repaid within a year."
+            ],
+            [
+              "as long as / so long as",
+              "поки, аби, за умови що",
+              "нейтральний, розмовний; so long as старомодніший",
+              "You can stay as long as you keep the noise down."
+            ],
+            [
+              "supposing / suppose (that)",
+              "припустімо, що; а що як",
+              "розмовний, часто в запитаннях",
+              "Supposing you lost your job, what would you do?"
+            ],
+            [
+              "unless",
+              "якщо не, хіба що",
+              "будь-який",
+              "We'll go ahead unless the weather turns bad."
+            ],
+            [
+              "in the event that / in the event of + N",
+              "у разі, якщо / у разі + ім.",
+              "офіційний, договори",
+              "In the event of fire, use the stairs."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після всіх цих сполучників, як і після if, майбутнє виражається Present Simple: **provided you pay**, а не provided you will pay. Will тут помилка навіть в офіційному тексті."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Unless не вживається для нереальних умов про те, що вже сталося, і в значенні «якби не»: «Я був би щасливішим, якби не переїхав» = I'd be happier if I hadn't moved, а не unless I had moved. Також unless не ставлять, коли головна частина описує реакцію на заперечний факт: I'll be upset if you don't come (не unless you come)."
+        }
+      ]
+    },
+    {
+      "heading": "Регістр і типові контексти",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У ділових листах **Should you...** став кліше ввічливого завершення. У договорах і регламентах переважають Should + S + V, in the event that, provided that, unless otherwise agreed. В аналітичних і публіцистичних текстах природні Were + S + to V і Had + S + V3. У розмові все це звучить штучно: там доречніші if, as long as, supposing."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Should the Supplier fail to deliver the goods by the agreed date, the Buyer shall be entitled to terminate this Agreement.",
+              "translation": "У разі якщо Постачальник не поставить товар в узгоджений строк, Покупець має право розірвати цей Договір."
+            },
+            {
+              "en": "The Tenant may sublet the premises, provided that prior written consent is obtained from the Landlord.",
+              "translation": "Орендар має право передавати приміщення в суборенду за умови отримання попередньої письмової згоди Орендодавця."
+            },
+            {
+              "en": "Unless otherwise agreed in writing, all payments shall be made in euros.",
+              "translation": "Якщо інше не погоджено письмово, усі платежі здійснюються в євро."
+            },
+            {
+              "en": "Were the central bank to cut rates further, the currency would likely weaken.",
+              "translation": "Якби центральний банк іще знизив ставки, валюта, найімовірніше, ослабла б."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Яку конструкцію вибрати?",
+          "steps": [
+            {
+              "condition": "Ввічлива пропозиція допомоги або пункт договору про можливу ситуацію",
+              "result": "Should + S + V",
+              "exampleEn": "Should you have any questions, please contact us."
+            },
+            {
+              "condition": "Сувора умова, без якої дозволу немає",
+              "result": "provided (that) / on condition that",
+              "exampleEn": "You can attend provided you register in advance."
+            },
+            {
+              "condition": "Гіпотетичний сценарій в офіційному тексті",
+              "result": "Were + S + to V",
+              "exampleEn": "Were he to resign, who would replace him?"
+            },
+            {
+              "condition": "Жаль або аналіз того, що не сталося",
+              "result": "Had + S + V3",
+              "exampleEn": "Had we left earlier, we would have caught the train."
+            },
+            {
+              "condition": "«Якби не» + іменник",
+              "result": "But for / Were it not for / Had it not been for",
+              "exampleEn": "But for the rain, the event would have been a success."
+            },
+            {
+              "condition": "Виняток: «якщо тільки не»",
+              "result": "unless",
+              "exampleEn": "I won't call unless something urgent comes up."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Unless you don't pay the invoice, we will take legal action.",
+      "right": "Unless you pay the invoice, we will take legal action.",
+      "explanation": "Unless уже містить заперечення (= if not). Українське «якщо не» підштовхує до подвійного заперечення, яке змінює зміст на протилежний."
+    },
+    {
+      "wrong": "Provided that you will submit the report on time, you will get a bonus.",
+      "right": "Provided that you submit the report on time, you will get a bonus.",
+      "explanation": "Після provided, as long as, unless, on condition that майбутнє виражається Present Simple, як після if. Українське «якщо ви здасте» не перекладається через will."
+    },
+    {
+      "wrong": "Hadn't it been for your help, I would have failed.",
+      "right": "Had it not been for your help, I would have failed.",
+      "explanation": "У заперечній умовній інверсії скорочення неможливі: not ставиться після підмета."
+    },
+    {
+      "wrong": "Did I know his number, I would call him.",
+      "right": "Were I to know his number, I would call him. / If I knew his number, I would call him.",
+      "explanation": "Інверсія в умові можлива лише з should, were і had. Конструкція з did існує тільки в запитаннях."
+    },
+    {
+      "wrong": "But for you helped me, I would have given up.",
+      "right": "But for your help, I would have given up.",
+      "explanation": "But for, як і «якби не», потребує іменника або займенника, а не підрядного речення з дієсловом."
+    },
+    {
+      "wrong": "In case it rains, the match will be cancelled.",
+      "right": "If it rains, the match will be cancelled.",
+      "explanation": "Українське «у разі, якщо» спокушає перекласти як in case, але в британській англійській in case означає «на випадок, якщо» (запобіжний захід): Take an umbrella in case it rains. Для справжньої умови потрібне if або in the event that."
+    }
+  ],
+  "related": [
+    "inversion",
+    "third_mixed_conditionals",
+    "second_conditional",
+    "registers"
+  ]
+}

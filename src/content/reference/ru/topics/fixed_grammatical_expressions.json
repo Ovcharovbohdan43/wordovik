@@ -1,0 +1,314 @@
+{
+  "localName": "Устойчивые грамматические обороты",
+  "summary": "В английском есть застывшие конструкции, которые выглядят грамматически «неправильно»: Be that as it may, Come what may, Far be it from me to, Try as I might. Это остатки старого сослагательного наклонения и инверсии, которые сохранились в виде готовых формул. Их нельзя перестраивать по обычным правилам, зато они придают речи книжность, иронию или торжественность.",
+  "sections": [
+    {
+      "heading": "Почему эти обороты выглядят «неправильно»",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Большинство таких оборотов построены по правилам, которые в современном языке почти не работают. Поэтому их нужно запоминать **целиком**, как слова: менять форму глагола, порядок слов или предлог нельзя. Регистр у большинства книжный, но некоторые (come what may, so be it, needless to say) звучат нейтрально."
+        },
+        {
+          "type": "table",
+          "caption": "Откуда берется странная грамматика",
+          "headers": [
+            "Механизм",
+            "Примеры",
+            "Что кажется «неправильным»"
+          ],
+          "rows": [
+            [
+              "Старое сослагательное наклонение (базовая форма глагола)",
+              "Be that as it may; Come what may; So be it; Suffice it to say; if need be",
+              "глагол без -s и без should, иногда стоит в начале"
+            ],
+            [
+              "Сослагательное were",
+              "as it were",
+              "were без условия и без if"
+            ],
+            [
+              "Уступительная инверсия с as",
+              "Try as I might; Much as I like him; Strange as it may seem",
+              "глагол или прилагательное впереди, as вместо although"
+            ],
+            [
+              "Инверсия-пожелание",
+              "Far be it from me to judge; Long live the King",
+              "глагол перед подлежащим в утвердительной фразе"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Сослагательные клише: be, come, suffice",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Признать довод и продолжить свою мысль",
+              "formula": "Be that as it may, + clause",
+              "exampleEn": "Be that as it may, we still have to meet the deadline.",
+              "exampleTranslation": "Как бы то ни было, мы все равно должны уложиться в срок."
+            },
+            {
+              "label": "Несмотря ни на что в будущем",
+              "formula": "Come what may, + clause",
+              "exampleEn": "Come what may, I'll stand by you.",
+              "exampleTranslation": "Что бы ни случилось, я буду на твоей стороне."
+            },
+            {
+              "label": "Подвести итог без подробностей",
+              "formula": "Suffice it to say (that) + clause",
+              "exampleEn": "Suffice it to say that the meeting did not go well.",
+              "exampleTranslation": "Достаточно сказать, что встреча прошла неудачно."
+            },
+            {
+              "label": "Смириться с решением",
+              "formula": "So be it.",
+              "exampleEn": "If that's your final decision, so be it.",
+              "exampleTranslation": "Если это твое окончательное решение, пусть будет так."
+            },
+            {
+              "label": "Если понадобится",
+              "formula": "clause, if need be",
+              "exampleEn": "We can work over the weekend, if need be.",
+              "exampleTranslation": "При необходимости мы можем поработать в выходные."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Форму глагола менять нельзя: не Be it as it may, не Comes what may, не if need is. Это застывшие формы сослагательного наклонения, а не обычное настоящее время."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "По той же модели построены формулы пожеланий: **Long live the King! God bless you. Heaven forbid! Perish the thought!** Глагол в них тоже стоит в базовой форме без -s. Вариант Suffice to say (без it) очень распространен и тоже считается нормой."
+        }
+      ]
+    },
+    {
+      "heading": "Уступка с инверсией: Try as I might, Much as I like...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Конструкция **слово + as + подлежащее + глагол** означает «хотя», «как ни». Вперед выносится прилагательное, наречие, глагол или much. Она звучит книжно и выразительнее, чем although."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Прилагательное впереди",
+              "formula": "Adj + as + S + V, ...",
+              "exampleEn": "Strange as it may seem, he never learned to drive.",
+              "exampleTranslation": "Как ни странно, он так и не научился водить."
+            },
+            {
+              "label": "Much as (хотя очень)",
+              "formula": "Much as + S + V, ...",
+              "exampleEn": "Much as I admire her work, I can't agree with her.",
+              "exampleTranslation": "Как бы я ни восхищался ее работой, согласиться с ней я не могу."
+            },
+            {
+              "label": "Глагол впереди",
+              "formula": "V + as + S + might / would, ...",
+              "exampleEn": "Try as I might, I couldn't open the jar.",
+              "exampleTranslation": "Как я ни старался, открыть банку не смог."
+            },
+            {
+              "label": "Наречие впереди",
+              "formula": "Adv + as + S + V, ...",
+              "exampleEn": "Hard as they tried, they could not save the company.",
+              "exampleTranslation": "Как они ни старались, спасти компанию не удалось."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "although → инверсия с as",
+          "items": [
+            {
+              "from": "Although it was cold, we went swimming.",
+              "to": "Cold as it was, we went swimming.",
+              "note": "Прилагательное выходит вперед, although исчезает"
+            },
+            {
+              "from": "Although I like him, I wouldn't lend him money.",
+              "to": "Much as I like him, I wouldn't lend him money.",
+              "note": "much as усиливает: «хотя он мне очень нравится»"
+            },
+            {
+              "from": "Although she tried hard, she failed the exam.",
+              "to": "Try as she might, she failed the exam.",
+              "note": "После подлежащего might или would, глагол в базовой форме"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Существительное в этой конструкции теряет артикль: **Child as he was**, he understood everything (не A child as he was). В американском английском встречается вариант с двумя as (As cold as it was, ...), но в формальном тексте нормой считается одно as."
+        }
+      ]
+    },
+    {
+      "heading": "Far be it from me, as it were и другие обороты",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Устойчивые обороты и их значение",
+          "headers": [
+            "Оборот",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "Far be it from me to + V",
+              "я далек от того, чтобы (но все-таки скажу)",
+              "Far be it from me to criticise, but your report is two weeks late."
+            ],
+            [
+              "as it were",
+              "так сказать, если можно так выразиться",
+              "He became, as it were, a stranger in his own home."
+            ],
+            [
+              "so to speak",
+              "так сказать (менее книжно)",
+              "She's the heart of the team, so to speak."
+            ],
+            [
+              "needless to say",
+              "само собой разумеется",
+              "Needless to say, the plan failed."
+            ],
+            [
+              "be it ... or ...",
+              "будь то ... или ...",
+              "Any change, be it large or small, must be approved by the board."
+            ],
+            [
+              "come rain or shine",
+              "в любую погоду, при любых обстоятельствах",
+              "The market opens every Sunday, come rain or shine."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**Far be it from me** почти всегда вводит именно то, от чего говорящий якобы отказывается. Это ироничная вежливость перед критикой или советом, который никто не просил."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Far be it from me to tell you how to raise your children, but he needs more sleep.",
+              "translation": "Я вовсе не собираюсь учить тебя воспитывать детей, но ему нужно больше спать."
+            },
+            {
+              "en": "The new manager is, as it were, still finding her feet.",
+              "translation": "Новая начальница, так сказать, еще осваивается."
+            },
+            {
+              "en": "Every employee, be it a director or an intern, must complete the training.",
+              "translation": "Каждый сотрудник, будь то директор или стажер, должен пройти обучение."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Регистр и выбор оборота",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Эти обороты придают речи вес, но в избытке звучат напыщенно. В эссе уместны один или два на текст (Be that as it may, Suffice it to say, Needless to say). В разговоре естественно звучат come what may, so be it, needless to say и so to speak; остальные лучше оставить для письма или для шутливого эффекта."
+        },
+        {
+          "type": "steps",
+          "title": "Какой оборот подойдет?",
+          "steps": [
+            {
+              "condition": "Нужно признать довод собеседника и все же продолжить свою мысль",
+              "result": "Be that as it may",
+              "exampleEn": "Be that as it may, the costs are too high."
+            },
+            {
+              "condition": "Хотите сказать «несмотря ни на что» о будущем",
+              "result": "Come what may",
+              "exampleEn": "Come what may, we'll finish this."
+            },
+            {
+              "condition": "Подводите итог, не вдаваясь в неприятные подробности",
+              "result": "Suffice it to say",
+              "exampleEn": "Suffice it to say, he wasn't pleased."
+            },
+            {
+              "condition": "Смиряетесь с чужим решением",
+              "result": "So be it",
+              "exampleEn": "If they want to leave, so be it."
+            },
+            {
+              "condition": "Вежливо вводите критику",
+              "result": "Far be it from me to + V",
+              "exampleEn": "Far be it from me to interfere, but..."
+            },
+            {
+              "condition": "Подчеркиваете, что усилия не помогли",
+              "result": "Try as I might",
+              "exampleEn": "Try as I might, I couldn't remember her name."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Be it as it may, we must continue.",
+      "right": "Be that as it may, we must continue.",
+      "explanation": "Порядок слов в обороте застывший: Be that as it may. Русское «как бы то ни было» не подсказывает английскую структуру, ее нужно запомнить."
+    },
+    {
+      "wrong": "Comes what may, I will support you.",
+      "right": "Come what may, I will support you.",
+      "explanation": "Come здесь форма сослагательного наклонения, поэтому -s не добавляется, хотя подлежащее what may грамматически похоже на третье лицо."
+    },
+    {
+      "wrong": "Try as I might, but I couldn't open it.",
+      "right": "Try as I might, I couldn't open it.",
+      "explanation": "Русское «как я ни старался, но...» подталкивает добавить but. Уступка уже выражена инверсией, второй союз не нужен."
+    },
+    {
+      "wrong": "A child as he was, he understood everything.",
+      "right": "Child as he was, he understood everything.",
+      "explanation": "В уступительной инверсии с as существительное употребляется без артикля."
+    },
+    {
+      "wrong": "Far be it for me to judge.",
+      "right": "Far be it from me to judge.",
+      "explanation": "В обороте только предлог from: буквально «далеко от меня»."
+    },
+    {
+      "wrong": "If need is, I'll call you.",
+      "right": "If need be, I'll call you.",
+      "explanation": "Be здесь сослагательная форма, а need существительное без артикля. Оборот не изменяется."
+    }
+  ],
+  "related": [
+    "subjunctive",
+    "inversion",
+    "conditionals_without_if",
+    "registers"
+  ]
+}

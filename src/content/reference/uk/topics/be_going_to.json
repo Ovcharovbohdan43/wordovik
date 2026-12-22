@@ -1,0 +1,350 @@
+{
+  "localName": "Конструкція to be going to",
+  "summary": "Конструкція **be going to** допомагає говорити про майбутнє, коли рішення вже ухвалено (\"я збираюся\"), або коли ми бачимо ознаки того, що щось ось-ось станеться. Це одна з найуживаніших форм майбутнього часу в розмовній англійській.",
+  "sections": [
+    {
+      "heading": "Що означає be going to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Конструкція **be going to** перекладається як \"збиратися щось зробити\". Вона має два головні значення: **намір** (я вже вирішив) і **прогноз за ознаками** (я бачу, що це станеться)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'm going to learn Spanish this year.",
+              "translation": "Цього року я збираюся вивчити іспанську."
+            },
+            {
+              "en": "We're going to visit my parents on Sunday.",
+              "translation": "У неділю ми збираємося поїхати до моїх батьків."
+            },
+            {
+              "en": "Look at those clouds! It's going to rain.",
+              "translation": "Поглянь на ті хмари! Зараз піде дощ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Тут дієслово **go** не означає \"іти\". Це просто частина конструкції майбутнього часу, тому можна сказати навіть I'm going to go home (Я збираюся піти додому)."
+        }
+      ]
+    },
+    {
+      "heading": "Як утворюється: ствердження",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + am/is/are + going to + V",
+              "exampleEn": "She is going to buy a new phone.",
+              "exampleTranslation": "Вона збирається купити новий телефон."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Форми am/is/are з going to",
+          "headers": [
+            "Підмет",
+            "Повна форма",
+            "Скорочена форма"
+          ],
+          "rows": [
+            [
+              "I",
+              "I am going to",
+              "I'm going to"
+            ],
+            [
+              "he / she / it",
+              "he is going to",
+              "he's going to"
+            ],
+            [
+              "you / we / they",
+              "they are going to",
+              "they're going to"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Форму **am/is/are** обирають так само, як у звичайному дієслові to be: I am, he is, they are. Після going to завжди стоїть дієслово в **початковій формі** без закінчень: going to work, а не going to works."
+        }
+      ]
+    },
+    {
+      "heading": "Заперечення і запитання",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Заперечення",
+              "formula": "S + am/is/are + not + going to + V",
+              "exampleEn": "I'm not going to watch TV tonight.",
+              "exampleTranslation": "Сьогодні ввечері я не збираюся дивитися телевізор."
+            },
+            {
+              "label": "Загальне запитання",
+              "formula": "Am/Is/Are + S + going to + V?",
+              "exampleEn": "Are you going to call him?",
+              "exampleTranslation": "Ти збираєшся йому зателефонувати?"
+            },
+            {
+              "label": "Спеціальне запитання",
+              "formula": "Wh- + am/is/are + S + going to + V?",
+              "exampleEn": "What are you going to do at the weekend?",
+              "exampleTranslation": "Що ти збираєшся робити на вихідних?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Короткі відповіді",
+          "headers": [
+            "Запитання",
+            "Так",
+            "Ні"
+          ],
+          "rows": [
+            [
+              "Are you going to stay?",
+              "Yes, I am.",
+              "No, I'm not."
+            ],
+            [
+              "Is he going to come?",
+              "Yes, he is.",
+              "No, he isn't."
+            ],
+            [
+              "Are they going to move?",
+              "Yes, they are.",
+              "No, they aren't."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "У запитанні на перше місце виходить **am/is/are**, а не do чи will. Правильно: Is she going to help? Неправильно: Does she going to help?"
+        }
+      ]
+    },
+    {
+      "heading": "Значення 1: плани й наміри",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Вживайте **going to**, коли рішення вже ухвалено **до моменту мовлення**. Ви думали про це раніше й тепер просто повідомляєте про свій план."
+        },
+        {
+          "type": "timeline",
+          "caption": "Рішення ухвалено вчора, дія відбудеться в суботу: I'm going to paint my room on Saturday.",
+          "events": [
+            {
+              "label": "вирішив пофарбувати кімнату",
+              "start": -3,
+              "end": -3
+            },
+            {
+              "label": "зараз розповідаю про план",
+              "start": 0,
+              "end": 0
+            },
+            {
+              "label": "фарбую кімнату",
+              "start": 5,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I've bought the tickets. We're going to fly to Rome in May.",
+              "translation": "Я купив квитки. У травні ми летимо до Рима."
+            },
+            {
+              "en": "He's going to start a new job next month.",
+              "translation": "Наступного місяця він виходить на нову роботу."
+            },
+            {
+              "en": "I'm not going to eat sweets any more.",
+              "translation": "Я більше не збираюся їсти солодке."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Значення 2: прогноз за тим, що ми бачимо",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Друге значення: ми бачимо **ознаки зараз** і робимо висновок, що щось незабаром станеться. Це не просто думка, а висновок на основі фактів."
+        },
+        {
+          "type": "timeline",
+          "caption": "Ознаку видно зараз, подія ось-ось станеться: Be careful! You're going to fall.",
+          "events": [
+            {
+              "label": "дитина гойдається на стільці",
+              "start": -1,
+              "end": 0
+            },
+            {
+              "label": "зараз бачу небезпеку",
+              "start": 0,
+              "end": 0
+            },
+            {
+              "label": "падіння",
+              "start": 1,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Be careful! You're going to drop that glass.",
+              "translation": "Обережно! Ти зараз упустиш склянку."
+            },
+            {
+              "en": "The bus is very late. We're going to miss the film.",
+              "translation": "Автобус дуже запізнюється. Ми не встигнемо на фільм."
+            },
+            {
+              "en": "She's going to have a baby.",
+              "translation": "Вона чекає на дитину."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Going to чи will?",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Що обрати: going to чи will?",
+          "steps": [
+            {
+              "condition": "Рішення ухвалено заздалегідь, це план",
+              "result": "be going to",
+              "exampleEn": "I'm going to visit Anna tomorrow."
+            },
+            {
+              "condition": "Вирішую просто зараз, у момент мовлення",
+              "result": "will",
+              "exampleEn": "The phone's ringing. I'll answer it."
+            },
+            {
+              "condition": "Прогноз за видимими ознаками",
+              "result": "be going to",
+              "exampleEn": "Look at the sky! It's going to snow."
+            },
+            {
+              "condition": "Просто думка чи здогадка про майбутнє",
+              "result": "will",
+              "exampleEn": "I think you'll like this film."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Докладніше про вибір між will, going to і Present Continuous читайте на сторінці про форми майбутнього часу."
+        }
+      ]
+    },
+    {
+      "heading": "Gonna в живому мовленні",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У швидкому розмовному мовленні **going to** часто звучить як **gonna**. Ви почуєте це у фільмах, піснях і в розмові з носіями мови."
+        },
+        {
+          "type": "transform",
+          "title": "Повна форма і розмовна gonna",
+          "items": [
+            {
+              "from": "I'm going to call you later.",
+              "to": "I'm gonna call you later.",
+              "note": "going to звучить як gonna"
+            },
+            {
+              "from": "What are you going to do?",
+              "to": "What are you gonna do?",
+              "note": "так само в запитаннях"
+            },
+            {
+              "from": "It isn't going to work.",
+              "to": "It isn't gonna work.",
+              "note": "і в запереченнях"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**Gonna** пишуть лише в неформальних повідомленнях і чатах. У листах, есе та на іспитах пишіть повну форму **going to**. Пам'ятайте також: gonna замінює тільки going to + дієслово; I'm going to the shop (іду до крамниці) так скоротити не можна."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I going to visit my grandma.",
+      "right": "I'm going to visit my grandma.",
+      "explanation": "В українському \"я збираюся\" немає дієслова \"бути\", тому am/is/are часто пропускають. В англійській воно обов'язкове."
+    },
+    {
+      "wrong": "She is going to visits her friend.",
+      "right": "She is going to visit her friend.",
+      "explanation": "Після going to дієслово завжди стоїть у початковій формі, без закінчення -s."
+    },
+    {
+      "wrong": "Do you going to buy this car?",
+      "right": "Are you going to buy this car?",
+      "explanation": "Запитання утворюється за допомогою am/is/are, а не do/does."
+    },
+    {
+      "wrong": "I'm going to home.",
+      "right": "I'm going home. / I'm going to go home.",
+      "explanation": "Зі словом home прийменник to не потрібен. Якщо йдеться про план, після going to потрібне дієслово."
+    },
+    {
+      "wrong": "He is going rain.",
+      "right": "It is going to rain.",
+      "explanation": "Частку to не можна пропускати. Коли йдеться про погоду, підметом завжди є it."
+    },
+    {
+      "wrong": "Wait, I'm going to help you with the bag!",
+      "right": "Wait, I'll help you with the bag!",
+      "explanation": "Якщо рішення спало на думку просто зараз, потрібне will, а не going to. Українською в обох випадках кажемо просто \"допоможу\", тому різницю легко не помітити."
+    }
+  ],
+  "related": [
+    "to_be",
+    "future_simple",
+    "future_forms",
+    "present_continuous"
+  ]
+}

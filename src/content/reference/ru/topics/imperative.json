@@ -1,0 +1,339 @@
+{
+  "localName": "Повелительное наклонение и Let's",
+  "summary": "Повелительное наклонение (Imperative) нужно, чтобы просить, советовать, давать инструкции и предупреждать: «Открой окно», «Не беги». С помощью Let's мы предлагаем сделать что-то вместе: «Давай пойдём». Это одна из самых простых тем: глагол не меняется, подлежащее не нужно.",
+  "sections": [
+    {
+      "heading": "Утверждение: просто глагол",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Чтобы сказать «сделай» или «сделайте», берём **начальную форму глагола** (V) без to. Подлежащее you не говорим. Форма одна и та же для одного человека и для группы, на «ты» и на «вы»."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Команда, просьба, инструкция",
+              "formula": "V (+ O)",
+              "exampleEn": "Open the window.",
+              "exampleTranslation": "Открой окно. / Откройте окно."
+            },
+            {
+              "label": "С be",
+              "formula": "Be + прилагательное",
+              "exampleEn": "Be careful!",
+              "exampleTranslation": "Будь осторожен! / Будьте осторожны!"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Sit down.",
+              "translation": "Садись. / Садитесь."
+            },
+            {
+              "en": "Turn left at the bank.",
+              "translation": "Поверните налево у банка."
+            },
+            {
+              "en": "Drink some water.",
+              "translation": "Выпей воды."
+            },
+            {
+              "en": "Be quiet, please.",
+              "translation": "Тише, пожалуйста."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В русском есть «сядь» и «сядьте». В английском только **Sit down**. Одна форма на все случаи."
+        }
+      ]
+    },
+    {
+      "heading": "Отрицание: Don't",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Чтобы сказать «не делай», ставим **Don't** (= do not) перед глаголом. Это работает и с be: **Don't be** late."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Запрет, предупреждение",
+              "formula": "Don't + V (+ O)",
+              "exampleEn": "Don't touch it!",
+              "exampleTranslation": "Не трогай!"
+            },
+            {
+              "label": "Отрицание с be",
+              "formula": "Don't be + прилагательное",
+              "exampleEn": "Don't be sad.",
+              "exampleTranslation": "Не грусти."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Don't run!",
+              "translation": "Не беги!"
+            },
+            {
+              "en": "Don't forget your passport.",
+              "translation": "Не забудь паспорт."
+            },
+            {
+              "en": "Don't worry.",
+              "translation": "Не волнуйся."
+            },
+            {
+              "en": "Don't be late.",
+              "translation": "Не опаздывай."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Do not** звучит строже и официальнее. Его часто пишут на табличках: Do not enter. (Не входить.)"
+        }
+      ]
+    },
+    {
+      "heading": "Вежливость: please",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Голый глагол может звучать резко. Добавьте **please** в начале или в конце. В конце обычно ставят запятую."
+        },
+        {
+          "type": "transform",
+          "title": "Команда в вежливую просьбу",
+          "items": [
+            {
+              "from": "Close the door.",
+              "to": "Close the door, please.",
+              "note": "please в конце, перед ним запятая"
+            },
+            {
+              "from": "Wait here.",
+              "to": "Please wait here.",
+              "note": "please в начале"
+            },
+            {
+              "from": "Don't smoke here.",
+              "to": "Please don't smoke here.",
+              "note": "please перед Don't"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Even with please, an imperative is still a request, not a question. Для очень вежливой просьбы лучше вопрос: **Can you** help me, please? (Вы не могли бы помочь?)"
+        }
+      ]
+    },
+    {
+      "heading": "Let's: давай сделаем вместе",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Let's** (= let us) значит «давай / давайте» и предлагает сделать что-то вместе, включая говорящего. После Let's идёт начальная форма глагола. Отрицание: **Let's not**."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Предложение",
+              "formula": "Let's + V",
+              "exampleEn": "Let's go home.",
+              "exampleTranslation": "Пойдём домой."
+            },
+            {
+              "label": "Отрицательное предложение",
+              "formula": "Let's not + V",
+              "exampleEn": "Let's not wait.",
+              "exampleTranslation": "Давай не будем ждать."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Let's have lunch.",
+              "translation": "Давай пообедаем."
+            },
+            {
+              "en": "Let's take a taxi.",
+              "translation": "Давай возьмём такси."
+            },
+            {
+              "en": "Let's not talk about work.",
+              "translation": "Давай не будем говорить о работе."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Как ответить: **Yes, let's!** (Да, давай!) или **Good idea!** (Хорошая идея!). Отказать мягко: **Sorry, I can't.**"
+        }
+      ]
+    },
+    {
+      "heading": "Императив или Let's?",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какую форму выбрать?",
+          "steps": [
+            {
+              "condition": "Вы просите или говорите другому человеку сделать что-то",
+              "result": "V (+ please)",
+              "exampleEn": "Help me, please."
+            },
+            {
+              "condition": "Вы запрещаете или предупреждаете",
+              "result": "Don't + V",
+              "exampleEn": "Don't open the door."
+            },
+            {
+              "condition": "Вы предлагаете сделать что-то вместе",
+              "result": "Let's + V",
+              "exampleEn": "Let's dance."
+            },
+            {
+              "condition": "Вы предлагаете вместе чего-то не делать",
+              "result": "Let's not + V",
+              "exampleEn": "Let's not go out tonight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Полезные фразы: в классе и в поездке",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Фразы на занятиях",
+          "headers": [
+            "English",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "Open your books.",
+              "Откройте учебники."
+            ],
+            [
+              "Listen and repeat.",
+              "Слушайте и повторяйте."
+            ],
+            [
+              "Read the text.",
+              "Прочитайте текст."
+            ],
+            [
+              "Work in pairs.",
+              "Работайте в парах."
+            ],
+            [
+              "Don't speak Russian, please.",
+              "Пожалуйста, не говорите по-русски."
+            ],
+            [
+              "Let's start.",
+              "Давайте начнём."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Фразы в поездке",
+          "headers": [
+            "English",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "Go straight on.",
+              "Идите прямо."
+            ],
+            [
+              "Take the first right.",
+              "Поверните на первом повороте направо."
+            ],
+            [
+              "Mind the gap.",
+              "Осторожно, зазор (между поездом и платформой)."
+            ],
+            [
+              "Keep your bag with you.",
+              "Держите сумку при себе."
+            ],
+            [
+              "Have a nice trip!",
+              "Хорошей поездки!"
+            ],
+            [
+              "Let's ask for directions.",
+              "Давай спросим дорогу."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You sit down, please.",
+      "right": "Sit down, please.",
+      "explanation": "В обычной просьбе подлежащее you не нужно. Начинайте сразу с глагола."
+    },
+    {
+      "wrong": "Not touch it!",
+      "right": "Don't touch it!",
+      "explanation": "По-русски «Не трогай», но в английском перед глаголом нужно Don't, одного not мало."
+    },
+    {
+      "wrong": "Don't late!",
+      "right": "Don't be late!",
+      "explanation": "Late это прилагательное, а не глагол. Нужен глагол be: Don't be late, Don't be afraid."
+    },
+    {
+      "wrong": "Let's to go to the park.",
+      "right": "Let's go to the park.",
+      "explanation": "После Let's идёт глагол без to."
+    },
+    {
+      "wrong": "Let's don't wait.",
+      "right": "Let's not wait.",
+      "explanation": "Отрицание с Let's образуется через not: Let's not. Форма Let's don't считается разговорной и неправильной для учебной речи."
+    },
+    {
+      "wrong": "Let's go! (= «Отпусти меня!»)",
+      "right": "Let me go!",
+      "explanation": "Let's значит «давай вместе». Если просите разрешить что-то вам, нужно Let me: Let me help you (Давай я помогу)."
+    }
+  ],
+  "related": [
+    "can_cant",
+    "word_order",
+    "present_simple",
+    "must_have_to_should"
+  ]
+}

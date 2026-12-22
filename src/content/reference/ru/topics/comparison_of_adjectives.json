@@ -1,0 +1,336 @@
+{
+  "localName": "Степени сравнения прилагательных",
+  "summary": "Степени сравнения нужны, чтобы сравнивать людей, вещи и места: кто выше, что дешевле, какой город самый большой. В английском есть два способа: окончания -er/-est для коротких слов и слова more/most для длинных. Также есть конструкция as ... as для равенства и less/least для «меньше» и «наименее».",
+  "sections": [
+    {
+      "heading": "Три формы прилагательного",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У прилагательного три формы: обычная (**tall**, высокий), сравнительная (**taller**, выше) и превосходная (**the tallest**, самый высокий). Сравнительную используем, когда сравниваем двоих, превосходную, когда выбираем одного из группы."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Сравнение двух",
+              "formula": "S + be + adj-er / more adj + than + O",
+              "exampleEn": "My brother is taller than me.",
+              "exampleTranslation": "Мой брат выше меня."
+            },
+            {
+              "label": "Самый из группы",
+              "formula": "S + be + the + adj-est / the most adj + in/of ...",
+              "exampleEn": "This is the tallest building in the city.",
+              "exampleTranslation": "Это самое высокое здание в городе."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Короткие и длинные прилагательные",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Выбор зависит от количества **слогов**. Короткие слова (один слог) получают -er/-est. Длинные (три слога и больше) получают **more/most**. Двусложные слова на -y ведут себя как короткие."
+        },
+        {
+          "type": "table",
+          "caption": "Как образовать степени сравнения",
+          "headers": [
+            "Тип прилагательного",
+            "Обычная форма",
+            "Сравнительная",
+            "Превосходная"
+          ],
+          "rows": [
+            [
+              "1 слог",
+              "cheap",
+              "cheaper",
+              "the cheapest"
+            ],
+            [
+              "2 слога на -y",
+              "easy",
+              "easier",
+              "the easiest"
+            ],
+            [
+              "2 слога (другие)",
+              "modern",
+              "more modern",
+              "the most modern"
+            ],
+            [
+              "3 слога и больше",
+              "expensive",
+              "more expensive",
+              "the most expensive"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Некоторые двусложные слова допускают оба варианта: **quieter** и **more quiet**, **simpler** и **more simple**. Но форма с -er звучит естественнее."
+        }
+      ]
+    },
+    {
+      "heading": "Правила написания",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Орфография при добавлении -er/-est",
+          "headers": [
+            "Правило",
+            "Пример",
+            "Сравнительная",
+            "Превосходная"
+          ],
+          "rows": [
+            [
+              "Слово на -e: добавляем только -r/-st",
+              "nice",
+              "nicer",
+              "the nicest"
+            ],
+            [
+              "Согласная + гласная + согласная: удваиваем последнюю букву",
+              "big",
+              "bigger",
+              "the biggest"
+            ],
+            [
+              "Согласная + -y: меняем y на i",
+              "happy",
+              "happier",
+              "the happiest"
+            ],
+            [
+              "Остальные: просто -er/-est",
+              "fast",
+              "faster",
+              "the fastest"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Удвоение бывает в коротких словах типа **hot, big, thin, fat, wet, sad**: hotter, bigger, thinner. Но не удваиваем w и y на конце: **new, newer**."
+        }
+      ]
+    },
+    {
+      "heading": "Неправильные формы",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Эти формы нужно запомнить",
+          "headers": [
+            "Обычная",
+            "Сравнительная",
+            "Превосходная"
+          ],
+          "rows": [
+            [
+              "good (хороший)",
+              "better",
+              "the best"
+            ],
+            [
+              "bad (плохой)",
+              "worse",
+              "the worst"
+            ],
+            [
+              "far (далёкий)",
+              "farther / further",
+              "the farthest / the furthest"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Your phone is better than mine.",
+              "translation": "Твой телефон лучше моего."
+            },
+            {
+              "en": "Today the weather is worse than yesterday.",
+              "translation": "Сегодня погода хуже, чем вчера."
+            },
+            {
+              "en": "That was the best film of the year.",
+              "translation": "Это был лучший фильм года."
+            },
+            {
+              "en": "The station is further than I thought.",
+              "translation": "Вокзал дальше, чем я думал."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Нельзя добавлять more к неправильным формам: **better** уже значит «лучше», поэтому «more better» это ошибка."
+        }
+      ]
+    },
+    {
+      "heading": "than, the ... in / of",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После сравнительной степени ставим **than** (чем). Перед превосходной почти всегда стоит **the**. Место или группу вводим через **in** (in the world, in my family), а количество или период через **of** (of the three, of all, of the year)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Moscow is bigger than Kyiv.",
+              "translation": "Москва больше Киева."
+            },
+            {
+              "en": "She is the youngest in our class.",
+              "translation": "Она самая младшая в нашем классе."
+            },
+            {
+              "en": "This is the cheapest of the three hotels.",
+              "translation": "Это самый дешёвый из трёх отелей."
+            },
+            {
+              "en": "It's much warmer today.",
+              "translation": "Сегодня гораздо теплее."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Чтобы сказать «гораздо, намного», используйте **much** или **a lot**: much cheaper, a lot faster. Слово very со сравнительной степенью не используется."
+        }
+      ]
+    },
+    {
+      "heading": "as ... as, not as ... as, less / least",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Одинаково",
+              "formula": "S + be + as + adj + as + O",
+              "exampleEn": "Tom is as tall as his dad.",
+              "exampleTranslation": "Том такой же высокий, как его папа."
+            },
+            {
+              "label": "Не такой ... как",
+              "formula": "S + be + not as + adj + as + O",
+              "exampleEn": "The bus isn't as fast as the train.",
+              "exampleTranslation": "Автобус не такой быстрый, как поезд."
+            },
+            {
+              "label": "Менее",
+              "formula": "S + be + less + adj + than + O",
+              "exampleEn": "This sofa is less comfortable than the old one.",
+              "exampleTranslation": "Этот диван менее удобный, чем старый."
+            },
+            {
+              "label": "Наименее",
+              "formula": "S + be + the least + adj + in/of ...",
+              "exampleEn": "It's the least expensive room in the hotel.",
+              "exampleTranslation": "Это самый недорогой номер в отеле."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В разговоре **not as ... as** звучит естественнее, чем less: «It isn't as expensive» лучше, чем «It's less expensive». Less обычно используют с длинными прилагательными."
+        }
+      ]
+    },
+    {
+      "heading": "Какую форму выбрать?",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Как сравнить?",
+          "steps": [
+            {
+              "condition": "Два предмета одинаковы",
+              "result": "as + adj + as",
+              "exampleEn": "My bag is as heavy as yours."
+            },
+            {
+              "condition": "Один предмет уступает другому",
+              "result": "not as + adj + as / less + adj + than",
+              "exampleEn": "Tea isn't as strong as coffee."
+            },
+            {
+              "condition": "Сравниваем двоих, короткое слово",
+              "result": "adj-er + than",
+              "exampleEn": "Cats are smaller than dogs."
+            },
+            {
+              "condition": "Сравниваем двоих, длинное слово",
+              "result": "more + adj + than",
+              "exampleEn": "Gold is more expensive than silver."
+            },
+            {
+              "condition": "Выбираем одного из группы",
+              "result": "the + adj-est / the most + adj",
+              "exampleEn": "It's the most popular cafe in town."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This book is more interesting then that one.",
+      "right": "This book is more interesting than that one.",
+      "explanation": "После сравнительной степени нужно **than** (чем). Then значит «потом, тогда»; эти слова легко перепутать на письме."
+    },
+    {
+      "wrong": "My English is more better now.",
+      "right": "My English is better now.",
+      "explanation": "Better уже сравнительная степень. Более и окончание -er (или неправильную форму) нельзя использовать вместе."
+    },
+    {
+      "wrong": "She is best student in the group.",
+      "right": "She is the best student in the group.",
+      "explanation": "В русском нет артиклей, поэтому the часто теряется. Перед превосходной степенью почти всегда нужен **the**."
+    },
+    {
+      "wrong": "It's the biggest city of the world.",
+      "right": "It's the biggest city in the world.",
+      "explanation": "Русское «в мире» или «из мира» сбивает. С местом используем **in**: in the world, in Europe, in my family."
+    },
+    {
+      "wrong": "This flat is very bigger than ours.",
+      "right": "This flat is much bigger than ours.",
+      "explanation": "«Гораздо» со сравнительной степенью передаётся через **much** или **a lot**, а не very."
+    },
+    {
+      "wrong": "He is as tall like his father.",
+      "right": "He is as tall as his father.",
+      "explanation": "Русское «такой же, как» подталкивает к like. В конструкции равенства оба слова **as**: as tall as."
+    }
+  ],
+  "related": [
+    "adverbs",
+    "articles_basics",
+    "to_be",
+    "quantifiers"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "localName": "Модальне дієслово can / can't",
+  "summary": "Дієслово **can** допомагає сказати, що ви вмієте або можете щось зробити, а також попросити дозволу чи допомоги. Форма дуже проста: can однаковий для всіх осіб, після нього одразу йде дієслово без to.",
+  "sections": [
+    {
+      "heading": "Що означає can",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Can** перекладається як «можу» або «вмію». В українській це два різні слова, а в англійській одне: can."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I can swim.",
+              "translation": "Я вмію плавати."
+            },
+            {
+              "en": "She can speak French.",
+              "translation": "Вона розмовляє французькою (вміє)."
+            },
+            {
+              "en": "We can meet at six.",
+              "translation": "Ми можемо зустрітися о шостій."
+            },
+            {
+              "en": "You can park here.",
+              "translation": "Тут можна паркуватися."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Форма: усе дуже просто",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + can + V",
+              "exampleEn": "He can drive.",
+              "exampleTranslation": "Він уміє водити машину."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + can't (cannot) + V",
+              "exampleEn": "I can't cook.",
+              "exampleTranslation": "Я не вмію готувати."
+            },
+            {
+              "label": "Питання",
+              "formula": "Can + S + V?",
+              "exampleEn": "Can you help me?",
+              "exampleTranslation": "Ти можеш мені допомогти?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Can однаковий для всіх осіб",
+          "headers": [
+            "Особа",
+            "+",
+            "-"
+          ],
+          "rows": [
+            [
+              "I / you / we / they",
+              "I can play.",
+              "I can't play."
+            ],
+            [
+              "he / she / it",
+              "She can play.",
+              "She can't play."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Три правила можна запам'ятати так: **немає -s** (she can, а не she cans), **немає to** (can swim, а не can to swim), **немає do/does** (Can you...?, а не Do you can...?)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Cannot** пишеться разом, одним словом. У розмові майже завжди вживають коротку форму **can't**."
+        }
+      ]
+    },
+    {
+      "heading": "Питання та короткі відповіді",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Щоб поставити питання, поставте **can** перед підметом. У короткій відповіді повторюємо can, а дієслово не повторюємо."
+        },
+        {
+          "type": "table",
+          "caption": "Короткі відповіді",
+          "headers": [
+            "Питання",
+            "Так",
+            "Ні"
+          ],
+          "rows": [
+            [
+              "Can you swim?",
+              "Yes, I can.",
+              "No, I can't."
+            ],
+            [
+              "Can he ski?",
+              "Yes, he can.",
+              "No, he can't."
+            ],
+            [
+              "Can they come?",
+              "Yes, they can.",
+              "No, they can't."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "What can you see?",
+              "translation": "Що ти бачиш?"
+            },
+            {
+              "en": "Where can I buy a ticket?",
+              "translation": "Де можна купити квиток?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Прохання та дозвіл",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Що ви хочете сказати?",
+          "steps": [
+            {
+              "condition": "Попросити дозволу для себе",
+              "result": "Can I + V?",
+              "exampleEn": "Can I open the window?"
+            },
+            {
+              "condition": "Попросити іншу людину щось зробити",
+              "result": "Can you + V?",
+              "exampleEn": "Can you close the door, please?"
+            },
+            {
+              "condition": "Дозволити",
+              "result": "You can + V",
+              "exampleEn": "You can sit here."
+            },
+            {
+              "condition": "Заборонити",
+              "result": "You can't + V",
+              "exampleEn": "You can't smoke here."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Додайте **please**, і прохання звучить ввічливо: Can you help me, please?"
+        }
+      ]
+    },
+    {
+      "heading": "Could: умів у минулому",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Форма минулого часу від can: **could**. Вона теж однакова для всіх осіб і теж без to."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Умів у минулому",
+              "formula": "S + could + V",
+              "exampleEn": "I could read at five.",
+              "exampleTranslation": "Я вмів читати в п'ять років."
+            },
+            {
+              "label": "Не вмів",
+              "formula": "S + couldn't + V",
+              "exampleEn": "She couldn't swim as a child.",
+              "exampleTranslation": "У дитинстві вона не вміла плавати."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Could you...?** також звучить як дуже ввічливе прохання в теперішньому часі: Could you help me, please?"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I can to swim.",
+      "right": "I can swim.",
+      "explanation": "Після can ніколи не ставиться to, хоча в українській «вмію плавати» ніби вимагає інфінітива."
+    },
+    {
+      "wrong": "She cans speak English.",
+      "right": "She can speak English.",
+      "explanation": "Can не має закінчення -s, навіть із he, she, it."
+    },
+    {
+      "wrong": "Do you can help me?",
+      "right": "Can you help me?",
+      "explanation": "З can не потрібне do/does. Просто ставимо can на початок питання."
+    },
+    {
+      "wrong": "I don't can cook.",
+      "right": "I can't cook.",
+      "explanation": "Заперечення утворюється за допомогою not після can: can't або cannot."
+    },
+    {
+      "wrong": "Yes, I can swim. (як коротка відповідь)",
+      "right": "Yes, I can.",
+      "explanation": "У короткій відповіді дієслово не повторюють, достатньо Yes, I can або No, I can't."
+    },
+    {
+      "wrong": "I can not come today.",
+      "right": "I can't come today. / I cannot come today.",
+      "explanation": "Заперечення пишеться разом: cannot, або скорочено can't."
+    }
+  ],
+  "related": [
+    "present_simple",
+    "must_have_to_should",
+    "imperative",
+    "past_simple"
+  ]
+}

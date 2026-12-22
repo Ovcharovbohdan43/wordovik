@@ -1,0 +1,416 @@
+{
+  "localName": "Местоимения: личные, объектные, притяжательные, указательные",
+  "summary": "Местоимения заменяют имена и предметы, чтобы не повторять их: не «Анна любит книгу Анны», а «Она любит свою книгу». В английском есть отдельные формы для подлежащего (I, he), для дополнения (me, him), для принадлежности (my, mine) и для указания (this, that). Здесь мы разберём их все по порядку.",
+  "sections": [
+    {
+      "heading": "Личные местоимения: кто делает действие",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Эти местоимения стоят **перед глаголом** и отвечают на вопрос «кто?». В английском предложении подлежащее нужно почти всегда, его нельзя просто пропустить, как в русском."
+        },
+        {
+          "type": "table",
+          "caption": "Личные местоимения (subject pronouns)",
+          "headers": [
+            "English",
+            "Перевод",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "I",
+              "я",
+              "I am a teacher."
+            ],
+            [
+              "you",
+              "ты / вы",
+              "You are my friend."
+            ],
+            [
+              "he",
+              "он (о человеке)",
+              "He is tall."
+            ],
+            [
+              "she",
+              "она (о человеке)",
+              "She is a doctor."
+            ],
+            [
+              "it",
+              "он, она, оно (о предмете, животном)",
+              "It is a nice car."
+            ],
+            [
+              "we",
+              "мы",
+              "We are at home."
+            ],
+            [
+              "they",
+              "они (люди и предметы)",
+              "They are students."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**I** всегда пишется с большой буквы, даже в середине предложения: Tom and I are friends."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**You** значит и «ты», и «вы» (одному человеку или многим). Глагол всегда одинаковый: you are."
+        }
+      ]
+    },
+    {
+      "heading": "It: предметы, животные, погода",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В русском у стола и книги есть род (он, она). В английском у вещей рода нет: для любого предмета говорим **it**. Для животного, если мы не знаем его пол, тоже it. Для своего питомца можно сказать he или she."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Where is my phone? It is on the table.",
+              "translation": "Где мой телефон? Он на столе."
+            },
+            {
+              "en": "I like this lamp. It is very old.",
+              "translation": "Мне нравится эта лампа. Она очень старая."
+            },
+            {
+              "en": "Look at that dog! It is so big.",
+              "translation": "Посмотри на ту собаку! Она такая большая."
+            },
+            {
+              "en": "It is cold today.",
+              "translation": "Сегодня холодно."
+            },
+            {
+              "en": "It is five o'clock.",
+              "translation": "Сейчас пять часов."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В русском «Холодно», «Пять часов» обходятся без подлежащего. В английском нужно **It is**: It is cold. It is late."
+        }
+      ]
+    },
+    {
+      "heading": "Объектные местоимения: кого? кому?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Когда местоимение стоит **после глагола** или **после предлога**, оно меняет форму: I превращается в me, he в him и так далее."
+        },
+        {
+          "type": "table",
+          "caption": "Подлежащее и дополнение",
+          "headers": [
+            "Подлежащее",
+            "Дополнение",
+            "Перевод",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "I",
+              "me",
+              "меня, мне",
+              "Call me."
+            ],
+            [
+              "you",
+              "you",
+              "тебя, вас",
+              "I love you."
+            ],
+            [
+              "he",
+              "him",
+              "его, ему",
+              "I know him."
+            ],
+            [
+              "she",
+              "her",
+              "её, ей",
+              "Ask her."
+            ],
+            [
+              "it",
+              "it",
+              "его, её (предмет)",
+              "I like it."
+            ],
+            [
+              "we",
+              "us",
+              "нас, нам",
+              "Help us!"
+            ],
+            [
+              "they",
+              "them",
+              "их, им",
+              "I see them."
+            ]
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "После глагола",
+              "formula": "S + V + me/him/her/us/them",
+              "exampleEn": "She loves him.",
+              "exampleTranslation": "Она любит его."
+            },
+            {
+              "label": "После предлога",
+              "formula": "with / for / to + me/him/her/us/them",
+              "exampleEn": "This gift is for her.",
+              "exampleTranslation": "Этот подарок для неё."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Простая проверка: если местоимение стоит **до** глагола, берите I, he, she. Если **после**, берите me, him, her."
+        }
+      ]
+    },
+    {
+      "heading": "Притяжательные: my и mine",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Есть две формы. **My, your, his** стоят перед существительным: my book. **Mine, yours, his** стоят без существительного, обычно в конце: The book is mine."
+        },
+        {
+          "type": "table",
+          "caption": "Притяжательные формы",
+          "headers": [
+            "Перед словом",
+            "Без слова",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "my",
+              "mine",
+              "мой"
+            ],
+            [
+              "your",
+              "yours",
+              "твой, ваш"
+            ],
+            [
+              "his",
+              "his",
+              "его"
+            ],
+            [
+              "her",
+              "hers",
+              "её"
+            ],
+            [
+              "its",
+              "(почти не используется)",
+              "его, её (предмета)"
+            ],
+            [
+              "our",
+              "ours",
+              "наш"
+            ],
+            [
+              "their",
+              "theirs",
+              "их"
+            ]
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "С существительным",
+              "formula": "my / your / his... + noun",
+              "exampleEn": "This is my bag.",
+              "exampleTranslation": "Это моя сумка."
+            },
+            {
+              "label": "Без существительного",
+              "formula": "noun + is + mine / yours / hers...",
+              "exampleEn": "This bag is mine.",
+              "exampleTranslation": "Эта сумка моя."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**Its** (его, без апострофа) и **it's** (= it is) это разные слова. The cat is eating its food. It's hungry."
+        }
+      ]
+    },
+    {
+      "heading": "His или her: смотрим на владельца",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В русском «его» и «её» тоже зависят от владельца, но слово «свой» скрывает это. В английском «свой» нет: всегда выбираем **his** (если владелец мужчина) или **her** (если владелец женщина). Сам предмет не важен."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Anna is with her brother.",
+              "translation": "Анна со своим братом."
+            },
+            {
+              "en": "Tom is with his sister.",
+              "translation": "Том со своей сестрой."
+            },
+            {
+              "en": "Maria loves her dog.",
+              "translation": "Мария любит свою собаку."
+            },
+            {
+              "en": "We visit our parents on Sunday.",
+              "translation": "Мы навещаем своих родителей в воскресенье."
+            },
+            {
+              "en": "They wash their car every week.",
+              "translation": "Они моют свою машину каждую неделю."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Вместо «свой» спросите: **чей** это? Если мой, то my. Если её, то her. Если их, то their."
+        }
+      ]
+    },
+    {
+      "heading": "This, that, these, those: близко или далеко",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Указательные слова зависят от двух вещей: **расстояние** (близко или далеко) и **число** (один или много)."
+        },
+        {
+          "type": "table",
+          "caption": "Указательные местоимения",
+          "headers": [
+            "",
+            "Один предмет",
+            "Много предметов"
+          ],
+          "rows": [
+            [
+              "Близко (здесь)",
+              "this (этот, эта, это)",
+              "these (эти)"
+            ],
+            [
+              "Далеко (там)",
+              "that (тот, та, то)",
+              "those (те)"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Какое слово выбрать?",
+          "steps": [
+            {
+              "condition": "Один предмет рядом с вами",
+              "result": "this",
+              "exampleEn": "This apple is sweet."
+            },
+            {
+              "condition": "Много предметов рядом с вами",
+              "result": "these",
+              "exampleEn": "These shoes are new."
+            },
+            {
+              "condition": "Один предмет далеко",
+              "result": "that",
+              "exampleEn": "That house is big."
+            },
+            {
+              "condition": "Много предметов далеко",
+              "result": "those",
+              "exampleEn": "Those birds are beautiful."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Русское «Это мои книги» переводится как **These are my books**, а не «This are». Глагол тоже меняется: this is, these are."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Anna loves his mother.",
+      "right": "Anna loves her mother.",
+      "explanation": "Владелец Анна (женщина), поэтому her. Русское «свою» не подсказывает род, нужно смотреть на владельца."
+    },
+    {
+      "wrong": "I have a new table. He is very big.",
+      "right": "I have a new table. It is very big.",
+      "explanation": "Для предметов всегда it, даже если в русском слово мужского или женского рода."
+    },
+    {
+      "wrong": "Is cold today.",
+      "right": "It is cold today.",
+      "explanation": "В английском нужно подлежащее. Для погоды, времени и расстояния используем it."
+    },
+    {
+      "wrong": "I know she. Call to me!",
+      "right": "I know her. Call me!",
+      "explanation": "После глагола нужна объектная форма (her, me). Глагол call не требует предлога to."
+    },
+    {
+      "wrong": "This book is my.",
+      "right": "This book is mine.",
+      "explanation": "Без существительного после местоимения нужна форма mine, yours, hers, ours, theirs."
+    },
+    {
+      "wrong": "This are my friends.",
+      "right": "These are my friends.",
+      "explanation": "Для нескольких людей или предметов используем these или those, а не this или that."
+    }
+  ],
+  "related": [
+    "to_be",
+    "nouns_plural_countable",
+    "word_order",
+    "articles_basics"
+  ]
+}

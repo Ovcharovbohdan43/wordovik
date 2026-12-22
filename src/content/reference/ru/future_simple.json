@@ -1,0 +1,185 @@
+{
+  "localName": "Простое будущее время",
+  "summary": "Future Simple описывает действие, которое произойдёт в будущем. Его используют для решений, принятых прямо в момент речи, для предположений и прогнозов, для обещаний, предложений и просьб. Форма очень простая: will + глагол в начальной форме, одинаково для всех лиц.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + will + V",
+      "example": {
+        "en": "She will call you tomorrow.",
+        "translation": "Она позвонит тебе завтра."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + will not (won't) + V",
+      "example": {
+        "en": "I won't tell anyone.",
+        "translation": "Я никому не скажу."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Will + S + V?",
+      "example": {
+        "en": "Will you help me?",
+        "translation": "Ты мне поможешь?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "tomorrow",
+      "translation": "завтра"
+    },
+    {
+      "en": "tonight",
+      "translation": "сегодня вечером"
+    },
+    {
+      "en": "next week",
+      "translation": "на следующей неделе"
+    },
+    {
+      "en": "next year",
+      "translation": "в следующем году"
+    },
+    {
+      "en": "in two hours",
+      "translation": "через два часа"
+    },
+    {
+      "en": "soon",
+      "translation": "скоро"
+    },
+    {
+      "en": "one day",
+      "translation": "однажды, когда-нибудь"
+    },
+    {
+      "en": "I think",
+      "translation": "я думаю"
+    },
+    {
+      "en": "probably",
+      "translation": "вероятно, наверное"
+    },
+    {
+      "en": "I'm sure",
+      "translation": "я уверен"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Решение в момент речи",
+      "description": "Вы решаете что-то сделать прямо сейчас, без предварительного плана.",
+      "examples": [
+        {
+          "en": "The phone is ringing. I'll answer it.",
+          "translation": "Телефон звонит. Я отвечу."
+        },
+        {
+          "en": "I'm cold. I'll close the window.",
+          "translation": "Мне холодно. Я закрою окно."
+        }
+      ]
+    },
+    {
+      "title": "Прогнозы и предположения",
+      "description": "Мнение о будущем, часто после I think, I'm sure, probably, I hope.",
+      "examples": [
+        {
+          "en": "I think it will rain tomorrow.",
+          "translation": "Думаю, завтра будет дождь."
+        },
+        {
+          "en": "People will probably live on Mars one day.",
+          "translation": "Люди, вероятно, когда-нибудь будут жить на Марсе."
+        }
+      ]
+    },
+    {
+      "title": "Обещания, предложения, отказы",
+      "description": "Когда вы что-то обещаете, предлагаете помощь или отказываетесь (won't).",
+      "examples": [
+        {
+          "en": "I won't be late again, I promise.",
+          "translation": "Я больше не опоздаю, обещаю."
+        },
+        {
+          "en": "Don't worry, I'll carry your bag.",
+          "translation": "Не волнуйся, я понесу твою сумку."
+        }
+      ]
+    },
+    {
+      "title": "Просьбы",
+      "description": "Вежливая просьба в форме вопроса с will.",
+      "examples": [
+        {
+          "en": "Will you open the door, please?",
+          "translation": "Откройте, пожалуйста, дверь."
+        },
+        {
+          "en": "Will you marry me?",
+          "translation": "Ты выйдешь за меня замуж?"
+        }
+      ]
+    },
+    {
+      "title": "Будущие факты",
+      "description": "То, что точно произойдёт и от нас не зависит.",
+      "examples": [
+        {
+          "en": "She will be thirty next month.",
+          "translation": "В следующем месяце ей исполнится тридцать."
+        },
+        {
+          "en": "Winter will come soon.",
+          "translation": "Скоро наступит зима."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I will come home, I will call you.",
+      "right": "When I come home, I will call you.",
+      "explanation": "В русском после «когда» стоит будущее время («когда приду»). В английском после when, after, before, until, as soon as используется Present Simple, а will только в главной части."
+    },
+    {
+      "wrong": "If it will rain, we will stay at home.",
+      "right": "If it rains, we will stay at home.",
+      "explanation": "После if в условии о будущем ставится Present Simple, хотя по-русски мы говорим «если пойдёт дождь»."
+    },
+    {
+      "wrong": "I will can help you tomorrow.",
+      "right": "I will be able to help you tomorrow.",
+      "explanation": "Два модальных глагола подряд нельзя. Вместо can после will используется be able to."
+    },
+    {
+      "wrong": "Will I open the window?",
+      "right": "Shall I open the window?",
+      "explanation": "Предлагая помощь («Мне открыть окно?»), в вопросах с I и we используют shall, а не will."
+    },
+    {
+      "wrong": "She wills go to Paris.",
+      "right": "She will go to Paris.",
+      "explanation": "Will не меняется по лицам, окончание -s не добавляется ни к will, ни к глаголу после него."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_continuous",
+      "explanation": "Если вы уже договорились и всё организовано (билеты куплены, встреча назначена), используйте Present Continuous: I'm meeting Tom at six. Future Simple подходит для решений в момент речи и предположений: OK, I'll meet him."
+    },
+    {
+      "tenseId": "future_continuous",
+      "explanation": "Future Simple говорит о самом факте действия в будущем (I will work tomorrow). Future Continuous показывает процесс в определённый момент будущего: At 10 tomorrow I will be working."
+    },
+    {
+      "tenseId": "present_simple",
+      "explanation": "Для расписаний (поезда, уроки, фильмы) обычно используют Present Simple: The train leaves at 8. Также Present Simple, а не will, ставится после when и if в значении будущего."
+    }
+  ]
+}

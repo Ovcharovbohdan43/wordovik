@@ -1,0 +1,344 @@
+{
+  "localName": "Will, going to или Present Continuous: как говорить о будущем",
+  "summary": "В английском нет одного «будущего времени» на все случаи: форма зависит от того, когда вы приняли решение и насколько всё уже точно. Will подходит для решений «здесь и сейчас», обещаний и мнений, going to для планов и очевидных прогнозов, Present Continuous для договорённостей, а Present Simple для расписаний.",
+  "sections": [
+    {
+      "heading": "Четыре способа сказать о будущем",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "По-русски мы почти всегда говорим просто «я сделаю» или «я буду делать». В английском выбор формы показывает, **как** вы думаете о будущем: это внезапное решение, давний план, точная договорённость или расписание."
+        },
+        {
+          "type": "table",
+          "caption": "Краткий обзор форм",
+          "headers": [
+            "Форма",
+            "Когда используем",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "will + V",
+              "решение в момент речи, обещание, предложение помощи, мнение",
+              "I'll help you."
+            ],
+            [
+              "be going to + V",
+              "план, намерение (решили заранее); прогноз по признакам",
+              "I'm going to buy a car."
+            ],
+            [
+              "Present Continuous",
+              "договорённость: есть время, место, другие люди",
+              "I'm meeting Anna at six."
+            ],
+            [
+              "Present Simple",
+              "расписание, программа, график",
+              "The train leaves at 7:15."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Will: решаю прямо сейчас",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "S + will ('ll) + V",
+              "exampleEn": "I'll call you tonight.",
+              "exampleTranslation": "Я позвоню тебе вечером."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + won't + V",
+              "exampleEn": "I won't tell anyone.",
+              "exampleTranslation": "Я никому не скажу."
+            },
+            {
+              "label": "Вопрос (предложение помощи)",
+              "formula": "Shall I / Shall we + V?",
+              "exampleEn": "Shall I open the window?",
+              "exampleTranslation": "Открыть окно?"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The phone is ringing. I'll get it!",
+              "translation": "Телефон звонит. Я возьму! (решение в момент речи)"
+            },
+            {
+              "en": "I'll pay you back tomorrow, I promise.",
+              "translation": "Я верну тебе деньги завтра, обещаю."
+            },
+            {
+              "en": "That bag looks heavy. I'll carry it for you.",
+              "translation": "Сумка, похоже, тяжёлая. Давай я понесу."
+            },
+            {
+              "en": "I think it will be a great party.",
+              "translation": "Думаю, вечеринка будет отличная."
+            },
+            {
+              "en": "Don't worry, you'll pass the exam.",
+              "translation": "Не переживай, ты сдашь экзамен."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Сигналы для will: **I think**, **I'm sure**, **probably**, **maybe**, **I promise**. Если говорите о своём мнении или надежде, почти всегда нужен will."
+        }
+      ]
+    },
+    {
+      "heading": "Going to: план и очевидный прогноз",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "S + am/is/are + going to + V",
+              "exampleEn": "We're going to paint the kitchen.",
+              "exampleTranslation": "Мы собираемся покрасить кухню."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + am/is/are + not + going to + V",
+              "exampleEn": "She isn't going to change her job.",
+              "exampleTranslation": "Она не собирается менять работу."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "Am/Is/Are + S + going to + V?",
+              "exampleEn": "Are you going to watch the match?",
+              "exampleTranslation": "Ты будешь смотреть матч?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Going to используем, когда решение уже **принято раньше**: вы думали об этом и собираетесь это сделать. Второй случай: прогноз, для которого есть **видимые признаки** прямо сейчас."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'm going to learn Spanish next year.",
+              "translation": "В следующем году я собираюсь учить испанский."
+            },
+            {
+              "en": "Look at those black clouds. It's going to rain.",
+              "translation": "Посмотри на эти чёрные тучи. Сейчас пойдёт дождь."
+            },
+            {
+              "en": "Be careful! You're going to fall!",
+              "translation": "Осторожно! Ты сейчас упадёшь!"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Одна ситуация: решение сейчас или план заранее",
+          "items": [
+            {
+              "from": "A: We have no milk. B: Oh, I'll buy some.",
+              "to": "A: Why are you taking a bag? B: I'm going to buy some milk.",
+              "note": "Слева B решает в момент речи (will), справа решение уже принято (going to)."
+            },
+            {
+              "from": "I think it'll be sunny tomorrow.",
+              "to": "The sky is clear. It's going to be sunny.",
+              "note": "Мнение (will) или прогноз по тому, что видим (going to)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Present Continuous: всё уже договорено",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если вы не просто решили, а уже **договорились**: купили билет, записались, назначили встречу, используйте Present Continuous. Обычно рядом есть время, а часто и место."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'm seeing the dentist on Friday at 10.",
+              "translation": "В пятницу в 10 я иду к стоматологу."
+            },
+            {
+              "en": "We're flying to Rome on Saturday.",
+              "translation": "В субботу мы летим в Рим."
+            },
+            {
+              "en": "What are you doing this evening?",
+              "translation": "Что ты делаешь сегодня вечером?"
+            },
+            {
+              "en": "Tom is having a party on Sunday.",
+              "translation": "В воскресенье Том устраивает вечеринку."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Разница между going to и Present Continuous для планов небольшая. «I'm going to visit Mum» = я так решил. «I'm visiting Mum on Sunday» = мама меня ждёт, всё договорено."
+        }
+      ]
+    },
+    {
+      "heading": "Present Simple: расписание",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Для поездов, самолётов, фильмов, уроков и других событий по **расписанию** берём Present Simple. Мы не можем это изменить: так написано в программе."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The film starts at 8 pm.",
+              "translation": "Фильм начинается в 8 вечера."
+            },
+            {
+              "en": "Our plane lands at 6:30 tomorrow morning.",
+              "translation": "Наш самолёт приземляется завтра в 6:30 утра."
+            },
+            {
+              "en": "The shop doesn't open until 10 on Sundays.",
+              "translation": "По воскресеньям магазин открывается только в 10."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Один день путешествия: какие формы описывают будущее",
+          "events": [
+            {
+              "label": "Решил: going to travel",
+              "start": -6,
+              "end": -6
+            },
+            {
+              "label": "Сейчас: I'll take a taxi",
+              "start": 0,
+              "end": 0
+            },
+            {
+              "label": "Train leaves 7:15 (расписание)",
+              "start": 3,
+              "end": 3
+            },
+            {
+              "label": "I'm meeting Anna (договорённость)",
+              "start": 6,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать форму",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какую форму будущего выбрать?",
+          "steps": [
+            {
+              "condition": "Это расписание или программа (поезд, фильм, урок)?",
+              "result": "Present Simple",
+              "exampleEn": "The bus leaves at 9."
+            },
+            {
+              "condition": "Есть договорённость с другими людьми, время и место?",
+              "result": "Present Continuous",
+              "exampleEn": "I'm meeting Kate at the café at 5."
+            },
+            {
+              "condition": "Вы решили это раньше, это ваш план?",
+              "result": "be going to + V",
+              "exampleEn": "I'm going to fix the car this weekend."
+            },
+            {
+              "condition": "Вы видите признаки того, что сейчас произойдёт?",
+              "result": "be going to + V",
+              "exampleEn": "Watch out! The glass is going to fall."
+            },
+            {
+              "condition": "Решаете прямо сейчас, обещаете, предлагаете помощь?",
+              "result": "will + V",
+              "exampleEn": "OK, I'll have the soup."
+            },
+            {
+              "condition": "Выражаете мнение или предположение (I think, probably)?",
+              "result": "will + V",
+              "exampleEn": "I think she'll like it."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После **when**, **after**, **before**, **as soon as** о будущем говорим в Present Simple, а не will: «I'll call you when I **get** home»."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I will meet my friends tonight, we booked a table.",
+      "right": "I'm meeting my friends tonight, we booked a table.",
+      "explanation": "По-русски «я встречусь» звучит как будущее, но если всё договорено, англичане говорят Present Continuous."
+    },
+    {
+      "wrong": "A: The door is open. B: I'm going to close it.",
+      "right": "A: The door is open. B: I'll close it.",
+      "explanation": "Решение принимается в момент речи, поэтому нужен will, а не going to."
+    },
+    {
+      "wrong": "I think it is going to be fine, I don't know.",
+      "right": "I think it will be fine.",
+      "explanation": "Для мнения без видимых признаков после I think используем will."
+    },
+    {
+      "wrong": "I'll call you when I will arrive.",
+      "right": "I'll call you when I arrive.",
+      "explanation": "В русском «когда приеду» стоит будущее время, а в английском после when нужен Present Simple."
+    },
+    {
+      "wrong": "I going to visit my grandma.",
+      "right": "I'm going to visit my grandma.",
+      "explanation": "В русском нет глагола-связки, поэтому am/is/are часто теряют. В going to он обязателен."
+    },
+    {
+      "wrong": "Will I help you with the bags?",
+      "right": "Shall I help you with the bags?",
+      "explanation": "Русское «Помочь?» при предложении помощи передаётся через Shall I..., а не Will I..."
+    }
+  ],
+  "related": [
+    "future_simple",
+    "be_going_to",
+    "present_continuous",
+    "zero_first_conditional"
+  ]
+}

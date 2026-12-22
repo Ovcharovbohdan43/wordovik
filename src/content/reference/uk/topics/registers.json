@@ -1,0 +1,349 @@
+{
+  "localName": "Граматика регістрів: академічна, публіцистична та розмовна англійська",
+  "summary": "Ту саму думку англійською можна виразити граматично по-різному залежно від ситуації. Академічний і юридичний текст спирається на пасив, номіналізацію та повні форми, публіцистика шукає жвавості й стислості, а розмовне мовлення допускає скорочення, прийменник у кінці та еліпсис. Тут розібрано, які граматичні рішення видають регістр і які «шкільні заборони» насправді залежать від стилю.",
+  "sections": [
+    {
+      "heading": "Три регістри: загальна картина",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Регістр** означає вибір граматики та лексики відповідно до ситуації. На рівні C2 граматику оцінюють не лише за шкалою «правильно чи неправильно», а й за шкалою «доречно чи недоречно»: бездоганна фраза з договору прозвучить дивно в розмові з другом, а жвава розмовна фраза зіпсує наукову статтю."
+        },
+        {
+          "type": "table",
+          "caption": "Одна думка в трьох регістрах",
+          "headers": [
+            "Регістр",
+            "Приклад",
+            "Що видає регістр"
+          ],
+          "rows": [
+            [
+              "Академічний / юридичний",
+              "It has been demonstrated that prolonged exposure to noise may result in hearing impairment.",
+              "безособове it, пасив, номіналізація (exposure, impairment), обережне may"
+            ],
+            [
+              "Публіцистичний",
+              "Too much noise can damage your hearing, scientists have found.",
+              "активний стан, конкретний виконавець, посилання на джерело в кінці фрази"
+            ],
+            [
+              "Розмовний",
+              "Loud music'll wreck your ears, you know.",
+              "скорочення, емоційна лексика, вставне you know"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Швидка перевірка регістру: прочитайте фразу вголос. Якщо її неможливо вимовити в розмові з другом, перед вами писемний офіційний регістр."
+        }
+      ]
+    },
+    {
+      "heading": "Номіналізація та пасив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Офіційний текст перетворює дієслова й прикметники на іменники: decide → decision, fail → failure, important → importance. Це називається **номіналізацією**. Разом із пасивом вона робить текст безособовим: на перший план виходить процес, а не той, хто його виконує."
+        },
+        {
+          "type": "transform",
+          "title": "Дієслівний стиль → іменний стиль",
+          "items": [
+            {
+              "from": "We analysed the data and found that prices rose because demand increased.",
+              "to": "Analysis of the data revealed that the rise in prices was attributable to increased demand.",
+              "note": "analysed → analysis, rose → the rise, because → attributable to; виконавець we зник"
+            },
+            {
+              "from": "If you don't pay on time, we will cancel the contract.",
+              "to": "Failure to make timely payment will result in termination of the contract.",
+              "note": "Умова перетворилася на іменник failure, скасування на termination"
+            },
+            {
+              "from": "People widely believe that the scheme failed.",
+              "to": "The scheme is widely believed to have failed.",
+              "note": "Особовий пасив з інфінітивом замість people believe"
+            }
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Безособовий пасив",
+              "formula": "It is + V3 + that + clause",
+              "exampleEn": "It is assumed that the sample is representative.",
+              "exampleTranslation": "Припускається, що вибірка репрезентативна."
+            },
+            {
+              "label": "Особовий пасив з інфінітивом",
+              "formula": "S + is + V3 + to V / to have V3",
+              "exampleEn": "The ship is reported to have sunk.",
+              "exampleTranslation": "Повідомляють, що корабель затонув."
+            },
+            {
+              "label": "Юридичне shall (обов'язок)",
+              "formula": "S + shall + V",
+              "exampleEn": "The Tenant shall keep the premises in good repair.",
+              "exampleTranslation": "Орендар зобов'язаний утримувати приміщення в належному стані."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Перевантажена номіналізація (the implementation of the introduction of the new procedure) робить текст важким навіть для академічного стилю. Добрий офіційний текст використовує її помірно й не нагромаджує ланцюжків of."
+        }
+      ]
+    },
+    {
+      "heading": "Міфи шкільної граматики: що залежить від регістру",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Деякі «правила», яких навчають у школі, насправді є стилістичними умовностями XVIII і XIX століть. Сучасні довідники (Oxford, Cambridge, Merriam-Webster) їх не підтримують, але в консервативних офіційних текстах їх і далі краще дотримуватися."
+        },
+        {
+          "type": "table",
+          "caption": "Спірні явища в різних регістрах",
+          "headers": [
+            "Явище",
+            "Розмовний і нейтральний стиль",
+            "Суворий офіційний стиль"
+          ],
+          "rows": [
+            [
+              "Прийменник у кінці",
+              "Who did you talk to? This is the house I grew up in.",
+              "To whom did you speak? This is the house in which I grew up."
+            ],
+            [
+              "Розщеплений інфінітив (split infinitive)",
+              "to boldly go, to really understand",
+              "допустимий, якщо інакше губиться зміст; обережні автори переставляють: to understand fully"
+            ],
+            [
+              "who / whom у ролі додатка",
+              "Who did you invite?",
+              "Whom did you invite?"
+            ],
+            [
+              "they в однині",
+              "Someone left their umbrella.",
+              "прийнято в більшості сучасних посібників; у старих юридичних текстах he or she"
+            ],
+            [
+              "And або But на початку речення",
+              "But nobody listened.",
+              "припустимо в публіцистиці; в академічному тексті частіше However,"
+            ],
+            [
+              "Скорочення",
+              "it's, don't, we'll",
+              "it is, do not, we will"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Фраза, яку приписують Черчиллю, This is the sort of nonsense up with which I will not put, висміює сліпе дотримання заборони на прийменник у кінці. У фразових дієсловах (put up with, look forward to) частку від дієслова відривати не можна взагалі."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**Whom** лишається обов'язковим одразу після прийменника: to whom, with whom, for whom. В інших випадках у сучасному мовленні who звучить природніше, і це не помилка."
+        }
+      ]
+    },
+    {
+      "heading": "Порядок слів і виділення в різних регістрах",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Офіційний стиль виносить важливе наперед за допомогою інверсії та fronting, стискає речення дієприкметниковими зворотами й довгими іменними групами. Публіцистика ставить цитату на початок, а дієслово мовлення після неї (said the minister), і має особливу граматику заголовків. Розмовне мовлення виносить тему на початок або в кінець фрази й повторює її займенником."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Of particular concern is the lack of transparency.",
+              "translation": "Особливе занепокоєння викликає брак прозорості. (офіційний fronting)"
+            },
+            {
+              "en": "\"We will not back down,\" said the minister.",
+              "translation": "«Ми не відступимо», заявив міністр. (публіцистика: інверсія після цитати)"
+            },
+            {
+              "en": "That film, I didn't like it at all.",
+              "translation": "Цей фільм мені зовсім не сподобався. (розмовне винесення теми наперед)"
+            },
+            {
+              "en": "He's really clever, your brother.",
+              "translation": "Він дуже розумний, твій брат. (розмовне винесення теми в кінець)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Граматика газетних заголовків",
+          "headers": [
+            "Правило",
+            "Заголовок",
+            "Повна форма"
+          ],
+          "rows": [
+            [
+              "Present Simple замість минулого",
+              "Storm hits coast",
+              "A storm hit the coast."
+            ],
+            [
+              "to + V замість майбутнього",
+              "Minister to resign",
+              "The minister is going to resign."
+            ],
+            [
+              "V3 замість пасиву",
+              "Three arrested after protest",
+              "Three people were arrested after the protest."
+            ],
+            [
+              "Немає артиклів і be",
+              "Bank chief under pressure",
+              "The head of the bank is under pressure."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Граматика розмовного мовлення",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Живе мовлення має власну граматику, а не «неправильну» писемну. У ньому пропускають допоміжні дієслова й підмет (еліпсис), використовують скорочення на кшталт gonna і wanna, розділові запитання, розмиті вирази (and stuff, or something) і be like для передавання чужих слів."
+        },
+        {
+          "type": "transform",
+          "title": "Писемна форма → розмовна",
+          "items": [
+            {
+              "from": "Do you want some coffee?",
+              "to": "Want some coffee?",
+              "note": "Пропущено допоміжне дієслово й підмет"
+            },
+            {
+              "from": "I am going to call her.",
+              "to": "I'm gonna call her.",
+              "note": "gonna лише в мовленні та неофіційному листуванні"
+            },
+            {
+              "from": "She said, \"That is impossible.\"",
+              "to": "She was like, \"No way!\"",
+              "note": "be like вводить чужі слова в молодіжному мовленні"
+            },
+            {
+              "from": "It seems good to me.",
+              "to": "Sounds good.",
+              "note": "Еліпсис підмета"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Розмовні форми gonna, wanna, ain't і подвійне заперечення (I ain't done nothing) доречні лише в живому мовленні, піснях і репліках персонажів. В есе, листі роботодавцеві чи на іспиті вони знижують оцінку."
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати регістр",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Яку граматику вибрати?",
+          "steps": [
+            {
+              "condition": "Договір, закон, офіційна інструкція",
+              "result": "shall, passive, nominalisation, no contractions",
+              "exampleEn": "The Licensee shall not sublicense the Software."
+            },
+            {
+              "condition": "Наукова стаття, есе, звіт",
+              "result": "impersonal passive, hedging (may, appear to), full forms",
+              "exampleEn": "The findings appear to suggest a causal link."
+            },
+            {
+              "condition": "Новина або стаття для широкої аудиторії",
+              "result": "active voice, reporting verbs, short sentences",
+              "exampleEn": "Prices rose sharply last month, officials said."
+            },
+            {
+              "condition": "Діловий лист колезі",
+              "result": "neutral: some contractions, polite modals",
+              "exampleEn": "Could you send me the figures by Friday?"
+            },
+            {
+              "condition": "Розмова, чат із друзями",
+              "result": "contractions, ellipsis, tags, phrasal verbs",
+              "exampleEn": "Fancy a coffee later?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Головне правило: не змішуйте регістри в одному тексті. Фраза Failure to comply will result in termination, guys звучить комічно саме тому, що її початок і кінець належать різним світам."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "In this essay I'm gonna show that the theory doesn't work.",
+      "right": "This essay will demonstrate that the theory does not hold.",
+      "explanation": "Скорочення й gonna неприпустимі в академічному тексті. Крім того, офіційний стиль часто робить підметом сам текст (this essay), а не автора."
+    },
+    {
+      "wrong": "Whom is calling, please?",
+      "right": "Who is calling, please?",
+      "explanation": "Whom є формою додатка. Коли слово виконує роль підмета, потрібне who. Недоречне whom (гіперкорекція) звучить гірше, ніж просте who."
+    },
+    {
+      "wrong": "To who should I address the letter?",
+      "right": "To whom should I address the letter?",
+      "explanation": "Одразу після прийменника потрібне whom. Якщо хочеться who, перенесіть прийменник у кінець: Who should I address the letter to? Це нормальний нейтральний варіант."
+    },
+    {
+      "wrong": "Dear Sir, I wanna ask about the vacancy.",
+      "right": "Dear Sir or Madam, I am writing to enquire about the vacancy.",
+      "explanation": "Офіційний лист потребує повних форм і сталих формул на кшталт I am writing to enquire about. Розмовне wanna руйнує регістр із першого рядка."
+    },
+    {
+      "wrong": "The contract will be terminated by us if the payment will not be made.",
+      "right": "The contract shall be terminated if payment is not made.",
+      "explanation": "В умовній частині майбутнє виражається Present Simple навіть у юридичному тексті. Виконавця by us в офіційному пасиві зазвичай пропускають."
+    },
+    {
+      "wrong": "Analysis of the data was done by us and it was found by us that prices rose.",
+      "right": "Analysis of the data revealed that prices rose.",
+      "explanation": "Офіційний стиль цінує не пасив як такий, а безособовість і стислість. Ланцюжки пасивів із by us незграбні; часто краще неістотний підмет з активним дієсловом (the data show, the analysis revealed)."
+    }
+  ],
+  "related": [
+    "passive_voice_advanced",
+    "discourse_markers",
+    "cleft_sentences",
+    "punctuation_and_syntax"
+  ]
+}

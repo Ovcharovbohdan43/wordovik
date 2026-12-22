@@ -1,0 +1,431 @@
+{
+  "localName": "Розщеплені речення (cleft sentences)",
+  "summary": "Cleft sentences дають змогу виокремити одну частину висловлювання: ми «розщеплюємо» просте речення на дві частини, щоб наголосити на головному. В українській для цього досить інтонації, порядку слів або слова «саме», а в англійській з її твердим порядком слів потрібні спеціальні конструкції: It was John who..., What I need is..., All I want is.... Вони особливо важливі в аргументації, академічному письмі та виразному усному мовленні.",
+  "sections": [
+    {
+      "heading": "Навіщо потрібні cleft sentences",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В англійській порядок слів фіксований, тому сказати «Це **Джон** розбив вікно» самою інтонацією на письмі неможливо. Cleft sentence виносить потрібний елемент в окрему, виділену позицію і цим показує: **ось нова або важлива інформація**, а решта вже відома."
+        },
+        {
+          "type": "transform",
+          "title": "Нейтральне речення в cleft sentence",
+          "items": [
+            {
+              "from": "John broke the window.",
+              "to": "It was John who broke the window.",
+              "note": "Фокус на тому, хто це зробив (а не хтось інший)"
+            },
+            {
+              "from": "John broke the window.",
+              "to": "It was the window that John broke.",
+              "note": "Фокус на об'єкті (не двері, а вікно)"
+            },
+            {
+              "from": "I need a long holiday.",
+              "to": "What I need is a long holiday.",
+              "note": "Wh-cleft: спочатку інтрига, наприкінці головне"
+            },
+            {
+              "from": "She called the police.",
+              "to": "What she did was call the police.",
+              "note": "Фокус на дії загалом"
+            },
+            {
+              "from": "I only want some peace and quiet.",
+              "to": "All I want is some peace and quiet.",
+              "note": "All-cleft: «єдине, що...»"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Якщо українською ви хочете сказати **«саме»**, **«ось що»**, **«єдине, що»** або **«річ у тім, що»**, англійською майже завжди підійде одна з cleft-конструкцій."
+        }
+      ]
+    },
+    {
+      "heading": "It-clefts: It is/was X who/that...",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Виокремлення підмета (людина)",
+              "formula": "It + be + X + who/that + V...",
+              "exampleEn": "It was my sister who found the mistake.",
+              "exampleTranslation": "Помилку знайшла саме моя сестра."
+            },
+            {
+              "label": "Виокремлення додатка або предмета",
+              "formula": "It + be + X + that + S + V...",
+              "exampleEn": "It's the price that worries me, not the quality.",
+              "exampleTranslation": "Мене турбує ціна, а не якість."
+            },
+            {
+              "label": "Виокремлення обставини",
+              "formula": "It + be + time/place/reason + that + S + V...",
+              "exampleEn": "It was in 1998 that the company first made a profit.",
+              "exampleTranslation": "Уперше компанія отримала прибуток саме 1998 року."
+            },
+            {
+              "label": "Not until",
+              "formula": "It + be + not until + X + that + S + V...",
+              "exampleEn": "It wasn't until she left that I realised how much I missed her.",
+              "exampleTranslation": "Лише коли вона поїхала, я зрозумів, як сильно за нею сумую."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після виокремленого елемента вживають **that** (універсально) або **who** (для людей). **Which** тут практично не вживається, а **where/when** після обставини звучать розмовно: в охайному мовленні обирайте **that**."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Час дієслова **be** зазвичай узгоджується з основною дією: It **was** John who called (минуле), It **is** the teachers who **decide** (теперішнє), It **will be** the board that **makes** the final decision. Дієслово після who/that узгоджується з виокремленим елементом: It's the managers who **are** responsible."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "It wasn't the money that mattered; it was the principle.",
+              "translation": "Річ була не в грошах, а в принципі."
+            },
+            {
+              "en": "It was only by chance that we discovered the error.",
+              "translation": "Помилку ми виявили суто випадково."
+            },
+            {
+              "en": "It is precisely this assumption that the present study challenges.",
+              "translation": "Саме це припущення і ставить під сумнів це дослідження."
+            },
+            {
+              "en": "Why is it always me who has to clean up?",
+              "translation": "Чому прибирати завжди доводиться мені?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Форми займенників: у звичайному мовленні **It was me who...**, в дуже формальному стилі **It was I who...** (і тоді навіть It is I who **am** responsible). Для сучасного письма обидві форми прийнятні, але друга звучить книжно."
+        }
+      ]
+    },
+    {
+      "heading": "Wh-clefts: What I need is...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Wh-cleft починається з підрядного речення з **what**, яке створює очікування, а головна інформація йде наприкінці після **is/was**. Це природний спосіб «підвести» слухача до суті, типовий для аргументації та презентацій."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Виокремлення предмета або ідеї",
+              "formula": "What + S + V + be + X",
+              "exampleEn": "What we need is a clear strategy.",
+              "exampleTranslation": "Нам потрібна передусім чітка стратегія."
+            },
+            {
+              "label": "Виокремлення дії загалом",
+              "formula": "What + S + do/did + be + (to) V",
+              "exampleEn": "What she did was call the police.",
+              "exampleTranslation": "Вона взяла й викликала поліцію."
+            },
+            {
+              "label": "Виокремлення події",
+              "formula": "What happened was (that) + clause",
+              "exampleEn": "What happened was that the server crashed overnight.",
+              "exampleTranslation": "Сталося ось що: уночі впав сервер."
+            },
+            {
+              "label": "Виокремлення цілого висловлювання",
+              "formula": "What + S + mean/say + be + (that) + clause",
+              "exampleEn": "What I'm saying is that we can't afford to wait.",
+              "exampleTranslation": "Я хочу сказати, що чекати ми не можемо."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після **What ... did was** ставиться інфінітив **без форми минулого часу**: What he did was **apologise** (або to apologise), а не apologised. Час передається лише дієсловами **do/did** і **be**."
+        },
+        {
+          "type": "table",
+          "caption": "Форма дієслова після be у wh-cleft з do",
+          "headers": [
+            "Підрядне речення",
+            "Фокусна частина",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "What + S + do/does/did",
+              "V або to V",
+              "What he did was (to) resign."
+            ],
+            [
+              "What + S + is/was doing",
+              "V-ing",
+              "What I'm doing is preparing the report."
+            ],
+            [
+              "What + S + has/have done",
+              "V або V3",
+              "What they've done is (to) cut the budget."
+            ],
+            [
+              "What + S + will do",
+              "V",
+              "What we'll do is book a later flight."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "All-clefts і reversed wh-clefts",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**All-cleft** схожий на wh-cleft, але замість what стоїть **all**, і значення стає обмежувальним: «єдине, що», «лише». Після all можна поставити that, але **all what** неможливо."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "All-cleft",
+              "formula": "All (that) + S + V + be + X",
+              "exampleEn": "All I want is a bit of respect.",
+              "exampleTranslation": "Я лише хочу трохи поваги."
+            },
+            {
+              "label": "All-cleft із дією",
+              "formula": "All + S + have to do + be + (to) V",
+              "exampleEn": "All you have to do is sign here.",
+              "exampleTranslation": "Вам треба лише розписатися тут."
+            },
+            {
+              "label": "Reversed wh-cleft",
+              "formula": "X + be + what + S + V",
+              "exampleEn": "A good night's sleep is what you need.",
+              "exampleTranslation": "Тобі треба як слід виспатися, ось що."
+            },
+            {
+              "label": "Reversed із this/that",
+              "formula": "That/This + be + what/where/why + clause",
+              "exampleEn": "That's exactly what I was afraid of.",
+              "exampleTranslation": "Саме цього я й боявся."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У reversed wh-cleft фокус стоїть на початку, і конструкція часто підсумовує сказане: **That's why** we changed suppliers. **This is where** the theory breaks down. В усному мовленні це одні з найчастотніших зв'язок."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "All that remains is to thank our sponsors.",
+              "translation": "Залишається тільки подякувати нашим спонсорам."
+            },
+            {
+              "en": "That's how we ended up in Lisbon.",
+              "translation": "Ось так ми й опинилися в Лісабоні."
+            },
+            {
+              "en": "This is where most applicants go wrong.",
+              "translation": "Саме тут помиляється більшість кандидатів."
+            },
+            {
+              "en": "All he did was complain.",
+              "translation": "Він тільки й робив, що скаржився."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The thing / reason / place / person... is",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Замість what можна вживати іменник загального значення: **the thing, the reason, the place, the person, the way, the time, the problem, the point**. Це гнучкіший варіант, особливо коли what не підходить за змістом (місце, причина, людина)."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Причина",
+              "formula": "The reason (why) + clause + be + that + clause",
+              "exampleEn": "The reason I left is that I wasn't learning anything.",
+              "exampleTranslation": "Я пішов тому, що нічого нового не вчився."
+            },
+            {
+              "label": "Місце",
+              "formula": "The place where + clause + be + X",
+              "exampleEn": "The place where we first met was a tiny café in Prague.",
+              "exampleTranslation": "Уперше ми зустрілися в крихітній кав'ярні в Празі."
+            },
+            {
+              "label": "Людина",
+              "formula": "The person who + clause + be + X",
+              "exampleEn": "The person who really helped me was my supervisor.",
+              "exampleTranslation": "По-справжньому мені допоміг мій науковий керівник."
+            },
+            {
+              "label": "Суть проблеми",
+              "formula": "The problem/point/thing + be + (that) + clause",
+              "exampleEn": "The problem is that nobody reads the instructions.",
+              "exampleTranslation": "Проблема в тому, що ніхто не читає інструкцій."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**The reason is because...** широко трапляється в розмовному мовленні, але у формальному й академічному письмі вважається надлишковим. Пишіть **The reason is that...**"
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У розмові **The thing is,...** і **The point is,...** працюють як вставні фрази («Річ у тім, що...»), часто з паузою замість that: The thing is, I've already promised to help Tom."
+        }
+      ]
+    },
+    {
+      "heading": "Яку конструкцію обрати",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Яке cleft sentence вжити?",
+          "steps": [
+            {
+              "condition": "Треба протиставити: саме цей, а не інший (людина, час, місце)",
+              "result": "It-cleft: It is/was X that/who...",
+              "exampleEn": "It was Anna, not Mark, who signed the contract."
+            },
+            {
+              "condition": "Хочете створити очікування й поставити головне в кінець",
+              "result": "Wh-cleft: What ... is/was X",
+              "exampleEn": "What surprised me was her calm."
+            },
+            {
+              "condition": "Виокремлюєте дію загалом, а не предмет",
+              "result": "What + S + did + was + (to) V",
+              "exampleEn": "What we did was rewrite the whole chapter."
+            },
+            {
+              "condition": "Значення «єдине, що / лише»",
+              "result": "All-cleft: All (that) ... is X",
+              "exampleEn": "All I need is five minutes."
+            },
+            {
+              "condition": "Підсумовуєте або вказуєте на щойно сказане",
+              "result": "Reversed: That's what/why/where/how...",
+              "exampleEn": "That's why I'm here."
+            },
+            {
+              "condition": "Ідеться про причину, місце, людину, спосіб",
+              "result": "The reason/place/person/way ... is",
+              "exampleEn": "The way she handled it was impressive."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Регістр і типова сфера вживання",
+          "headers": [
+            "Конструкція",
+            "Регістр",
+            "Де трапляється"
+          ],
+          "rows": [
+            [
+              "It is ... that",
+              "нейтральний і формальний",
+              "академічні тексти, звіти, протиставлення в будь-якому мовленні"
+            ],
+            [
+              "What ... is",
+              "нейтральний",
+              "презентації, аргументація, есе"
+            ],
+            [
+              "All ... is",
+              "радше розмовний",
+              "усне мовлення, емоційні висловлювання"
+            ],
+            [
+              "That's what/why...",
+              "розмовний",
+              "діалоги, підбиття підсумків"
+            ],
+            [
+              "The reason ... is that",
+              "нейтральний і формальний",
+              "есе, пояснення, ділове листування"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Не зловживайте: два-три cleft sentences на сторінку есе роблять текст виразним, а десять роблять його пишномовним. Вживайте їх там, де справді є протиставлення або ключова думка."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Is John who called you yesterday.",
+      "right": "It was John who called you yesterday.",
+      "explanation": "Українське «Це Джон дзвонив» обходиться без формального підмета, але в англійській it обов'язковий. Крім того, be ставиться в минулий час, бо подія в минулому."
+    },
+    {
+      "wrong": "What I need it is more time.",
+      "right": "What I need is more time.",
+      "explanation": "Калька з української «Що мені потрібно, це час». Підрядне речення what I need уже є підметом, другий підмет it не потрібен."
+    },
+    {
+      "wrong": "What she did was called the police.",
+      "right": "What she did was call the police.",
+      "explanation": "Минулий час уже виражений формами did і was; після них іде інфінітив (з to або без), а не V2."
+    },
+    {
+      "wrong": "All what I want is to sleep.",
+      "right": "All I want is to sleep.",
+      "explanation": "Під впливом «усе, що» додають what. Після all можливе лише that або нічого."
+    },
+    {
+      "wrong": "It was in this city where I was born.",
+      "right": "It was in this city that I was born.",
+      "explanation": "Після виокремленої обставини з прийменником в it-cleft вживається that, а не where, як в українському «де»."
+    },
+    {
+      "wrong": "It was the director which made the decision.",
+      "right": "It was the director who made the decision.",
+      "explanation": "Українське «який» переносять як which, але для людей потрібно who або that."
+    }
+  ],
+  "related": [
+    "inversion",
+    "relative_clauses",
+    "registers",
+    "discourse_markers"
+  ]
+}

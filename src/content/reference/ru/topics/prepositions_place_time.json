@@ -1,0 +1,348 @@
+{
+  "localName": "Предлоги места и времени",
+  "summary": "Предлоги места показывают, где находится человек или предмет: in the box, on the table, at home. Предлоги времени показывают, когда что-то происходит: at 7 o'clock, on Monday, in May. В английском их выбор часто не совпадает с русским, поэтому эти правила лучше просто запомнить.",
+  "sections": [
+    {
+      "heading": "In, on, at: где?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Три главных предлога места: **in** (внутри), **on** (на поверхности) и **at** (в точке, у места, где что-то происходит)."
+        },
+        {
+          "type": "table",
+          "caption": "Три главных предлога места",
+          "headers": [
+            "Предлог",
+            "Значение",
+            "Примеры"
+          ],
+          "rows": [
+            [
+              "in",
+              "внутри, в",
+              "in the box, in the room, in London, in Ukraine"
+            ],
+            [
+              "on",
+              "на поверхности",
+              "on the table, on the wall, on the floor"
+            ],
+            [
+              "at",
+              "в точке, у, на (месте действия)",
+              "at home, at work, at school, at the door, at the bus stop"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The keys are in my bag.",
+              "translation": "Ключи в моей сумке."
+            },
+            {
+              "en": "The cup is on the table.",
+              "translation": "Чашка на столе."
+            },
+            {
+              "en": "I am at work now.",
+              "translation": "Я сейчас на работе."
+            },
+            {
+              "en": "She lives in Kyiv.",
+              "translation": "Она живёт в Киеве."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Русское «на» не всегда **on**. Говорим **at work** (на работе), **at the station** (на вокзале), **at a party** (на вечеринке)."
+        }
+      ]
+    },
+    {
+      "heading": "Under, next to, between, behind, in front of, opposite",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Другие предлоги места",
+          "headers": [
+            "Предлог",
+            "Перевод",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "under",
+              "под",
+              "The cat is under the bed."
+            ],
+            [
+              "next to",
+              "рядом с",
+              "The bank is next to the café."
+            ],
+            [
+              "between",
+              "между",
+              "The shop is between the bank and the school."
+            ],
+            [
+              "behind",
+              "за, позади",
+              "The garden is behind the house."
+            ],
+            [
+              "in front of",
+              "перед",
+              "The car is in front of the house."
+            ],
+            [
+              "opposite",
+              "напротив",
+              "The park is opposite the hotel."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My shoes are under the chair.",
+              "translation": "Мои туфли под стулом."
+            },
+            {
+              "en": "Sit next to me.",
+              "translation": "Садись рядом со мной."
+            },
+            {
+              "en": "I sit between Anna and Tom.",
+              "translation": "Я сижу между Анной и Томом."
+            },
+            {
+              "en": "There is a bus stop in front of the school.",
+              "translation": "Перед школой есть автобусная остановка."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "После **between** обычно два предмета, соединённые словом **and**: between the bank and the school."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "После **opposite** не нужно to или of: opposite the hotel. А вот **next to** и **in front of** всегда пишутся вместе с to и of."
+        }
+      ]
+    },
+    {
+      "heading": "At, on, in: когда?",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Предлоги времени",
+          "headers": [
+            "Предлог",
+            "Когда используем",
+            "Примеры"
+          ],
+          "rows": [
+            [
+              "at",
+              "точное время, ночь, выходные",
+              "at 7 o'clock, at noon, at night, at the weekend"
+            ],
+            [
+              "on",
+              "дни недели, даты, конкретный день",
+              "on Monday, on 5 May, on my birthday"
+            ],
+            [
+              "in",
+              "месяцы, годы, времена года, части дня",
+              "in May, in 2024, in summer, in the morning"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните пирамиду: **at** для самой маленькой точки (час), **on** для дня, **in** для больших периодов (месяц, год, сезон)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The lesson starts at 9 o'clock.",
+              "translation": "Урок начинается в 9 часов."
+            },
+            {
+              "en": "I play football on Saturday.",
+              "translation": "Я играю в футбол в субботу."
+            },
+            {
+              "en": "My birthday is in June.",
+              "translation": "Мой день рождения в июне."
+            },
+            {
+              "en": "It's cold in winter.",
+              "translation": "Зимой холодно."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Части дня и выходные",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Утро, день и вечер идут с **in the**: in the morning, in the afternoon, in the evening. Но ночь особенная: **at night**, без the."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I drink coffee in the morning.",
+              "translation": "Утром я пью кофе."
+            },
+            {
+              "en": "We watch TV in the evening.",
+              "translation": "Вечером мы смотрим телевизор."
+            },
+            {
+              "en": "I sleep at night.",
+              "translation": "Ночью я сплю."
+            },
+            {
+              "en": "What do you do at the weekend?",
+              "translation": "Что ты делаешь на выходных?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**At the weekend** говорят в Британии. В американском английском чаще **on the weekend**. Оба варианта правильные."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Если часть дня относится к конкретному дню, берём **on**: on Monday morning, on Friday evening."
+        }
+      ]
+    },
+    {
+      "heading": "Без предлога: this, next, last, every",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Перед словами **this, next, last, every** предлог не нужен. То же со словами **today, tomorrow, yesterday**."
+        },
+        {
+          "type": "transform",
+          "title": "Убираем лишний предлог",
+          "items": [
+            {
+              "from": "I see him on every Monday.",
+              "to": "I see him every Monday.",
+              "note": "перед every предлог не ставим"
+            },
+            {
+              "from": "We go to Spain in next summer.",
+              "to": "We go to Spain next summer.",
+              "note": "перед next предлог не ставим"
+            },
+            {
+              "from": "I was in Paris in last year.",
+              "to": "I was in Paris last year.",
+              "note": "перед last предлог не ставим"
+            },
+            {
+              "from": "I'm busy on this Friday.",
+              "to": "I'm busy this Friday.",
+              "note": "перед this предлог не ставим"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать предлог времени",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "At, on, in или ничего?",
+          "steps": [
+            {
+              "condition": "Есть this, next, last, every, today, tomorrow, yesterday",
+              "result": "без предлога",
+              "exampleEn": "See you next week."
+            },
+            {
+              "condition": "Точное время или night",
+              "result": "at",
+              "exampleEn": "I get up at 7."
+            },
+            {
+              "condition": "День недели, дата, праздничный день",
+              "result": "on",
+              "exampleEn": "The party is on Sunday."
+            },
+            {
+              "condition": "Месяц, год, время года, утро, день, вечер",
+              "result": "in",
+              "exampleEn": "I was born in 1995."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have English in Monday.",
+      "right": "I have English on Monday.",
+      "explanation": "По-русски «в понедельник», но с днями недели в английском всегда **on**."
+    },
+    {
+      "wrong": "The film starts in 8 o'clock.",
+      "right": "The film starts at 8 o'clock.",
+      "explanation": "Русское «в 8 часов» переводится через **at**, не in."
+    },
+    {
+      "wrong": "I am on work.",
+      "right": "I am at work.",
+      "explanation": "«На работе» это **at work**. On значит «на поверхности»."
+    },
+    {
+      "wrong": "We meet on next Friday.",
+      "right": "We meet next Friday.",
+      "explanation": "Перед next, last, this, every предлог не ставится."
+    },
+    {
+      "wrong": "I can't sleep in the night.",
+      "right": "I can't sleep at night.",
+      "explanation": "Утро и вечер с in the, но ночь: **at night**."
+    },
+    {
+      "wrong": "The bank is opposite to the park.",
+      "right": "The bank is opposite the park.",
+      "explanation": "Под влиянием «напротив чего-то» добавляют to, но после **opposite** оно не нужно."
+    }
+  ],
+  "related": [
+    "prepositions_movement",
+    "there_is_there_are",
+    "articles_basics",
+    "to_be"
+  ]
+}

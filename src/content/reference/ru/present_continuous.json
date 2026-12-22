@@ -1,0 +1,181 @@
+{
+  "localName": "Настоящее длительное время",
+  "summary": "Present Continuous показывает действие, которое происходит прямо сейчас, в момент речи, или в текущий период времени. Это действие в процессе: оно началось и ещё не закончилось. Также это время используют для заранее договорённых планов на ближайшее будущее. По-русски мы просто говорим «я читаю», а в английском важно показать, что действие идёт именно сейчас.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + am/is/are + V-ing",
+      "example": {
+        "en": "I am reading a book now.",
+        "translation": "Я сейчас читаю книгу."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + am/is/are + not + V-ing",
+      "example": {
+        "en": "She isn't working today.",
+        "translation": "Сегодня она не работает."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Am/Is/Are + S + V-ing?",
+      "example": {
+        "en": "Are you listening to me?",
+        "translation": "Ты меня слушаешь?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "now",
+      "translation": "сейчас"
+    },
+    {
+      "en": "right now",
+      "translation": "прямо сейчас"
+    },
+    {
+      "en": "at the moment",
+      "translation": "в данный момент"
+    },
+    {
+      "en": "currently",
+      "translation": "в настоящее время, сейчас"
+    },
+    {
+      "en": "today",
+      "translation": "сегодня"
+    },
+    {
+      "en": "this week",
+      "translation": "на этой неделе"
+    },
+    {
+      "en": "these days",
+      "translation": "в эти дни, в последнее время"
+    },
+    {
+      "en": "Look!",
+      "translation": "Смотри!"
+    },
+    {
+      "en": "Listen!",
+      "translation": "Послушай!"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Действие происходит прямо сейчас",
+      "description": "Человек делает что-то в момент, когда мы об этом говорим.",
+      "examples": [
+        {
+          "en": "I'm cooking dinner right now.",
+          "translation": "Я прямо сейчас готовлю ужин."
+        },
+        {
+          "en": "Why are you laughing?",
+          "translation": "Почему ты смеёшься?"
+        }
+      ]
+    },
+    {
+      "title": "Временная ситуация в текущий период",
+      "description": "Действие не обязательно идёт в эту секунду, но происходит в эти дни, на этой неделе, и оно временное.",
+      "examples": [
+        {
+          "en": "He's living with his parents this month.",
+          "translation": "В этом месяце он живёт у родителей."
+        },
+        {
+          "en": "I'm reading a great book these days.",
+          "translation": "В последнее время я читаю отличную книгу."
+        }
+      ]
+    },
+    {
+      "title": "Договорённые планы на будущее",
+      "description": "Когда уже всё решено и договорено (есть время, место, билеты), используют Present Continuous вместо будущего времени.",
+      "examples": [
+        {
+          "en": "We're meeting Anna tomorrow at six.",
+          "translation": "Мы встречаемся с Анной завтра в шесть."
+        },
+        {
+          "en": "I'm flying to London on Friday.",
+          "translation": "В пятницу я лечу в Лондон."
+        }
+      ]
+    },
+    {
+      "title": "Изменения и развитие",
+      "description": "Ситуация постепенно меняется: что-то растёт, улучшается, ухудшается.",
+      "examples": [
+        {
+          "en": "Prices are going up.",
+          "translation": "Цены растут."
+        },
+        {
+          "en": "Your English is getting better.",
+          "translation": "Твой английский становится лучше."
+        }
+      ]
+    },
+    {
+      "title": "Раздражающая привычка (со словом always)",
+      "description": "С always это время выражает недовольство: человек постоянно делает что-то неприятное.",
+      "examples": [
+        {
+          "en": "He's always losing his keys.",
+          "translation": "Он вечно теряет ключи."
+        },
+        {
+          "en": "You're always interrupting me!",
+          "translation": "Ты постоянно меня перебиваешь!"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I reading now.",
+      "right": "I am reading now.",
+      "explanation": "В русском нет глагола «быть» в настоящем времени, поэтому его часто пропускают. В английском am/is/are обязателен: без него предложение неправильное."
+    },
+    {
+      "wrong": "What do you do now?",
+      "right": "What are you doing now?",
+      "explanation": "По-русски «Что ты делаешь?» звучит одинаково для привычки и для момента. Но если речь о том, что происходит сейчас, нужен Present Continuous. «What do you do?» значит «Кем ты работаешь?»."
+    },
+    {
+      "wrong": "I am knowing the answer.",
+      "right": "I know the answer.",
+      "explanation": "Глаголы состояния (know, like, want, understand, believe, need) обычно не употребляются в Continuous, даже если речь о «сейчас»."
+    },
+    {
+      "wrong": "Is she work now?",
+      "right": "Is she working now?",
+      "explanation": "После am/is/are всегда нужна форма V-ing. Нельзя ставить глагол в начальной форме."
+    },
+    {
+      "wrong": "I am living here for five years.",
+      "right": "I have been living here for five years.",
+      "explanation": "В русском говорим «Я живу здесь пять лет» в настоящем времени. В английском, если указан срок (for, since), нужен Present Perfect Continuous."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_simple",
+      "explanation": "Present Simple описывает привычки, регулярные действия и постоянные факты (I work in a bank). Present Continuous описывает то, что происходит сейчас или временно (I'm working from home this week)."
+    },
+    {
+      "tenseId": "present_perfect_continuous",
+      "explanation": "Если вы говорите, как долго длится действие (for two hours, since morning), нужен Present Perfect Continuous: I've been waiting for an hour. Present Continuous просто показывает процесс сейчас: I'm waiting for the bus."
+    },
+    {
+      "tenseId": "future_simple",
+      "explanation": "Present Continuous используют для заранее договорённых планов (I'm seeing the doctor tomorrow). Future Simple с will используют для решений, принятых в момент речи, и предсказаний (I'll call you later)."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "localName": "Прошедшее совершенное длительное время",
+  "summary": "Past Perfect Continuous показывает действие, которое длилось какое-то время до определённого момента в прошлом. Обычно важно, как долго оно продолжалось, или что его следы были заметны в тот момент. Это как Present Perfect Continuous, только точка отсчёта не сейчас, а в прошлом.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + had been + V-ing",
+      "example": {
+        "en": "She had been working there for five years before she moved to London.",
+        "translation": "Она проработала там пять лет, прежде чем переехала в Лондон."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + had not (hadn't) been + V-ing",
+      "example": {
+        "en": "They hadn't been waiting long when the bus arrived.",
+        "translation": "Они ждали недолго, когда пришёл автобус."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Had + S + been + V-ing?",
+      "example": {
+        "en": "Had you been studying English before you started this course?",
+        "translation": "Ты изучал английский до того, как начал этот курс?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "for two hours",
+      "translation": "в течение двух часов, уже два часа"
+    },
+    {
+      "en": "since morning",
+      "translation": "с утра"
+    },
+    {
+      "en": "all day",
+      "translation": "весь день"
+    },
+    {
+      "en": "how long",
+      "translation": "как долго, сколько времени"
+    },
+    {
+      "en": "by the time",
+      "translation": "к тому времени как"
+    },
+    {
+      "en": "before",
+      "translation": "до того как, прежде чем"
+    },
+    {
+      "en": "when",
+      "translation": "когда"
+    },
+    {
+      "en": "for a long time",
+      "translation": "долгое время"
+    },
+    {
+      "en": "until",
+      "translation": "до тех пор пока"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Длительность действия до момента в прошлом",
+      "description": "Действие началось раньше и продолжалось вплоть до какого-то момента в прошлом. Обычно указывается, сколько времени оно длилось (for, since).",
+      "examples": [
+        {
+          "en": "He had been driving for six hours when he finally stopped.",
+          "translation": "Он был за рулём уже шесть часов, когда наконец остановился."
+        },
+        {
+          "en": "By 2010, we had been living in Kyiv for ten years.",
+          "translation": "К 2010 году мы прожили в Киеве уже десять лет."
+        }
+      ]
+    },
+    {
+      "title": "Причина состояния в прошлом (видимые следы)",
+      "description": "Объясняем, почему в прошлом что-то было так: длительное действие оставило заметный результат.",
+      "examples": [
+        {
+          "en": "Her eyes were red because she had been crying.",
+          "translation": "У неё были красные глаза, потому что она плакала."
+        },
+        {
+          "en": "The ground was wet. It had been raining all night.",
+          "translation": "Земля была мокрой. Всю ночь шёл дождь."
+        }
+      ]
+    },
+    {
+      "title": "Действие, прерванное другим событием в прошлом",
+      "description": "Длительное действие шло какое-то время, и тут произошло другое событие (оно в Past Simple).",
+      "examples": [
+        {
+          "en": "I had been reading for an hour when the lights went out.",
+          "translation": "Я читал уже час, когда погас свет."
+        },
+        {
+          "en": "We had been talking about you when you called.",
+          "translation": "Мы как раз говорили о тебе, когда ты позвонил."
+        }
+      ]
+    },
+    {
+      "title": "Косвенная речь",
+      "description": "Если в прямой речи был Present Perfect Continuous, а слова автора в прошедшем времени, то в косвенной речи используем Past Perfect Continuous.",
+      "examples": [
+        {
+          "en": "She said she had been working all day.",
+          "translation": "Она сказала, что работала весь день."
+        },
+        {
+          "en": "He told me he had been learning Spanish for two years.",
+          "translation": "Он сказал мне, что учит испанский уже два года."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I was waiting for two hours when he came.",
+      "right": "I had been waiting for two hours when he came.",
+      "explanation": "В русском говорим просто «я ждал два часа». В английском, если указана длительность до момента в прошлом (for two hours), нужен Past Perfect Continuous, а не Past Continuous."
+    },
+    {
+      "wrong": "I waited since morning when she called.",
+      "right": "I had been waiting since morning when she called.",
+      "explanation": "Слово since («с») требует перфектного времени. Обычный Past Simple здесь звучит неправильно."
+    },
+    {
+      "wrong": "I had been knowing him for years.",
+      "right": "I had known him for years.",
+      "explanation": "Глаголы состояния (know, like, want, believe, own) не используются в длительных временах. С ними берём Past Perfect."
+    },
+    {
+      "wrong": "He had been work there for a year.",
+      "right": "He had been working there for a year.",
+      "explanation": "После had been обязательно нужна форма V-ing. В русском нет такого вспомогательного сочетания, поэтому окончание -ing часто забывают."
+    },
+    {
+      "wrong": "Her eyes were red because she has been crying.",
+      "right": "Her eyes were red because she had been crying.",
+      "explanation": "В русском время в придаточном не согласуется. В английском, если рассказ идёт в прошлом, has меняется на had."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "past_perfect",
+      "explanation": "Past Perfect подчёркивает результат или завершённость (сколько сделано): I had written three letters. Past Perfect Continuous подчёркивает процесс и длительность (как долго): I had been writing letters for two hours."
+    },
+    {
+      "tenseId": "past_continuous",
+      "explanation": "Past Continuous показывает процесс в конкретный момент прошлого, без указания, как долго он шёл до этого: I was reading when he came. Если есть длительность (for an hour, since morning), нужен Past Perfect Continuous: I had been reading for an hour when he came."
+    },
+    {
+      "tenseId": "present_perfect_continuous",
+      "explanation": "Present Perfect Continuous: действие длится до настоящего момента (I have been waiting for an hour, жду до сих пор). Past Perfect Continuous: действие длилось до момента в прошлом (I had been waiting for an hour when she arrived)."
+    }
+  ]
+}

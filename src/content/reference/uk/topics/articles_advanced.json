@@ -1,0 +1,364 @@
+{
+  "localName": "Артиклі: тонкощі вживання",
+  "summary": "Базові правила артиклів працюють у більшості випадків, але на просунутому рівні важливі винятки й відтінки: артиклі з географічними назвами та іменами людей, абстрактні іменники в загальному й конкретному значенні, узагальнювальний the, установи на кшталт school і hospital, а також назви, посади й заголовки. Тут зібрано випадки, у яких помиляються навіть упевнені користувачі мови.",
+  "sections": [
+    {
+      "heading": "Артиклі з географічними назвами",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Загальне правило: власні назви зазвичай уживають **без артикля**. The з'являється, коли назва стоїть у множині, містить загальне слово (republic, kingdom, canal) або конструкцію з of, а також у цілих груп об'єктів: річок, морів, гірських пасом."
+        },
+        {
+          "type": "table",
+          "caption": "З the чи без артикля",
+          "headers": [
+            "З the",
+            "Без артикля"
+          ],
+          "rows": [
+            [
+              "річки, моря, океани, канали: the Thames, the Dnipro, the Black Sea, the Pacific, the Suez Canal",
+              "озера: Lake Baikal, Lake Geneva"
+            ],
+            [
+              "гірські пасма й групи островів: the Alps, the Carpathians, the Canaries",
+              "окремі гори й острови: Mount Everest, Hoverla, Crete"
+            ],
+            [
+              "країни в множині або з republic, kingdom, states: the Netherlands, the USA, the UK, the Czech Republic",
+              "більшість країн і міст: Ukraine, France, Japan, Kyiv"
+            ],
+            [
+              "пустелі: the Sahara, the Gobi",
+              "континенти: Europe, Asia, Africa"
+            ],
+            [
+              "назви з of: the University of Oxford, the Gulf of Mexico",
+              "те саме без of: Oxford University, Harvard"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Варіант **the Ukraine** застарів і сьогодні вважається некоректним: з 1991 року правильно Ukraine без артикля. Так само тепер кажуть Sudan і Lebanon, хоча в старих текстах трапляється the Sudan, the Lebanon. Виняток, закріплений офіційно: The Gambia."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Якщо в назві є слово, яке саме по собі є звичайним іменником (republic, kingdom, emirates, islands), ставте the: the United Arab Emirates, the Philippine Islands. Якщо назва складається лише з імені, артикль не потрібен: Canada, Brazil."
+        }
+      ]
+    },
+    {
+      "heading": "Імена людей з артиклем",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Ім'я людини перестає бути просто ім'ям і отримує артикль, коли набуває додаткового змісту. **a + ім'я** означає «якийсь» або «твір, примірник»; **the + ім'я** означає «той самий», родину або конкретний період життя людини чи міста."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The Smiths are coming for dinner on Saturday.",
+              "translation": "Сміти (родина Сміт) прийдуть на вечерю в суботу."
+            },
+            {
+              "en": "There's a Mr Brown on the phone for you.",
+              "translation": "Вам телефонує якийсь містер Браун."
+            },
+            {
+              "en": "The museum has just bought a Picasso.",
+              "translation": "Музей щойно купив картину Пікассо."
+            },
+            {
+              "en": "Wait, you mean the Tom Hanks?",
+              "translation": "Зачекай, ти про того самого Тома Генкса? (the вимовляють з наголосом: /ðiː/)"
+            },
+            {
+              "en": "This is not the London I remember.",
+              "translation": "Це не той Лондон, який я пам'ятаю."
+            },
+            {
+              "en": "She's a real Einstein when it comes to maths.",
+              "translation": "У математиці вона справжній Ейнштейн."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Назви газет, кораблів, музеїв, готелів і театрів зазвичай з the: The Times, the Titanic, the British Museum, the Hilton, the Globe. Назви компаній, аеропортів і більшості університетів без артикля: Google, Heathrow, Cambridge University."
+        }
+      ]
+    },
+    {
+      "heading": "Абстрактні та унікальні іменники",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Абстрактний іменник у загальному значенні артикля не має: **Life is short. History repeats itself.** Щойно значення обмежується конструкцією з of або підрядним реченням, потрібен the. Якщо прикметник описує різновид, потрібен a."
+        },
+        {
+          "type": "table",
+          "caption": "Одне слово, три артиклі",
+          "headers": [
+            "Артикль",
+            "Приклад",
+            "Зміст"
+          ],
+          "rows": [
+            [
+              "нульовий",
+              "History repeats itself.",
+              "історія взагалі"
+            ],
+            [
+              "the",
+              "the history of Ukraine",
+              "конкретна історія, обмежена of"
+            ],
+            [
+              "a",
+              "She has a long history of illness.",
+              "одна з можливих історій"
+            ],
+            [
+              "нульовий",
+              "Nature is fragile.",
+              "природа як світ навколо нас"
+            ],
+            [
+              "the",
+              "the nature of the problem",
+              "суть проблеми"
+            ],
+            [
+              "a",
+              "We need a better understanding of grammar.",
+              "різновид розуміння з прикметником"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Society, nature, history, life, art, science, music у загальному значенні вживають без артикля, хоча українською здається, що йдеться про щось визначене. Помилка: The nature must be protected. Правильно: Nature must be protected."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The sun rises in the east.",
+              "translation": "Сонце сходить на сході. (єдиний об'єкт: the)"
+            },
+            {
+              "en": "There was a full moon last night.",
+              "translation": "Минулої ночі був повний місяць. (прикметник описує вид: a)"
+            },
+            {
+              "en": "We live in a very different world now.",
+              "translation": "Зараз ми живемо в зовсім іншому світі."
+            },
+            {
+              "en": "The first astronauts went into space in 1961.",
+              "translation": "Перші космонавти полетіли в космос 1961 року. (space у значенні «космос» без артикля)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Узагальнювальний артикль: the tiger, a tiger, tigers",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Вид як клас (науковий, книжний стиль)",
+              "formula": "The + N (singular)",
+              "exampleEn": "The tiger is an endangered species.",
+              "exampleTranslation": "Тигр належить до зникомих видів."
+            },
+            {
+              "label": "Будь-який представник виду",
+              "formula": "A/An + N (singular)",
+              "exampleEn": "A tiger can eat up to 40 kilograms of meat at once.",
+              "exampleTranslation": "Тигр може з'їсти до 40 кілограмів м'яса за раз."
+            },
+            {
+              "label": "Нейтральне узагальнення (найчастіший варіант)",
+              "formula": "N-s (plural, no article)",
+              "exampleEn": "Tigers are solitary animals.",
+              "exampleTranslation": "Тигри живуть поодинці."
+            },
+            {
+              "label": "Група людей за ознакою",
+              "formula": "The + adjective (plural verb)",
+              "exampleEn": "The rich get richer and the poor get poorer.",
+              "exampleTranslation": "Багаті багатшають, а бідні біднішають."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Узагальнювальне a/an неможливе, коли йдеться про вид загалом, а не про кожного представника: **The tiger is in danger of extinction**, але не A tiger is in danger of extinction. Зникає вид, а не окремий тигр."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Винаходи й музичні інструменти як явище теж мають узагальнювальний the: The computer has changed our lives. She plays the violin. В американській англійській можливе й plays violin, особливо про професійних музикантів."
+        }
+      ]
+    },
+    {
+      "heading": "Установи: go to hospital чи go to the hospital",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "School, university, college, hospital, prison, church, court, bed уживають **без артикля**, коли йдеться про їхню основну функцію: навчатися, лікуватися, сидіти у в'язниці, молитися, спати. Якщо мається на увазі будівля або предмет як місце, потрібен артикль."
+        },
+        {
+          "type": "transform",
+          "title": "Функція → будівля чи предмет",
+          "items": [
+            {
+              "from": "He was sent to prison for fraud.",
+              "to": "His wife went to the prison to visit him.",
+              "note": "Він відбуває строк (функція); дружина прийшла до будівлі в'язниці"
+            },
+            {
+              "from": "My son is at school.",
+              "to": "There's a parents' meeting at the school tonight.",
+              "note": "Він навчається; збори відбуваються в будівлі школи"
+            },
+            {
+              "from": "She's in hospital with pneumonia.",
+              "to": "Is there a café in the hospital?",
+              "note": "Вона лікується (брит.); запитання про будівлю. В американській англійській in the hospital в обох випадках"
+            },
+            {
+              "from": "It's time for bed.",
+              "to": "Don't sit on the bed with your shoes on.",
+              "note": "Сон; ліжко як предмет меблів"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Сталі сполучення без артикля",
+          "headers": [
+            "Сполучення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "by + транспорт",
+              "by car, by train (але in the car, on the train)"
+            ],
+            [
+              "at + час доби",
+              "at night, at dawn, at noon (але in the morning)"
+            ],
+            [
+              "парні вирази",
+              "from top to bottom, hand in hand, day after day"
+            ],
+            [
+              "go to / be at work",
+              "She is at work. (але at the office)"
+            ],
+            [
+              "прийоми їжі",
+              "have breakfast (але a delicious breakfast, the breakfast we had)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Посади, титули й заголовки",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Єдину у своєму роді посаду після дієслів elect, appoint, become, make, а також після as уживають **без артикля**. Титул перед іменем теж без артикля: Queen Victoria, President Lincoln. Але якщо посада стоїть сама як підмет, потрібен the: The President said..."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She was appointed chair of the committee.",
+              "translation": "Її призначили головою комітету."
+            },
+            {
+              "en": "As captain, he was responsible for the whole team.",
+              "translation": "Як капітан, він відповідав за всю команду."
+            },
+            {
+              "en": "The President will visit Kyiv next week.",
+              "translation": "Президент відвідає Київ наступного тижня."
+            },
+            {
+              "en": "Queen Victoria ruled for 63 years.",
+              "translation": "Королева Вікторія правила 63 роки."
+            },
+            {
+              "en": "Fire destroys historic theatre",
+              "translation": "Пожежа знищила історичний театр (заголовок: артиклі пропущено)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "У газетних заголовках, на вивісках, в інструкціях і конспектах артиклі пропускають заради стислості: Man bites dog, Keep door closed, Add salt to taste. У звичайному зв'язному тексті так робити не можна."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The life is beautiful.",
+      "right": "Life is beautiful.",
+      "explanation": "Абстрактний іменник у загальному значенні вживають без артикля. The потрібен лише за обмеження: the life of a soldier."
+    },
+    {
+      "wrong": "Last summer I saw the Lake Geneva and the Mount Elbrus.",
+      "right": "Last summer I saw Lake Geneva and Mount Elbrus.",
+      "explanation": "З назвами озер (Lake + ім'я) та окремих гір (Mount + ім'я) артикль не ставлять, на відміну від річок і гірських пасом."
+    },
+    {
+      "wrong": "We crossed Danube by boat.",
+      "right": "We crossed the Danube by boat.",
+      "explanation": "Річки завжди вживають з the, навіть якщо слово river пропущене."
+    },
+    {
+      "wrong": "He was elected the president of the club.",
+      "right": "He was elected president of the club.",
+      "explanation": "Єдину у своєму роді посаду після elect, appoint, become, as уживають без артикля."
+    },
+    {
+      "wrong": "A tiger is dying out.",
+      "right": "The tiger is dying out. / Tigers are dying out.",
+      "explanation": "Зникає вид загалом, а не окремий представник, тому узагальнювальне a/an тут неможливе."
+    },
+    {
+      "wrong": "The unemployed needs more support.",
+      "right": "The unemployed need more support.",
+      "explanation": "The + прикметник позначає групу людей і потребує дієслова в множині."
+    }
+  ],
+  "related": [
+    "articles_basics",
+    "nouns_plural_countable",
+    "registers"
+  ]
+}

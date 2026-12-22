@@ -1,0 +1,173 @@
+{
+  "localName": "Минулий тривалий час",
+  "summary": "Past Continuous показує дію, яка тривала в певний момент у минулому. Нам важливо не те, що дія завершилася, а те, що вона відбувалася, була в процесі. Часто його вживають разом із Past Simple: тривала дія (Past Continuous) переривається короткою (Past Simple).",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + was/were + V-ing",
+      "example": {
+        "en": "I was reading a book at 8 pm.",
+        "translation": "О восьмій вечора я читав книжку."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + was/were + not + V-ing",
+      "example": {
+        "en": "They weren't listening to me.",
+        "translation": "Вони мене не слухали."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Was/Were + S + V-ing?",
+      "example": {
+        "en": "Were you sleeping when I called?",
+        "translation": "Ти спав, коли я телефонував?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "at 5 o'clock yesterday",
+      "translation": "учора о п'ятій годині"
+    },
+    {
+      "en": "at that moment",
+      "translation": "у той момент"
+    },
+    {
+      "en": "at this time last week",
+      "translation": "у цей час минулого тижня"
+    },
+    {
+      "en": "while",
+      "translation": "поки, у той час як"
+    },
+    {
+      "en": "when (+ Past Simple)",
+      "translation": "коли (+ Past Simple)"
+    },
+    {
+      "en": "all day yesterday",
+      "translation": "увесь учорашній день"
+    },
+    {
+      "en": "all evening",
+      "translation": "увесь вечір"
+    },
+    {
+      "en": "from 6 to 8 yesterday",
+      "translation": "учора з шостої до восьмої"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Дія в процесі в конкретний момент минулого",
+      "description": "Ми називаємо точний час у минулому й кажемо, чим людина була зайнята саме тоді.",
+      "examples": [
+        {
+          "en": "At 7 o'clock yesterday I was having dinner.",
+          "translation": "Учора о сьомій я вечеряв."
+        },
+        {
+          "en": "What were you doing at midnight?",
+          "translation": "Що ти робив опівночі?"
+        }
+      ]
+    },
+    {
+      "title": "Тривала дія, яку перервали",
+      "description": "Одна дія тривала (Past Continuous), і в цей момент сталася інша, коротка (Past Simple).",
+      "examples": [
+        {
+          "en": "I was taking a shower when the phone rang.",
+          "translation": "Я приймав душ, коли задзвонив телефон."
+        },
+        {
+          "en": "When we arrived, they were watching TV.",
+          "translation": "Коли ми прийшли, вони дивилися телевізор."
+        }
+      ]
+    },
+    {
+      "title": "Дві дії одночасно",
+      "description": "Два процеси відбувалися паралельно в минулому. Часто вживається слово while.",
+      "examples": [
+        {
+          "en": "While I was cooking, my husband was washing the dishes.",
+          "translation": "Поки я готувала, чоловік мив посуд."
+        },
+        {
+          "en": "The kids were playing while their parents were talking.",
+          "translation": "Діти гралися, поки батьки розмовляли."
+        }
+      ]
+    },
+    {
+      "title": "Тло, обстановка в розповіді",
+      "description": "На початку історії Past Continuous змальовує картину: погоду, атмосферу, те, що відбувалося навколо.",
+      "examples": [
+        {
+          "en": "The sun was shining and the birds were singing.",
+          "translation": "Світило сонце, і співали птахи."
+        },
+        {
+          "en": "It was raining, and people were hurrying home.",
+          "translation": "Ішов дощ, і люди поспішали додому."
+        }
+      ]
+    },
+    {
+      "title": "Дратівлива звичка в минулому",
+      "description": "З прислівником always виражає невдоволення чиєюсь постійною звичкою в минулому.",
+      "examples": [
+        {
+          "en": "He was always losing his keys.",
+          "translation": "Він вічно губив ключі."
+        },
+        {
+          "en": "She was always complaining about her job.",
+          "translation": "Вона постійно скаржилася на свою роботу."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I came home, my mother cooked dinner.",
+      "right": "When I came home, my mother was cooking dinner.",
+      "explanation": "Українською «готувала» підходить в обох випадках. В англійській Past Simple тут означає, що мама почала готувати після мого приходу. Якщо дія вже тривала в той момент, потрібен Past Continuous."
+    },
+    {
+      "wrong": "I was knowing the answer.",
+      "right": "I knew the answer.",
+      "explanation": "Дієслова стану (know, want, like, believe, understand) зазвичай не вживаються в Continuous, навіть якщо українською стан «тривав»."
+    },
+    {
+      "wrong": "They was playing football.",
+      "right": "They were playing football.",
+      "explanation": "Was ставимо з I, he, she, it; were ставимо з you, we, they. В українській мові дієслово «був» так не змінюється, тому цю пару легко сплутати."
+    },
+    {
+      "wrong": "I reading a book at 9 yesterday.",
+      "right": "I was reading a book at 9 yesterday.",
+      "explanation": "В українській немає допоміжного дієслова, тому was/were часто пропускають. Без нього речення неправильне."
+    },
+    {
+      "wrong": "Last year I was going to the gym every day.",
+      "right": "Last year I went to the gym every day.",
+      "explanation": "Український недоконаний вид («ходив») передає і процес, і регулярність. В англійській повторювані дії в минулому виражаються Past Simple або used to, а не Past Continuous."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "past_simple",
+      "explanation": "Past Simple повідомляє факт або завершену дію (I read a book yesterday: я прочитав книжку). Past Continuous показує процес у певний момент (I was reading at 8: о восьмій я саме читав). Разом: тривалий процес + коротка подія."
+    },
+    {
+      "tenseId": "past_perfect_continuous",
+      "explanation": "Past Perfect Continuous показує дію, яка тривала до певного моменту в минулому, і наголошує на її тривалості (I had been waiting for an hour when he came). Past Continuous просто показує, що дія відбувалася в той момент (I was waiting when he came)."
+    }
+  ]
+}

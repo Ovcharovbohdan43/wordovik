@@ -1,0 +1,251 @@
+{
+  "localName": "Модальный глагол can / can't",
+  "summary": "Глагол **can** помогает сказать, что вы умеете или можете что-то сделать, а также попросить разрешения или о помощи. Форма очень простая: can одинаковый для всех лиц, после него сразу идёт глагол без to.",
+  "sections": [
+    {
+      "heading": "Что значит can",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Can** переводится как «могу» или «умею». В русском это два разных слова, а в английском одно: can."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I can swim.",
+              "translation": "Я умею плавать."
+            },
+            {
+              "en": "She can speak French.",
+              "translation": "Она говорит по-французски (умеет)."
+            },
+            {
+              "en": "We can meet at six.",
+              "translation": "Мы можем встретиться в шесть."
+            },
+            {
+              "en": "You can park here.",
+              "translation": "Здесь можно парковаться."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Форма: всё очень просто",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "S + can + V",
+              "exampleEn": "He can drive.",
+              "exampleTranslation": "Он умеет водить машину."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + can't (cannot) + V",
+              "exampleEn": "I can't cook.",
+              "exampleTranslation": "Я не умею готовить."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "Can + S + V?",
+              "exampleEn": "Can you help me?",
+              "exampleTranslation": "Ты можешь мне помочь?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Can одинаковый для всех лиц",
+          "headers": [
+            "Лицо",
+            "+",
+            "-"
+          ],
+          "rows": [
+            [
+              "I / you / we / they",
+              "I can play.",
+              "I can't play."
+            ],
+            [
+              "he / she / it",
+              "She can play.",
+              "She can't play."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Три правила можно запомнить так: **нет -s** (she can, не she cans), **нет to** (can swim, не can to swim), **нет do/does** (Can you...?, не Do you can...?)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Cannot** пишется слитно, одним словом. В разговоре почти всегда говорят короткую форму **can't**."
+        }
+      ]
+    },
+    {
+      "heading": "Вопросы и краткие ответы",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Чтобы задать вопрос, поставьте **can** перед подлежащим. В кратком ответе повторяем can, а глагол не повторяем."
+        },
+        {
+          "type": "table",
+          "caption": "Краткие ответы",
+          "headers": [
+            "Вопрос",
+            "Да",
+            "Нет"
+          ],
+          "rows": [
+            [
+              "Can you swim?",
+              "Yes, I can.",
+              "No, I can't."
+            ],
+            [
+              "Can he ski?",
+              "Yes, he can.",
+              "No, he can't."
+            ],
+            [
+              "Can they come?",
+              "Yes, they can.",
+              "No, they can't."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "What can you see?",
+              "translation": "Что ты видишь?"
+            },
+            {
+              "en": "Where can I buy a ticket?",
+              "translation": "Где можно купить билет?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Просьбы и разрешение",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Что вы хотите сказать?",
+          "steps": [
+            {
+              "condition": "Спросить разрешения для себя",
+              "result": "Can I + V?",
+              "exampleEn": "Can I open the window?"
+            },
+            {
+              "condition": "Попросить другого человека что-то сделать",
+              "result": "Can you + V?",
+              "exampleEn": "Can you close the door, please?"
+            },
+            {
+              "condition": "Разрешить",
+              "result": "You can + V",
+              "exampleEn": "You can sit here."
+            },
+            {
+              "condition": "Запретить",
+              "result": "You can't + V",
+              "exampleEn": "You can't smoke here."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Добавьте **please**, и просьба звучит вежливо: Can you help me, please?"
+        }
+      ]
+    },
+    {
+      "heading": "Could: умел в прошлом",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Прошедшая форма от can: **could**. Она тоже одинаковая для всех лиц и тоже без to."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Умел в прошлом",
+              "formula": "S + could + V",
+              "exampleEn": "I could read at five.",
+              "exampleTranslation": "Я умел читать в пять лет."
+            },
+            {
+              "label": "Не умел",
+              "formula": "S + couldn't + V",
+              "exampleEn": "She couldn't swim as a child.",
+              "exampleTranslation": "В детстве она не умела плавать."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Could you...?** также звучит как очень вежливая просьба в настоящем: Could you help me, please?"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I can to swim.",
+      "right": "I can swim.",
+      "explanation": "После can никогда не ставится to, хотя в русском «умею плавать» как будто требует инфинитив."
+    },
+    {
+      "wrong": "She cans speak English.",
+      "right": "She can speak English.",
+      "explanation": "У can нет окончания -s, даже с he, she, it."
+    },
+    {
+      "wrong": "Do you can help me?",
+      "right": "Can you help me?",
+      "explanation": "С can не нужен do/does. Просто ставим can в начало вопроса."
+    },
+    {
+      "wrong": "I don't can cook.",
+      "right": "I can't cook.",
+      "explanation": "Отрицание образуется с помощью not после can: can't или cannot."
+    },
+    {
+      "wrong": "Yes, I can swim. (как краткий ответ)",
+      "right": "Yes, I can.",
+      "explanation": "В кратком ответе глагол не повторяют, достаточно Yes, I can или No, I can't."
+    },
+    {
+      "wrong": "I can not come today.",
+      "right": "I can't come today. / I cannot come today.",
+      "explanation": "Отрицание пишется слитно: cannot, или сокращённо can't."
+    }
+  ],
+  "related": [
+    "present_simple",
+    "must_have_to_should",
+    "imperative",
+    "past_simple"
+  ]
+}

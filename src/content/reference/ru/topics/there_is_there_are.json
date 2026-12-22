@@ -1,0 +1,326 @@
+{
+  "localName": "There is / There are: оборот «есть, имеется»",
+  "summary": "Оборот there is / there are нужен, чтобы сказать, что что-то **есть** или **находится** где-то: «В комнате есть стол», «На улице много машин». В русском и украинском мы начинаем с места, а в английском предложение начинается с there is / there are, а место идёт в конце.",
+  "sections": [
+    {
+      "heading": "Основная идея и формулы",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Когда мы сообщаем о чём-то **новом**, что где-то существует, используем **there is** (один предмет) или **there are** (много предметов). Слово there здесь не переводится как «там», это просто начало оборота."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Один предмет",
+              "formula": "There is (There's) + a/an + существительное + место",
+              "exampleEn": "There is a book on the table.",
+              "exampleTranslation": "На столе есть книга."
+            },
+            {
+              "label": "Много предметов",
+              "formula": "There are + существительное во мн. числе + место",
+              "exampleEn": "There are two cats in the garden.",
+              "exampleTranslation": "В саду две кошки."
+            },
+            {
+              "label": "Неисчисляемое",
+              "formula": "There is + some/much + существительное + место",
+              "exampleEn": "There is some milk in the fridge.",
+              "exampleTranslation": "В холодильнике есть молоко."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В разговоре **there is** почти всегда сокращают до **there's**. А вот there are в утвердительном предложении обычно не сокращают на письме."
+        }
+      ]
+    },
+    {
+      "heading": "Порядок слов: не как в русском",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "По-русски мы говорим «На столе есть книга»: сначала место, потом предмет. По-английски наоборот: сначала **there is**, потом предмет, а **место в конце**. Читайте английское предложение с конца, и получится естественный перевод."
+        },
+        {
+          "type": "transform",
+          "title": "Русский порядок → английский порядок",
+          "items": [
+            {
+              "from": "On the table there is a book. (калька)",
+              "to": "There is a book on the table.",
+              "note": "Место (on the table) переносим в конец."
+            },
+            {
+              "from": "In my room is a big bed. (ошибка)",
+              "to": "There is a big bed in my room.",
+              "note": "Нужен оборот there is, место в конце."
+            },
+            {
+              "from": "In the city many parks. (ошибка)",
+              "to": "There are a lot of parks in the city.",
+              "note": "В английском обязательно нужен глагол are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Is или are: смотрим на первое существительное",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Форма глагола зависит от того, что стоит **сразу после** there is / there are. Если перечисляем несколько предметов, смотрим на **первый**."
+        },
+        {
+          "type": "table",
+          "caption": "Как выбрать is или are",
+          "headers": [
+            "Что идёт первым",
+            "Форма",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "один предмет (a/an)",
+              "there is",
+              "There is a chair in the kitchen."
+            ],
+            [
+              "неисчисляемое (water, milk, bread)",
+              "there is",
+              "There is water in the bottle."
+            ],
+            [
+              "несколько предметов",
+              "there are",
+              "There are three chairs in the kitchen."
+            ],
+            [
+              "перечисление, первый в ед. числе",
+              "there is",
+              "There is a lamp and two chairs in the room."
+            ],
+            [
+              "перечисление, первый во мн. числе",
+              "there are",
+              "There are two chairs and a lamp in the room."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Неисчисляемые существительные (money, water, time, information) всегда идут с **there is**, даже если их «много»: There is a lot of money."
+        }
+      ]
+    },
+    {
+      "heading": "Отрицание",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ед. число",
+              "formula": "There isn't + a/an + существительное",
+              "exampleEn": "There isn't a bank near here.",
+              "exampleTranslation": "Здесь рядом нет банка."
+            },
+            {
+              "label": "Мн. число / неисчисляемое",
+              "formula": "There aren't / isn't + any + существительное",
+              "exampleEn": "There aren't any shops in my street.",
+              "exampleTranslation": "На моей улице нет магазинов."
+            },
+            {
+              "label": "С no (сильнее)",
+              "formula": "There is / are + no + существительное",
+              "exampleEn": "There's no milk in the fridge.",
+              "exampleTranslation": "В холодильнике нет молока."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После **no** не ставим ни not, ни артикль a: There is no time (не There isn't no time). В английском одно отрицание в предложении."
+        }
+      ]
+    },
+    {
+      "heading": "Вопросы и краткие ответы",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Чтобы задать вопрос, меняем местами there и is/are. Во множественном числе и с неисчисляемыми часто добавляем **any**. Чтобы спросить о количестве, используем **How many ... are there?**"
+        },
+        {
+          "type": "table",
+          "caption": "Вопросы и краткие ответы",
+          "headers": [
+            "Вопрос",
+            "Да",
+            "Нет"
+          ],
+          "rows": [
+            [
+              "Is there a cafe near here?",
+              "Yes, there is.",
+              "No, there isn't."
+            ],
+            [
+              "Are there any eggs?",
+              "Yes, there are.",
+              "No, there aren't."
+            ],
+            [
+              "Is there any coffee?",
+              "Yes, there is.",
+              "No, there isn't."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "How many students are there in your class?",
+              "translation": "Сколько учеников в твоём классе?"
+            },
+            {
+              "en": "Is there a toilet on this floor?",
+              "translation": "На этом этаже есть туалет?"
+            },
+            {
+              "en": "What's there in the box?",
+              "translation": "Что там в коробке?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В кратком утвердительном ответе сокращать нельзя: **Yes, there is.** (не Yes, there's.)"
+        }
+      ]
+    },
+    {
+      "heading": "There is или It is?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**There is** сообщает, что что-то есть (впервые упоминаем). **It is** описывает предмет, о котором уже известно, или погоду, время, расстояние. Часто они идут друг за другом."
+        },
+        {
+          "type": "steps",
+          "title": "There is или It is?",
+          "steps": [
+            {
+              "condition": "Сообщаете, что что-то существует или находится где-то",
+              "result": "There is / There are",
+              "exampleEn": "There's a park near my house."
+            },
+            {
+              "condition": "Описываете то, что уже назвали",
+              "result": "It is / They are",
+              "exampleEn": "It's big and green."
+            },
+            {
+              "condition": "Говорите о погоде, времени, расстоянии",
+              "result": "It is",
+              "exampleEn": "It's cold today. It's five o'clock."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "There's a new cafe in our street. It's very nice.",
+              "translation": "На нашей улице открылось новое кафе. Оно очень милое."
+            },
+            {
+              "en": "There are two dogs in the yard. They are black.",
+              "translation": "Во дворе две собаки. Они чёрные."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "В прошлом и в будущем",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Оборот меняется вместе с глаголом to be: **there was / there were** (было), **there will be** (будет). Подробнее о временах читайте на отдельных страницах."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "There was a party yesterday.",
+              "translation": "Вчера была вечеринка."
+            },
+            {
+              "en": "There were a lot of people at the station.",
+              "translation": "На вокзале было много людей."
+            },
+            {
+              "en": "There will be a test on Monday.",
+              "translation": "В понедельник будет контрольная."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "On the table is a book.",
+      "right": "There is a book on the table.",
+      "explanation": "Калька с русского «На столе книга». Для нового предмета нужен оборот there is, а место ставим в конец."
+    },
+    {
+      "wrong": "In my city many museums.",
+      "right": "There are a lot of museums in my city.",
+      "explanation": "В русском глагол «есть» часто пропускается, в английском без there are предложение неправильное."
+    },
+    {
+      "wrong": "There is two bedrooms in the flat.",
+      "right": "There are two bedrooms in the flat.",
+      "explanation": "После there стоит существительное во множественном числе, значит нужно are."
+    },
+    {
+      "wrong": "There isn't no bread.",
+      "right": "There isn't any bread. / There's no bread.",
+      "explanation": "Двойное отрицание, как в русском «нет никакого», в английском невозможно."
+    },
+    {
+      "wrong": "There is cold today.",
+      "right": "It is cold today.",
+      "explanation": "О погоде, времени и расстоянии говорим с It is, а не there is."
+    },
+    {
+      "wrong": "I have a supermarket near my house.",
+      "right": "There is a supermarket near my house.",
+      "explanation": "Русское «у меня рядом есть» передаём через there is: магазин не принадлежит вам."
+    }
+  ],
+  "related": [
+    "to_be",
+    "prepositions_place_time",
+    "quantifiers",
+    "nouns_plural_countable"
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "localName": "Предлоги движения",
+  "summary": "Предлоги движения показывают, куда и как что-то перемещается: внутрь, наружу, через, мимо, вверх, вниз. В русском мы часто меняем падеж (в комнате / в комнату), а в английском меняется сам предлог: in → into. Здесь вы узнаете главные предлоги движения и устойчивые сочетания вроде go home, arrive in, get on the bus.",
+  "sections": [
+    {
+      "heading": "Где? и Куда?: место и движение",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Русское «в» отвечает и на вопрос «где?», и на вопрос «куда?». В английском это разные предлоги: **in / at** для места, **to / into** для движения."
+        },
+        {
+          "type": "transform",
+          "title": "Место → движение",
+          "items": [
+            {
+              "from": "She is in the kitchen.",
+              "to": "She went into the kitchen.",
+              "note": "in (где?) → into (куда? внутрь)"
+            },
+            {
+              "from": "The cat is on the sofa.",
+              "to": "The cat jumped onto the sofa.",
+              "note": "on (на чём?) → onto (на что?)"
+            },
+            {
+              "from": "I'm at school.",
+              "to": "I'm going to school.",
+              "note": "at (где?) → to (куда?)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Задайте вопрос по-русски. Ответ «где?» значит in/on/at, ответ «куда?» значит to/into/onto."
+        }
+      ]
+    },
+    {
+      "heading": "Внутрь и наружу, на и с",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Четыре пары противоположностей",
+          "headers": [
+            "Предлог",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "to",
+              "к, в (направление, цель)",
+              "We walked to the park."
+            ],
+            [
+              "into",
+              "в, внутрь",
+              "He came into the room."
+            ],
+            [
+              "out of",
+              "из, изнутри наружу",
+              "She ran out of the house."
+            ],
+            [
+              "onto",
+              "на (на поверхность)",
+              "Put the box onto the shelf."
+            ],
+            [
+              "off",
+              "с (с поверхности)",
+              "The book fell off the table."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Get out of the water, it's cold!",
+              "translation": "Вылезай из воды, она холодная!"
+            },
+            {
+              "en": "The dog jumped onto the bed.",
+              "translation": "Собака запрыгнула на кровать."
+            },
+            {
+              "en": "Take your feet off the chair, please.",
+              "translation": "Убери, пожалуйста, ноги со стула."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "После глаголов put, jump, climb в разговорной речи часто говорят просто **on** и **in**: Put it on the table. Это тоже правильно."
+        }
+      ]
+    },
+    {
+      "heading": "Через, вдоль, мимо, над, под",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Как проходит путь",
+          "headers": [
+            "Предлог",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "across",
+              "через (по поверхности, с одной стороны на другую)",
+              "We walked across the street."
+            ],
+            [
+              "through",
+              "через, сквозь (внутри чего-то)",
+              "The train went through the tunnel."
+            ],
+            [
+              "along",
+              "вдоль, по",
+              "They walked along the river."
+            ],
+            [
+              "past",
+              "мимо",
+              "He drove past my house."
+            ],
+            [
+              "over",
+              "над, через (сверху)",
+              "The plane flew over the city."
+            ],
+            [
+              "under",
+              "под",
+              "The cat ran under the bed."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Русское «через» бывает двух видов. Если путь идёт по плоской поверхности (улица, мост, поле), это **across**. Если вы внутри чего-то (лес, туннель, толпа, дверь), это **through**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We swam across the lake.",
+              "translation": "Мы переплыли озеро."
+            },
+            {
+              "en": "I walked through the forest.",
+              "translation": "Я прошёл через лес."
+            },
+            {
+              "en": "The horse jumped over the fence.",
+              "translation": "Лошадь перепрыгнула через забор."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Вверх, вниз и в сторону чего-то",
+      "blocks": [
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She ran up the stairs.",
+              "translation": "Она взбежала по лестнице."
+            },
+            {
+              "en": "Go down this street and turn left.",
+              "translation": "Идите по этой улице и поверните налево."
+            },
+            {
+              "en": "A man was walking towards me.",
+              "translation": "Ко мне шёл какой-то мужчина."
+            },
+            {
+              "en": "We climbed up the hill.",
+              "translation": "Мы поднялись на холм."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**to** показывает цель: вы дошли до места. **towards** показывает только направление: вы движетесь в ту сторону, но, может быть, ещё не дошли. В британском варианте пишут towards, в американском часто toward."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Up и down часто значат просто «по» улице или дороге: go up the road, walk down the street. Подъём здесь не обязателен."
+        }
+      ]
+    },
+    {
+      "heading": "Go to, go home, arrive in / at",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какой предлог после go и arrive?",
+          "steps": [
+            {
+              "condition": "Слово home, here, there, upstairs, downtown",
+              "result": "без предлога",
+              "exampleEn": "Let's go home."
+            },
+            {
+              "condition": "Идём куда-то (любое другое место)",
+              "result": "go to",
+              "exampleEn": "I go to work by bus."
+            },
+            {
+              "condition": "Прибываем в город или страну",
+              "result": "arrive in",
+              "exampleEn": "We arrived in London at six."
+            },
+            {
+              "condition": "Прибываем в здание, на станцию, в аэропорт, на мероприятие",
+              "result": "arrive at",
+              "exampleEn": "She arrived at the station late."
+            },
+            {
+              "condition": "Прибываем домой",
+              "result": "arrive / get home",
+              "exampleEn": "I got home at ten."
+            }
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Движение к месту",
+              "formula": "S + go/walk/drive + to + место",
+              "exampleEn": "They drove to the airport.",
+              "exampleTranslation": "Они поехали в аэропорт."
+            },
+            {
+              "label": "Домой",
+              "formula": "S + go/come/get + home",
+              "exampleEn": "When did you come home?",
+              "exampleTranslation": "Когда ты пришёл домой?"
+            },
+            {
+              "label": "Прибытие",
+              "formula": "S + arrive + in (город, страна) / at (место, здание)",
+              "exampleEn": "Our plane arrived at Heathrow.",
+              "exampleTranslation": "Наш самолёт прибыл в Хитроу."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После arrive **никогда не ставится to**. Сравните: go to Paris, но arrive in Paris."
+        }
+      ]
+    },
+    {
+      "heading": "Транспорт: get in или get on?",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Садимся и выходим",
+          "headers": [
+            "Транспорт",
+            "Сесть",
+            "Выйти"
+          ],
+          "rows": [
+            [
+              "car, taxi",
+              "get in / get into",
+              "get out of"
+            ],
+            [
+              "bus, train, plane, ship",
+              "get on",
+              "get off"
+            ],
+            [
+              "bike, motorbike, horse",
+              "get on",
+              "get off"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В маленький транспорт, где нельзя встать в полный рост (машина, такси), вы садитесь **in**. На большой транспорт, где можно ходить, и на то, на что садятся сверху (велосипед), используют **on**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Get in the car, we're late!",
+              "translation": "Садись в машину, мы опаздываем!"
+            },
+            {
+              "en": "I got off the bus near the bank.",
+              "translation": "Я вышел из автобуса у банка."
+            },
+            {
+              "en": "He got on his bike and rode away.",
+              "translation": "Он сел на велосипед и уехал."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I go to home after work.",
+      "right": "I go home after work.",
+      "explanation": "Перед home в значении «домой» предлог не нужен, хотя по-русски хочется сказать «в»."
+    },
+    {
+      "wrong": "We arrived to Moscow in the evening.",
+      "right": "We arrived in Moscow in the evening.",
+      "explanation": "После arrive нет предлога to: arrive in (город, страна) или arrive at (здание, станция)."
+    },
+    {
+      "wrong": "She got in the bus at the corner.",
+      "right": "She got on the bus at the corner.",
+      "explanation": "В автобус, поезд, самолёт «садятся» с on, а in используется для машины и такси."
+    },
+    {
+      "wrong": "Get out from the car, please.",
+      "right": "Get out of the car, please.",
+      "explanation": "Русское «из» здесь передаётся сочетанием out of, а не from."
+    },
+    {
+      "wrong": "He came in the room and sat down.",
+      "right": "He came into the room and sat down.",
+      "explanation": "Для движения внутрь лучше использовать into, а in показывает место (где?)."
+    },
+    {
+      "wrong": "We walked through the bridge.",
+      "right": "We walked across the bridge.",
+      "explanation": "Мост, улица, площадь: это поверхность, поэтому across. Through означает «сквозь, внутри»."
+    }
+  ],
+  "related": [
+    "prepositions_place_time",
+    "imperative",
+    "past_simple",
+    "present_continuous"
+  ]
+}

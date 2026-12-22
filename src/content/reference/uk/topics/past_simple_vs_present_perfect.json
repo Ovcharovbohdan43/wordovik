@@ -1,0 +1,395 @@
+{
+  "localName": "Past Simple чи Present Perfect",
+  "summary": "Обидва часи говорять про минулі дії, але з різних поглядів. Past Simple розповідає про завершене минуле, відокремлене від теперішнього, а Present Perfect пов'язує минуле з теперішнім моментом: результатом, досвідом або незавершеним періодом. В українській мові обидві ідеї передає один минулий час, тому вибір доводиться робити свідомо.",
+  "sections": [
+    {
+      "heading": "Головна відмінність: коли і що маємо зараз",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Past Simple** відповідає на питання «коли?»: дія відбулася в завершений період часу (учора, у 2010 році, тиждень тому). **Present Perfect** відповідає на питання «що ми маємо зараз?»: час не названо або період ще не скінчився."
+        },
+        {
+          "type": "timeline",
+          "caption": "I lived in Kyiv for five years (завершено). I have lived in Lviv since 2020 (триває досі)",
+          "events": [
+            {
+              "label": "lived in Kyiv (Past Simple)",
+              "start": -9,
+              "end": -4
+            },
+            {
+              "label": "have lived in Lviv (Present Perfect)",
+              "start": -3,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I lost my keys yesterday.",
+              "translation": "Я вчора загубив ключі. (розповідь про минуле, зараз їх, можливо, уже знайшли)"
+            },
+            {
+              "en": "I've lost my keys. I can't get in.",
+              "translation": "Я загубив ключі. Не можу потрапити досередини. (результат зараз)"
+            },
+            {
+              "en": "She wrote three novels. She died in 1990.",
+              "translation": "Вона написала три романи. Вона померла 1990 року. (життя скінчилося)"
+            },
+            {
+              "en": "She has written three novels so far.",
+              "translation": "Наразі вона написала три романи. (може написати ще)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запитайте себе: чи можна додати до речення точний завершений час? Якщо так і він важливий, це Past Simple. Якщо важливий підсумок на теперішній момент, це Present Perfect."
+        }
+      ]
+    },
+    {
+      "heading": "Форми, потрібні для вибору",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Past Simple",
+              "formula": "S + V2",
+              "exampleEn": "We visited Rome last summer.",
+              "exampleTranslation": "Минулого літа ми були в Римі."
+            },
+            {
+              "label": "Past Simple: питання",
+              "formula": "Did + S + V?",
+              "exampleEn": "When did you arrive?",
+              "exampleTranslation": "Коли ти приїхав?"
+            },
+            {
+              "label": "Present Perfect",
+              "formula": "S + have/has + V3",
+              "exampleEn": "We have visited Rome twice.",
+              "exampleTranslation": "Ми двічі були в Римі."
+            },
+            {
+              "label": "Present Perfect: питання",
+              "formula": "Have/Has + S + V3?",
+              "exampleEn": "Have you finished the report?",
+              "exampleTranslation": "Ти закінчив звіт?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Докладно утворення кожного часу розібрано на окремих сторінках. Тут важливо пам'ятати: у неправильних дієслів V2 і V3 часто різняться (went / gone, saw / seen, wrote / written)."
+        }
+      ]
+    },
+    {
+      "heading": "Слова-маркери",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Які слова підказують час",
+          "headers": [
+            "Маркер",
+            "Час",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "yesterday, last week/year",
+              "Past Simple",
+              "I called her yesterday."
+            ],
+            [
+              "... ago",
+              "Past Simple",
+              "They moved here two years ago."
+            ],
+            [
+              "in 2010, on Monday, at 5 o'clock",
+              "Past Simple",
+              "He graduated in 2010."
+            ],
+            [
+              "When...? / What time...?",
+              "Past Simple",
+              "When did you buy it?"
+            ],
+            [
+              "just, already, yet",
+              "Present Perfect",
+              "I've already eaten."
+            ],
+            [
+              "ever, never",
+              "Present Perfect",
+              "Have you ever tried sushi?"
+            ],
+            [
+              "so far, recently, lately",
+              "Present Perfect",
+              "It's been quiet so far."
+            ],
+            [
+              "today, this week/month/year (період не завершився)",
+              "Present Perfect",
+              "I've drunk three coffees today."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Слова на кшталт **this morning** залежать від моменту мовлення. О 10 ранку: I've had two meetings this morning. О 3 дня ранок уже минув: I had two meetings this morning."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Has the bus left yet? Yes, it left five minutes ago.",
+              "translation": "Автобус уже поїхав? Так, поїхав п'ять хвилин тому."
+            },
+            {
+              "en": "I've never been skiing.",
+              "translation": "Я ніколи не катався на лижах."
+            },
+            {
+              "en": "I didn't see Tom last week, but I've seen him twice this week.",
+              "translation": "Минулого тижня я не бачив Тома, а цього тижня бачив його двічі."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати час",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Past Simple чи Present Perfect?",
+          "steps": [
+            {
+              "condition": "Назване або мається на увазі завершене час (yesterday, ago, in 2015, when?)",
+              "result": "Past Simple",
+              "exampleEn": "I met him in 2015."
+            },
+            {
+              "condition": "Ви розповідаєте історію, послідовність подій у минулому",
+              "result": "Past Simple",
+              "exampleEn": "I got up, had a shower and left."
+            },
+            {
+              "condition": "Важливий результат зараз, час неважливий",
+              "result": "Present Perfect",
+              "exampleEn": "Someone has broken the window."
+            },
+            {
+              "condition": "Життєвий досвід до теперішнього моменту (ever, never, ... times)",
+              "result": "Present Perfect",
+              "exampleEn": "Have you ever been to Japan?"
+            },
+            {
+              "condition": "Період ще триває (today, this year, so far, since)",
+              "result": "Present Perfect",
+              "exampleEn": "It has rained a lot this month."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Часто розмова починається з **Present Perfect** (загальний факт), а потім переходить у **Past Simple**, коли з'являються подробиці: де, коли, як."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I've been to Egypt. I went there in 2019 and stayed in Hurghada.",
+              "translation": "Я був у Єгипті. Їздив туди 2019 року, жив у Хургаді."
+            },
+            {
+              "en": "Have you heard? Anna has got a new job. She started on Monday.",
+              "translation": "Чув? Анна знайшла нову роботу. Почала в понеділок."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "For і since",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо дія або стан почалися в минулому і **тривають досі**, вживаємо Present Perfect з **for** (тривалість) або **since** (точка початку). Український теперішній час тут не підходить."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Тривалість",
+              "formula": "S + have/has + V3 + for + період",
+              "exampleEn": "I've known her for ten years.",
+              "exampleTranslation": "Я знаю її десять років."
+            },
+            {
+              "label": "Точка початку",
+              "formula": "S + have/has + V3 + since + момент",
+              "exampleEn": "He has worked here since March.",
+              "exampleTranslation": "Він працює тут з березня."
+            },
+            {
+              "label": "Питання про тривалість",
+              "formula": "How long + have/has + S + V3?",
+              "exampleEn": "How long have you lived in Warsaw?",
+              "exampleTranslation": "Скільки ти вже живеш у Варшаві?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**For** буває і з Past Simple, якщо період завершився: I worked in a bank for five years (зараз не працюю). Порівняйте: I've worked in a bank for five years (працюю досі)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Після since часто стоїть підрядне речення в Past Simple: I've lived here since I was a child. Для тривалих дій нерідко обирають Present Perfect Continuous: I've been waiting for an hour."
+        }
+      ]
+    },
+    {
+      "heading": "Been чи gone",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Дві форми дієслова go в Present Perfect",
+          "headers": [
+            "Форма",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "has/have been (to)",
+              "з'їздив і повернувся; досвід",
+              "She has been to London. (зараз вона вдома)"
+            ],
+            [
+              "has/have gone (to)",
+              "поїхав і ще не повернувся",
+              "She has gone to London. (зараз вона там або в дорозі)"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Where's Max? He's gone to the shop.",
+              "translation": "Де Макс? Він пішов до крамниці."
+            },
+            {
+              "en": "Where have you been? I've been to the gym.",
+              "translation": "Де ти був? Ходив до спортзалу."
+            },
+            {
+              "en": "I've never been to Canada.",
+              "translation": "Я ніколи не був у Канаді."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**Gone** означає «пішов і його немає», **been** означає «був і повернувся». Про себе в теперішній момент не можна сказати I have gone: ви ж тут."
+        }
+      ]
+    },
+    {
+      "heading": "Американський варіант",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В американській розмовній англійській з **just, already, yet** часто вживають Past Simple там, де британці скажуть Present Perfect. Обидва варіанти правильні, але на іспитах британського формату надійніше Present Perfect."
+        },
+        {
+          "type": "table",
+          "caption": "Британський і американський розмовний варіант",
+          "headers": [
+            "British English",
+            "American English (розмовний)"
+          ],
+          "rows": [
+            [
+              "I've just seen him.",
+              "I just saw him."
+            ],
+            [
+              "Have you eaten yet?",
+              "Did you eat yet?"
+            ],
+            [
+              "I've already told you.",
+              "I already told you."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Правило про завершений час спільне для всіх варіантів: з yesterday, ago, in 2010 Present Perfect неможливий ні у Британії, ні в США."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "explanation": "Yesterday називає завершений час, тому потрібен Past Simple."
+    },
+    {
+      "wrong": "I live here for five years.",
+      "right": "I have lived here for five years.",
+      "explanation": "Українською «живу п'ять років» у теперішньому часі, але в англійській період від минулого до тепер вимагає Present Perfect."
+    },
+    {
+      "wrong": "I am here since Monday.",
+      "right": "I have been here since Monday.",
+      "explanation": "Since з дією, що триває досі, вимагає Present Perfect, а не Present Simple."
+    },
+    {
+      "wrong": "When have you arrived?",
+      "right": "When did you arrive?",
+      "explanation": "Питання when стосується конкретного моменту в минулому, тому Past Simple."
+    },
+    {
+      "wrong": "Did you ever be in London?",
+      "right": "Have you ever been to London?",
+      "explanation": "Життєвий досвід до теперішнього моменту передається через Present Perfect; з місцем зазвичай уживають been to."
+    },
+    {
+      "wrong": "Where is Olga? She has been to the bank.",
+      "right": "Where is Olga? She has gone to the bank.",
+      "explanation": "Якщо людина ще не повернулася, потрібне gone; been означає, що вона вже повернулася."
+    }
+  ],
+  "related": [
+    "past_simple",
+    "present_perfect",
+    "present_perfect_continuous",
+    "past_perfect"
+  ]
+}

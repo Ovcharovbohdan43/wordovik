@@ -1,0 +1,185 @@
+{
+  "localName": "Теперішній доконаний час",
+  "summary": "Present Perfect пов'язує минуле з теперішнім. Дія вже відбулася (або почалася в минулому й триває досі), але нам важливий результат чи досвід зараз, а не точний час. В українській мові окремого такого часу немає, тому зазвичай перекладаємо минулим часом («я зробив», «я вже бачив») або теперішнім («я живу тут п'ять років»).",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + have/has + V3",
+      "example": {
+        "en": "She has finished her work.",
+        "translation": "Вона закінчила свою роботу."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + have/has + not + V3",
+      "example": {
+        "en": "I haven't seen this film.",
+        "translation": "Я не бачив цього фільму."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Have/Has + S + V3?",
+      "example": {
+        "en": "Have you ever been to London?",
+        "translation": "Ти колись був у Лондоні?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "already",
+      "translation": "вже"
+    },
+    {
+      "en": "yet",
+      "translation": "вже (у запитаннях), ще (у запереченнях)"
+    },
+    {
+      "en": "just",
+      "translation": "щойно"
+    },
+    {
+      "en": "ever",
+      "translation": "колись, коли-небудь"
+    },
+    {
+      "en": "never",
+      "translation": "ніколи"
+    },
+    {
+      "en": "for two years",
+      "translation": "протягом двох років"
+    },
+    {
+      "en": "since Monday",
+      "translation": "з понеділка"
+    },
+    {
+      "en": "recently",
+      "translation": "нещодавно"
+    },
+    {
+      "en": "so far",
+      "translation": "поки що, досі"
+    },
+    {
+      "en": "this week",
+      "translation": "цього тижня"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Результат важливий зараз",
+      "description": "Дія відбулася в минулому, але її наслідки видно або вони важливі в цю мить. Коли саме це сталося, не уточнюємо.",
+      "examples": [
+        {
+          "en": "I have lost my keys.",
+          "translation": "Я загубив ключі (і зараз їх у мене немає)."
+        },
+        {
+          "en": "He has broken his leg.",
+          "translation": "Він зламав ногу (і зараз вона в гіпсі)."
+        }
+      ]
+    },
+    {
+      "title": "Життєвий досвід",
+      "description": "Розповідаємо, що людина робила чи не робила за все життя до сьогодні. Часто зі словами ever, never, twice, many times.",
+      "examples": [
+        {
+          "en": "I have visited Paris twice.",
+          "translation": "Я двічі бував у Парижі."
+        },
+        {
+          "en": "She has never eaten sushi.",
+          "translation": "Вона ніколи не їла суші."
+        }
+      ]
+    },
+    {
+      "title": "Дія почалася в минулому і триває",
+      "description": "Із for (скільки часу) і since (з якого моменту), особливо з дієсловами стану: know, be, have, live, like. Українською тут зазвичай теперішній час.",
+      "examples": [
+        {
+          "en": "We have known each other for ten years.",
+          "translation": "Ми знайомі десять років."
+        },
+        {
+          "en": "She has lived here since 2015.",
+          "translation": "Вона живе тут з 2015 року."
+        }
+      ]
+    },
+    {
+      "title": "Нещодавні події та новини",
+      "description": "Повідомляємо про те, що щойно сталося або ще не сталося. Типові слова: just, already, yet.",
+      "examples": [
+        {
+          "en": "I have just finished my homework.",
+          "translation": "Я щойно закінчив домашнє завдання."
+        },
+        {
+          "en": "They haven't arrived yet.",
+          "translation": "Вони ще не приїхали."
+        }
+      ]
+    },
+    {
+      "title": "Період часу ще не закінчився",
+      "description": "Говоримо про період, який триває: today, this week, this year. Сьогоднішній день ще не скінчився, тому вживаємо Present Perfect.",
+      "examples": [
+        {
+          "en": "I have drunk three cups of coffee today.",
+          "translation": "Сьогодні я випив три чашки кави."
+        },
+        {
+          "en": "We have had a lot of rain this week.",
+          "translation": "Цього тижня було багато дощів."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "explanation": "Якщо вказано точний час у минулому (yesterday, last week, ago, in 2010), потрібен Past Simple. Українською в обох випадках «бачив», тому ці часи легко сплутати."
+    },
+    {
+      "wrong": "I live here for five years.",
+      "right": "I have lived here for five years.",
+      "explanation": "Українською кажемо «живу п'ять років» у теперішньому часі, але англійською дія, що триває з минулого досі, вимагає Present Perfect."
+    },
+    {
+      "wrong": "I know him since childhood.",
+      "right": "I have known him since childhood.",
+      "explanation": "Зі словом since («з якогось моменту») теперішній час не вживається. Українське «знаю з дитинства» перекладаємо через Present Perfect."
+    },
+    {
+      "wrong": "When have you arrived?",
+      "right": "When did you arrive?",
+      "explanation": "Запитання зі словом when стосується точного часу, тому потрібен Past Simple, а не Present Perfect."
+    },
+    {
+      "wrong": "I have gone to Italy twice.",
+      "right": "I have been to Italy twice.",
+      "explanation": "Українське «був» у значенні «побував» перекладаємо як have been. Вираз has gone означає «поїхав і зараз там»: He has gone to Italy (він зараз в Італії)."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "past_simple",
+      "explanation": "Past Simple описує завершену дію в конкретний момент минулого (yesterday, in 2020, two days ago). Present Perfect не називає точного часу й підкреслює зв'язок із теперішнім: I lost my keys yesterday (розповідь про минуле) та I have lost my keys (їх немає зараз)."
+    },
+    {
+      "tenseId": "present_perfect_continuous",
+      "explanation": "Present Perfect Continuous підкреслює процес і його тривалість, а Present Perfect наголошує на результаті чи кількості: I have been reading this book all day (процес) та I have read three chapters (результат)."
+    },
+    {
+      "tenseId": "present_simple",
+      "explanation": "Present Simple говорить про те, що є зараз або буває регулярно: I live in Kyiv. Якщо додаємо, скільки часу це триває (for, since), потрібен Present Perfect: I have lived in Kyiv for five years."
+    }
+  ]
+}

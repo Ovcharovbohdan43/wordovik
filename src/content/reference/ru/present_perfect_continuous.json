@@ -1,0 +1,167 @@
+{
+  "localName": "Настоящее совершенное длительное время",
+  "summary": "Present Perfect Continuous показывает действие, которое началось в прошлом и продолжается до сих пор или только что закончилось. Главное в этом времени: длительность процесса, то есть как долго что-то происходит. На русский язык обычно переводится настоящим временем, часто со словом «уже»: «Я жду уже час».",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + have/has + been + V-ing",
+      "example": {
+        "en": "I have been learning English for two years.",
+        "translation": "Я учу английский уже два года."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + have/has + not + been + V-ing",
+      "example": {
+        "en": "She hasn't been sleeping well lately.",
+        "translation": "В последнее время она плохо спит."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Have/Has + S + been + V-ing?",
+      "example": {
+        "en": "Have you been waiting long?",
+        "translation": "Ты давно ждёшь?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "for two hours",
+      "translation": "(уже) два часа"
+    },
+    {
+      "en": "since Monday",
+      "translation": "с понедельника"
+    },
+    {
+      "en": "all day",
+      "translation": "весь день"
+    },
+    {
+      "en": "all morning",
+      "translation": "всё утро"
+    },
+    {
+      "en": "lately",
+      "translation": "в последнее время"
+    },
+    {
+      "en": "recently",
+      "translation": "недавно, в последнее время"
+    },
+    {
+      "en": "how long",
+      "translation": "как долго, сколько времени"
+    },
+    {
+      "en": "for a long time",
+      "translation": "долгое время, давно"
+    },
+    {
+      "en": "the whole week",
+      "translation": "всю неделю"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Действие началось в прошлом и продолжается сейчас",
+      "description": "Используется, когда мы говорим, сколько времени длится действие. Обычно есть слова for, since или вопрос how long. По-русски здесь настоящее время.",
+      "examples": [
+        {
+          "en": "We have been living in Kyiv since 2015.",
+          "translation": "Мы живём в Киеве с 2015 года."
+        },
+        {
+          "en": "He has been working here for ten years.",
+          "translation": "Он работает здесь уже десять лет."
+        }
+      ]
+    },
+    {
+      "title": "Действие только что закончилось, и виден его след",
+      "description": "Процесс уже завершился, но его результат заметен сейчас: человек устал, мокрый, у него красные глаза и так далее. Важен именно процесс, а не результат.",
+      "examples": [
+        {
+          "en": "Your eyes are red. Have you been crying?",
+          "translation": "У тебя красные глаза. Ты плакал?"
+        },
+        {
+          "en": "I'm tired because I've been running.",
+          "translation": "Я устал, потому что бегал."
+        }
+      ]
+    },
+    {
+      "title": "Повторяющееся действие в последнее время",
+      "description": "Описывает то, что происходит регулярно в недавний период и, возможно, продолжится. Часто со словами lately, recently.",
+      "examples": [
+        {
+          "en": "I've been going to the gym a lot lately.",
+          "translation": "В последнее время я часто хожу в спортзал."
+        },
+        {
+          "en": "It has been raining a lot this week.",
+          "translation": "На этой неделе часто идут дожди."
+        }
+      ]
+    },
+    {
+      "title": "Недовольство или раздражение",
+      "description": "Подчёркивает, что действие длится слишком долго или кто-то делал что-то нежелательное.",
+      "examples": [
+        {
+          "en": "Who has been eating my chocolate?",
+          "translation": "Кто ел мой шоколад?"
+        },
+        {
+          "en": "You've been playing computer games all evening!",
+          "translation": "Ты весь вечер играешь в компьютерные игры!"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I am living here for five years.",
+      "right": "I have been living here for five years.",
+      "explanation": "По-русски мы говорим «живу» (настоящее время), но если указано, как долго длится действие (for, since), в английском нужно Present Perfect Continuous, а не Present Continuous."
+    },
+    {
+      "wrong": "How long are you waiting?",
+      "right": "How long have you been waiting?",
+      "explanation": "Вопрос «Сколько ты уже ждёшь?» по-русски звучит в настоящем времени, но в английском вопрос how long о длительности требует have/has been + V-ing."
+    },
+    {
+      "wrong": "I have been knowing him for years.",
+      "right": "I have known him for years.",
+      "explanation": "Глаголы состояния (know, like, want, believe, own и другие) не используются в длительных временах. С ними берём Present Perfect."
+    },
+    {
+      "wrong": "She has been working here since three years.",
+      "right": "She has been working here for three years.",
+      "explanation": "Русское «уже три года» и «с 2021 года» переводятся по-разному: for + период (for three years), since + момент начала (since 2021)."
+    },
+    {
+      "wrong": "I have been read this book all day.",
+      "right": "I have been reading this book all day.",
+      "explanation": "После been обязательно нужна форма V-ing. Нельзя пропускать окончание -ing или ставить V3."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_perfect",
+      "explanation": "Present Perfect говорит о результате или количестве: I have read three books (прочитал три книги). Present Perfect Continuous говорит о процессе и его длительности: I have been reading all day (читаю весь день). С глаголами состояния возможен только Present Perfect."
+    },
+    {
+      "tenseId": "present_continuous",
+      "explanation": "Present Continuous описывает действие прямо сейчас, без указания, как долго оно длится: I am waiting. Как только появляются for, since или how long, нужен Present Perfect Continuous: I have been waiting for an hour."
+    },
+    {
+      "tenseId": "past_perfect_continuous",
+      "explanation": "Present Perfect Continuous считает длительность до настоящего момента: I have been waiting for an hour. Past Perfect Continuous считает длительность до момента в прошлом: I had been waiting for an hour when she arrived."
+    }
+  ]
+}

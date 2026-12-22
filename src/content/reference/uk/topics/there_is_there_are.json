@@ -1,0 +1,326 @@
+{
+  "localName": "There is / There are: зворот «є, наявний»",
+  "summary": "Зворот there is / there are потрібен, щоб сказати, що щось **є** або **розташоване** десь: «У кімнаті є стіл», «На вулиці багато машин». Українською ми починаємо з місця, а англійською речення починається з there is / there are, а місце стоїть у кінці.",
+  "sections": [
+    {
+      "heading": "Основна ідея та формули",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Коли ми повідомляємо про щось **нове**, що десь існує, використовуємо **there is** (один предмет) або **there are** (багато предметів). Слово there тут не перекладається як «там», це просто початок звороту."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Один предмет",
+              "formula": "There is (There's) + a/an + іменник + місце",
+              "exampleEn": "There is a book on the table.",
+              "exampleTranslation": "На столі є книжка."
+            },
+            {
+              "label": "Багато предметів",
+              "formula": "There are + іменник у множині + місце",
+              "exampleEn": "There are two cats in the garden.",
+              "exampleTranslation": "У саду дві кішки."
+            },
+            {
+              "label": "Незлічуване",
+              "formula": "There is + some/much + іменник + місце",
+              "exampleEn": "There is some milk in the fridge.",
+              "exampleTranslation": "У холодильнику є молоко."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "У розмові **there is** майже завжди скорочують до **there's**. А от there are у стверджувальному реченні на письмі зазвичай не скорочують."
+        }
+      ]
+    },
+    {
+      "heading": "Порядок слів: не як в українській",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Українською ми кажемо «На столі є книжка»: спочатку місце, потім предмет. Англійською навпаки: спочатку **there is**, потім предмет, а **місце в кінці**. Читайте англійське речення з кінця, і вийде природний переклад."
+        },
+        {
+          "type": "transform",
+          "title": "Український порядок → англійський порядок",
+          "items": [
+            {
+              "from": "On the table there is a book. (калька)",
+              "to": "There is a book on the table.",
+              "note": "Місце (on the table) переносимо в кінець."
+            },
+            {
+              "from": "In my room is a big bed. (помилка)",
+              "to": "There is a big bed in my room.",
+              "note": "Потрібен зворот there is, місце в кінці."
+            },
+            {
+              "from": "In the city many parks. (помилка)",
+              "to": "There are a lot of parks in the city.",
+              "note": "В англійській обов'язково потрібне дієслово are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Is чи are: дивимося на перший іменник",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Форма дієслова залежить від того, що стоїть **одразу після** there is / there are. Якщо перелічуємо кілька предметів, дивимося на **перший**."
+        },
+        {
+          "type": "table",
+          "caption": "Як вибрати is чи are",
+          "headers": [
+            "Що йде першим",
+            "Форма",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "один предмет (a/an)",
+              "there is",
+              "There is a chair in the kitchen."
+            ],
+            [
+              "незлічуване (water, milk, bread)",
+              "there is",
+              "There is water in the bottle."
+            ],
+            [
+              "кілька предметів",
+              "there are",
+              "There are three chairs in the kitchen."
+            ],
+            [
+              "перелік, перший в однині",
+              "there is",
+              "There is a lamp and two chairs in the room."
+            ],
+            [
+              "перелік, перший у множині",
+              "there are",
+              "There are two chairs and a lamp in the room."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Незлічувані іменники (money, water, time, information) завжди вживаються з **there is**, навіть якщо їх «багато»: There is a lot of money."
+        }
+      ]
+    },
+    {
+      "heading": "Заперечення",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Однина",
+              "formula": "There isn't + a/an + іменник",
+              "exampleEn": "There isn't a bank near here.",
+              "exampleTranslation": "Тут поблизу немає банку."
+            },
+            {
+              "label": "Множина / незлічуване",
+              "formula": "There aren't / isn't + any + іменник",
+              "exampleEn": "There aren't any shops in my street.",
+              "exampleTranslation": "На моїй вулиці немає крамниць."
+            },
+            {
+              "label": "З no (сильніше)",
+              "formula": "There is / are + no + іменник",
+              "exampleEn": "There's no milk in the fridge.",
+              "exampleTranslation": "У холодильнику немає молока."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після **no** не ставимо ні not, ні артикль a: There is no time (не There isn't no time). В англійській мові в реченні лише одне заперечення."
+        }
+      ]
+    },
+    {
+      "heading": "Запитання та короткі відповіді",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Щоб поставити запитання, міняємо місцями there та is/are. У множині та з незлічуваними часто додаємо **any**. Щоб запитати про кількість, використовуємо **How many ... are there?**"
+        },
+        {
+          "type": "table",
+          "caption": "Запитання та короткі відповіді",
+          "headers": [
+            "Запитання",
+            "Так",
+            "Ні"
+          ],
+          "rows": [
+            [
+              "Is there a cafe near here?",
+              "Yes, there is.",
+              "No, there isn't."
+            ],
+            [
+              "Are there any eggs?",
+              "Yes, there are.",
+              "No, there aren't."
+            ],
+            [
+              "Is there any coffee?",
+              "Yes, there is.",
+              "No, there isn't."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "How many students are there in your class?",
+              "translation": "Скільки учнів у твоєму класі?"
+            },
+            {
+              "en": "Is there a toilet on this floor?",
+              "translation": "На цьому поверсі є туалет?"
+            },
+            {
+              "en": "What's there in the box?",
+              "translation": "Що там у коробці?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "У короткій стверджувальній відповіді скорочувати не можна: **Yes, there is.** (не Yes, there's.)"
+        }
+      ]
+    },
+    {
+      "heading": "There is чи It is?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**There is** повідомляє, що щось є (згадуємо вперше). **It is** описує предмет, про який уже відомо, або погоду, час, відстань. Часто вони йдуть один за одним."
+        },
+        {
+          "type": "steps",
+          "title": "There is чи It is?",
+          "steps": [
+            {
+              "condition": "Повідомляєте, що щось існує або десь розташоване",
+              "result": "There is / There are",
+              "exampleEn": "There's a park near my house."
+            },
+            {
+              "condition": "Описуєте те, що вже назвали",
+              "result": "It is / They are",
+              "exampleEn": "It's big and green."
+            },
+            {
+              "condition": "Говорите про погоду, час, відстань",
+              "result": "It is",
+              "exampleEn": "It's cold today. It's five o'clock."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "There's a new cafe in our street. It's very nice.",
+              "translation": "На нашій вулиці є нове кафе. Воно дуже гарне."
+            },
+            {
+              "en": "There are two dogs in the yard. They are black.",
+              "translation": "У дворі два собаки. Вони чорні."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "У минулому та майбутньому",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Зворот змінюється разом із дієсловом to be: **there was / there were** (був, було), **there will be** (буде). Докладніше про часи читайте на окремих сторінках."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "There was a party yesterday.",
+              "translation": "Учора була вечірка."
+            },
+            {
+              "en": "There were a lot of people at the station.",
+              "translation": "На вокзалі було багато людей."
+            },
+            {
+              "en": "There will be a test on Monday.",
+              "translation": "У понеділок буде контрольна."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "On the table is a book.",
+      "right": "There is a book on the table.",
+      "explanation": "Калька з української «На столі книжка». Для нового предмета потрібен зворот there is, а місце ставимо в кінець."
+    },
+    {
+      "wrong": "In my city many museums.",
+      "right": "There are a lot of museums in my city.",
+      "explanation": "В українській дієслово «є» часто пропускаємо, а в англійській без there are речення неправильне."
+    },
+    {
+      "wrong": "There is two bedrooms in the flat.",
+      "right": "There are two bedrooms in the flat.",
+      "explanation": "Після there стоїть іменник у множині, отже потрібно are."
+    },
+    {
+      "wrong": "There isn't no bread.",
+      "right": "There isn't any bread. / There's no bread.",
+      "explanation": "Подвійне заперечення, як в українському «немає ніякого», в англійській неможливе."
+    },
+    {
+      "wrong": "There is cold today.",
+      "right": "It is cold today.",
+      "explanation": "Про погоду, час і відстань говоримо з It is, а не there is."
+    },
+    {
+      "wrong": "I have a supermarket near my house.",
+      "right": "There is a supermarket near my house.",
+      "explanation": "Українське «у мене поруч є» передаємо через there is: крамниця вам не належить."
+    }
+  ],
+  "related": [
+    "to_be",
+    "prepositions_place_time",
+    "quantifiers",
+    "nouns_plural_countable"
+  ]
+}

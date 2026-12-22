@@ -1,0 +1,333 @@
+[
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда я пришёл домой, моя сестра уже два часа готовила ужин.",
+    "uk": "Коли я прийшов додому, моя сестра вже дві години готувала вечерю.",
+    "accepted": [
+      "When I came home, my sister had been cooking dinner for two hours.",
+      "When I got home, my sister had been cooking dinner for two hours.",
+      "My sister had been cooking dinner for two hours when I came home.",
+      "My sister had been making dinner for two hours when I got home."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Они ждали автобус сорок минут, прежде чем он наконец приехал.",
+    "uk": "Вони чекали на автобус сорок хвилин, перш ніж він нарешті приїхав.",
+    "accepted": [
+      "They had been waiting for the bus for forty minutes before it finally arrived.",
+      "They had been waiting for the bus for forty minutes before it finally came.",
+      "They'd been waiting for the bus for forty minutes before it finally arrived."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "У Анны болели глаза, потому что она весь день работала за компьютером.",
+    "uk": "В Анни боліли очі, бо вона цілий день працювала за комп'ютером.",
+    "accepted": [
+      "Anna's eyes hurt because she had been working at the computer all day.",
+      "Anna's eyes hurt because she had been working on the computer all day.",
+      "Anna's eyes were sore because she'd been working at the computer all day."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Мы шли пешком уже три часа, когда начался дождь.",
+    "uk": "Ми йшли пішки вже три години, коли почався дощ.",
+    "accepted": [
+      "We had been walking for three hours when it started to rain.",
+      "We had been walking for three hours when it began to rain.",
+      "We'd been walking for three hours when it started raining."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Он был весь мокрый, потому что бегал под дождём.",
+    "uk": "Він був увесь мокрий, бо бігав під дощем.",
+    "accepted": [
+      "He was soaking wet because he had been running in the rain.",
+      "He was completely wet because he had been running in the rain.",
+      "He was all wet because he'd been running in the rain."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "К тому времени, как Максим переехал в Киев, он изучал украинский уже пять лет.",
+    "uk": "На той час, як Максим переїхав до Києва, він вивчав українську вже п'ять років.",
+    "accepted": [
+      "By the time Maksym moved to Kyiv, he had been studying Ukrainian for five years.",
+      "By the time Maksym moved to Kyiv, he had been learning Ukrainian for five years.",
+      "By the time Maksym moved to Kyiv, he'd been studying Ukrainian for five years."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Сколько времени ты играл в футбол, прежде чем повредил колено?",
+    "uk": "Скільки часу ти грав у футбол, перш ніж пошкодив коліно?",
+    "accepted": [
+      "How long had you been playing football before you injured your knee?",
+      "How long had you been playing football before you hurt your knee?",
+      "How long had you been playing soccer before you injured your knee?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Соседи ремонтировали квартиру с самого утра, поэтому к вечеру у меня разболелась голова.",
+    "uk": "Сусіди ремонтували квартиру від самого ранку, тож до вечора в мене розболілася голова.",
+    "accepted": [
+      "The neighbours had been renovating their flat since early morning, so by the evening I had a headache.",
+      "The neighbors had been renovating their apartment since early morning, so by evening I had a headache.",
+      "The neighbours had been doing up their flat since the early morning, so by the evening I'd got a headache."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Девочки болтали по телефону больше часа, когда мама попросила их закончить.",
+    "uk": "Дівчата базікали по телефону понад годину, коли мама попросила їх закінчити.",
+    "accepted": [
+      "The girls had been chatting on the phone for over an hour when their mum asked them to stop.",
+      "The girls had been chatting on the phone for more than an hour when their mother asked them to finish.",
+      "The girls had been talking on the phone for over an hour when their mom asked them to stop."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Утром я еле держался на ногах, потому что всю ночь готовился к экзамену.",
+    "uk": "Зранку я ледве тримався на ногах, бо всю ніч готувався до іспиту.",
+    "accepted": [
+      "In the morning I could hardly stand because I had been preparing for the exam all night.",
+      "In the morning I could barely stand because I had been studying for the exam all night.",
+      "In the morning I could hardly stay on my feet because I'd been preparing for the exam all night."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Кейт работала в этой компании десять лет, прежде чем открыла собственное кафе.",
+    "uk": "Кейт працювала в цій компанії десять років, перш ніж відкрила власне кафе.",
+    "accepted": [
+      "Kate had been working for this company for ten years before she opened her own café.",
+      "Kate had been working at that company for ten years before she opened her own cafe.",
+      "Kate had been working for the company for ten years before she started her own café."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Пол на кухне был липким, потому что дети делали лимонад.",
+    "uk": "Підлога на кухні була липкою, бо діти робили лимонад.",
+    "accepted": [
+      "The kitchen floor was sticky because the children had been making lemonade.",
+      "The kitchen floor was sticky because the kids had been making lemonade.",
+      "The floor in the kitchen was sticky because the children had been making lemonade."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Вы долго искали работу, прежде чем вам предложили эту должность?",
+    "uk": "Ви довго шукали роботу, перш ніж вам запропонували цю посаду?",
+    "accepted": [
+      "Had you been looking for a job for a long time before they offered you this position?",
+      "Had you been looking for a job for long before you were offered this position?",
+      "Had you been searching for a job for a long time before they offered you this post?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Двигатель перегрелся, потому что мы ехали без остановки шесть часов.",
+    "uk": "Двигун перегрівся, бо ми їхали без зупинки шість годин.",
+    "accepted": [
+      "The engine overheated because we had been driving non-stop for six hours.",
+      "The engine overheated because we had been driving without a break for six hours.",
+      "The engine overheated because we'd been driving for six hours without stopping."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Она несколько месяцев не ходила в спортзал, поэтому первая тренировка далась ей очень тяжело.",
+    "uk": "Вона кілька місяців не ходила до спортзалу, тому перше тренування далося їй дуже важко.",
+    "accepted": [
+      "She hadn't been going to the gym for several months, so her first workout was really hard for her.",
+      "She had not been going to the gym for several months, so the first workout was very hard for her.",
+      "She hadn't been going to the gym for a few months, so her first training session was very difficult."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда спасатели наконец прибыли, альпинисты ждали на уступе уже почти двое суток.",
+    "uk": "Коли рятувальники нарешті прибули, альпіністи чекали на уступі вже майже дві доби.",
+    "accepted": [
+      "When the rescuers finally arrived, the climbers had been waiting on the ledge for almost two days.",
+      "By the time the rescuers finally arrived, the climbers had been waiting on the ledge for nearly two days.",
+      "When the rescue team finally arrived, the climbers had been waiting on the ledge for almost two days."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "У Ольги были красные глаза, потому что она всю ночь плакала над тем письмом.",
+    "uk": "В Ольги були червоні очі, бо вона всю ніч плакала над тим листом.",
+    "accepted": [
+      "Olga's eyes were red because she had been crying over that letter all night.",
+      "Olga's eyes were red because she'd been crying over that letter all night.",
+      "Olga had red eyes because she had been crying all night over that letter."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Он проработал в компании двенадцать лет, прежде чем его наконец повысили.",
+    "uk": "Він пропрацював у компанії дванадцять років, перш ніж його нарешті підвищили.",
+    "accepted": [
+      "He had been working for the company for twelve years before he was finally promoted.",
+      "He'd been working at the company for twelve years before he finally got promoted.",
+      "He had been working for the company for twelve years before they finally promoted him."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Мы уже несколько месяцев ремонтировали кухню, когда инспектор обнаружил проблему с проводкой.",
+    "uk": "Ми вже кілька місяців ремонтували кухню, коли інспектор виявив проблему з проводкою.",
+    "accepted": [
+      "We had been renovating the kitchen for several months when the inspector discovered a problem with the wiring.",
+      "We'd been renovating the kitchen for a few months when the inspector found a problem with the wiring.",
+      "We had been doing up the kitchen for several months when the inspector discovered a wiring problem."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда мы вышли из театра, улицы были мокрыми: видимо, весь вечер шёл дождь.",
+    "uk": "Коли ми вийшли з театру, вулиці були мокрими: мабуть, увесь вечір ішов дощ.",
+    "accepted": [
+      "When we left the theatre, the streets were wet; it had obviously been raining all evening.",
+      "When we came out of the theatre, the streets were wet; it must have been raining all evening, as it had apparently been raining the whole evening.",
+      "When we left the theater, the streets were wet; apparently it had been raining all evening."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Дмитрий признался, что искал повод уволиться задолго до того конфликта с начальником.",
+    "uk": "Дмитро зізнався, що шукав приводу звільнитися задовго до того конфлікту з начальником.",
+    "accepted": [
+      "Dmitry admitted that he had been looking for an excuse to quit long before that conflict with his boss.",
+      "Dmitry admitted he'd been looking for a reason to resign long before that clash with his boss.",
+      "Dmitry confessed that he had been searching for an excuse to quit long before that conflict with his boss."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Они встречались почти пять лет, когда Марк наконец сделал предложение.",
+    "uk": "Вони зустрічалися майже п'ять років, коли Марк нарешті освідчився.",
+    "accepted": [
+      "They had been dating for almost five years when Mark finally proposed.",
+      "They'd been going out for nearly five years when Mark finally proposed.",
+      "They had been seeing each other for almost five years when Mark finally proposed."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Я так долго смотрел в монитор, что, когда встал, у меня закружилась голова.",
+    "uk": "Я так довго дивився в монітор, що, коли підвівся, у мене запаморочилася голова.",
+    "accepted": [
+      "I had been staring at the screen for so long that I felt dizzy when I stood up.",
+      "I'd been looking at the monitor for so long that my head spun when I got up.",
+      "I had been staring at the monitor for so long that I got dizzy when I stood up."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Сколько времени ты копил на машину, прежде чем смог её купить?",
+    "uk": "Скільки часу ти відкладав гроші на машину, перш ніж зміг її купити?",
+    "accepted": [
+      "How long had you been saving for the car before you could afford it?",
+      "How long had you been saving up for the car before you were able to buy it?",
+      "How long had you been putting money aside for the car before you could buy it?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Соседи несколько недель жаловались на шум, прежде чем управляющая компания отреагировала.",
+    "uk": "Сусіди кілька тижнів скаржилися на шум, перш ніж керуюча компанія відреагувала.",
+    "accepted": [
+      "The neighbours had been complaining about the noise for several weeks before the management company responded.",
+      "The neighbors had been complaining about the noise for weeks before the management company reacted.",
+      "The neighbours had been complaining about the noise for a few weeks before the management company did anything."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Анна никак не могла отдышаться, потому что бежала от самой станции.",
+    "uk": "Анна ніяк не могла віддихатися, бо бігла від самої станції.",
+    "accepted": [
+      "Anna couldn't catch her breath because she had been running all the way from the station.",
+      "Anna was completely out of breath because she'd been running all the way from the station.",
+      "Anna couldn't get her breath back because she had been running all the way from the station."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Мы не успели сдать проект в срок, хотя работали над ним без выходных с начала месяца.",
+    "uk": "Ми не встигли здати проєкт вчасно, хоча працювали над ним без вихідних від початку місяця.",
+    "accepted": [
+      "We didn't manage to hand in the project on time, even though we had been working on it without days off since the beginning of the month.",
+      "We failed to submit the project on time, although we'd been working on it without a day off since the start of the month.",
+      "We missed the project deadline even though we had been working on it every day since the beginning of the month."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Врач спросил, как долго меня беспокоила боль в спине, прежде чем я обратился за помощью.",
+    "uk": "Лікар запитав, як довго мене турбував біль у спині, перш ніж я звернувся по допомогу.",
+    "accepted": [
+      "The doctor asked how long my back had been hurting before I sought help.",
+      "The doctor asked how long my back pain had been bothering me before I went for help.",
+      "The doctor asked me how long I had been suffering from back pain before I sought help."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда отключили электричество, дети уже два часа играли в видеоигры.",
+    "uk": "Коли вимкнули електрику, діти вже дві години грали у відеоігри.",
+    "accepted": [
+      "When the power went out, the kids had been playing video games for two hours.",
+      "When the electricity was cut off, the children had been playing video games for two hours already.",
+      "The kids had already been playing video games for two hours when the power went off."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "C1",
+    "ru": "Оказалось, что наш бухгалтер годами присваивал деньги компании, а никто ничего не замечал.",
+    "uk": "Виявилося, що наш бухгалтер роками привласнював гроші компанії, а ніхто нічого не помічав.",
+    "accepted": [
+      "It turned out that our accountant had been embezzling the company's money for years and nobody had noticed anything.",
+      "It turned out our accountant had been stealing money from the company for years, and no one had noticed a thing.",
+      "It emerged that our accountant had been embezzling company funds for years without anyone noticing."
+    ]
+  }
+]

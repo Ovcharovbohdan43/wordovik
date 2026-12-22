@@ -1,0 +1,431 @@
+{
+  "localName": "Расщеплённые предложения (cleft sentences)",
+  "summary": "Cleft sentences позволяют выделить одну часть высказывания: мы «расщепляем» простое предложение на две части, чтобы акцентировать главное. В русском для этого хватает интонации, порядка слов или слова «именно», а в английском с его жёстким порядком слов нужны специальные конструкции: It was John who..., What I need is..., All I want is.... Они особенно важны в аргументации, академическом письме и выразительной устной речи.",
+  "sections": [
+    {
+      "heading": "Зачем нужны cleft sentences",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В английском порядок слов фиксирован, поэтому сказать «Это **Джон** разбил окно» одной интонацией на письме нельзя. Cleft sentence выносит нужный элемент в отдельную, выделенную позицию и тем самым показывает: **вот новая или важная информация**, а остальное уже известно."
+        },
+        {
+          "type": "transform",
+          "title": "Нейтральное предложение в cleft sentence",
+          "items": [
+            {
+              "from": "John broke the window.",
+              "to": "It was John who broke the window.",
+              "note": "Фокус на том, кто это сделал (не кто-то другой)"
+            },
+            {
+              "from": "John broke the window.",
+              "to": "It was the window that John broke.",
+              "note": "Фокус на объекте (не дверь, а окно)"
+            },
+            {
+              "from": "I need a long holiday.",
+              "to": "What I need is a long holiday.",
+              "note": "Wh-cleft: сначала интрига, в конце главное"
+            },
+            {
+              "from": "She called the police.",
+              "to": "What she did was call the police.",
+              "note": "Фокус на действии целиком"
+            },
+            {
+              "from": "I only want some peace and quiet.",
+              "to": "All I want is some peace and quiet.",
+              "note": "All-cleft: «единственное, что...»"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Если в русском вы хотите сказать **«именно»**, **«вот что»**, **«единственное, что»** или **«дело в том, что»**, в английском почти всегда подойдёт одна из cleft-конструкций."
+        }
+      ]
+    },
+    {
+      "heading": "It-clefts: It is/was X who/that...",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Выделение подлежащего (человек)",
+              "formula": "It + be + X + who/that + V...",
+              "exampleEn": "It was my sister who found the mistake.",
+              "exampleTranslation": "Ошибку нашла как раз моя сестра."
+            },
+            {
+              "label": "Выделение дополнения или предмета",
+              "formula": "It + be + X + that + S + V...",
+              "exampleEn": "It's the price that worries me, not the quality.",
+              "exampleTranslation": "Меня беспокоит цена, а не качество."
+            },
+            {
+              "label": "Выделение обстоятельства",
+              "formula": "It + be + time/place/reason + that + S + V...",
+              "exampleEn": "It was in 1998 that the company first made a profit.",
+              "exampleTranslation": "Впервые компания получила прибыль именно в 1998 году."
+            },
+            {
+              "label": "Not until",
+              "formula": "It + be + not until + X + that + S + V...",
+              "exampleEn": "It wasn't until she left that I realised how much I missed her.",
+              "exampleTranslation": "Только когда она уехала, я понял, как сильно по ней скучаю."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После выделенного элемента используется **that** (универсально) или **who** (для людей). **Which** здесь практически не употребляется, а **where/when** после обстоятельства звучат разговорно: в аккуратной речи выбирайте **that**."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Время глагола **be** обычно согласуется с основным действием: It **was** John who called (прошлое), It **is** the teachers who **decide** (настоящее), It **will be** the board that **makes** the final decision. Глагол после who/that согласуется с выделенным элементом: It's the managers who **are** responsible."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "It wasn't the money that mattered; it was the principle.",
+              "translation": "Дело было не в деньгах, а в принципе."
+            },
+            {
+              "en": "It was only by chance that we discovered the error.",
+              "translation": "Ошибку мы обнаружили чисто случайно."
+            },
+            {
+              "en": "It is precisely this assumption that the present study challenges.",
+              "translation": "Именно это допущение и ставит под сомнение данное исследование."
+            },
+            {
+              "en": "Why is it always me who has to clean up?",
+              "translation": "Почему убирать всегда приходится мне?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Формы местоимений: в обычной речи **It was me who...**, в очень формальном стиле **It was I who...** (и тогда даже It is I who **am** responsible). Для современного письма обе формы допустимы, но вторая звучит книжно."
+        }
+      ]
+    },
+    {
+      "heading": "Wh-clefts: What I need is...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Wh-cleft начинается с придаточного с **what**, которое создаёт ожидание, а главная информация идёт в конце после **is/was**. Это естественный способ «подвести» слушателя к сути, типичный для аргументации и презентаций."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Выделение предмета или идеи",
+              "formula": "What + S + V + be + X",
+              "exampleEn": "What we need is a clear strategy.",
+              "exampleTranslation": "Нам нужна прежде всего чёткая стратегия."
+            },
+            {
+              "label": "Выделение целого действия",
+              "formula": "What + S + do/did + be + (to) V",
+              "exampleEn": "What she did was call the police.",
+              "exampleTranslation": "Она взяла и вызвала полицию."
+            },
+            {
+              "label": "Выделение события",
+              "formula": "What happened was (that) + clause",
+              "exampleEn": "What happened was that the server crashed overnight.",
+              "exampleTranslation": "Случилось вот что: ночью упал сервер."
+            },
+            {
+              "label": "Выделение целого высказывания",
+              "formula": "What + S + mean/say + be + (that) + clause",
+              "exampleEn": "What I'm saying is that we can't afford to wait.",
+              "exampleTranslation": "Я хочу сказать, что ждать мы не можем."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После **What ... did was** ставится инфинитив **без формы прошедшего времени**: What he did was **apologise** (или to apologise), а не apologised. Время передаётся только глаголом **do/did** и **be**."
+        },
+        {
+          "type": "table",
+          "caption": "Форма глагола после be в wh-cleft с do",
+          "headers": [
+            "Придаточное",
+            "Фокусная часть",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "What + S + do/does/did",
+              "V или to V",
+              "What he did was (to) resign."
+            ],
+            [
+              "What + S + is/was doing",
+              "V-ing",
+              "What I'm doing is preparing the report."
+            ],
+            [
+              "What + S + has/have done",
+              "V или V3",
+              "What they've done is (to) cut the budget."
+            ],
+            [
+              "What + S + will do",
+              "V",
+              "What we'll do is book a later flight."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "All-clefts и reversed wh-clefts",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**All-cleft** похож на wh-cleft, но вместо what стоит **all**, и смысл становится ограничительным: «единственное, что», «всего лишь». После all можно поставить that, но **all what** невозможно."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "All-cleft",
+              "formula": "All (that) + S + V + be + X",
+              "exampleEn": "All I want is a bit of respect.",
+              "exampleTranslation": "Я всего лишь хочу немного уважения."
+            },
+            {
+              "label": "All-cleft с действием",
+              "formula": "All + S + have to do + be + (to) V",
+              "exampleEn": "All you have to do is sign here.",
+              "exampleTranslation": "Вам нужно только расписаться здесь."
+            },
+            {
+              "label": "Reversed wh-cleft",
+              "formula": "X + be + what + S + V",
+              "exampleEn": "A good night's sleep is what you need.",
+              "exampleTranslation": "Тебе нужно как следует выспаться, вот что."
+            },
+            {
+              "label": "Reversed с this/that",
+              "formula": "That/This + be + what/where/why + clause",
+              "exampleEn": "That's exactly what I was afraid of.",
+              "exampleTranslation": "Именно этого я и боялся."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В reversed wh-cleft фокус стоит в начале, и конструкция часто подводит итог сказанному: **That's why** we changed suppliers. **This is where** the theory breaks down. В устной речи это одни из самых частотных связок."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "All that remains is to thank our sponsors.",
+              "translation": "Остаётся лишь поблагодарить наших спонсоров."
+            },
+            {
+              "en": "That's how we ended up in Lisbon.",
+              "translation": "Вот так мы и оказались в Лиссабоне."
+            },
+            {
+              "en": "This is where most applicants go wrong.",
+              "translation": "Именно здесь ошибается большинство кандидатов."
+            },
+            {
+              "en": "All he did was complain.",
+              "translation": "Он только и делал, что жаловался."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The thing / reason / place / person... is",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Вместо what можно использовать существительное общего значения: **the thing, the reason, the place, the person, the way, the time, the problem, the point**. Это более гибкий вариант, особенно когда what не подходит по смыслу (место, причина, человек)."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Причина",
+              "formula": "The reason (why) + clause + be + that + clause",
+              "exampleEn": "The reason I left is that I wasn't learning anything.",
+              "exampleTranslation": "Я ушёл потому, что ничему не учился."
+            },
+            {
+              "label": "Место",
+              "formula": "The place where + clause + be + X",
+              "exampleEn": "The place where we first met was a tiny café in Prague.",
+              "exampleTranslation": "Впервые мы встретились в крошечном кафе в Праге."
+            },
+            {
+              "label": "Человек",
+              "formula": "The person who + clause + be + X",
+              "exampleEn": "The person who really helped me was my supervisor.",
+              "exampleTranslation": "По-настоящему мне помог мой научный руководитель."
+            },
+            {
+              "label": "Суть проблемы",
+              "formula": "The problem/point/thing + be + (that) + clause",
+              "exampleEn": "The problem is that nobody reads the instructions.",
+              "exampleTranslation": "Проблема в том, что никто не читает инструкции."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**The reason is because...** широко встречается в разговорной речи, но в формальном и академическом письме считается избыточным. Пишите **The reason is that...**"
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В разговоре **The thing is,...** и **The point is,...** работают как вводные фразы («Дело в том, что...»), часто с паузой вместо that: The thing is, I've already promised to help Tom."
+        }
+      ]
+    },
+    {
+      "heading": "Какую конструкцию выбрать",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какой cleft sentence использовать?",
+          "steps": [
+            {
+              "condition": "Нужно противопоставить: именно этот, а не другой (человек, время, место)",
+              "result": "It-cleft: It is/was X that/who...",
+              "exampleEn": "It was Anna, not Mark, who signed the contract."
+            },
+            {
+              "condition": "Хотите создать ожидание и поставить главное в конец",
+              "result": "Wh-cleft: What ... is/was X",
+              "exampleEn": "What surprised me was her calm."
+            },
+            {
+              "condition": "Выделяете действие целиком, а не предмет",
+              "result": "What + S + did + was + (to) V",
+              "exampleEn": "What we did was rewrite the whole chapter."
+            },
+            {
+              "condition": "Смысл «единственное, что / всего лишь»",
+              "result": "All-cleft: All (that) ... is X",
+              "exampleEn": "All I need is five minutes."
+            },
+            {
+              "condition": "Подводите итог или указываете на только что сказанное",
+              "result": "Reversed: That's what/why/where/how...",
+              "exampleEn": "That's why I'm here."
+            },
+            {
+              "condition": "Речь о причине, месте, человеке, способе",
+              "result": "The reason/place/person/way ... is",
+              "exampleEn": "The way she handled it was impressive."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Регистр и типичная сфера употребления",
+          "headers": [
+            "Конструкция",
+            "Регистр",
+            "Где встречается"
+          ],
+          "rows": [
+            [
+              "It is ... that",
+              "нейтральный и формальный",
+              "академические тексты, отчёты, контраст в любой речи"
+            ],
+            [
+              "What ... is",
+              "нейтральный",
+              "презентации, аргументация, эссе"
+            ],
+            [
+              "All ... is",
+              "скорее разговорный",
+              "устная речь, эмоциональные высказывания"
+            ],
+            [
+              "That's what/why...",
+              "разговорный",
+              "диалоги, подведение итогов"
+            ],
+            [
+              "The reason ... is that",
+              "нейтральный и формальный",
+              "эссе, объяснения, деловая переписка"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Не злоупотребляйте: два-три cleft sentence на страницу эссе делают текст выразительным, а десять делают его напыщенным. Используйте их там, где действительно есть контраст или ключевая мысль."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Is John who called you yesterday.",
+      "right": "It was John who called you yesterday.",
+      "explanation": "В русском «Это Джон звонил» обходится без формального подлежащего, но в английском it обязателен. Кроме того, be ставится в прошедшее время, так как событие в прошлом."
+    },
+    {
+      "wrong": "What I need it is more time.",
+      "right": "What I need is more time.",
+      "explanation": "Калька с русского «Что мне нужно, это время». Придаточное what I need уже является подлежащим, второе подлежащее it не нужно."
+    },
+    {
+      "wrong": "What she did was called the police.",
+      "right": "What she did was call the police.",
+      "explanation": "Прошедшее время уже выражено формами did и was; после них идёт инфинитив (с to или без), а не V2."
+    },
+    {
+      "wrong": "All what I want is to sleep.",
+      "right": "All I want is to sleep.",
+      "explanation": "Под влиянием «всё, что» добавляют what. После all допустимо только that или ничего."
+    },
+    {
+      "wrong": "It was in this city where I was born.",
+      "right": "It was in this city that I was born.",
+      "explanation": "После выделенного обстоятельства с предлогом в it-cleft используется that, а не where, как в русском «где»."
+    },
+    {
+      "wrong": "It was the director which made the decision.",
+      "right": "It was the director who made the decision.",
+      "explanation": "Русское «который» переносят как which, но для людей нужно who или that."
+    }
+  ],
+  "related": [
+    "inversion",
+    "relative_clauses",
+    "registers",
+    "discourse_markers"
+  ]
+}

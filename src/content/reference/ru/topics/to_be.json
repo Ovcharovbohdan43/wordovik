@@ -1,0 +1,310 @@
+{
+  "localName": "Глагол to be (am, is, are)",
+  "summary": "Глагол to be означает «быть, являться, находиться». В русском и украинском мы его обычно пропускаем («Я студент»), а в английском он нужен почти в каждом простом предложении: когда мы называем имя, возраст, профессию, страну, чувства или место.",
+  "sections": [
+    {
+      "heading": "Почему без to be нельзя",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В русском мы говорим «Я студент», «Она дома», и глагол не нужен. В английском в предложении **обязательно** должен быть глагол. Если другого глагола нет, ставим **am, is** или **are**."
+        },
+        {
+          "type": "transform",
+          "title": "Русская фраза и английское предложение",
+          "items": [
+            {
+              "from": "Я студент. (I student)",
+              "to": "I am a student.",
+              "note": "Добавили am (и артикль a)"
+            },
+            {
+              "from": "Она дома. (She at home)",
+              "to": "She is at home.",
+              "note": "Добавили is"
+            },
+            {
+              "from": "Мы устали. (We tired)",
+              "to": "We are tired.",
+              "note": "Добавили are"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Представьте, что am/is/are это знак «=» между подлежащим и словом после него: **I = a student**, **She = at home**."
+        }
+      ]
+    },
+    {
+      "heading": "Формы: am, is, are",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Какую форму выбрать",
+          "headers": [
+            "Подлежащее",
+            "Полная форма",
+            "Сокращение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "I",
+              "am",
+              "I'm",
+              "I'm Anna."
+            ],
+            [
+              "he / she / it",
+              "is",
+              "he's / she's / it's",
+              "She's a doctor."
+            ],
+            [
+              "we / you / they",
+              "are",
+              "we're / you're / they're",
+              "They're from Kyiv."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Слово в единственном числе (my mum, the car, Tom) работает как he/she/it: **My mum is** a teacher. Слово во множественном числе (my friends, the cars) работает как they: **My friends are** here."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В разговоре и в сообщениях обычно используют сокращения: **I'm, you're, it's**. Полные формы звучат более официально."
+        }
+      ]
+    },
+    {
+      "heading": "Утверждение, отрицание, вопрос",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "S + am/is/are + ...",
+              "exampleEn": "He is twenty.",
+              "exampleTranslation": "Ему двадцать лет."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + am/is/are + not + ...",
+              "exampleEn": "I'm not hungry.",
+              "exampleTranslation": "Я не голоден."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "Am/Is/Are + S + ...?",
+              "exampleEn": "Are you from Poland?",
+              "exampleTranslation": "Ты из Польши?"
+            },
+            {
+              "label": "Вопрос с вопросительным словом",
+              "formula": "Wh- + am/is/are + S?",
+              "exampleEn": "Where is the bus stop?",
+              "exampleTranslation": "Где остановка автобуса?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Сокращения в отрицании",
+          "headers": [
+            "Полная форма",
+            "Сокращение 1",
+            "Сокращение 2"
+          ],
+          "rows": [
+            [
+              "I am not",
+              "I'm not",
+              "(нет)"
+            ],
+            [
+              "he is not",
+              "he's not",
+              "he isn't"
+            ],
+            [
+              "you are not",
+              "you're not",
+              "you aren't"
+            ],
+            [
+              "it is not",
+              "it's not",
+              "it isn't"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Формы «amn't» в обычном английском нет. Говорим только **I'm not**."
+        }
+      ]
+    },
+    {
+      "heading": "Краткие ответы",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "На вопрос «да/нет» англичане редко отвечают одним словом Yes или No. Обычно добавляют подлежащее и форму to be."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Are you tired? Yes, I am.",
+              "translation": "Ты устал? Да."
+            },
+            {
+              "en": "Is she your sister? No, she isn't.",
+              "translation": "Она твоя сестра? Нет."
+            },
+            {
+              "en": "Are they at work? Yes, they are.",
+              "translation": "Они на работе? Да."
+            },
+            {
+              "en": "Is it cold today? No, it's not.",
+              "translation": "Сегодня холодно? Нет."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В утвердительном кратком ответе сокращать нельзя: **Yes, I am.** (не Yes, I'm.), **Yes, he is.** (не Yes, he's.)."
+        }
+      ]
+    },
+    {
+      "heading": "Когда используем to be",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Основные темы",
+          "headers": [
+            "Что говорим",
+            "Пример",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "Имя",
+              "My name is Oleg.",
+              "Меня зовут Олег."
+            ],
+            [
+              "Возраст",
+              "I'm thirty.",
+              "Мне тридцать лет."
+            ],
+            [
+              "Профессия",
+              "She's a nurse.",
+              "Она медсестра."
+            ],
+            [
+              "Откуда",
+              "We're from Ukraine.",
+              "Мы из Украины."
+            ],
+            [
+              "Чувства и состояние",
+              "I'm cold. They're happy.",
+              "Мне холодно. Они счастливы."
+            ],
+            [
+              "Место",
+              "The keys are on the table.",
+              "Ключи на столе."
+            ],
+            [
+              "Описание",
+              "The room is small.",
+              "Комната маленькая."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Возраст и некоторые чувства в английском выражаются через to be, а не через «иметь»: **I am 25** (не I have 25), **I'm hungry**, **I'm cold**, **I'm afraid**."
+        }
+      ]
+    },
+    {
+      "heading": "Взгляд вперёд: was и were",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В прошедшем времени у to be две формы: **was** (I, he, she, it) и **were** (we, you, they). Подробно это разбирается на странице Past Simple."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I was at home yesterday.",
+              "translation": "Вчера я был дома."
+            },
+            {
+              "en": "They were very tired.",
+              "translation": "Они очень устали."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I student.",
+      "right": "I am a student.",
+      "explanation": "В русском глагол «быть» пропускают, в английском он обязателен. Также нужен артикль a перед профессией."
+    },
+    {
+      "wrong": "She from Italy.",
+      "right": "She is from Italy.",
+      "explanation": "Без глагола предложение неполное. После she ставим is."
+    },
+    {
+      "wrong": "I have 20 years.",
+      "right": "I am 20 (years old).",
+      "explanation": "Возраст в английском выражается через to be, а не через have."
+    },
+    {
+      "wrong": "You is my friend.",
+      "right": "You are my friend.",
+      "explanation": "С you всегда are, даже когда речь об одном человеке."
+    },
+    {
+      "wrong": "Where you are?",
+      "right": "Where are you?",
+      "explanation": "В вопросе am/is/are ставится перед подлежащим, а не после него, как в русском."
+    },
+    {
+      "wrong": "Are you happy? Yes, I'm.",
+      "right": "Are you happy? Yes, I am.",
+      "explanation": "В кратком утвердительном ответе сокращение в конце фразы не используется."
+    }
+  ],
+  "related": [
+    "pronouns",
+    "articles_basics",
+    "there_is_there_are",
+    "present_simple"
+  ]
+}

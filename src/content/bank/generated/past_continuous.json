@@ -1,0 +1,341 @@
+[
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Вчера в восемь вечера я смотрел телевизор.",
+    "uk": "Учора о восьмій вечора я дивився телевізор.",
+    "accepted": [
+      "I was watching TV at eight o'clock yesterday evening.",
+      "At eight o'clock yesterday evening I was watching TV.",
+      "I was watching television at 8 pm yesterday.",
+      "I was watching TV at eight last night."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Когда я позвонил, она готовила ужин.",
+    "uk": "Коли я зателефонував, вона готувала вечерю.",
+    "accepted": [
+      "She was cooking dinner when I called.",
+      "When I called, she was cooking dinner.",
+      "She was making dinner when I phoned.",
+      "When I rang, she was making dinner."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Вчера в это время дети играли в парке.",
+    "uk": "Учора в цей час діти гралися в парку.",
+    "accepted": [
+      "The children were playing in the park at this time yesterday.",
+      "At this time yesterday the children were playing in the park.",
+      "The kids were playing in the park this time yesterday."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Анна спала, когда пришёл почтальон.",
+    "uk": "Анна спала, коли прийшов листоноша.",
+    "accepted": [
+      "Anna was sleeping when the postman came.",
+      "When the postman came, Anna was sleeping.",
+      "Anna was sleeping when the postman arrived.",
+      "Anna was sleeping when the mailman came."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Мы ехали домой, когда начался дождь.",
+    "uk": "Ми їхали додому, коли почався дощ.",
+    "accepted": [
+      "We were driving home when it started to rain.",
+      "We were going home when it started raining.",
+      "When it began to rain, we were driving home.",
+      "We were driving home when the rain started."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Что ты делал вчера в шесть часов?",
+    "uk": "Що ти робив учора о шостій годині?",
+    "accepted": [
+      "What were you doing at six o'clock yesterday?",
+      "What were you doing yesterday at six?",
+      "What were you doing at 6 o'clock yesterday?"
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Он не слушал учительницу, когда она задала вопрос.",
+    "uk": "Він не слухав учительку, коли вона поставила запитання.",
+    "accepted": [
+      "He wasn't listening to the teacher when she asked a question.",
+      "When the teacher asked a question, he wasn't listening to her."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Пока мама читала, папа мыл посуду.",
+    "uk": "Поки мама читала, тато мив посуд.",
+    "accepted": [
+      "While Mum was reading, Dad was washing the dishes.",
+      "Dad was washing the dishes while Mum was reading.",
+      "While Mom was reading, Dad was doing the dishes.",
+      "While Mum was reading, Dad was washing up."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Когда мы вышли из дома, светило солнце.",
+    "uk": "Коли ми вийшли з дому, світило сонце.",
+    "accepted": [
+      "The sun was shining when we left the house.",
+      "When we left the house, the sun was shining.",
+      "The sun was shining when we left home.",
+      "When we went out, the sun was shining."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Том ждал автобус, когда увидел старого друга.",
+    "uk": "Том чекав на автобус, коли побачив старого друга.",
+    "accepted": [
+      "Tom was waiting for the bus when he saw an old friend.",
+      "Tom was waiting for a bus when he saw an old friend.",
+      "When Tom saw an old friend, he was waiting for the bus."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Ты спал вчера в полночь?",
+    "uk": "Ти спав учора опівночі?",
+    "accepted": [
+      "Were you sleeping at midnight last night?",
+      "Were you sleeping at midnight yesterday?",
+      "Were you sleeping last night at midnight?"
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Я делал домашнее задание, когда погас свет.",
+    "uk": "Я робив домашнє завдання, коли зникло світло.",
+    "accepted": [
+      "I was doing my homework when the lights went out.",
+      "When the lights went out, I was doing my homework.",
+      "I was doing homework when the power went out.",
+      "I was doing my homework when the electricity went off."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "В десять часов вечера они танцевали на вечеринке.",
+    "uk": "О десятій вечора вони танцювали на вечірці.",
+    "accepted": [
+      "They were dancing at the party at ten p.m.",
+      "At ten o'clock in the evening they were dancing at the party.",
+      "They were dancing at the party at 10 pm.",
+      "At ten in the evening they were dancing at the party."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Вчера в девять утра мы не работали, мы завтракали.",
+    "uk": "Учора о дев'ятій ранку ми не працювали, ми снідали.",
+    "accepted": [
+      "We weren't working at nine o'clock yesterday morning, we were having breakfast.",
+      "At nine yesterday morning we weren't working, we were having breakfast.",
+      "We were not working at 9 am yesterday; we were eating breakfast."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "Кейт говорила по телефону, когда я вошёл в комнату.",
+    "uk": "Кейт розмовляла по телефону, коли я зайшов до кімнати.",
+    "accepted": [
+      "Kate was talking on the phone when I came into the room.",
+      "Kate was speaking on the phone when I entered the room.",
+      "When I walked into the room, Kate was talking on the phone.",
+      "Kate was on the phone talking when I came into the room."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Когда позвонила мама, я готовил ужин.",
+    "uk": "Коли подзвонила мама, я готував вечерю.",
+    "accepted": [
+      "I was cooking dinner when Mom called.",
+      "I was making dinner when Mom called.",
+      "When Mom called, I was cooking dinner.",
+      "When my mom called, I was making dinner."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Вчера в восемь вечера мы смотрели новый фильм.",
+    "uk": "Учора о восьмій вечора ми дивилися новий фільм.",
+    "accepted": [
+      "We were watching a new film at eight o'clock yesterday evening.",
+      "At 8 p.m. yesterday we were watching a new movie.",
+      "We were watching a new movie at eight last night.",
+      "Yesterday at eight in the evening we were watching a new film."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Пока Анна делала уроки, её брат играл в компьютерные игры.",
+    "uk": "Поки Анна робила уроки, її брат грав у комп'ютерні ігри.",
+    "accepted": [
+      "While Anna was doing her homework, her brother was playing computer games.",
+      "Her brother was playing video games while Anna was doing her homework.",
+      "While Anna was doing homework, her brother was playing computer games."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Он ехал на работу, когда у него сломалась машина.",
+    "uk": "Він їхав на роботу, коли в нього зламалася машина.",
+    "accepted": [
+      "He was driving to work when his car broke down.",
+      "When his car broke down, he was driving to work.",
+      "He was going to work when his car broke down."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Что ты делал вчера в шесть часов вечера?",
+    "uk": "Що ти робив учора о шостій вечора?",
+    "accepted": [
+      "What were you doing at six o'clock yesterday evening?",
+      "What were you doing at 6 p.m. yesterday?",
+      "What were you doing yesterday at six in the evening?"
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Когда мы вышли из кафе, шёл сильный дождь.",
+    "uk": "Коли ми вийшли з кафе, ішов сильний дощ.",
+    "accepted": [
+      "It was raining heavily when we left the cafe.",
+      "When we left the café, it was raining hard.",
+      "It was pouring when we came out of the cafe."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "В полночь соседи всё ещё громко слушали музыку.",
+    "uk": "Опівночі сусіди все ще гучно слухали музику.",
+    "accepted": [
+      "At midnight the neighbours were still listening to loud music.",
+      "The neighbors were still playing loud music at midnight.",
+      "At midnight the neighbors were still playing their music loudly."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Я не слышала звонка, потому что принимала душ.",
+    "uk": "Я не чула дзвінка, бо приймала душ.",
+    "accepted": [
+      "I didn't hear the phone because I was taking a shower.",
+      "I didn't hear the call because I was having a shower."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Когда учитель вошёл в класс, студенты громко разговаривали.",
+    "uk": "Коли вчитель зайшов до класу, студенти голосно розмовляли.",
+    "accepted": [
+      "The students were talking loudly when the teacher came into the classroom.",
+      "When the teacher entered the classroom, the students were talking loudly.",
+      "The students were chatting loudly when the teacher walked into the class."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Марк бежал к остановке, когда поскользнулся на льду.",
+    "uk": "Марк біг до зупинки, коли посковзнувся на льоду.",
+    "accepted": [
+      "Mark was running to the bus stop when he slipped on the ice.",
+      "When Mark slipped on the ice, he was running to the bus stop.",
+      "Mark was running towards the bus stop when he slipped on the ice."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "В это время в прошлом году мы путешествовали по Италии.",
+    "uk": "Цього часу торік ми подорожували Італією.",
+    "accepted": [
+      "At this time last year we were travelling around Italy.",
+      "This time last year we were traveling in Italy.",
+      "We were travelling around Italy at this time last year."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Она улыбалась, пока читала письмо от бабушки.",
+    "uk": "Вона усміхалася, поки читала лист від бабусі.",
+    "accepted": [
+      "She was smiling while she was reading the letter from her grandmother.",
+      "She was smiling as she was reading her grandma's letter.",
+      "While she was reading the letter from her grandmother, she was smiling."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Почему вы смеялись, когда я зашёл в комнату?",
+    "uk": "Чому ви сміялися, коли я зайшов до кімнати?",
+    "accepted": [
+      "Why were you laughing when I came into the room?",
+      "Why were you laughing when I walked into the room?",
+      "Why were you laughing when I entered the room?"
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "В десять вечера дети ещё не спали, а рисовали в своей комнате.",
+    "uk": "О десятій вечора діти ще не спали, а малювали у своїй кімнаті.",
+    "accepted": [
+      "At ten p.m. the children weren't sleeping yet; they were drawing in their room.",
+      "At 10 p.m. the kids weren't sleeping yet, but were drawing in their room.",
+      "At ten in the evening the children were not sleeping yet; they were drawing in their room."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Когда я проснулся, светило солнце и пели птицы.",
+    "uk": "Коли я прокинувся, світило сонце і співали птахи.",
+    "accepted": [
+      "When I woke up, the sun was shining and the birds were singing.",
+      "The sun was shining and birds were singing when I woke up.",
+      "When I woke up, the sun was shining and birds were singing."
+    ]
+  }
+]

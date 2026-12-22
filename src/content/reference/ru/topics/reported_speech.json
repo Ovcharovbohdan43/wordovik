@@ -1,0 +1,400 @@
+{
+  "localName": "Косвенная речь (Reported speech)",
+  "summary": "Косвенная речь нужна, чтобы пересказать чужие слова: что человек сказал, о чём спросил, что попросил сделать. В английском при пересказе обычно сдвигаются времена, меняются местоимения и слова вроде now, today, here, а вопросы теряют вопросительный порядок слов.",
+  "sections": [
+    {
+      "heading": "Say или tell: как ввести чужие слова",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Главные глаголы для пересказа: **say** и **tell**. Разница в том, что после tell обязательно идёт тот, кому говорят (me, her, the students), а после say человека не называют или ставят предлог to."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Say без адресата",
+              "formula": "S + said (that) + предложение",
+              "exampleEn": "Anna said (that) she was tired.",
+              "exampleTranslation": "Анна сказала, что устала."
+            },
+            {
+              "label": "Say с адресатом",
+              "formula": "S + said to + person + (that) + предложение",
+              "exampleEn": "He said to me that the meeting was cancelled.",
+              "exampleTranslation": "Он сказал мне, что встречу отменили."
+            },
+            {
+              "label": "Tell всегда с адресатом",
+              "formula": "S + told + person + (that) + предложение",
+              "exampleEn": "She told us (that) she was moving to Berlin.",
+              "exampleTranslation": "Она сказала нам, что переезжает в Берлин."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните: **tell somebody**, **say something**. Если сразу после глагола стоит человек, нужен tell. Союз **that** в разговорной речи часто опускают."
+        }
+      ]
+    },
+    {
+      "heading": "Сдвиг времён (backshift)",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если глагол-вводка стоит в прошедшем времени (said, told), время в пересказе обычно сдвигается на шаг в прошлое. В русском языке такого правила нет: мы говорим «Он сказал, что устал / устаёт», а англичанин сдвигает время."
+        },
+        {
+          "type": "table",
+          "caption": "Схема сдвига времён",
+          "headers": [
+            "Прямая речь",
+            "Косвенная речь",
+            "Пример косвенной речи"
+          ],
+          "rows": [
+            [
+              "Present Simple: \"I work here.\"",
+              "Past Simple",
+              "She said she worked there."
+            ],
+            [
+              "Present Continuous: \"I'm cooking.\"",
+              "Past Continuous",
+              "He said he was cooking."
+            ],
+            [
+              "Present Perfect: \"I've finished.\"",
+              "Past Perfect",
+              "She said she had finished."
+            ],
+            [
+              "Past Simple: \"I lost my keys.\"",
+              "Past Perfect (или без изменений)",
+              "He said he had lost his keys."
+            ],
+            [
+              "will: \"I'll call you.\"",
+              "would",
+              "She said she would call me."
+            ],
+            [
+              "can: \"I can swim.\"",
+              "could",
+              "He said he could swim."
+            ],
+            [
+              "must: \"I must go.\"",
+              "had to (или must)",
+              "She said she had to go."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "\"I lost my keys,\" he said. → He said he had lost his keys.",
+          "events": [
+            {
+              "label": "потерял ключи",
+              "start": -7,
+              "end": -7
+            },
+            {
+              "label": "сказал об этом",
+              "start": -3,
+              "end": -3
+            },
+            {
+              "label": "мы пересказываем",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Would, could, should, might** и Past Perfect не меняются: им некуда сдвигаться. \"I might come\" → She said she might come."
+        }
+      ]
+    },
+    {
+      "heading": "Когда сдвиг не обязателен",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Сдвигать время или нет?",
+          "steps": [
+            {
+              "condition": "Вводящий глагол в настоящем времени (says, tells)",
+              "result": "Время не меняется",
+              "exampleEn": "Tom says he is ill."
+            },
+            {
+              "condition": "Сказанное по-прежнему правда сейчас (общий факт или актуальная ситуация)",
+              "result": "Можно не сдвигать (оба варианта верны)",
+              "exampleEn": "She said she lives in Kyiv."
+            },
+            {
+              "condition": "Пересказываем сразу, ситуация не изменилась",
+              "result": "Можно не сдвигать",
+              "exampleEn": "He just told me he's busy."
+            },
+            {
+              "condition": "Во всех остальных случаях, особенно в рассказе о прошлом",
+              "result": "Сдвигаем время на шаг назад",
+              "exampleEn": "She said she was busy."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Сдвиг без необходимости не ошибка, а вот отсутствие сдвига там, где ситуация уже не актуальна, звучит неправильно: \"Last year he said he **is** 20\" нужно заменить на \"he **was** 20\"."
+        }
+      ]
+    },
+    {
+      "heading": "Местоимения, время и место",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "При пересказе меняются местоимения (по смыслу, как и в русском), а также слова, связанные с моментом и местом речи, если пересказ происходит в другое время или в другом месте."
+        },
+        {
+          "type": "table",
+          "caption": "Типичные замены",
+          "headers": [
+            "Прямая речь",
+            "Косвенная речь"
+          ],
+          "rows": [
+            [
+              "now",
+              "then, at that moment"
+            ],
+            [
+              "today",
+              "that day"
+            ],
+            [
+              "tonight",
+              "that night"
+            ],
+            [
+              "yesterday",
+              "the day before, the previous day"
+            ],
+            [
+              "tomorrow",
+              "the next day, the following day"
+            ],
+            [
+              "last week",
+              "the week before, the previous week"
+            ],
+            [
+              "next month",
+              "the following month"
+            ],
+            [
+              "ago",
+              "before"
+            ],
+            [
+              "here",
+              "there"
+            ],
+            [
+              "this / these",
+              "that / those"
+            ]
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Прямая речь → косвенная",
+          "items": [
+            {
+              "from": "\"I'm leaving tomorrow,\" Kate said.",
+              "to": "Kate said she was leaving the next day.",
+              "note": "I → she, am leaving → was leaving, tomorrow → the next day"
+            },
+            {
+              "from": "\"We bought this car two years ago,\" they told me.",
+              "to": "They told me they had bought that car two years before.",
+              "note": "we → they, bought → had bought, this → that, ago → before"
+            },
+            {
+              "from": "\"I'll meet you here,\" he said to her.",
+              "to": "He said he would meet her there.",
+              "note": "will → would, you → her, here → there"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Косвенные вопросы: if, whether и вопросительные слова",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В косвенном вопросе нет вопросительного порядка слов и вспомогательных do, does, did. Подлежащее стоит перед глаголом, как в обычном утверждении, а в конце ставится точка, не вопросительный знак."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Вопрос «да/нет»",
+              "formula": "S + asked (+ O) + if/whether + S + V",
+              "exampleEn": "She asked me if I liked jazz.",
+              "exampleTranslation": "Она спросила, люблю ли я джаз."
+            },
+            {
+              "label": "Вопрос с вопросительным словом",
+              "formula": "S + asked (+ O) + wh-word + S + V",
+              "exampleEn": "He asked where I worked.",
+              "exampleTranslation": "Он спросил, где я работаю."
+            },
+            {
+              "label": "Вежливая форма",
+              "formula": "S + wanted to know / wondered + if/wh-word + S + V",
+              "exampleEn": "They wanted to know when the train left.",
+              "exampleTranslation": "Они хотели узнать, когда уходит поезд."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Прямой вопрос → косвенный",
+          "items": [
+            {
+              "from": "\"Do you speak French?\" she asked.",
+              "to": "She asked if I spoke French.",
+              "note": "do исчезает, добавляется if, speak → spoke"
+            },
+            {
+              "from": "\"Where are you going?\" he asked me.",
+              "to": "He asked me where I was going.",
+              "note": "порядок слов как в утверждении: I was"
+            },
+            {
+              "from": "\"Have you seen my phone?\" Mum asked.",
+              "to": "Mum asked whether I had seen her phone.",
+              "note": "whether = if, have seen → had seen, my → her"
+            },
+            {
+              "from": "\"Who called you?\" she asked.",
+              "to": "She asked who had called me.",
+              "note": "вопрос к подлежащему: порядок слов и так прямой"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Русская частица **«ли»** подсказывает: нужен **if** или **whether**. «Спросил, знаю ли я» = asked if I knew. Whether звучит чуть официальнее и удобен с or not."
+        }
+      ]
+    },
+    {
+      "heading": "Просьбы и команды: tell / ask + to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Приказы и просьбы пересказываются инфинитивом с to. Для приказа или совета используем **tell**, для просьбы **ask**. Время здесь не сдвигается, потому что инфинитив не имеет времени."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Команда",
+              "formula": "S + told + O + to + V",
+              "exampleEn": "The teacher told us to open our books.",
+              "exampleTranslation": "Учитель сказал нам открыть учебники."
+            },
+            {
+              "label": "Просьба",
+              "formula": "S + asked + O + to + V",
+              "exampleEn": "She asked me to help her with the bags.",
+              "exampleTranslation": "Она попросила меня помочь ей с сумками."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + told/asked + O + not to + V",
+              "exampleEn": "He told the kids not to run.",
+              "exampleTranslation": "Он сказал детям не бегать."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "\"Please close the window.\" → She asked me to close the window.",
+              "translation": "Она попросила меня закрыть окно."
+            },
+            {
+              "en": "\"Don't be late!\" → My boss told me not to be late.",
+              "translation": "Начальник сказал мне не опаздывать."
+            },
+            {
+              "en": "\"Could you call me back?\" → He asked me to call him back.",
+              "translation": "Он попросил меня перезвонить ему."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После **say** конструкцию с to + V не используют. Не \"He said me to wait\", а **He told me to wait** или **He asked me to wait**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She said me that she was busy.",
+      "right": "She told me that she was busy.",
+      "explanation": "Русское «сказала мне» тянет к say me. Но после say адресат без предлога не ставится: tell me или say to me."
+    },
+    {
+      "wrong": "He asked me where do I live.",
+      "right": "He asked me where I lived.",
+      "explanation": "В косвенном вопросе нет do/does/did и инверсии: порядок слов как в утверждении. Плюс сдвиг времени: live → lived."
+    },
+    {
+      "wrong": "She asked me do I like coffee.",
+      "right": "She asked me if I liked coffee.",
+      "explanation": "Вопрос «да/нет» вводится через if или whether (аналог русского «ли»), а не прямым вопросом."
+    },
+    {
+      "wrong": "Yesterday he said that he will come.",
+      "right": "Yesterday he said that he would come.",
+      "explanation": "В русском время не сдвигается («сказал, что придёт»), а в английском will после said обычно превращается в would."
+    },
+    {
+      "wrong": "The doctor told me don't eat sugar.",
+      "right": "The doctor told me not to eat sugar.",
+      "explanation": "Отрицательная команда в косвенной речи передаётся через not to + V, а не через don't."
+    },
+    {
+      "wrong": "He asked that I close the door.",
+      "right": "He asked me to close the door.",
+      "explanation": "Калька с «попросил, чтобы я закрыл». Обычная форма просьбы: ask + person + to + V."
+    }
+  ],
+  "related": [
+    "past_perfect",
+    "question_words",
+    "imperative",
+    "present_perfect"
+  ]
+}

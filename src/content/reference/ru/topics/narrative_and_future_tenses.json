@@ -1,0 +1,363 @@
+{
+  "localName": "Времена в контексте: рассказ о прошлом и разговор о будущем",
+  "summary": "Когда мы рассказываем историю или строим планы, одного времени мало: нужно показать, что было раньше, что длилось фоном, а что случилось в главный момент. Эта страница учит сочетать прошедшие времена в одном рассказе и выбирать форму будущего в зависимости от того, с какой точки во времени вы смотрите на событие.",
+  "sections": [
+    {
+      "heading": "Четыре прошедших времени: роли в рассказе",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В английском рассказе у каждого прошедшего времени своя работа. **Past Simple** двигает сюжет вперёд, **Past Continuous** рисует фон, **Past Perfect** отсылает к тому, что случилось раньше, а **Past Perfect Continuous** показывает длительный процесс до какого-то момента в прошлом."
+        },
+        {
+          "type": "table",
+          "caption": "Кто за что отвечает в истории",
+          "headers": [
+            "Время",
+            "Роль в рассказе",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "Past Simple",
+              "главные события по порядку",
+              "I opened the door and switched on the light."
+            ],
+            [
+              "Past Continuous",
+              "фон, действие в процессе",
+              "Rain was falling and the wind was howling."
+            ],
+            [
+              "Past Perfect",
+              "событие раньше основной линии",
+              "Someone had broken the window."
+            ],
+            [
+              "Past Perfect Continuous",
+              "процесс, длившийся до момента в прошлом",
+              "I had been driving for six hours, so I was exhausted."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "История: I had been waiting for an hour. The last bus had already left. I was walking home when it started to rain.",
+          "events": [
+            {
+              "label": "had been waiting (час)",
+              "start": -9,
+              "end": -6
+            },
+            {
+              "label": "bus had left",
+              "start": -7,
+              "end": -7
+            },
+            {
+              "label": "was walking home",
+              "start": -5,
+              "end": -2
+            },
+            {
+              "label": "it started to rain",
+              "start": -3,
+              "end": -3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Как времена работают вместе",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Главная линия рассказа почти всегда в Past Simple. Остальные времена нужны, чтобы «отступить» от неё: назад во времени (Past Perfect) или в сторону фона (Past Continuous)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "When I got to the station, the train had already left.",
+              "translation": "Когда я добрался до вокзала, поезд уже ушёл."
+            },
+            {
+              "en": "When I got to the station, the train was leaving.",
+              "translation": "Когда я добрался до вокзала, поезд как раз отправлялся."
+            },
+            {
+              "en": "When I got to the station, the train left.",
+              "translation": "Как только я добрался до вокзала, поезд ушёл (сразу после моего прихода)."
+            },
+            {
+              "en": "She was tired because she had been working in the garden all morning.",
+              "translation": "Она устала, потому что всё утро работала в саду."
+            },
+            {
+              "en": "We were having dinner when the lights went out.",
+              "translation": "Мы ужинали, когда погас свет."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Какое прошедшее время выбрать?",
+          "steps": [
+            {
+              "condition": "Событие продвигает сюжет, идёт по порядку",
+              "result": "Past Simple",
+              "exampleEn": "He picked up the phone and dialled."
+            },
+            {
+              "condition": "Действие было в процессе в момент другого события, это фон",
+              "result": "Past Continuous",
+              "exampleEn": "He was reading when the phone rang."
+            },
+            {
+              "condition": "Событие произошло раньше другого прошлого события, и порядок важен",
+              "result": "Past Perfect",
+              "exampleEn": "He realised he had left his keys at work."
+            },
+            {
+              "condition": "Процесс длился до момента в прошлом, важна длительность или видимый результат",
+              "result": "Past Perfect Continuous",
+              "exampleEn": "His eyes were red: he had been crying."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Когда Past Perfect не нужен",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Past Perfect не обязателен для всего, что было «давно». Если события идут в том же порядке, в каком произошли, хватит Past Simple. Past Perfect нужен, когда вы **возвращаетесь назад** относительно уже названного момента."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I finished my report, sent it and went home.",
+              "translation": "Я закончил отчёт, отправил его и пошёл домой."
+            },
+            {
+              "en": "After she left, I called Tom.",
+              "translation": "После того как она ушла, я позвонил Тому."
+            },
+            {
+              "en": "I called Tom. She had left an hour before.",
+              "translation": "Я позвонил Тому. Она ушла за час до этого."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "С after и before порядок и так ясен, поэтому Past Simple вполне естественен. Past Perfect с after добавляет акцент на завершённости: After she had left, I called Tom."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не начинайте каждое предложение рассказа с Past Perfect. Обычно его используют, чтобы «войти» в предысторию, а дальше переходят на Past Simple: She had grown up in a small village. Her father worked on a farm..."
+        }
+      ]
+    },
+    {
+      "heading": "Будущее: одна ситуация, пять форм",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Возьмём одну ситуацию: Анна завтра летит в Токио. Рейс в 9:00, полёт длится 12 часов. В зависимости от того, что именно мы хотим сказать, форма меняется."
+        },
+        {
+          "type": "table",
+          "caption": "Анна и её рейс в Токио",
+          "headers": [
+            "Форма",
+            "Что подчёркивает",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "will",
+              "решение в момент речи, обещание, прогноз-мнение",
+              "I'll drive you to the airport, Anna."
+            ],
+            [
+              "going to",
+              "план, принятый заранее; прогноз по признакам",
+              "She's going to fly to Tokyo tomorrow. Look at those clouds: the flight is going to be bumpy."
+            ],
+            [
+              "Future Continuous",
+              "действие в процессе в момент будущего",
+              "At noon tomorrow she'll be flying over Siberia."
+            ],
+            [
+              "Future Perfect",
+              "действие завершится к моменту в будущем",
+              "By 9 p.m. she'll have landed in Tokyo."
+            ],
+            [
+              "Future Perfect Continuous",
+              "длительность до момента в будущем",
+              "By the time she lands, she'll have been flying for twelve hours."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Взгляд на рейс Анны: 0 сейчас, полёт с 9:00 до 21:00 завтра",
+          "events": [
+            {
+              "label": "вылет 9:00",
+              "start": 2,
+              "end": 2
+            },
+            {
+              "label": "will be flying (полдень)",
+              "start": 2,
+              "end": 8
+            },
+            {
+              "label": "will have landed (к 21:00)",
+              "start": 8,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Точка обзора во времени",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Выбор формы зависит от того, где вы мысленно стоите. Если смотрите из **сейчас**, подходят will и going to. Если ставите себя в **точку будущего** и смотрите оттуда, нужны Future Continuous (что будет происходить) или Future Perfect (что уже будет сделано)."
+        },
+        {
+          "type": "steps",
+          "title": "Какое будущее выбрать?",
+          "steps": [
+            {
+              "condition": "Решаете прямо сейчас, обещаете, предлагаете",
+              "result": "will",
+              "exampleEn": "It's cold. I'll close the window."
+            },
+            {
+              "condition": "Говорите о намерении или видите признаки",
+              "result": "be going to",
+              "exampleEn": "I'm going to look for a new job."
+            },
+            {
+              "condition": "Представляете себя в моменте будущего, действие в процессе",
+              "result": "Future Continuous",
+              "exampleEn": "This time next week I'll be lying on a beach."
+            },
+            {
+              "condition": "Действие будет закончено к сроку (by, by the time)",
+              "result": "Future Perfect",
+              "exampleEn": "I'll have finished the project by Friday."
+            },
+            {
+              "condition": "Считаете, сколько времени будет длиться процесс к моменту в будущем",
+              "result": "Future Perfect Continuous",
+              "exampleEn": "In June I'll have been living here for ten years."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Future Perfect и Past Perfect устроены одинаково: «уже» относительно какой-то точки. Только у Past Perfect точка в прошлом, а у Future Perfect в будущем."
+        }
+      ]
+    },
+    {
+      "heading": "Тонкости естественной речи",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Future Continuous часто звучит как **вежливый** вопрос о планах: он спрашивает о естественном ходе событий, а не о желании. Will you be using the car tonight? мягче, чем Will you use the car tonight?, которое может звучать как просьба или требование."
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После when, as soon as, by the time, until, before, after в значении будущего ставится **настоящее** время, даже если по-русски будущее. Это правило распространяется и на совершённость: by the time we arrive (не will arrive), when I've finished (не will have finished)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "By the time you get this letter, I'll have left the country.",
+              "translation": "Когда ты получишь это письмо, я уже уеду из страны."
+            },
+            {
+              "en": "Don't call me at eight: I'll be putting the kids to bed.",
+              "translation": "Не звони мне в восемь: я буду укладывать детей."
+            },
+            {
+              "en": "I'll text you as soon as I've landed.",
+              "translation": "Напишу тебе, как только приземлюсь."
+            },
+            {
+              "en": "Will you be coming to the meeting tomorrow?",
+              "translation": "Вы будете завтра на совещании?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В пересказе будущее «сдвигается» в прошлое: He said he would call. They knew they were going to lose. By noon she would have finished everything (взгляд из прошлого на его будущее)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I came home, my parents already left.",
+      "right": "When I came home, my parents had already left.",
+      "explanation": "В русском нет отдельной формы для «раньше другого прошлого», поэтому её пропускают. Если родители ушли до моего прихода, нужен Past Perfect; без него выходит, что они ушли после."
+    },
+    {
+      "wrong": "I was living here for ten years when I met her.",
+      "right": "I had been living here for ten years when I met her.",
+      "explanation": "Длительность до момента в прошлом (for ten years ... when) требует Past Perfect Continuous, а не Past Continuous."
+    },
+    {
+      "wrong": "Tomorrow at six I will work, so call me later.",
+      "right": "Tomorrow at six I'll be working, so call me later.",
+      "explanation": "Русское «буду работать» обозначает процесс. Если речь о действии в процессе в конкретный момент будущего, нужен Future Continuous."
+    },
+    {
+      "wrong": "I will finish the report by Monday, I promise. By then I will write all the chapters.",
+      "right": "I'll have finished the report by Monday, I promise. By then I'll have written all the chapters.",
+      "explanation": "С by + время в будущем, когда важно, что действие уже будет завершено, используют Future Perfect. Русское «напишу к понедельнику» не подсказывает эту форму."
+    },
+    {
+      "wrong": "I'll call you when I will arrive.",
+      "right": "I'll call you when I arrive.",
+      "explanation": "После when, as soon as, by the time и других союзов времени будущее передаётся настоящим временем, хотя по-русски стоит «приеду»."
+    },
+    {
+      "wrong": "I'm tired, I'm going to sit down. Wait, the phone! I'm going to answer it.",
+      "right": "I'm tired, I'll sit down. Wait, the phone! I'll answer it.",
+      "explanation": "Решение, принятое прямо в момент речи, выражают через will. Going to предполагает, что намерение было уже до разговора."
+    }
+  ],
+  "related": [
+    "past_perfect_continuous",
+    "future_perfect",
+    "future_continuous",
+    "future_forms"
+  ]
+}

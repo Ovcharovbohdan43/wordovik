@@ -1,0 +1,400 @@
+{
+  "localName": "Непряма мова (Reported speech)",
+  "summary": "Непряма мова потрібна, щоб переказати чужі слова: що людина сказала, про що запитала, що попросила зробити. В англійській під час переказу зазвичай зсуваються часи, змінюються займенники та слова на кшталт now, today, here, а запитання втрачають питальний порядок слів.",
+  "sections": [
+    {
+      "heading": "Say чи tell: як ввести чужі слова",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Головні дієслова для переказу: **say** і **tell**. Різниця в тому, що після tell обов'язково стоїть той, кому кажуть (me, her, the students), а після say людину не називають або ставлять прийменник to."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Say без адресата",
+              "formula": "S + said (that) + речення",
+              "exampleEn": "Anna said (that) she was tired.",
+              "exampleTranslation": "Анна сказала, що втомилася."
+            },
+            {
+              "label": "Say з адресатом",
+              "formula": "S + said to + person + (that) + речення",
+              "exampleEn": "He said to me that the meeting was cancelled.",
+              "exampleTranslation": "Він сказав мені, що зустріч скасували."
+            },
+            {
+              "label": "Tell завжди з адресатом",
+              "formula": "S + told + person + (that) + речення",
+              "exampleEn": "She told us (that) she was moving to Berlin.",
+              "exampleTranslation": "Вона сказала нам, що переїжджає до Берліна."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте: **tell somebody**, **say something**. Якщо одразу після дієслова стоїть людина, потрібне tell. Сполучник **that** у розмовній мові часто пропускають."
+        }
+      ]
+    },
+    {
+      "heading": "Зсув часів (backshift)",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо вставне дієслово стоїть у минулому часі (said, told), час у переказі зазвичай зсувається на крок у минуле. В українській мові такого правила немає: ми кажемо «Він сказав, що втомився / втомлюється», а англієць зсуває час."
+        },
+        {
+          "type": "table",
+          "caption": "Схема зсуву часів",
+          "headers": [
+            "Пряма мова",
+            "Непряма мова",
+            "Приклад непрямої мови"
+          ],
+          "rows": [
+            [
+              "Present Simple: \"I work here.\"",
+              "Past Simple",
+              "She said she worked there."
+            ],
+            [
+              "Present Continuous: \"I'm cooking.\"",
+              "Past Continuous",
+              "He said he was cooking."
+            ],
+            [
+              "Present Perfect: \"I've finished.\"",
+              "Past Perfect",
+              "She said she had finished."
+            ],
+            [
+              "Past Simple: \"I lost my keys.\"",
+              "Past Perfect (або без змін)",
+              "He said he had lost his keys."
+            ],
+            [
+              "will: \"I'll call you.\"",
+              "would",
+              "She said she would call me."
+            ],
+            [
+              "can: \"I can swim.\"",
+              "could",
+              "He said he could swim."
+            ],
+            [
+              "must: \"I must go.\"",
+              "had to (або must)",
+              "She said she had to go."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "\"I lost my keys,\" he said. → He said he had lost his keys.",
+          "events": [
+            {
+              "label": "загубив ключі",
+              "start": -7,
+              "end": -7
+            },
+            {
+              "label": "сказав про це",
+              "start": -3,
+              "end": -3
+            },
+            {
+              "label": "ми переказуємо",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Would, could, should, might** і Past Perfect не змінюються: їм нікуди зсуватися. \"I might come\" → She said she might come."
+        }
+      ]
+    },
+    {
+      "heading": "Коли зсув не обов'язковий",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Зсувати час чи ні?",
+          "steps": [
+            {
+              "condition": "Вставне дієслово в теперішньому часі (says, tells)",
+              "result": "Время не меняется",
+              "exampleEn": "Tom says he is ill."
+            },
+            {
+              "condition": "Сказане й досі правдиве (загальний факт або актуальна ситуація)",
+              "result": "Можно не сдвигать (оба варианта верны)",
+              "exampleEn": "She said she lives in Kyiv."
+            },
+            {
+              "condition": "Переказуємо одразу, ситуація не змінилася",
+              "result": "Можно не сдвигать",
+              "exampleEn": "He just told me he's busy."
+            },
+            {
+              "condition": "У всіх інших випадках, особливо в розповіді про минуле",
+              "result": "Сдвигаем время на шаг назад",
+              "exampleEn": "She said she was busy."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Зсув без потреби не є помилкою, а от відсутність зсуву там, де ситуація вже неактуальна, звучить неправильно: \"Last year he said he **is** 20\" треба замінити на \"he **was** 20\"."
+        }
+      ]
+    },
+    {
+      "heading": "Займенники, час і місце",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Під час переказу змінюються займенники (за змістом, як і в українській), а також слова, пов'язані з моментом і місцем мовлення, якщо переказ відбувається в інший час або в іншому місці."
+        },
+        {
+          "type": "table",
+          "caption": "Типові заміни",
+          "headers": [
+            "Пряма мова",
+            "Непряма мова"
+          ],
+          "rows": [
+            [
+              "now",
+              "then, at that moment"
+            ],
+            [
+              "today",
+              "that day"
+            ],
+            [
+              "tonight",
+              "that night"
+            ],
+            [
+              "yesterday",
+              "the day before, the previous day"
+            ],
+            [
+              "tomorrow",
+              "the next day, the following day"
+            ],
+            [
+              "last week",
+              "the week before, the previous week"
+            ],
+            [
+              "next month",
+              "the following month"
+            ],
+            [
+              "ago",
+              "before"
+            ],
+            [
+              "here",
+              "there"
+            ],
+            [
+              "this / these",
+              "that / those"
+            ]
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Пряма мова → непряма",
+          "items": [
+            {
+              "from": "\"I'm leaving tomorrow,\" Kate said.",
+              "to": "Kate said she was leaving the next day.",
+              "note": "I → she, am leaving → was leaving, tomorrow → the next day"
+            },
+            {
+              "from": "\"We bought this car two years ago,\" they told me.",
+              "to": "They told me they had bought that car two years before.",
+              "note": "we → they, bought → had bought, this → that, ago → before"
+            },
+            {
+              "from": "\"I'll meet you here,\" he said to her.",
+              "to": "He said he would meet her there.",
+              "note": "will → would, you → her, here → there"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Непрямі запитання: if, whether і питальні слова",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У непрямому запитанні немає питального порядку слів і допоміжних do, does, did. Підмет стоїть перед дієсловом, як у звичайному ствердженні, а в кінці ставиться крапка, а не знак питання."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Запитання «так/ні»",
+              "formula": "S + asked (+ O) + if/whether + S + V",
+              "exampleEn": "She asked me if I liked jazz.",
+              "exampleTranslation": "Вона запитала, чи люблю я джаз."
+            },
+            {
+              "label": "Запитання з питальним словом",
+              "formula": "S + asked (+ O) + wh-word + S + V",
+              "exampleEn": "He asked where I worked.",
+              "exampleTranslation": "Він запитав, де я працюю."
+            },
+            {
+              "label": "Ввічлива форма",
+              "formula": "S + wanted to know / wondered + if/wh-word + S + V",
+              "exampleEn": "They wanted to know when the train left.",
+              "exampleTranslation": "Вони хотіли дізнатися, коли відходить потяг."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Пряме запитання → непряме",
+          "items": [
+            {
+              "from": "\"Do you speak French?\" she asked.",
+              "to": "She asked if I spoke French.",
+              "note": "do зникає, додається if, speak → spoke"
+            },
+            {
+              "from": "\"Where are you going?\" he asked me.",
+              "to": "He asked me where I was going.",
+              "note": "порядок слів як у ствердженні: I was"
+            },
+            {
+              "from": "\"Have you seen my phone?\" Mum asked.",
+              "to": "Mum asked whether I had seen her phone.",
+              "note": "whether = if, have seen → had seen, my → her"
+            },
+            {
+              "from": "\"Who called you?\" she asked.",
+              "to": "She asked who had called me.",
+              "note": "запитання до підмета: порядок слів і так прямий"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Українська частка **«чи»** підказує: потрібне **if** або **whether**. «Запитав, чи знаю я» = asked if I knew. Whether звучить трохи офіційніше і зручне з or not."
+        }
+      ]
+    },
+    {
+      "heading": "Прохання і накази: tell / ask + to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Накази й прохання переказують інфінітивом з to. Для наказу чи поради використовуємо **tell**, для прохання **ask**. Час тут не зсувається, бо інфінітив не має часу."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Наказ",
+              "formula": "S + told + O + to + V",
+              "exampleEn": "The teacher told us to open our books.",
+              "exampleTranslation": "Учитель сказав нам відкрити підручники."
+            },
+            {
+              "label": "Прохання",
+              "formula": "S + asked + O + to + V",
+              "exampleEn": "She asked me to help her with the bags.",
+              "exampleTranslation": "Вона попросила мене допомогти їй із сумками."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + told/asked + O + not to + V",
+              "exampleEn": "He told the kids not to run.",
+              "exampleTranslation": "Він сказав дітям не бігати."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "\"Please close the window.\" → She asked me to close the window.",
+              "translation": "Вона попросила мене зачинити вікно."
+            },
+            {
+              "en": "\"Don't be late!\" → My boss told me not to be late.",
+              "translation": "Начальник сказав мені не запізнюватися."
+            },
+            {
+              "en": "\"Could you call me back?\" → He asked me to call him back.",
+              "translation": "Він попросив мене передзвонити йому."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після **say** конструкцію з to + V не вживають. Не \"He said me to wait\", а **He told me to wait** або **He asked me to wait**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "She said me that she was busy.",
+      "right": "She told me that she was busy.",
+      "explanation": "Українське «сказала мені» підштовхує до say me. Але після say адресата без прийменника не ставлять: tell me або say to me."
+    },
+    {
+      "wrong": "He asked me where do I live.",
+      "right": "He asked me where I lived.",
+      "explanation": "У непрямому запитанні немає do/does/did та інверсії: порядок слів як у ствердженні. Плюс зсув часу: live → lived."
+    },
+    {
+      "wrong": "She asked me do I like coffee.",
+      "right": "She asked me if I liked coffee.",
+      "explanation": "Запитання «так/ні» вводять через if або whether (відповідник українського «чи»), а не прямим запитанням."
+    },
+    {
+      "wrong": "Yesterday he said that he will come.",
+      "right": "Yesterday he said that he would come.",
+      "explanation": "В українській час не зсувається («сказав, що прийде»), а в англійській will після said зазвичай перетворюється на would."
+    },
+    {
+      "wrong": "The doctor told me don't eat sugar.",
+      "right": "The doctor told me not to eat sugar.",
+      "explanation": "Заперечний наказ у непрямій мові передають через not to + V, а не через don't."
+    },
+    {
+      "wrong": "He asked that I close the door.",
+      "right": "He asked me to close the door.",
+      "explanation": "Калька з «попросив, щоб я зачинив». Звичайна форма прохання: ask + person + to + V."
+    }
+  ],
+  "related": [
+    "past_perfect",
+    "question_words",
+    "imperative",
+    "present_perfect"
+  ]
+}

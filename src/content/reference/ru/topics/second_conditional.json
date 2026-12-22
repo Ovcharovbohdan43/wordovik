@@ -1,0 +1,265 @@
+{
+  "localName": "Второй тип условных предложений (Second Conditional)",
+  "summary": "Second Conditional помогает говорить о воображаемых ситуациях: о том, чего нет сейчас, или о том, что вряд ли случится в будущем. Это английский аналог русского «если бы..., то...». С его помощью также дают советы (If I were you...) и мечтают вслух.",
+  "sections": [
+    {
+      "heading": "Форма: if + Past Simple, would + V",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В части с **if** ставим форму Past Simple, а в главной части **would** + глагол в начальной форме. Хотя глагол стоит в прошедшем времени, речь идёт **о настоящем или будущем**: прошедшая форма здесь показывает нереальность, а не время."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "If + S + V2, S + would + V",
+              "exampleEn": "If I had more time, I would learn Spanish.",
+              "exampleTranslation": "Если бы у меня было больше времени, я бы выучил испанский."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "If + S + didn't + V, S + wouldn't + V",
+              "exampleEn": "If he didn't work so much, he wouldn't be so tired.",
+              "exampleTranslation": "Если бы он не работал так много, он бы не уставал так сильно."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "What would + S + V if + S + V2?",
+              "exampleEn": "What would you do if you lost your job?",
+              "exampleTranslation": "Что бы ты делал, если бы потерял работу?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Части можно менять местами. Если **if** стоит в начале, ставим запятую; если в середине, запятая не нужна: I would travel more if I had money. В речи would обычно сокращается: **I'd, you'd, she'd, wouldn't**."
+        }
+      ]
+    },
+    {
+      "heading": "Когда используется",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Три основные ситуации",
+          "headers": [
+            "Ситуация",
+            "Пример",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "Нереальное настоящее (на самом деле всё иначе)",
+              "If I lived near the sea, I would swim every day.",
+              "Если бы я жил у моря, я бы плавал каждый день. (Но я не живу у моря.)"
+            ],
+            [
+              "Маловероятное будущее",
+              "If I won the lottery, I'd buy a house.",
+              "Если бы я выиграл в лотерею, я бы купил дом."
+            ],
+            [
+              "Совет",
+              "If I were you, I'd call her.",
+              "На твоём месте я бы ей позвонил."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If she knew the answer, she would tell us.",
+              "translation": "Если бы она знала ответ, она бы нам сказала. (Она не знает.)"
+            },
+            {
+              "en": "If we had a car, we wouldn't need to take the bus.",
+              "translation": "Если бы у нас была машина, нам не пришлось бы ездить на автобусе."
+            },
+            {
+              "en": "If aliens landed in your garden, what would you say?",
+              "translation": "Если бы инопланетяне приземлились у тебя в саду, что бы ты сказал?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Was или were? И совет If I were you",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В Second Conditional после if для всех лиц можно использовать **were**: If I were, if he were, if it were. Это более правильный, нейтрально-формальный вариант. В разговорной речи часто говорят **was** (If I was rich...), и это тоже допустимо."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Совет",
+              "formula": "If I were you, I would (not) + V",
+              "exampleEn": "If I were you, I wouldn't sign that contract.",
+              "exampleTranslation": "На твоём месте я бы не подписывал этот договор."
+            },
+            {
+              "label": "Нереальное состояние",
+              "formula": "If + S + were + ..., S + would + V",
+              "exampleEn": "If it were warmer, we could eat outside.",
+              "exampleTranslation": "Если бы было теплее, мы могли бы поесть на улице."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В устойчивой фразе **If I were you** лучше всегда говорить were. Вариант «If I was you» встречается в разговоре, но на экзаменах и в письме его считают ошибкой или очень неформальным."
+        }
+      ]
+    },
+    {
+      "heading": "Could и might вместо would",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В главной части вместо would можно поставить **could** (смог бы, была бы возможность) или **might** (возможно, может быть). Это меняет оттенок смысла."
+        },
+        {
+          "type": "table",
+          "caption": "Would, could, might в результате",
+          "headers": [
+            "Модальный глагол",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "would",
+              "уверенный результат",
+              "If I had a car, I would drive to work."
+            ],
+            [
+              "could",
+              "возможность, способность",
+              "If I had a car, I could drive to work."
+            ],
+            [
+              "might",
+              "возможный, но не точный результат",
+              "If I had a car, I might drive to work."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Could бывает и в части с if, тогда это прошедшая форма от can: If I **could** speak Chinese, I would work in Beijing. (Если бы я умел говорить по-китайски...)"
+        }
+      ]
+    },
+    {
+      "heading": "First или Second Conditional?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Обе конструкции могут говорить о будущем. Выбор зависит от того, насколько **вероятной** вы считаете ситуацию. First Conditional: реально, вполне может случиться. Second Conditional: маловероятно или невозможно."
+        },
+        {
+          "type": "steps",
+          "title": "Какой тип выбрать?",
+          "steps": [
+            {
+              "condition": "Ситуация реальна, вы считаете её вполне возможной",
+              "result": "First Conditional: If + Present Simple, will + V",
+              "exampleEn": "If it rains tomorrow, we'll stay at home."
+            },
+            {
+              "condition": "Ситуация в будущем маловероятна, вы просто фантазируете",
+              "result": "Second Conditional: If + Past Simple, would + V",
+              "exampleEn": "If I became president, I'd lower taxes."
+            },
+            {
+              "condition": "Ситуация противоречит реальности в настоящем",
+              "result": "Second Conditional",
+              "exampleEn": "If I spoke French, I'd move to Paris."
+            },
+            {
+              "condition": "Вы даёте совет",
+              "result": "If I were you, I'd + V",
+              "exampleEn": "If I were you, I'd see a doctor."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Реальное условие и воображаемое",
+          "items": [
+            {
+              "from": "If I find a job, I'll rent a flat.",
+              "to": "If I found a job, I'd rent a flat.",
+              "note": "Первое: я активно ищу и надеюсь. Второе: шансов мало."
+            },
+            {
+              "from": "If you come to the party, you'll meet Tom.",
+              "to": "If you came to the party, you'd meet Tom.",
+              "note": "Второй вариант звучит так, будто говорящий не верит, что вы придёте."
+            },
+            {
+              "from": "If she calls, I'll tell her.",
+              "to": "If she called, I'd tell her.",
+              "note": "Второй вариант: звонок маловероятен."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Задайте себе вопрос: «Это может реально случиться?» Да: **will**. Скорее нет или это мечта: **would**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would have money, I would buy a car.",
+      "right": "If I had money, I would buy a car.",
+      "explanation": "В русском «бы» стоит в обеих частях, но в английском would в части с if не ставится. После if нужен Past Simple."
+    },
+    {
+      "wrong": "If I have more time, I would help you.",
+      "right": "If I had more time, I would help you.",
+      "explanation": "Нельзя смешивать формы: если в результате would, то в условии Past Simple, а не Present Simple."
+    },
+    {
+      "wrong": "If I am you, I would apologise.",
+      "right": "If I were you, I would apologise.",
+      "explanation": "Совет «на твоём месте» передаётся устойчивой фразой If I were you, с прошедшей формой were."
+    },
+    {
+      "wrong": "If I knew his number, I will call him.",
+      "right": "If I knew his number, I would call him.",
+      "explanation": "Past Simple в условии требует would (could, might) в главной части, а не will."
+    },
+    {
+      "wrong": "I would go to the beach if the weather would be good.",
+      "right": "I would go to the beach if the weather were good.",
+      "explanation": "Даже когда if стоит во второй половине предложения, would после него не нужен."
+    },
+    {
+      "wrong": "If I had a dog I walked it every day.",
+      "right": "If I had a dog, I would walk it every day.",
+      "explanation": "В главной части обязательно would + V: без него предложение звучит как рассказ о прошлом. Также не забывайте запятую после части с if."
+    }
+  ],
+  "related": [
+    "zero_first_conditional",
+    "third_mixed_conditionals",
+    "wish_if_only",
+    "past_simple"
+  ]
+}

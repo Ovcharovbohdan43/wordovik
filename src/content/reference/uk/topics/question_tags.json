@@ -1,0 +1,283 @@
+{
+  "localName": "Розділові запитання (Question tags)",
+  "summary": "Question tags: це короткі «хвостики» в кінці речення, як українське «чи не так?», «правда?», «так?». За їхньою допомогою ми просимо підтвердити те, що, як нам здається, ми вже знаємо, або по-справжньому уточнюємо інформацію. В англійській хвостик будується за суворими правилами: він залежить від допоміжного дієслова і від того, стверджувальне речення чи заперечне.",
+  "sections": [
+    {
+      "heading": "Основний принцип: плюс дає мінус, мінус дає плюс",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо основна частина речення **стверджувальна**, хвостик **заперечний**. Якщо основна частина **заперечна**, хвостик **стверджувальний**. Хвостик складається з допоміжного дієслова і займенника."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Твердження + заперечний хвостик",
+              "formula": "S + aux + ..., aux + n't + pronoun?",
+              "exampleEn": "You're tired, aren't you?",
+              "exampleTranslation": "Ти втомився, так?"
+            },
+            {
+              "label": "Заперечення + стверджувальний хвостик",
+              "formula": "S + aux + not + ..., aux + pronoun?",
+              "exampleEn": "She isn't at home, is she?",
+              "exampleTranslation": "Її ж немає вдома?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У хвостику завжди стоїть **займенник**, а не іменник: Your brother lives in Kyiv, doesn't **he**? (не doesn't your brother)."
+        }
+      ]
+    },
+    {
+      "heading": "Яке допоміжне дієслово брати",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Хвостик повторює допоміжне або модальне дієслово з основної частини. Якщо його немає (Present Simple і Past Simple у ствердженні), використовуємо **do / does / did**."
+        },
+        {
+          "type": "table",
+          "caption": "Хвостики в різних часах і з модальними дієсловами",
+          "headers": [
+            "У реченні",
+            "Хвостик",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "am / is / are",
+              "isn't / aren't / is / are",
+              "It's cold, isn't it?"
+            ],
+            [
+              "was / were",
+              "wasn't / weren't",
+              "They were late, weren't they?"
+            ],
+            [
+              "Present Simple",
+              "don't / doesn't",
+              "He works here, doesn't he?"
+            ],
+            [
+              "Past Simple",
+              "didn't",
+              "You called her, didn't you?"
+            ],
+            [
+              "have / has + V3",
+              "haven't / hasn't",
+              "She's left, hasn't she?"
+            ],
+            [
+              "will",
+              "won't",
+              "You'll help me, won't you?"
+            ],
+            [
+              "can / could / should / must",
+              "can't / couldn't / shouldn't / mustn't",
+              "We can park here, can't we?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Скорочення **'s** може означати is або has, а **'d**: had або would. Дивіться на наступне дієслово: She's working, **isn't** she? але She's finished, **hasn't** she? You'd better go, **hadn't** you? але You'd like tea, **wouldn't** you?"
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Слова із заперечним значенням (never, nobody, nothing, hardly) роблять речення заперечним, тому хвостик стверджувальний: You never eat meat, **do** you? З nobody, everybody, somebody у хвостику використовуємо **they**: Nobody called, did **they**? Якщо підмет this або that, у хвостику **it**: That was great, wasn't it?"
+        }
+      ]
+    },
+    {
+      "heading": "Особливі випадки: I am, Let's, наказовий спосіб",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Деякі хвостики треба просто запам'ятати. Найвідоміший: після **I am** хвостик **aren't I**, бо форми amn't I у стандартній англійській немає."
+        },
+        {
+          "type": "table",
+          "caption": "Нестандартні хвостики",
+          "headers": [
+            "Основна частина",
+            "Хвостик",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "I am ...",
+              "aren't I?",
+              "I'm right, aren't I?"
+            ],
+            [
+              "I'm not ...",
+              "am I?",
+              "I'm not late, am I?"
+            ],
+            [
+              "Let's ...",
+              "shall we?",
+              "Let's go to the cinema, shall we?"
+            ],
+            [
+              "Наказовий спосіб (прохання)",
+              "will you? / would you? / can you?",
+              "Close the window, will you?"
+            ],
+            [
+              "Don't + V (заборона)",
+              "will you?",
+              "Don't tell anyone, will you?"
+            ],
+            [
+              "There is / are ...",
+              "isn't there? / aren't there?",
+              "There's a bank near here, isn't there?"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Pass me the salt, would you?",
+              "translation": "Передай мені сіль, будь ласка."
+            },
+            {
+              "en": "Let's have a break, shall we?",
+              "translation": "Зробімо перерву, га?"
+            },
+            {
+              "en": "Don't forget to call me, will you?",
+              "translation": "Не забудь мені зателефонувати, гаразд?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Після наказового способу хвостик не підпорядковується правилу «плюс дає мінус»: і після Open, і після Don't open зазвичай ставиться **will you?**. Він пом'якшує прохання, як українське «гаразд?» або «добре?»."
+        }
+      ]
+    },
+    {
+      "heading": "Інтонація: запитання чи підтвердження",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Той самий хвостик може означати різне залежно від інтонації. **Підвищення** голосу (rising) означає справжнє запитання: я не впевнений і чекаю відповіді. **Пониження** (falling) означає, що я майже впевнений і просто чекаю згоди або підтримую розмову."
+        },
+        {
+          "type": "steps",
+          "title": "Яку інтонацію обрати?",
+          "steps": [
+            {
+              "condition": "Ви справді не знаєте відповіді й хочете перевірити",
+              "result": "Rising intonation (голос вгору)",
+              "exampleEn": "The meeting is at three, isn't it?"
+            },
+            {
+              "condition": "Ви впевнені й хочете, щоб співрозмовник погодився",
+              "result": "Falling intonation (голос вниз)",
+              "exampleEn": "It's a lovely day, isn't it?"
+            },
+            {
+              "condition": "Ви пом'якшуєте прохання",
+              "result": "Imperative + will you / would you, зазвичай з підвищенням",
+              "exampleEn": "Help me with this box, would you?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Фрази про погоду, їжу, загальні враження (Nice weather, isn't it? The film was great, wasn't it?) майже завжди вимовляють із **пониженням**: це не запитання, а спосіб почати або підтримати розмову."
+        }
+      ]
+    },
+    {
+      "heading": "Як відповідати на розділове запитання",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Відповідаємо за фактом, а не за формою запитання. Якщо факт позитивний, кажемо **Yes** + стверджувальна форма, якщо негативний, кажемо **No** + заперечна форма. Це відрізняється від української, де ми часто погоджуємося з формою запитання."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You don't smoke, do you? No, I don't.",
+              "translation": "Ти ж не куриш? Так, не курю."
+            },
+            {
+              "en": "You don't smoke, do you? Yes, I do, actually.",
+              "translation": "Ти ж не куриш? Взагалі-то курю."
+            },
+            {
+              "en": "She's from Spain, isn't she? Yes, she is.",
+              "translation": "Вона ж з Іспанії? Так."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Українське «Так, не курю» не можна перекладати як Yes, I don't. Правильно: **No, I don't**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You like coffee, isn't it?",
+      "right": "You like coffee, don't you?",
+      "explanation": "Універсальне isn't it? (як українське «чи не так?» або «так?») підходить не завжди. Хвостик повторює допоміжне дієслово і підмет: like у Present Simple, отже don't you."
+    },
+    {
+      "wrong": "I'm late, amn't I?",
+      "right": "I'm late, aren't I?",
+      "explanation": "Після I am у стверджувальному реченні хвостик aren't I. Форми amn't у стандартній англійській немає."
+    },
+    {
+      "wrong": "You didn't see him, didn't you?",
+      "right": "You didn't see him, did you?",
+      "explanation": "Якщо основна частина заперечна, хвостик стверджувальний. Подвійного заперечення бути не повинно."
+    },
+    {
+      "wrong": "Your sister works in a bank, doesn't your sister?",
+      "right": "Your sister works in a bank, doesn't she?",
+      "explanation": "У хвостику завжди стоїть займенник, а не повтор іменника."
+    },
+    {
+      "wrong": "You aren't hungry, are you? Yes, I'm not.",
+      "right": "You aren't hungry, are you? No, I'm not.",
+      "explanation": "В українській «Так, не голодний» погоджується із запитанням. В англійській Yes і No залежать від факту: якщо не голодний, то No, I'm not."
+    },
+    {
+      "wrong": "Let's start, don't we?",
+      "right": "Let's start, shall we?",
+      "explanation": "Після Let's використовується лише хвостик shall we?, а не форма з do."
+    }
+  ],
+  "related": [
+    "to_be",
+    "present_simple",
+    "imperative",
+    "subject_object_questions"
+  ]
+}

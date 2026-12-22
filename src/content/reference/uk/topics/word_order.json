@@ -1,0 +1,387 @@
+{
+  "localName": "Базовий порядок слів у реченні",
+  "summary": "В англійській мові порядок слів майже завжди сталий: спочатку хто діє, потім дія, потім що або кого, потім де і коли. В українській слова можна переставляти, а в англійській саме місце слова показує його роль. Ця сторінка навчить будувати прості стверджувальні речення, ставити слова always, usually, never і ставити прості запитання.",
+  "sections": [
+    {
+      "heading": "Головна схема: S + V + O",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Звичайне англійське речення будується за схемою: **підмет** (хто?), потім **дієслово** (що робить?), потім **додаток** (що? кого?). Підмет і дієслово є майже в кожному реченні."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Базове речення",
+              "formula": "S + V + O",
+              "exampleEn": "I like coffee.",
+              "exampleTranslation": "Я люблю каву."
+            },
+            {
+              "label": "Без додатка",
+              "formula": "S + V",
+              "exampleEn": "She works.",
+              "exampleTranslation": "Вона працює."
+            },
+            {
+              "label": "З дієсловом to be",
+              "formula": "S + am/is/are + слово",
+              "exampleEn": "My brother is a doctor.",
+              "exampleTranslation": "Мій брат лікар."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Tom reads books.",
+              "translation": "Том читає книжки."
+            },
+            {
+              "en": "We speak English.",
+              "translation": "Ми розмовляємо англійською."
+            },
+            {
+              "en": "My mum cooks dinner.",
+              "translation": "Мама готує вечерю."
+            },
+            {
+              "en": "They play football.",
+              "translation": "Вони грають у футбол."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В англійському реченні **не можна пропускати підмет**. Українською можна сказати «Холодно» або «Іде дощ», а англійською потрібне слово **it**: It is cold. It is raining."
+        }
+      ]
+    },
+    {
+      "heading": "Чому слова не можна переставляти",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В українській мові роль слова показують закінчення: «Собака кусає чоловіка» і «Чоловіка кусає собака» означають те саме. В англійській закінчень майже немає, тому роль слова показує **його місце**. Поміняли слова місцями, і зміст змінився."
+        },
+        {
+          "type": "transform",
+          "title": "Змінюємо порядок: змінюється зміст",
+          "items": [
+            {
+              "from": "The dog bites the man.",
+              "to": "The man bites the dog.",
+              "note": "Тепер кусає чоловік, а не собака."
+            },
+            {
+              "from": "Anna loves Max.",
+              "to": "Max loves Anna.",
+              "note": "Тепер любить Макс. Це вже інша історія."
+            },
+            {
+              "from": "The cat sees the bird.",
+              "to": "The bird sees the cat.",
+              "note": "Той, хто стоїть перед дієсловом, виконує дію."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте: **хто виконує дію, той стоїть перед дієсловом**. Кого чи що, стоїть після дієслова."
+        }
+      ]
+    },
+    {
+      "heading": "Де ставити місце і час",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Слова про місце (де? куди?) і про час (коли?) зазвичай стоять **у кінці** речення. Спочатку місце, потім час."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Повна схема",
+              "formula": "S + V + O + місце + час",
+              "exampleEn": "I drink coffee at work every day.",
+              "exampleTranslation": "Я щодня п'ю каву на роботі."
+            },
+            {
+              "label": "Без додатка",
+              "formula": "S + V + місце + час",
+              "exampleEn": "She goes to school in the morning.",
+              "exampleTranslation": "Вранці вона ходить до школи."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Порядок слів у реченні",
+          "headers": [
+            "Хто?",
+            "Що робить?",
+            "Що? Кого?",
+            "Де? Куди?",
+            "Коли?"
+          ],
+          "rows": [
+            [
+              "I",
+              "meet",
+              "my friends",
+              "in the park",
+              "on Sundays."
+            ],
+            [
+              "We",
+              "watch",
+              "films",
+              "at home",
+              "in the evening."
+            ],
+            [
+              "He",
+              "buys",
+              "bread",
+              "at the shop",
+              "every morning."
+            ],
+            [
+              "They",
+              "go",
+              "",
+              "to work",
+              "at 8 o'clock."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Час можна поставити і **на самий початок**, якщо хочете його виділити: On Sundays I meet my friends. Але між дієсловом і додатком час ставити не можна."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не можна розривати дієслово й додаток: не «I drink every day coffee», а **I drink coffee every day**."
+        }
+      ]
+    },
+    {
+      "heading": "Слова always, usually, never",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Слова, які показують, як часто щось відбувається (always, usually, often, sometimes, never), стоять **перед звичайним дієсловом**, але **після дієслова to be** (am, is, are)."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Зі звичайним дієсловом",
+              "formula": "S + always/never + V",
+              "exampleEn": "I usually get up at 7.",
+              "exampleTranslation": "Я зазвичай встаю о 7."
+            },
+            {
+              "label": "З дієсловом to be",
+              "formula": "S + am/is/are + always/never",
+              "exampleEn": "She is never late.",
+              "exampleTranslation": "Вона ніколи не запізнюється."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Як часто?",
+          "headers": [
+            "Слово",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "always",
+              "завжди",
+              "He always drinks tea."
+            ],
+            [
+              "usually",
+              "зазвичай",
+              "We usually walk to work."
+            ],
+            [
+              "often",
+              "часто",
+              "I often read in bed."
+            ],
+            [
+              "sometimes",
+              "іноді",
+              "They sometimes eat pizza."
+            ],
+            [
+              "never",
+              "ніколи",
+              "She never smokes."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I am always tired on Mondays.",
+              "translation": "По понеділках я завжди втомлений."
+            },
+            {
+              "en": "My dad often cooks on Sundays.",
+              "translation": "Тато часто готує в неділю."
+            },
+            {
+              "en": "The bus is usually full.",
+              "translation": "Автобус зазвичай переповнений."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Слово never уже заперечне. Кажемо **I never eat meat**, без другого «не»: не «I don't never eat meat»."
+        }
+      ]
+    },
+    {
+      "heading": "Запитання: допоміжне дієслово попереду",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Українською запитання часто відрізняється лише інтонацією: «Ти любиш чай?». В англійській треба **змінити порядок слів**. Дієслово to be просто переходить наперед. З іншими дієсловами на початок ставимо помічника **do** або **does**."
+        },
+        {
+          "type": "transform",
+          "title": "Твердження в запитання",
+          "items": [
+            {
+              "from": "You are a student.",
+              "to": "Are you a student?",
+              "note": "Дієслово are стало перед підметом."
+            },
+            {
+              "from": "She is at home.",
+              "to": "Is she at home?",
+              "note": "Дієслово is стало перед підметом."
+            },
+            {
+              "from": "You like tea.",
+              "to": "Do you like tea?",
+              "note": "Додали do на початок, like залишилося на місці."
+            },
+            {
+              "from": "He works here.",
+              "to": "Does he work here?",
+              "note": "Додали does, а works стало work без -s."
+            }
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Запитання з to be",
+              "formula": "Am/Is/Are + S + ...?",
+              "exampleEn": "Is your sister a teacher?",
+              "exampleTranslation": "Твоя сестра вчителька?"
+            },
+            {
+              "label": "Запитання зі звичайним дієсловом",
+              "formula": "Do/Does + S + V + O?",
+              "exampleEn": "Do they live in London?",
+              "exampleTranslation": "Вони живуть у Лондоні?"
+            },
+            {
+              "label": "Запитання з питальним словом",
+              "formula": "Where/What/When + do/does + S + V?",
+              "exampleEn": "Where do you work?",
+              "exampleTranslation": "Де ти працюєш?"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Як почати запитання?",
+          "steps": [
+            {
+              "condition": "У реченні є am, is або are",
+              "result": "Поставте am/is/are перед підметом",
+              "exampleEn": "Are you hungry?"
+            },
+            {
+              "condition": "Звичайне дієслово, підмет I, you, we, they",
+              "result": "Почніть з Do",
+              "exampleEn": "Do you speak English?"
+            },
+            {
+              "condition": "Звичайне дієслово, підмет he, she, it",
+              "result": "Почніть з Does, дієслово без -s",
+              "exampleEn": "Does she drive?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Докладніше про запитання й часи читайте на сторінках про Present Simple і про питальні слова."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I drink every day coffee.",
+      "right": "I drink coffee every day.",
+      "explanation": "Час ставимо в кінець, після додатка. Дієслово й додаток не розриваємо."
+    },
+    {
+      "wrong": "Is cold today.",
+      "right": "It is cold today.",
+      "explanation": "В англійському реченні завжди потрібен підмет. Для погоди й часу вживаємо it."
+    },
+    {
+      "wrong": "I always am late.",
+      "right": "I am always late.",
+      "explanation": "З дієсловом to be слова always, never, usually стоять після am, is, are."
+    },
+    {
+      "wrong": "You like tea?",
+      "right": "Do you like tea?",
+      "explanation": "Самої інтонації замало. У запитанні потрібне допоміжне дієслово do або does на початку."
+    },
+    {
+      "wrong": "Where you live?",
+      "right": "Where do you live?",
+      "explanation": "Після питального слова теж потрібне do або does перед підметом."
+    },
+    {
+      "wrong": "Football play my brothers.",
+      "right": "My brothers play football.",
+      "explanation": "Порядок слів не можна змінювати, як в українській: спочатку хто, потім дія, потім що."
+    }
+  ],
+  "related": [
+    "present_simple",
+    "to_be",
+    "question_words",
+    "adverbs"
+  ]
+}

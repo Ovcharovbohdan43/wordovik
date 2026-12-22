@@ -1,0 +1,185 @@
+{
+  "localName": "Прошедшее совершенное время (предпрошедшее)",
+  "summary": "Past Perfect показывает действие, которое произошло раньше другого действия или раньше определённого момента в прошлом. Это «прошлое в прошлом»: мы уже рассказываем о прошлом и подчёркиваем, что что-то случилось ещё раньше. В русском языке отдельного такого времени нет, поэтому порядок событий передаётся словами «уже», «до этого», «раньше». В английском же Past Perfect нужен, чтобы слушатель сразу понял, что было сначала.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + had + V3",
+      "example": {
+        "en": "She had left before I arrived.",
+        "translation": "Она ушла до того, как я пришёл."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + had not (hadn't) + V3",
+      "example": {
+        "en": "We hadn't finished dinner when the guests came.",
+        "translation": "Мы ещё не закончили ужинать, когда пришли гости."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Had + S + V3?",
+      "example": {
+        "en": "Had you ever seen the sea before that trip?",
+        "translation": "Ты когда-нибудь видел море до той поездки?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "before",
+      "translation": "до того как, перед тем как"
+    },
+    {
+      "en": "after",
+      "translation": "после того как"
+    },
+    {
+      "en": "by the time",
+      "translation": "к тому времени, как"
+    },
+    {
+      "en": "already",
+      "translation": "уже"
+    },
+    {
+      "en": "just",
+      "translation": "только что"
+    },
+    {
+      "en": "by 6 o'clock",
+      "translation": "к шести часам"
+    },
+    {
+      "en": "never ... before",
+      "translation": "никогда ... раньше"
+    },
+    {
+      "en": "when",
+      "translation": "когда"
+    },
+    {
+      "en": "no sooner ... than",
+      "translation": "едва ... как"
+    },
+    {
+      "en": "until",
+      "translation": "пока не, до тех пор пока"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Действие раньше другого действия в прошлом",
+      "description": "Есть два события в прошлом. То, что случилось раньше, ставим в Past Perfect, а более позднее в Past Simple.",
+      "examples": [
+        {
+          "en": "When we got to the station, the train had already left.",
+          "translation": "Когда мы приехали на вокзал, поезд уже ушёл."
+        },
+        {
+          "en": "I realized that I had forgotten my keys.",
+          "translation": "Я понял, что забыл ключи."
+        }
+      ]
+    },
+    {
+      "title": "Результат к определённому моменту в прошлом",
+      "description": "Действие завершилось к какому-то моменту в прошлом. Часто с предлогом by (к).",
+      "examples": [
+        {
+          "en": "By 2010, he had visited twenty countries.",
+          "translation": "К 2010 году он побывал в двадцати странах."
+        },
+        {
+          "en": "By noon, she had answered all the emails.",
+          "translation": "К полудню она ответила на все письма."
+        }
+      ]
+    },
+    {
+      "title": "Косвенная речь",
+      "description": "Если мы пересказываем чужие слова с глаголом said или told в прошедшем времени, то Past Simple и Present Perfect из прямой речи обычно превращаются в Past Perfect.",
+      "examples": [
+        {
+          "en": "He said he had lost his phone.",
+          "translation": "Он сказал, что потерял телефон."
+        },
+        {
+          "en": "She told me she had never been to London.",
+          "translation": "Она сказала мне, что никогда не была в Лондоне."
+        }
+      ]
+    },
+    {
+      "title": "Нереальное прошлое: условия и сожаления",
+      "description": "В условных предложениях о прошлом (третий тип) и после I wish, если мы жалеем о прошлом.",
+      "examples": [
+        {
+          "en": "If I had known, I would have helped you.",
+          "translation": "Если бы я знал, я бы тебе помог."
+        },
+        {
+          "en": "I wish I had studied harder at school.",
+          "translation": "Жаль, что я плохо учился в школе."
+        }
+      ]
+    },
+    {
+      "title": "Состояние, длившееся до момента в прошлом",
+      "description": "С глаголами состояния (know, be, have, live) и словами for, since показывает, сколько что-то длилось до определённого момента в прошлом.",
+      "examples": [
+        {
+          "en": "They had known each other for ten years before they got married.",
+          "translation": "Они были знакомы десять лет, прежде чем поженились."
+        },
+        {
+          "en": "How long had you lived there before you moved?",
+          "translation": "Сколько ты прожил там, прежде чем переехал?"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I came home, my brother already left.",
+      "right": "When I came home, my brother had already left.",
+      "explanation": "В русском оба действия стоят в простом прошедшем: «пришёл», «ушёл». В английском более раннее действие нужно поставить в Past Perfect, иначе непонятно, что было сначала."
+    },
+    {
+      "wrong": "He said that he has finished the report.",
+      "right": "He said that he had finished the report.",
+      "explanation": "В русском в косвенной речи время не меняется. В английском после said время «сдвигается назад»: has finished превращается в had finished."
+    },
+    {
+      "wrong": "If I knew about the party, I would have come.",
+      "right": "If I had known about the party, I would have come.",
+      "explanation": "Русское «если бы я знал» не показывает время. Для нереального условия в прошлом в английском нужен Past Perfect: if I had known."
+    },
+    {
+      "wrong": "I had seen this film a long time ago.",
+      "right": "I saw this film a long time ago.",
+      "explanation": "Past Perfect не означает «очень давно». Если нет второго, более позднего события или момента в прошлом, используется обычный Past Simple."
+    },
+    {
+      "wrong": "She had wrote the letter before lunch.",
+      "right": "She had written the letter before lunch.",
+      "explanation": "После had нужна третья форма глагола (V3), а не вторая. У неправильных глаголов они часто разные: wrote (V2), written (V3)."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "past_simple",
+      "explanation": "Past Simple просто сообщает о событии в прошлом или о цепочке событий по порядку. Past Perfect нужен, когда мы «возвращаемся назад» и говорим о том, что случилось раньше другого прошлого события. Сравните: When she arrived, we ate (сначала пришла, потом поели). When she arrived, we had eaten (поели до её прихода)."
+    },
+    {
+      "tenseId": "present_perfect",
+      "explanation": "Present Perfect связывает прошлое с настоящим моментом (I have lost my keys: ключей нет сейчас). Past Perfect связывает действие с моментом в прошлом (I had lost my keys: ключей не было тогда)."
+    },
+    {
+      "tenseId": "past_perfect_continuous",
+      "explanation": "Past Perfect подчёркивает результат или завершённость к моменту в прошлом (She had written three letters). Past Perfect Continuous подчёркивает длительность процесса до этого момента (She had been writing for two hours)."
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "localName": "I wish / If only: жаль і бажання",
+  "summary": "Конструкції I wish та If only допомагають сказати про те, що ви хотіли б змінити: теперішнє, минуле або чужу поведінку. Головний принцип: після wish дієслово робить крок назад у часі (теперішній час стає Past Simple, минулий стає Past Perfect). Українською такі фрази часто перекладаємо через «шкода, що...» або «от би...».",
+  "sections": [
+    {
+      "heading": "Головна ідея: крок назад у часі",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після **wish** ми говоримо про нереальне, про те, чого немає. Тому дієслово зсувається в минуле: це сигнал «насправді все не так». Минула форма тут не означає минулого часу, вона означає **нереальність**."
+        },
+        {
+          "type": "table",
+          "caption": "Огляд конструкцій з wish",
+          "headers": [
+            "Про що бажання",
+            "Форма після wish",
+            "Приклад",
+            "Реальність"
+          ],
+          "rows": [
+            [
+              "Теперішнє",
+              "Past Simple",
+              "I wish I lived closer.",
+              "Я живу далеко."
+            ],
+            [
+              "Минуле",
+              "Past Perfect",
+              "I wish I had listened.",
+              "Я не послухав."
+            ],
+            [
+              "Уміння, можливість зараз",
+              "could + V",
+              "I wish I could drive.",
+              "Я не вмію водити."
+            ],
+            [
+              "Роздратування, чужа поведінка",
+              "would + V",
+              "I wish you would stop.",
+              "Ти не припиняєш."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Українське «шкода, що **не**...» перетворюється на англійське ствердження, і навпаки. «Шкода, що я не знаю» = I wish I **knew**. «Шкода, що я це сказав» = I wish I **hadn't said** that."
+        }
+      ]
+    },
+    {
+      "heading": "Бажання щодо теперішнього: wish + Past Simple",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Хочу, щоб зараз було інакше",
+              "formula": "S + wish + S + V2",
+              "exampleEn": "I wish I had more free time.",
+              "exampleTranslation": "Шкода, що в мене так мало вільного часу."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + wish + S + didn't + V",
+              "exampleEn": "I wish I didn't have to work on Saturdays.",
+              "exampleTranslation": "От би мені не треба було працювати по суботах."
+            },
+            {
+              "label": "Дієслово to be",
+              "formula": "S + wish + S + were",
+              "exampleEn": "I wish it were warmer today.",
+              "exampleTranslation": "Шкода, що сьогодні не тепліше."
+            },
+            {
+              "label": "Тривала дія зараз",
+              "formula": "S + wish + S + were + V-ing",
+              "exampleEn": "I wish I were lying on a beach right now.",
+              "exampleTranslation": "От би зараз лежати на пляжі."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "З to be граматично правильніше **were** для всіх осіб: I wish he were here. У розмовному мовленні часто чути I wish he **was** here, і це теж нормально. У письмовому та офіційному мовленні обирайте were."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I wish I knew the answer.",
+              "translation": "Шкода, що я не знаю відповіді."
+            },
+            {
+              "en": "She wishes she didn't live with her parents.",
+              "translation": "Їй хотілося б не жити з батьками."
+            },
+            {
+              "en": "I wish I weren't so tired.",
+              "translation": "Шкода, що я такий втомлений."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Жаль за минулим: wish + Past Perfect",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Шкода, що це (не) сталося",
+              "formula": "S + wish + S + had + V3",
+              "exampleEn": "I wish I had studied harder at school.",
+              "exampleTranslation": "Шкода, що я погано вчився в школі."
+            },
+            {
+              "label": "Шкода, що я це зробив",
+              "formula": "S + wish + S + hadn't + V3",
+              "exampleEn": "I wish I hadn't eaten so much.",
+              "exampleTranslation": "Даремно я стільки з'їв."
+            },
+            {
+              "label": "Не зміг у минулому",
+              "formula": "S + wish + S + could have + V3",
+              "exampleEn": "I wish I could have come to your wedding.",
+              "exampleTranslation": "Шкода, що я не зміг прийти на твоє весілля."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "I wish I hadn't sold my old car: продаж уже в минулому, жаль зараз",
+          "events": [
+            {
+              "label": "sold the car",
+              "start": -6,
+              "end": -6
+            },
+            {
+              "label": "regret now: I wish...",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Саме дієслово wish може стояти в будь-якому часі, а форма після нього показує, про який момент ідеться: She **wished** she **had taken** the job (тоді вона шкодувала про ще ранніше рішення)."
+        }
+      ]
+    },
+    {
+      "heading": "Скарги й роздратування: wish + would",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Wish + would** виражає невдоволення тим, що хтось (або щось) поводиться певним чином, і бажання, щоб це змінилося. Часто звучить як докір або прохання з роздратуванням."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Хочу, щоб хтось перестав / почав",
+              "formula": "S + wish + O/S + would (not) + V",
+              "exampleEn": "I wish you wouldn't leave your socks on the floor.",
+              "exampleTranslation": "Ну скільки можна розкидати шкарпетки по підлозі!"
+            },
+            {
+              "label": "Дратівлива ситуація",
+              "formula": "S + wish + it + would + V",
+              "exampleEn": "I wish it would stop raining.",
+              "exampleTranslation": "Коли вже скінчиться цей дощ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не вживайте would про себе: не *I wish I would...*, а I wish I **could** або I wish I **didn't**. Також would не поєднується з дієсловами стану: не *I wish he would be taller*, а I wish he **were** taller."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I wish my neighbours would turn the music down.",
+              "translation": "От би сусіди зробили музику тихіше."
+            },
+            {
+              "en": "I wish you would listen to me for once.",
+              "translation": "Хоч би раз ти мене послухав."
+            },
+            {
+              "en": "I wish the bus would come.",
+              "translation": "Ну де ж той автобус."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "I wish I could: уміння та можливості",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Коли йдеться про те, чого ви не вмієте або не можете зробити зараз, вживайте **could + V**. Для минулого: **could have + V3**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I wish I could speak Japanese.",
+              "translation": "От би мені розмовляти японською."
+            },
+            {
+              "en": "I wish I could stay longer, but I have to go.",
+              "translation": "Я б залюбки залишився довше, але мені вже час."
+            },
+            {
+              "en": "I wish I could have helped you yesterday.",
+              "translation": "Шкода, що вчора я не зміг тобі допомогти."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "I wish I could stay longer звучить природніше й ввічливіше, ніж I wish I stayed longer: це стандартна формула ввічливої відмови."
+        }
+      ]
+    },
+    {
+      "heading": "If only: сильніша емоція",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**If only** будується так само, як wish, але звучить емоційніше й драматичніше. Українською: «якби ж то...», «ех, якби...»."
+        },
+        {
+          "type": "transform",
+          "title": "I wish → If only",
+          "items": [
+            {
+              "from": "I wish I had more money.",
+              "to": "If only I had more money!",
+              "note": "Теперішнє: Past Simple, емоція сильніша"
+            },
+            {
+              "from": "I wish I hadn't missed the train.",
+              "to": "If only I hadn't missed the train!",
+              "note": "Минуле: Past Perfect"
+            },
+            {
+              "from": "I wish he would call.",
+              "to": "If only he would call!",
+              "note": "Нетерпляче очікування: would"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "If only може відкривати нереальну умову: If only I had known, I would have helped you. Докладніше про такі речення на сторінці про третій і змішаний типи умовних речень."
+        }
+      ]
+    },
+    {
+      "heading": "Wish чи hope?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Hope** говорить про реальне, можливе майбутнє або про те, чого ми не знаємо. Після hope вживаються звичайні часи (часто Present Simple у значенні майбутнього). **Wish** говорить про нереальне."
+        },
+        {
+          "type": "steps",
+          "title": "Що обрати?",
+          "steps": [
+            {
+              "condition": "Це може статися, ви сподіваєтеся на добрий результат",
+              "result": "hope + Present / will",
+              "exampleEn": "I hope you pass the exam."
+            },
+            {
+              "condition": "Реальність інша, ви хочете змінити теперішнє",
+              "result": "wish + Past Simple",
+              "exampleEn": "I wish I were on holiday."
+            },
+            {
+              "condition": "Жаль за тим, що вже сталося",
+              "result": "wish + Past Perfect",
+              "exampleEn": "I wish I had called her."
+            },
+            {
+              "condition": "Хтось дратує вас своєю поведінкою",
+              "result": "wish + would",
+              "exampleEn": "I wish he would stop interrupting."
+            },
+            {
+              "condition": "Побажання комусь чогось (іменник)",
+              "result": "wish + O + noun",
+              "exampleEn": "I wish you a happy birthday."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Українське «бажаю тобі скласти іспит» англійською буде **I hope you pass**, а не *I wish you will pass*. Wish + іменник підходить лише для усталених побажань: wish you luck, wish you all the best."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I wish I have a car.",
+      "right": "I wish I had a car.",
+      "explanation": "Після wish щодо теперішнього дієслово зсувається в Past Simple, це знак нереальності."
+    },
+    {
+      "wrong": "I wish I didn't have a car. (у значенні «шкода, що в мене немає машини»)",
+      "right": "I wish I had a car.",
+      "explanation": "Українське «шкода, що не...» в англійській стає ствердженням. Заперечення перевертається."
+    },
+    {
+      "wrong": "I wish I didn't say that.",
+      "right": "I wish I hadn't said that.",
+      "explanation": "Жаль за минулим потребує Past Perfect, а не Past Simple."
+    },
+    {
+      "wrong": "I wish I would be taller.",
+      "right": "I wish I were taller.",
+      "explanation": "Would не вживається про себе та з дієсловами стану. Для стану потрібне were або Past Simple."
+    },
+    {
+      "wrong": "I wish you will pass your exam.",
+      "right": "I hope you pass your exam.",
+      "explanation": "Побажання реального майбутнього виражається через hope. Wish з will не вживається."
+    },
+    {
+      "wrong": "I wish I can swim.",
+      "right": "I wish I could swim.",
+      "explanation": "Can після wish перетворюється на could, так само як інші дієслова зсуваються в минуле."
+    }
+  ],
+  "related": [
+    "second_conditional",
+    "third_mixed_conditionals",
+    "past_perfect",
+    "subjunctive"
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "localName": "Герундій чи інфінітив: дієслова, що змінюють значення",
+  "summary": "Після деяких дієслів можна вжити і -ing, і to + V, але зміст речення при цьому помітно змінюється: «кинув курити» і «зупинився, щоб покурити» передаються одним і тим самим дієсловом stop. У цій статті розбираємо такі пари, а також конструкції want someone to do і make/let + V без to.",
+  "sections": [
+    {
+      "heading": "Загальний принцип: назад чи вперед",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Більшість таких дієслів підпорядковується одній логіці. Форма **-ing** зазвичай дивиться назад або описує саму дію як процес чи факт. Форма **to + V** дивиться вперед: це мета, завдання, те, що ще треба зробити."
+        },
+        {
+          "type": "timeline",
+          "caption": "I remember locking the door (пам'ятаю, як замкнув) і Remember to lock the door (не забудь замкнути)",
+          "events": [
+            {
+              "label": "locking: уже було",
+              "start": -5,
+              "end": -5
+            },
+            {
+              "label": "remember: зараз",
+              "start": 0,
+              "end": 0
+            },
+            {
+              "label": "to lock: ще попереду",
+              "start": 4,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте: **to** схоже на стрілку вперед (to = до чогось). Якщо дія ще попереду або це мета, найімовірніше, потрібен інфінітив."
+        }
+      ]
+    },
+    {
+      "heading": "Stop, remember, forget, regret",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Значення змінюється залежно від форми",
+          "headers": [
+            "Дієслово",
+            "+ V-ing",
+            "+ to + V"
+          ],
+          "rows": [
+            [
+              "stop",
+              "припинити робити: I stopped smoking.",
+              "зупинитися, щоб зробити: I stopped to smoke."
+            ],
+            [
+              "remember",
+              "пам'ятати, що робив (минуле): I remember meeting her.",
+              "не забути зробити (завдання): Remember to call her."
+            ],
+            [
+              "forget",
+              "забути, що робив (зазвичай never forget / will never forget): I'll never forget seeing the ocean.",
+              "забути зробити: I forgot to buy milk."
+            ],
+            [
+              "regret",
+              "шкодувати про зроблене: I regret saying that.",
+              "із жалем повідомляти (офіційно): We regret to inform you..."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She stopped checking her phone and looked at me.",
+              "translation": "Вона перестала дивитися в телефон і глянула на мене."
+            },
+            {
+              "en": "On the way home, we stopped to buy some bread.",
+              "translation": "Дорогою додому ми зупинилися купити хліба."
+            },
+            {
+              "en": "I don't remember signing this contract.",
+              "translation": "Я не пам'ятаю, щоб підписував цей договір."
+            },
+            {
+              "en": "Did you remember to send the invoice?",
+              "translation": "Ти не забув надіслати рахунок?"
+            },
+            {
+              "en": "We regret to inform you that your flight has been cancelled.",
+              "translation": "Із жалем повідомляємо, що ваш рейс скасовано."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Regret to** вживається майже лише з дієсловами повідомлення: inform, tell, announce, say. Це ввічливий офіційний стиль листів і оголошень."
+        }
+      ]
+    },
+    {
+      "heading": "Try, mean, go on, need",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Ще чотири дієслова з двома значеннями",
+          "headers": [
+            "Дієслово",
+            "+ V-ing",
+            "+ to + V"
+          ],
+          "rows": [
+            [
+              "try",
+              "спробувати як спосіб, експеримент: Try restarting the laptop.",
+              "намагатися, докладати зусиль (може не вийти): I tried to open the window, but it was stuck."
+            ],
+            [
+              "mean",
+              "означати, тягти за собою: The new job means moving to Berlin.",
+              "мати намір: I didn't mean to hurt you."
+            ],
+            [
+              "go on",
+              "продовжувати ту саму дію: He went on talking for an hour.",
+              "перейти до наступної дії: Then he went on to talk about the budget."
+            ],
+            [
+              "need",
+              "треба щось зробити з предметом (пасивне значення): The car needs washing.",
+              "треба зробити самому: I need to wash the car."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If you can't sleep, try drinking some warm milk.",
+              "translation": "Якщо не можеш заснути, спробуй випити теплого молока."
+            },
+            {
+              "en": "I tried to stay awake, but I fell asleep during the film.",
+              "translation": "Я намагався не заснути, але все одно заснув під час фільму."
+            },
+            {
+              "en": "Missing the train means waiting another two hours.",
+              "translation": "Запізнитися на потяг означає чекати ще дві години."
+            },
+            {
+              "en": "After university, she went on to become a successful lawyer.",
+              "translation": "Після університету вона згодом стала успішною юристкою."
+            },
+            {
+              "en": "These shirts need ironing.",
+              "translation": "Ці сорочки треба випрасувати."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**Needs doing** дорівнює **needs to be done**: The roof needs repairing = The roof needs to be repaired. Сказати The roof needs to repair не можна, адже дах сам себе не ремонтує."
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати форму",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "-ing чи to + V?",
+          "steps": [
+            {
+              "condition": "Дія вже відбулася раніше, ви її згадуєте або шкодуєте про неї",
+              "result": "remember / forget / regret + V-ing",
+              "exampleEn": "I regret not studying harder."
+            },
+            {
+              "condition": "Дію ще треба виконати, це завдання",
+              "result": "remember / forget + to V",
+              "exampleEn": "Don't forget to water the plants."
+            },
+            {
+              "condition": "Ви припиняєте звичну або поточну дію",
+              "result": "stop + V-ing",
+              "exampleEn": "Stop interrupting me!"
+            },
+            {
+              "condition": "Ви перериваєтеся заради іншої дії (мета)",
+              "result": "stop + to V",
+              "exampleEn": "He stopped to tie his shoelace."
+            },
+            {
+              "condition": "Радите спосіб розв'язати проблему",
+              "result": "try + V-ing",
+              "exampleEn": "Try adding a little salt."
+            },
+            {
+              "condition": "Ідеться про важке зусилля",
+              "result": "try + to V",
+              "exampleEn": "I'm trying to concentrate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Дієслово + додаток + to + V",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Коли ми хочемо, щоб дію виконала **інша людина**, в українській з'являється підрядне речення з «щоб». В англійській замість нього вживається додаток + інфінітив: **want someone to do**. Займенник стоїть в об'єктній формі: me, him, her, us, them."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Бажання",
+              "formula": "S + want / would like + O + to V",
+              "exampleEn": "I want you to tell me the truth.",
+              "exampleTranslation": "Я хочу, щоб ти сказав мені правду."
+            },
+            {
+              "label": "Прохання, наказ",
+              "formula": "S + ask / tell / order + O + to V",
+              "exampleEn": "She asked me to wait outside.",
+              "exampleTranslation": "Вона попросила мене зачекати надворі."
+            },
+            {
+              "label": "Очікування, порада",
+              "formula": "S + expect / advise / encourage + O + to V",
+              "exampleEn": "Nobody expected him to win.",
+              "exampleTranslation": "Ніхто не очікував, що він переможе."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + V + O + not to V",
+              "exampleEn": "The doctor told me not to lift anything heavy.",
+              "exampleTranslation": "Лікар сказав мені не піднімати нічого важкого."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Так само поводяться allow, persuade, remind, warn, invite, force, need: Can you remind me to call Anna? Зверніть увагу на позицію **not**: воно стоїть перед to."
+        }
+      ]
+    },
+    {
+      "heading": "Make і let + V без to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після **make** (змушувати) і **let** (дозволяти) інфінітив ставиться без частки to. Це одне з небагатьох місць, де to не потрібне."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Змусити",
+              "formula": "S + make + O + V",
+              "exampleEn": "My boss made me redo the whole report.",
+              "exampleTranslation": "Керівник змусив мене переробити весь звіт."
+            },
+            {
+              "label": "Дозволити",
+              "formula": "S + let + O + V",
+              "exampleEn": "My parents never let me stay out late.",
+              "exampleTranslation": "Батьки ніколи не дозволяли мені гуляти допізна."
+            },
+            {
+              "label": "Допомогти (to за бажанням)",
+              "formula": "S + help + O + (to) V",
+              "exampleEn": "Could you help me carry these boxes?",
+              "exampleTranslation": "Допоможеш мені донести ці коробки?"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Актив у пасив: що відбувається з to",
+          "items": [
+            {
+              "from": "They made him sign the document.",
+              "to": "He was made to sign the document.",
+              "note": "У пасиві після make частка to повертається."
+            },
+            {
+              "from": "They let us leave early.",
+              "to": "We were allowed to leave early.",
+              "note": "Let у пасиві не вживається, замість нього be allowed to."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Схожі за значенням дієслова force і allow потребують to: They forced him **to** sign, They allowed us **to** leave. Без to працюють лише make, let (і за бажанням help)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I want that you help me.",
+      "right": "I want you to help me.",
+      "explanation": "Українське «хочу, щоб ти...» не перекладається через that. Після want уживається додаток + to + V."
+    },
+    {
+      "wrong": "He made me to apologise.",
+      "right": "He made me apologise.",
+      "explanation": "Після make в активному стані інфінітив без to. To з'являється лише в пасиві: I was made to apologise."
+    },
+    {
+      "wrong": "Let me to explain.",
+      "right": "Let me explain.",
+      "explanation": "Let завжди вимагає інфінітива без to."
+    },
+    {
+      "wrong": "I stopped to smoke last year.",
+      "right": "I stopped smoking last year.",
+      "explanation": "«Кинути курити» означає припинити дію, потрібне -ing. Stopped to smoke означає «зупинився, щоб покурити»."
+    },
+    {
+      "wrong": "I remember to visit this museum as a child.",
+      "right": "I remember visiting this museum as a child.",
+      "explanation": "Спогад про минуле передається через remember + -ing. Remember to visit означає «не забути відвідати»."
+    },
+    {
+      "wrong": "My car needs to wash.",
+      "right": "My car needs washing. / My car needs to be washed.",
+      "explanation": "Машина сама себе не миє, тому потрібне пасивне значення: needs + -ing або needs to be + V3."
+    }
+  ],
+  "related": [
+    "verb_patterns_basic",
+    "causative",
+    "passive_voice_advanced",
+    "reported_speech"
+  ]
+}

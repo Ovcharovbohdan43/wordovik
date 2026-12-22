@@ -1,0 +1,396 @@
+{
+  "localName": "Артикли: a/an, the и нулевой артикль",
+  "summary": "В русском и украинском языках артиклей нет, а в английском они стоят почти перед каждым существительным. Артикль a/an говорит «какой-то, один из многих», артикль the говорит «тот самый, понятно какой». Иногда артикль не нужен совсем: это нулевой артикль.",
+  "sections": [
+    {
+      "heading": "Три варианта: a/an, the, ничего",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Перед существительным в английском обычно стоит маленькое слово: **a/an** или **the**. Иногда там нет ничего, это называют **нулевым артиклем**."
+        },
+        {
+          "type": "table",
+          "caption": "Краткий обзор",
+          "headers": [
+            "Артикль",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "a / an",
+              "один, какой-то, любой",
+              "a cat, an apple"
+            ],
+            [
+              "the",
+              "тот самый, известный",
+              "the cat, the sun"
+            ],
+            [
+              "(нет артикля)",
+              "вообще, в целом; много или нельзя посчитать",
+              "cats, water, tea"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**a/an** ставим только перед одним предметом, который можно посчитать: a book, an egg. Перед словами во множественном числе (books) и перед неисчисляемыми (water) его нет."
+        }
+      ]
+    },
+    {
+      "heading": "A или an: решает звук",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если слово начинается с **гласного звука**, пишем **an**. Если с согласного звука, пишем **a**. Важна не буква, а то, как слово звучит."
+        },
+        {
+          "type": "table",
+          "caption": "Буква и звук",
+          "headers": [
+            "Слово",
+            "Первый звук",
+            "Артикль"
+          ],
+          "rows": [
+            [
+              "apple, egg, orange",
+              "гласный",
+              "an apple, an egg"
+            ],
+            [
+              "book, dog, car",
+              "согласный",
+              "a book, a dog"
+            ],
+            [
+              "hour, honest",
+              "гласный (h не читается)",
+              "an hour, an honest man"
+            ],
+            [
+              "university, uniform",
+              "согласный [j] (ю)",
+              "a university, a uniform"
+            ],
+            [
+              "European",
+              "согласный [j] (ю)",
+              "a European city"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Произнесите слово вслух. Слышите в начале «а, э, о, и»? Ставьте **an**. Слышите «ю» или согласный? Ставьте **a**."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Артикль зависит от следующего слова, даже если это прилагательное: an apple, но **a** red apple; a car, но **an** old car."
+        }
+      ]
+    },
+    {
+      "heading": "Первый раз a, потом the",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Когда мы говорим о предмете **впервые**, собеседник ещё не знает, какой он. Ставим **a/an**. Когда предмет уже упоминали, ставим **the**: теперь понятно, о каком речь."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I have a dog and a cat. The dog is black.",
+              "translation": "У меня есть собака и кошка. Собака чёрная."
+            },
+            {
+              "en": "I bought a book. The book is very good.",
+              "translation": "Я купил книгу. Книга очень хорошая."
+            },
+            {
+              "en": "There is a man at the door.",
+              "translation": "У двери стоит какой-то мужчина."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**the** ставим и тогда, когда обоим понятно, о чём речь, даже без первого упоминания: в комнате одна дверь, в доме одна кухня."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Please close the door.",
+              "translation": "Закрой, пожалуйста, дверь."
+            },
+            {
+              "en": "Mum is in the kitchen.",
+              "translation": "Мама на кухне."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**a** похоже на «один, какой-то», **the** похоже на «этот, тот самый»."
+        }
+      ]
+    },
+    {
+      "heading": "The для единственных в мире вещей",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если предмет **один на всех**, ставим **the**: все знают, о каком речь."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The sun is hot.",
+              "translation": "Солнце горячее."
+            },
+            {
+              "en": "Look at the moon!",
+              "translation": "Посмотри на луну!"
+            },
+            {
+              "en": "I like the sea.",
+              "translation": "Я люблю море."
+            },
+            {
+              "en": "He works on the internet.",
+              "translation": "Он работает в интернете."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Так же говорят: the sky, the world, the earth, the first, the best."
+        }
+      ]
+    },
+    {
+      "heading": "Нулевой артикль",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Артикль **не нужен**, когда мы говорим о чём-то **вообще**, а не о конкретных предметах. Это касается множественного числа и неисчисляемых слов."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I like cats.",
+              "translation": "Я люблю кошек (вообще)."
+            },
+            {
+              "en": "Water is important.",
+              "translation": "Вода важна."
+            },
+            {
+              "en": "Children like ice cream.",
+              "translation": "Дети любят мороженое."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Без артикля обычно говорят о...",
+          "headers": [
+            "Что",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "приёмы пищи",
+              "have breakfast, at lunch, after dinner"
+            ],
+            [
+              "языки",
+              "I speak English. She learns French."
+            ],
+            [
+              "виды спорта и игры",
+              "play football, play tennis, play chess"
+            ],
+            [
+              "большинство стран и городов",
+              "in France, from Ukraine, to London"
+            ],
+            [
+              "имена",
+              "Anna, Mr Brown"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Некоторые страны всё же идут с **the**: the USA, the UK, the Netherlands. Обычно это названия со словами states, kingdom или во множественном числе."
+        }
+      ]
+    },
+    {
+      "heading": "Устойчивые выражения",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Многие частые выражения нужно просто запомнить. Чаще всего в них **нет артикля**."
+        },
+        {
+          "type": "table",
+          "caption": "Запомните целиком",
+          "headers": [
+            "Выражение",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "go to school / at school",
+              "ходить в школу / в школе"
+            ],
+            [
+              "go to work / at work",
+              "идти на работу / на работе"
+            ],
+            [
+              "go to bed",
+              "ложиться спать"
+            ],
+            [
+              "at home / go home",
+              "дома / идти домой"
+            ],
+            [
+              "by bus, by car, by train",
+              "на автобусе, на машине, на поезде"
+            ],
+            [
+              "on foot",
+              "пешком"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Говорим **go home** без to и без артикля: I go home at six. Но: go to **the** shop, go to **the** park, go to **the** cinema."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I go to work by bus.",
+              "translation": "Я езжу на работу на автобусе."
+            },
+            {
+              "en": "She is at home now.",
+              "translation": "Она сейчас дома."
+            },
+            {
+              "en": "We have dinner at seven.",
+              "translation": "Мы ужинаем в семь."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать артикль",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какой артикль поставить?",
+          "steps": [
+            {
+              "condition": "Это имя, язык, спорт, приём пищи, страна или город?",
+              "result": "без артикля",
+              "exampleEn": "I play tennis in Kyiv."
+            },
+            {
+              "condition": "Предмет один в мире или уже понятно, какой?",
+              "result": "the",
+              "exampleEn": "The sun is bright."
+            },
+            {
+              "condition": "Предмет уже упоминали?",
+              "result": "the",
+              "exampleEn": "I see a bird. The bird is small."
+            },
+            {
+              "condition": "Один исчисляемый предмет, впервые, какой-то?",
+              "result": "a / an",
+              "exampleEn": "I want an apple."
+            },
+            {
+              "condition": "Множественное число или неисчисляемое, в общем смысле?",
+              "result": "без артикля",
+              "exampleEn": "I like apples and milk."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Профессии тоже идут с **a/an**: I am a teacher. She is an engineer."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I am teacher.",
+      "right": "I am a teacher.",
+      "explanation": "В русском «Я учитель» без артикля, но в английском перед одним исчисляемым предметом и профессией нужен a/an."
+    },
+    {
+      "wrong": "I have car.",
+      "right": "I have a car.",
+      "explanation": "Исчисляемое существительное в единственном числе не может стоять одно: нужен a, the или my/this."
+    },
+    {
+      "wrong": "I like the music.",
+      "right": "I like music.",
+      "explanation": "Когда говорим о чём-то вообще, артикль не нужен. The music значит «эта конкретная музыка»."
+    },
+    {
+      "wrong": "Sun is hot.",
+      "right": "The sun is hot.",
+      "explanation": "Солнце одно в мире, поэтому нужен the."
+    },
+    {
+      "wrong": "I speak the English.",
+      "right": "I speak English.",
+      "explanation": "С названиями языков артикль не ставим."
+    },
+    {
+      "wrong": "I wait for a hour.",
+      "right": "I wait for an hour.",
+      "explanation": "В слове hour буква h не читается, слово начинается с гласного звука, поэтому an."
+    }
+  ],
+  "related": [
+    "nouns_plural_countable",
+    "there_is_there_are",
+    "to_be",
+    "articles_advanced"
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "localName": "Вопросительные слова",
+  "summary": "Вопросительные слова (What, Where, When, Who и другие) помогают задать вопрос и узнать конкретную информацию: что, где, когда, кто, почему. Главное правило: вопросительное слово стоит в начале, а после него идёт глагол be или вспомогательный do/does, и только потом подлежащее.",
+  "sections": [
+    {
+      "heading": "Основные вопросительные слова",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Вопросительные слова и их значение",
+          "headers": [
+            "Слово",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "What",
+              "что, какой",
+              "What is your name?"
+            ],
+            [
+              "Where",
+              "где, куда",
+              "Where do you live?"
+            ],
+            [
+              "When",
+              "когда",
+              "When is your birthday?"
+            ],
+            [
+              "Who",
+              "кто",
+              "Who is that man?"
+            ],
+            [
+              "Why",
+              "почему, зачем",
+              "Why are you sad?"
+            ],
+            [
+              "How",
+              "как",
+              "How are you?"
+            ],
+            [
+              "Which",
+              "который, какой (из нескольких)",
+              "Which bag is yours?"
+            ],
+            [
+              "Whose",
+              "чей",
+              "Whose phone is this?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Почти все вопросительные слова начинаются на **wh-**, поэтому такие вопросы называют **wh-questions**. Исключение: **How**, но в нём тоже есть буквы w и h."
+        }
+      ]
+    },
+    {
+      "heading": "Вопросы с глаголом be",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если в предложении есть **am / is / are**, вопрос строится просто: вопросительное слово, затем be, затем подлежащее. Никакого do не нужно."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Вопрос с be",
+              "formula": "Wh-word + am/is/are + S + ...?",
+              "exampleEn": "Where is my key?",
+              "exampleTranslation": "Где мой ключ?"
+            },
+            {
+              "label": "Вопрос с be (множественное число)",
+              "formula": "Wh-word + are + S + ...?",
+              "exampleEn": "Why are they late?",
+              "exampleTranslation": "Почему они опаздывают?"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Утверждение в вопрос с be",
+          "items": [
+            {
+              "from": "She is at home.",
+              "to": "Where is she?",
+              "note": "is встаёт перед she"
+            },
+            {
+              "from": "You are tired.",
+              "to": "Why are you tired?",
+              "note": "are встаёт перед you"
+            },
+            {
+              "from": "The party is on Friday.",
+              "to": "When is the party?",
+              "note": "is встаёт перед the party"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Вопросы с do / does",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если в предложении обычный глагол (live, work, like), нужен помощник **do** или **does**. Он стоит после вопросительного слова, а основной глагол идёт в начальной форме, без -s."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "I, you, we, they",
+              "formula": "Wh-word + do + S + V + ...?",
+              "exampleEn": "What do you like?",
+              "exampleTranslation": "Что тебе нравится?"
+            },
+            {
+              "label": "he, she, it",
+              "formula": "Wh-word + does + S + V + ...?",
+              "exampleEn": "Where does he work?",
+              "exampleTranslation": "Где он работает?"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Утверждение в вопрос с do/does",
+          "items": [
+            {
+              "from": "They live in Kyiv.",
+              "to": "Where do they live?",
+              "note": "добавили do"
+            },
+            {
+              "from": "She works in a bank.",
+              "to": "Where does she work?",
+              "note": "does забрал -s у глагола: work, а не works"
+            },
+            {
+              "from": "He gets up at seven.",
+              "to": "When does he get up?",
+              "note": "does + get up"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После **does** глагол без окончания -s: Where does she **live**? (не lives)."
+        }
+      ]
+    },
+    {
+      "heading": "Be или do? Как выбрать",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какой помощник нужен в вопросе?",
+          "steps": [
+            {
+              "condition": "В предложении есть am / is / are (без другого глагола)",
+              "result": "Wh-word + am/is/are + S",
+              "exampleEn": "How old is your sister?"
+            },
+            {
+              "condition": "Обычный глагол, подлежащее I, you, we, they",
+              "result": "Wh-word + do + S + V",
+              "exampleEn": "What time do you start work?"
+            },
+            {
+              "condition": "Обычный глагол, подлежащее he, she, it",
+              "result": "Wh-word + does + S + V",
+              "exampleEn": "What does your brother do?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How much, how many, how old, how long, how often",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Слово **How** часто соединяется с другим словом, и получается новый вопрос."
+        },
+        {
+          "type": "table",
+          "caption": "Сочетания с How",
+          "headers": [
+            "Вопрос",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "How much",
+              "сколько (неисчисляемое, цена)",
+              "How much is this coat?"
+            ],
+            [
+              "How many",
+              "сколько (то, что можно посчитать)",
+              "How many children do you have?"
+            ],
+            [
+              "How old",
+              "сколько лет",
+              "How old are you?"
+            ],
+            [
+              "How long",
+              "как долго, какой длины",
+              "How long is the film?"
+            ],
+            [
+              "How often",
+              "как часто",
+              "How often do you go to the gym?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**How many** + существительное во множественном числе (books, people). **How much** + неисчисляемое (water, money, time) или вопрос о цене."
+        }
+      ]
+    },
+    {
+      "heading": "What или Which, Who или Whose",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**What** используем, когда выбор широкий или не ограничен. **Which** используем, когда выбираем из небольшого числа вариантов, которые видим или знаем."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "What music do you like?",
+              "translation": "Какую музыку ты любишь?"
+            },
+            {
+              "en": "Which colour do you want, red or blue?",
+              "translation": "Какой цвет ты хочешь, красный или синий?"
+            },
+            {
+              "en": "Who is your teacher?",
+              "translation": "Кто твой учитель?"
+            },
+            {
+              "en": "Whose bag is this?",
+              "translation": "Чья это сумка?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не путайте **Whose** (чей) и **Who's** (= who is, кто). Звучат одинаково, но значат разное."
+        }
+      ]
+    },
+    {
+      "heading": "Why и because",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "На вопрос с **Why** обычно отвечаем с **because** (потому что). В разговоре можно ответить коротко, начиная прямо с because."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Why are you tired? Because I work a lot.",
+              "translation": "Почему ты устал? Потому что я много работаю."
+            },
+            {
+              "en": "Why do you learn English? Because I need it for my job.",
+              "translation": "Зачем ты учишь английский? Потому что он нужен мне для работы."
+            },
+            {
+              "en": "Why is she happy? Because it's her birthday.",
+              "translation": "Почему она счастлива? Потому что у неё день рождения."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Where you live?",
+      "right": "Where do you live?",
+      "explanation": "В русском вопрос строится интонацией, а в английском с обычным глаголом нужен помощник do/does."
+    },
+    {
+      "wrong": "Where she works?",
+      "right": "Where does she work?",
+      "explanation": "С he/she/it нужен does, а глагол теряет окончание -s."
+    },
+    {
+      "wrong": "Where does she lives?",
+      "right": "Where does she live?",
+      "explanation": "Окончание -s уже есть в does, второй раз его не ставят."
+    },
+    {
+      "wrong": "Where you are?",
+      "right": "Where are you?",
+      "explanation": "В вопросе с be глагол am/is/are стоит перед подлежащим, а не после него."
+    },
+    {
+      "wrong": "How many money do you have?",
+      "right": "How much money do you have?",
+      "explanation": "Money неисчисляемое, поэтому How much, хотя по-русски в обоих случаях «сколько»."
+    },
+    {
+      "wrong": "How old do you have?",
+      "right": "How old are you?",
+      "explanation": "О возрасте спрашивают с глаголом be: дословно «насколько ты старый», а не «сколько лет имеешь»."
+    }
+  ],
+  "related": [
+    "to_be",
+    "present_simple",
+    "word_order",
+    "subject_object_questions"
+  ]
+}

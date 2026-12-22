@@ -1,0 +1,301 @@
+{
+  "localName": "Дієслово + -ing чи to + інфінітив (основи)",
+  "summary": "Коли після одного дієслова йде інше, друге дієслово в англійській має форму **-ing** (enjoy reading) або **to + V** (want to read). Яку форму обрати, залежить від першого дієслова, тому такі сполучення краще запам'ятовувати парами. Тут зібрано найуживаніші дієслова для повсякденного мовлення.",
+  "sections": [
+    {
+      "heading": "Два дієслова поспіль: у чому проблема",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В українській після дієслова зазвичай стоїть інфінітив: «хочу читати», «люблю читати». В англійській друге дієслово буває у двох формах: **V-ing** або **to + V**. Форма залежить від першого дієслова, а не від змісту."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Дієслово + -ing",
+              "formula": "S + enjoy / finish / mind + V-ing",
+              "exampleEn": "I enjoy cooking.",
+              "exampleTranslation": "Мені подобається готувати."
+            },
+            {
+              "label": "Дієслово + to-інфінітив",
+              "formula": "S + want / need / decide + to + V",
+              "exampleEn": "I want to cook dinner tonight.",
+              "exampleTranslation": "Я хочу приготувати вечерю сьогодні ввечері."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Дієслова, після яких іде -ing",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Поширені дієслова + V-ing",
+          "headers": [
+            "Дієслово",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "enjoy",
+              "отримувати задоволення",
+              "She enjoys swimming."
+            ],
+            [
+              "finish",
+              "закінчувати",
+              "I finished reading the book."
+            ],
+            [
+              "mind",
+              "заперечувати (у питаннях і запереченнях)",
+              "Do you mind waiting?"
+            ],
+            [
+              "like / love",
+              "подобатися / любити",
+              "I love dancing."
+            ],
+            [
+              "hate",
+              "ненавидіти",
+              "He hates getting up early."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We finished painting the kitchen yesterday.",
+              "translation": "Ми вчора закінчили фарбувати кухню."
+            },
+            {
+              "en": "Would you mind opening the window?",
+              "translation": "Чи не могли б ви відчинити вікно?"
+            },
+            {
+              "en": "I don't mind working on Saturdays.",
+              "translation": "Я не проти працювати по суботах."
+            },
+            {
+              "en": "My kids hate doing homework.",
+              "translation": "Мої діти терпіти не можуть робити домашнє завдання."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Після **like, love, hate** можна сказати і **to + V**: I like swimming = I like to swim. На рівні A2 сміливо вживайте **-ing**, це найприродніший варіант для захоплень і звичок."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Правопис -ing: make → making (німе e зникає), swim → swimming (приголосна подвоюється після короткої наголошеної голосної), play → playing (без змін)."
+        }
+      ]
+    },
+    {
+      "heading": "Дієслова, після яких іде to + інфінітив",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Поширені дієслова + to + V",
+          "headers": [
+            "Дієслово",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "want",
+              "хотіти",
+              "I want to learn French."
+            ],
+            [
+              "need",
+              "потребувати, треба",
+              "You need to sleep more."
+            ],
+            [
+              "decide",
+              "вирішити",
+              "They decided to move to Kyiv."
+            ],
+            [
+              "hope",
+              "сподіватися",
+              "We hope to see you soon."
+            ],
+            [
+              "plan",
+              "планувати",
+              "She plans to buy a car."
+            ],
+            [
+              "would like",
+              "хотів би (ввічливо)",
+              "I'd like to order, please."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Багато з цих дієслів дивляться **у майбутнє**: хочу, сподіваюся, планую, вирішив зробити. Дія ще не відбулася, тому потрібне **to**, як стрілка вперед."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I need to call my mum.",
+              "translation": "Мені треба зателефонувати мамі."
+            },
+            {
+              "en": "We decided to stay at home.",
+              "translation": "Ми вирішили залишитися вдома."
+            },
+            {
+              "en": "He doesn't want to go to the party.",
+              "translation": "Він не хоче йти на вечірку."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Would like to чи like -ing?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**I like swimming** означає «мені подобається плавати» взагалі, завжди. **I'd like to swim** означає «я хотів би поплавати» зараз або в конкретній ситуації. Це ввічлива заміна want."
+        },
+        {
+          "type": "steps",
+          "title": "Like чи would like?",
+          "steps": [
+            {
+              "condition": "Говорите про захоплення, звичку, загальне ставлення",
+              "result": "like + V-ing",
+              "exampleEn": "I like reading detective stories."
+            },
+            {
+              "condition": "Хочете щось зробити зараз або конкретного разу",
+              "result": "would like + to + V",
+              "exampleEn": "I'd like to read this book."
+            },
+            {
+              "condition": "Ввічливо пропонуєте щось співрозмовникові",
+              "result": "Would you like + to + V?",
+              "exampleEn": "Would you like to come with us?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після **would like** завжди **to + V**, ніколи не -ing. Неправильно: I'd like going. Правильно: I'd like to go."
+        }
+      ]
+    },
+    {
+      "heading": "-ing після прийменників",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо після прийменника (about, of, at, in, for, without, before, after) іде дієслово, воно завжди у формі **-ing**. Після прийменника to-інфінітив не вживається."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Прикметник + прийменник",
+              "formula": "S + be + good at / interested in / afraid of + V-ing",
+              "exampleEn": "She's good at drawing.",
+              "exampleTranslation": "Вона добре малює."
+            },
+            {
+              "label": "Дієслово + прийменник",
+              "formula": "S + think about / talk about + V-ing",
+              "exampleEn": "We're thinking about buying a flat.",
+              "exampleTranslation": "Ми думаємо про купівлю квартири."
+            },
+            {
+              "label": "Before / after / without",
+              "formula": "before / after / without + V-ing",
+              "exampleEn": "Wash your hands before eating.",
+              "exampleTranslation": "Мий руки перед їжею."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'm interested in learning Spanish.",
+              "translation": "Мені цікаво вивчити іспанську."
+            },
+            {
+              "en": "He left without saying goodbye.",
+              "translation": "Він пішов, не попрощавшись."
+            },
+            {
+              "en": "Thank you for helping me.",
+              "translation": "Дякую, що допоміг мені."
+            },
+            {
+              "en": "How about going to the cinema?",
+              "translation": "Може, сходимо в кіно?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I enjoy to read books.",
+      "right": "I enjoy reading books.",
+      "explanation": "Після **enjoy** тільки -ing. Українське «люблю читати» з інфінітивом збиває з пантелику."
+    },
+    {
+      "wrong": "I want going home.",
+      "right": "I want to go home.",
+      "explanation": "Після **want** потрібно to + V."
+    },
+    {
+      "wrong": "I'd like going to the beach today.",
+      "right": "I'd like to go to the beach today.",
+      "explanation": "Після **would like** завжди to + інфінітив."
+    },
+    {
+      "wrong": "She is good at cook.",
+      "right": "She is good at cooking.",
+      "explanation": "Після прийменника дієслово вживається у формі -ing."
+    },
+    {
+      "wrong": "Thank you for help me.",
+      "right": "Thank you for helping me.",
+      "explanation": "В українському «дякую, що допоміг» є підрядне речення, а в англійській після **for** потрібно -ing."
+    },
+    {
+      "wrong": "I need go to the bank.",
+      "right": "I need to go to the bank.",
+      "explanation": "Частку **to** не можна пропускати після need, want, decide."
+    }
+  ],
+  "related": [
+    "verb_patterns_advanced",
+    "present_simple",
+    "be_going_to",
+    "prepositions_place_time"
+  ]
+}

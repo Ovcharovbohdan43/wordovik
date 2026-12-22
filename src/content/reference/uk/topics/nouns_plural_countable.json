@@ -1,0 +1,428 @@
+{
+  "localName": "Іменники: множина, злічувані та незлічувані",
+  "summary": "В англійській майже всі іменники в множині отримують закінчення **-s**, але є правила написання, вимови й кілька слів-винятків. Крім того, одні іменники можна порахувати (one apple, two apples), а інші не можна (water, money). Для них використовують одиниці виміру: a bottle of water, a piece of advice.",
+  "sections": [
+    {
+      "heading": "Звичайна множина: -s і -es",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Щоб сказати «багато», до іменника зазвичай додають **-s**: one book, two books. Якщо слово закінчується на s, ss, sh, ch, x, z, додають **-es**, бо так легше вимовити."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Більшість слів",
+              "formula": "noun + s",
+              "exampleEn": "I have two cats.",
+              "exampleTranslation": "У мене дві кішки."
+            },
+            {
+              "label": "Після s, ss, sh, ch, x, z",
+              "formula": "noun + es",
+              "exampleEn": "There are three boxes on the table.",
+              "exampleTranslation": "На столі три коробки."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Правила написання",
+          "headers": [
+            "Слово закінчується на",
+            "Що робимо",
+            "Приклади"
+          ],
+          "rows": [
+            [
+              "більшість літер",
+              "+ s",
+              "book → books, car → cars"
+            ],
+            [
+              "s, ss, sh, ch, x, z",
+              "+ es",
+              "bus → buses, dish → dishes, watch → watches"
+            ],
+            [
+              "приголосний + y",
+              "y → ies",
+              "city → cities, baby → babies"
+            ],
+            [
+              "голосний + y",
+              "+ s",
+              "boy → boys, day → days"
+            ],
+            [
+              "f / fe",
+              "→ ves",
+              "leaf → leaves, knife → knives, wife → wives"
+            ],
+            [
+              "o (деякі слова)",
+              "+ es",
+              "potato → potatoes, tomato → tomatoes"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Є винятки: roof → roofs, photo → photos, piano → pianos. Якщо маєте сумнів, перевірте слово в словнику."
+        }
+      ]
+    },
+    {
+      "heading": "Як вимовляти закінчення: /s/, /z/, /ɪz/",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Закінчення пишеться однаково, але звучить по-різному. Усе залежить від останнього звука слова."
+        },
+        {
+          "type": "table",
+          "caption": "Три варіанти вимови",
+          "headers": [
+            "Звук",
+            "Коли",
+            "Приклади"
+          ],
+          "rows": [
+            [
+              "/s/",
+              "після глухих звуків /p/, /t/, /k/, /f/",
+              "cups, cats, books, chiefs"
+            ],
+            [
+              "/z/",
+              "після дзвінких звуків і голосних",
+              "dogs, pens, days, trees"
+            ],
+            [
+              "/ɪz/",
+              "після /s/, /z/, /ʃ/, /tʃ/, /dʒ/",
+              "buses, boxes, watches, pages"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Склад **/ɪz/** додається, коли слово саме закінчується на шиплячий чи свистячий звук. Порівняйте: page (один склад), pages (два склади)."
+        }
+      ]
+    },
+    {
+      "heading": "Неправильна множина",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Деякі вживані слова змінюються по-особливому. Їх треба просто запам'ятати."
+        },
+        {
+          "type": "table",
+          "caption": "Найпотрібніші винятки",
+          "headers": [
+            "Один",
+            "Багато",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "man",
+              "men",
+              "чоловік, чоловіки"
+            ],
+            [
+              "woman",
+              "women",
+              "жінка, жінки"
+            ],
+            [
+              "child",
+              "children",
+              "дитина, діти"
+            ],
+            [
+              "person",
+              "people",
+              "людина, люди"
+            ],
+            [
+              "tooth",
+              "teeth",
+              "зуб, зуби"
+            ],
+            [
+              "foot",
+              "feet",
+              "ступня, ступні"
+            ],
+            [
+              "mouse",
+              "mice",
+              "миша, миші"
+            ],
+            [
+              "sheep",
+              "sheep",
+              "вівця, вівці"
+            ],
+            [
+              "fish",
+              "fish",
+              "риба, риби"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She has two children.",
+              "translation": "У неї двоє дітей."
+            },
+            {
+              "en": "There are five people in the room.",
+              "translation": "У кімнаті п'ятеро людей."
+            },
+            {
+              "en": "I can see ten sheep.",
+              "translation": "Я бачу десять овець."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "У слові **women** перший склад звучить як /ɪ/: /ˈwɪmɪn/. А **people** вже означає «люди», тому peoples не кажуть."
+        }
+      ]
+    },
+    {
+      "heading": "Злічувані та незлічувані іменники",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Злічувані** (countable) можна порахувати: an apple, two apples. **Незлічувані** (uncountable) порахувати не можна: water, money, music. Вони не мають форми з -s, і з ними не можна вживати a/an."
+        },
+        {
+          "type": "table",
+          "caption": "Порівняння",
+          "headers": [
+            "",
+            "Countable",
+            "Uncountable"
+          ],
+          "rows": [
+            [
+              "Приклади",
+              "apple, chair, idea, dollar",
+              "water, money, advice, information, furniture, bread"
+            ],
+            [
+              "a / an",
+              "an apple",
+              "не можна: water, а не a water"
+            ],
+            [
+              "Множина",
+              "apples",
+              "немає: money, а не moneys"
+            ],
+            [
+              "Дієслово",
+              "The apples are fresh.",
+              "The water is cold."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Українські «гроші», «поради», «меблі» не збігаються з англійськими. **money, advice, information, furniture, news, hair** незлічувані, і дієслово після них стоїть в однині: The money is on the table."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Money isn't everything.",
+              "translation": "Гроші не головне."
+            },
+            {
+              "en": "Thank you for the information.",
+              "translation": "Дякую за інформацію."
+            },
+            {
+              "en": "The furniture in this room is new.",
+              "translation": "Меблі в цій кімнаті нові."
+            },
+            {
+              "en": "Your hair is beautiful.",
+              "translation": "У тебе гарне волосся."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Як порахувати незлічуване: a piece of, a bottle of",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо треба порахувати незлічуване, використовуйте слово-одиницю: пляшка, чашка, шматок. У множину ставиться **одиниця**, а не саме слово."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Одна порція",
+              "formula": "a + unit + of + noun",
+              "exampleEn": "Can I have a cup of tea?",
+              "exampleTranslation": "Можна мені чашку чаю?"
+            },
+            {
+              "label": "Кілька порцій",
+              "formula": "number + units + of + noun",
+              "exampleEn": "I buy two bottles of water every day.",
+              "exampleTranslation": "Я щодня купую дві пляшки води."
+            },
+            {
+              "label": "Порада, інформація, меблі",
+              "formula": "a piece of + noun",
+              "exampleEn": "He gave me a good piece of advice.",
+              "exampleTranslation": "Він дав мені добру пораду."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Поширені одиниці",
+          "headers": [
+            "Одиниця",
+            "З чим",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "a bottle of",
+              "water, milk, juice",
+              "пляшка"
+            ],
+            [
+              "a cup of",
+              "tea, coffee",
+              "чашка"
+            ],
+            [
+              "a glass of",
+              "water, milk, juice",
+              "склянка"
+            ],
+            [
+              "a piece of",
+              "advice, information, furniture, cake",
+              "штука, шматок (часто не перекладається)"
+            ],
+            [
+              "a slice of",
+              "bread, pizza, cheese",
+              "скибка, шматочок"
+            ],
+            [
+              "a loaf of",
+              "bread",
+              "буханка, хлібина"
+            ],
+            [
+              "a kilo of",
+              "rice, sugar, apples",
+              "кілограм"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати форму",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Чи можна сказати a/an або додати -s?",
+          "steps": [
+            {
+              "condition": "Предмет можна порахувати, і він один",
+              "result": "a / an + noun",
+              "exampleEn": "I have a car."
+            },
+            {
+              "condition": "Предмет можна порахувати, і їх кілька",
+              "result": "noun + s / es (або особлива форма)",
+              "exampleEn": "I have two cars."
+            },
+            {
+              "condition": "Предмет не можна порахувати (рідина, гроші, інформація)",
+              "result": "noun без a/an і без -s",
+              "exampleEn": "I need water."
+            },
+            {
+              "condition": "Треба порахувати незлічуване",
+              "result": "a bottle of / a piece of + noun",
+              "exampleEn": "I need a bottle of water."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запитайте себе: чи можна сказати «один, два, три»? Одна вода, дві води: дивно. Отже, **water** незлічуване."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Can you give me some informations?",
+      "right": "Can you give me some information?",
+      "explanation": "Information незлічуване, закінчення -s у нього немає, хоча українською буває «відомості» в множині."
+    },
+    {
+      "wrong": "She gave me a good advice.",
+      "right": "She gave me some good advice. / She gave me a good piece of advice.",
+      "explanation": "Advice незлічуване: не можна a advice чи advices. Одна порада: a piece of advice."
+    },
+    {
+      "wrong": "The money are on the table.",
+      "right": "The money is on the table.",
+      "explanation": "Українською «гроші» вживаються в множині, а money в англійській незлічуване, тому дієслово is."
+    },
+    {
+      "wrong": "We bought new furnitures.",
+      "right": "We bought new furniture.",
+      "explanation": "Furniture завжди без -s. Щоб порахувати: a piece of furniture, two pieces of furniture."
+    },
+    {
+      "wrong": "I have two childs.",
+      "right": "I have two children.",
+      "explanation": "Child має особливу форму множини: children. Так само man/men, person/people."
+    },
+    {
+      "wrong": "I have three book.",
+      "right": "I have three books.",
+      "explanation": "Після числа, більшого за один, іменник завжди стоїть у множині, навіть якщо число вже показує кількість."
+    }
+  ],
+  "related": [
+    "articles_basics",
+    "quantifiers",
+    "there_is_there_are",
+    "to_be"
+  ]
+}

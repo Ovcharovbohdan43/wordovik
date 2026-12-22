@@ -1,0 +1,163 @@
+{
+  "localName": "Простий минулий час",
+  "summary": "Past Simple описує дію, яка відбулася і завершилася в минулому. Зазвичай зрозуміло або вказано, коли саме це було: учора, торік, п'ять років тому. Це основний час для розповідей про минуле та для переліку подій одна за одною.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + V2",
+      "example": {
+        "en": "I watched a film yesterday.",
+        "translation": "Я вчора дивився фільм."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + did not (didn't) + V",
+      "example": {
+        "en": "She didn't call me last night.",
+        "translation": "Вона не зателефонувала мені вчора ввечері."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Did + S + V?",
+      "example": {
+        "en": "Did you see Tom at the party?",
+        "translation": "Ти бачив Тома на вечірці?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "yesterday",
+      "translation": "учора"
+    },
+    {
+      "en": "last week / last year",
+      "translation": "минулого тижня / торік"
+    },
+    {
+      "en": "two days ago",
+      "translation": "два дні тому"
+    },
+    {
+      "en": "in 2015",
+      "translation": "у 2015 році"
+    },
+    {
+      "en": "last night",
+      "translation": "учора ввечері, минулої ночі"
+    },
+    {
+      "en": "when I was a child",
+      "translation": "коли я був дитиною"
+    },
+    {
+      "en": "the other day",
+      "translation": "нещодавно, цими днями"
+    },
+    {
+      "en": "then",
+      "translation": "потім, тоді"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Завершена дія в певний момент минулого",
+      "description": "Дія відбулася і завершилася в минулому, а час відомий або вказаний.",
+      "examples": [
+        {
+          "en": "We moved to Kyiv in 2018.",
+          "translation": "Ми переїхали до Києва у 2018 році."
+        },
+        {
+          "en": "He bought a new phone last week.",
+          "translation": "Він купив новий телефон минулого тижня."
+        }
+      ]
+    },
+    {
+      "title": "Послідовність дій у минулому",
+      "description": "Кілька дій, що відбувалися одна за одною. Саме так зазвичай розповідають історії.",
+      "examples": [
+        {
+          "en": "I got up, had a shower and left the house.",
+          "translation": "Я встав, прийняв душ і вийшов з дому."
+        },
+        {
+          "en": "She opened the door, looked around and went in.",
+          "translation": "Вона відчинила двері, озирнулася і зайшла."
+        }
+      ]
+    },
+    {
+      "title": "Звички та регулярні дії в минулому",
+      "description": "Те, що людина робила регулярно в минулому, але тепер уже не робить.",
+      "examples": [
+        {
+          "en": "When I was at school, I played football every day.",
+          "translation": "Коли я навчався в школі, я щодня грав у футбол."
+        },
+        {
+          "en": "My grandmother always baked bread on Sundays.",
+          "translation": "Моя бабуся завжди пекла хліб по неділях."
+        }
+      ]
+    },
+    {
+      "title": "Стани та факти минулого",
+      "description": "Ситуація, яка була правдивою в минулому протягом певного часу, але вже завершилася.",
+      "examples": [
+        {
+          "en": "I lived in Poland for three years.",
+          "translation": "Я жив у Польщі три роки (тепер уже не живу)."
+        },
+        {
+          "en": "She was very shy as a child.",
+          "translation": "У дитинстві вона була дуже сором'язливою."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Did you went to the cinema?",
+      "right": "Did you go to the cinema?",
+      "explanation": "У питанні минулий час уже показує did, тому основне дієслово стоїть у початковій формі (V). В українській мові час видно в самому дієслові, звідси бажання поставити його в минулу форму двічі."
+    },
+    {
+      "wrong": "I didn't saw him.",
+      "right": "I didn't see him.",
+      "explanation": "Після didn't дієслово завжди в початковій формі. Минулий час виражається лише один раз, через did."
+    },
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "explanation": "В українській мові один минулий час, а в англійській, коли вказано завершений час (yesterday, ago, last week), потрібен лише Past Simple, а не Present Perfect."
+    },
+    {
+      "wrong": "Where you were yesterday? / When you came?",
+      "right": "Where were you yesterday? / When did you come?",
+      "explanation": "В українській мові питання можна поставити інтонацією, не змінюючи порядку слів. В англійській потрібен зворотний порядок: was/were перед підметом або допоміжне дієслово did."
+    },
+    {
+      "wrong": "Who did call you?",
+      "right": "Who called you?",
+      "explanation": "Якщо питання стосується підмета (хто? що?), did не потрібне, а дієслово стоїть у формі V2."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_perfect",
+      "explanation": "Past Simple говорить про минуле, відокремлене від теперішнього, часто із зазначенням часу (yesterday, in 2010). Present Perfect пов'язує минуле з теперішнім і не називає точного часу: I lost my keys yesterday (просто факт минулого), але I have lost my keys (ключів немає зараз)."
+    },
+    {
+      "tenseId": "past_continuous",
+      "explanation": "Past Simple описує завершену дію повністю, а Past Continuous показує дію в процесі в певний момент минулого. Часто вони трапляються разом: I was cooking when he called (готував, процес; зателефонував, коротка подія)."
+    },
+    {
+      "tenseId": "past_perfect",
+      "explanation": "Past Perfect показує дію, яка відбулася раніше за іншу минулу дію. Past Simple просто називає події по черзі: When I arrived, the train had left (потяг поїхав до мого приходу)."
+    }
+  ]
+}

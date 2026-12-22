@@ -1,0 +1,185 @@
+{
+  "localName": "Настоящее совершённое время",
+  "summary": "Present Perfect связывает прошлое с настоящим. Действие уже произошло (или началось в прошлом и продолжается до сих пор), но нам важен результат или опыт сейчас, а не точное время. В русском языке такого отдельного времени нет, поэтому обычно переводим прошедшим временем («я сделал», «я уже видел») или настоящим («я живу здесь пять лет»).",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + have/has + V3",
+      "example": {
+        "en": "She has finished her work.",
+        "translation": "Она закончила свою работу."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + have/has + not + V3",
+      "example": {
+        "en": "I haven't seen this film.",
+        "translation": "Я не видел этот фильм."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Have/Has + S + V3?",
+      "example": {
+        "en": "Have you ever been to London?",
+        "translation": "Ты когда-нибудь был в Лондоне?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "already",
+      "translation": "уже"
+    },
+    {
+      "en": "yet",
+      "translation": "уже (в вопросах), ещё (в отрицаниях)"
+    },
+    {
+      "en": "just",
+      "translation": "только что"
+    },
+    {
+      "en": "ever",
+      "translation": "когда-либо, когда-нибудь"
+    },
+    {
+      "en": "never",
+      "translation": "никогда"
+    },
+    {
+      "en": "for two years",
+      "translation": "в течение двух лет"
+    },
+    {
+      "en": "since Monday",
+      "translation": "с понедельника"
+    },
+    {
+      "en": "recently",
+      "translation": "недавно"
+    },
+    {
+      "en": "so far",
+      "translation": "пока что, до сих пор"
+    },
+    {
+      "en": "this week",
+      "translation": "на этой неделе"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Результат важен сейчас",
+      "description": "Действие произошло в прошлом, но его последствия видны или важны в настоящий момент. Когда именно это случилось, не уточняем.",
+      "examples": [
+        {
+          "en": "I have lost my keys.",
+          "translation": "Я потерял ключи (и сейчас их у меня нет)."
+        },
+        {
+          "en": "He has broken his leg.",
+          "translation": "Он сломал ногу (и сейчас она в гипсе)."
+        }
+      ]
+    },
+    {
+      "title": "Жизненный опыт",
+      "description": "Рассказываем, что человек делал или не делал за всю жизнь до сегодняшнего дня. Часто со словами ever, never, twice, many times.",
+      "examples": [
+        {
+          "en": "I have visited Paris twice.",
+          "translation": "Я дважды бывал в Париже."
+        },
+        {
+          "en": "She has never eaten sushi.",
+          "translation": "Она никогда не ела суши."
+        }
+      ]
+    },
+    {
+      "title": "Действие началось в прошлом и продолжается",
+      "description": "С for (сколько времени) и since (с какого момента), особенно с глаголами состояния: know, be, have, live, like. По-русски здесь обычно настоящее время.",
+      "examples": [
+        {
+          "en": "We have known each other for ten years.",
+          "translation": "Мы знакомы десять лет."
+        },
+        {
+          "en": "She has lived here since 2015.",
+          "translation": "Она живёт здесь с 2015 года."
+        }
+      ]
+    },
+    {
+      "title": "Недавние события и новости",
+      "description": "Сообщаем о том, что только что случилось или ещё не случилось. Типичные слова: just, already, yet.",
+      "examples": [
+        {
+          "en": "I have just finished my homework.",
+          "translation": "Я только что закончил домашнее задание."
+        },
+        {
+          "en": "They haven't arrived yet.",
+          "translation": "Они ещё не приехали."
+        }
+      ]
+    },
+    {
+      "title": "Период времени ещё не закончился",
+      "description": "Говорим о периоде, который продолжается: today, this week, this year. Сегодня ещё не закончилось, поэтому используем Present Perfect.",
+      "examples": [
+        {
+          "en": "I have drunk three cups of coffee today.",
+          "translation": "Сегодня я выпил три чашки кофе."
+        },
+        {
+          "en": "We have had a lot of rain this week.",
+          "translation": "На этой неделе было много дождей."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "explanation": "Если указано точное время в прошлом (yesterday, last week, ago, in 2010), нужен Past Simple. По-русски в обоих случаях «видел», поэтому времена легко перепутать."
+    },
+    {
+      "wrong": "I live here for five years.",
+      "right": "I have lived here for five years.",
+      "explanation": "По-русски говорим «живу пять лет» в настоящем времени, но в английском действие, которое длится с прошлого до сейчас, требует Present Perfect."
+    },
+    {
+      "wrong": "I know him since childhood.",
+      "right": "I have known him since childhood.",
+      "explanation": "Со словом since («с какого-то момента») настоящее время не используется. Русское «знаю с детства» переводится через Present Perfect."
+    },
+    {
+      "wrong": "When have you arrived?",
+      "right": "When did you arrive?",
+      "explanation": "Вопрос со словом when спрашивает о точном времени, поэтому нужен Past Simple, а не Present Perfect."
+    },
+    {
+      "wrong": "I have gone to Italy twice.",
+      "right": "I have been to Italy twice.",
+      "explanation": "Русское «был» в смысле «побывал» переводится как have been. Фраза has gone значит «уехал и сейчас там»: He has gone to Italy (он сейчас в Италии)."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "past_simple",
+      "explanation": "Past Simple описывает законченное действие в конкретный момент прошлого (yesterday, in 2020, two days ago). Present Perfect не называет точное время и подчёркивает связь с настоящим: I lost my keys yesterday (рассказ о прошлом) и I have lost my keys (их нет сейчас)."
+    },
+    {
+      "tenseId": "present_perfect_continuous",
+      "explanation": "Present Perfect Continuous подчёркивает процесс и его длительность, а Present Perfect подчёркивает результат или количество: I have been reading this book all day (процесс) и I have read three chapters (результат)."
+    },
+    {
+      "tenseId": "present_simple",
+      "explanation": "Present Simple говорит о том, что есть сейчас или бывает регулярно: I live in Kyiv. Если добавляем, сколько времени это длится (for, since), нужен Present Perfect: I have lived in Kyiv for five years."
+    }
+  ]
+}

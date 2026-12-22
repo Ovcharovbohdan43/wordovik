@@ -1,0 +1,289 @@
+[
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Я сейчас читаю книгу.",
+    "uk": "Я зараз читаю книжку.",
+    "accepted": [
+      "I am reading a book now.",
+      "I'm reading a book right now."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Смотри! Идёт дождь.",
+    "uk": "Дивись! Іде дощ.",
+    "accepted": [
+      "Look! It is raining.",
+      "Look! It's raining."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Тише! Малыш спит.",
+    "uk": "Тихіше! Малюк спить.",
+    "accepted": [
+      "Quiet! The baby is sleeping.",
+      "Be quiet! The baby's sleeping.",
+      "Shh! The baby is sleeping."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Анна сейчас готовит ужин.",
+    "uk": "Анна зараз готує вечерю.",
+    "accepted": [
+      "Anna is cooking dinner now.",
+      "Anna's cooking dinner now.",
+      "Anna is making dinner right now."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Мы сейчас смотрим фильм.",
+    "uk": "Ми зараз дивимося фільм.",
+    "accepted": [
+      "We are watching a film now.",
+      "We're watching a movie now.",
+      "We're watching a film right now."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Они сейчас играют в футбол в парке.",
+    "uk": "Вони зараз грають у футбол у парку.",
+    "accepted": [
+      "They are playing football in the park now.",
+      "They're playing soccer in the park now."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Ты сейчас меня слушаешь?",
+    "uk": "Ти зараз мене слухаєш?",
+    "accepted": [
+      "Are you listening to me now?",
+      "Are you listening to me right now?"
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Том сейчас не работает, он отдыхает.",
+    "uk": "Том зараз не працює, він відпочиває.",
+    "accepted": [
+      "Tom isn't working now, he is resting.",
+      "Tom is not working now, he's resting.",
+      "Tom isn't working right now, he's resting."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Посмотри, кошка пьёт молоко.",
+    "uk": "Подивися, кішка п'є молоко.",
+    "accepted": [
+      "Look, the cat is drinking milk.",
+      "Look, the cat's drinking milk."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Мама сейчас разговаривает по телефону.",
+    "uk": "Мама зараз розмовляє по телефону.",
+    "accepted": [
+      "Mum is talking on the phone now.",
+      "Mom is talking on the phone now.",
+      "Mum's talking on the phone right now.",
+      "Mom is speaking on the phone now."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Что ты сейчас делаешь?",
+    "uk": "Що ти зараз робиш?",
+    "accepted": [
+      "What are you doing now?",
+      "What are you doing right now?"
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Мы сейчас ждём автобус.",
+    "uk": "Ми зараз чекаємо на автобус.",
+    "accepted": [
+      "We are waiting for the bus now.",
+      "We're waiting for the bus right now."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Послушай! Мой брат поёт в ванной.",
+    "uk": "Послухай! Мій брат співає у ванній.",
+    "accepted": [
+      "Listen! My brother is singing in the bathroom.",
+      "Listen! My brother's singing in the bathroom."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Дети сейчас рисуют в своей комнате.",
+    "uk": "Діти зараз малюють у своїй кімнаті.",
+    "accepted": [
+      "The children are drawing in their room now.",
+      "The kids are drawing in their room now.",
+      "The children are drawing in their room right now."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Почему ты сейчас смеёшься?",
+    "uk": "Чому ти зараз смієшся?",
+    "accepted": [
+      "Why are you laughing now?",
+      "Why are you laughing right now?"
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Сейчас я читаю книгу на кухне.",
+    "uk": "Зараз я читаю книжку на кухні.",
+    "accepted": [
+      "I'm reading a book in the kitchen now.",
+      "Right now I'm reading a book in the kitchen."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Посмотри! Идёт снег.",
+    "uk": "Подивись! Іде сніг.",
+    "accepted": [
+      "Look! It's snowing.",
+      "Look! It is snowing."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Анна сейчас готовит ужин для семьи.",
+    "uk": "Анна зараз готує вечерю для родини.",
+    "accepted": [
+      "Anna is cooking dinner for the family now.",
+      "Anna's making dinner for her family right now.",
+      "Anna is cooking dinner for her family at the moment."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Мы сейчас ждём автобус на остановке.",
+    "uk": "Ми зараз чекаємо на автобус на зупинці.",
+    "accepted": [
+      "We're waiting for the bus at the bus stop now.",
+      "We are waiting for the bus at the stop right now.",
+      "Right now we're waiting for the bus at the bus stop."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "На этой неделе Том работает из дома.",
+    "uk": "Цього тижня Том працює з дому.",
+    "accepted": [
+      "Tom is working from home this week.",
+      "This week Tom's working from home.",
+      "Tom's working from home this week."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Слушай! Кто-то стучит в дверь.",
+    "uk": "Слухай! Хтось стукає у двері.",
+    "accepted": [
+      "Listen! Someone is knocking at the door.",
+      "Listen! Somebody's knocking on the door.",
+      "Listen! Someone's knocking at the door."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Дети сейчас играют в футбол в парке.",
+    "uk": "Діти зараз грають у футбол у парку.",
+    "accepted": [
+      "The children are playing football in the park now.",
+      "The kids are playing soccer in the park right now.",
+      "The children are playing football in the park at the moment."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Она сейчас не смотрит телевизор, она делает домашнее задание.",
+    "uk": "Вона зараз не дивиться телевізор, вона робить домашнє завдання.",
+    "accepted": [
+      "She isn't watching TV now, she's doing her homework.",
+      "She is not watching TV at the moment; she is doing her homework.",
+      "She's not watching TV right now, she's doing her homework."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Мой брат сейчас моет машину во дворе.",
+    "uk": "Мій брат зараз миє машину у дворі.",
+    "accepted": [
+      "My brother is washing the car in the yard now.",
+      "My brother's washing the car in the yard right now.",
+      "My brother is washing the car in the yard at the moment."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Они сейчас обедают в новом кафе.",
+    "uk": "Вони зараз обідають у новому кафе.",
+    "accepted": [
+      "They're having lunch at the new café now.",
+      "They are having lunch in the new cafe right now.",
+      "They're eating lunch at the new café at the moment."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "В этом месяце я учу испанский язык.",
+    "uk": "Цього місяця я вивчаю іспанську мову.",
+    "accepted": [
+      "I'm learning Spanish this month.",
+      "This month I am learning Spanish.",
+      "I'm studying Spanish this month."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Что Макс сейчас делает? Он рисует.",
+    "uk": "Що Макс зараз робить? Він малює.",
+    "accepted": [
+      "What is Max doing now? He's drawing.",
+      "What's Max doing right now? He is drawing.",
+      "What is Max doing at the moment? He's painting."
+    ]
+  }
+]

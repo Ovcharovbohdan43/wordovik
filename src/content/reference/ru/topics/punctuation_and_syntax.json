@@ -1,0 +1,377 @@
+{
+  "localName": "Пунктуация и синтаксис",
+  "summary": "В английском языке запятые и другие знаки ставятся по смыслу и интонации, а не по формальным правилам, как в русском или украинском. Одна запятая может изменить значение предложения, а лишняя запятая перед that или между двумя предложениями сразу выдаёт иностранца. Здесь разобраны самые тонкие места: определительные придаточные, точка с запятой, двоеточие, тире, вставки, Oxford comma и ошибка comma splice.",
+  "sections": [
+    {
+      "heading": "Defining и non-defining: запятая меняет смысл",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Defining clause** (без запятых) сужает круг: указывает, о каком именно предмете речь. **Non-defining clause** (в запятых) добавляет попутную информацию о предмете, который и так понятен. Поэтому запятые здесь не формальность, а часть смысла."
+        },
+        {
+          "type": "transform",
+          "title": "Одно предложение, два значения",
+          "items": [
+            {
+              "from": "My brother who lives in London is a doctor.",
+              "to": "My brother, who lives in London, is a doctor.",
+              "note": "Без запятых: у меня несколько братьев, и речь о том, который живёт в Лондоне. С запятыми: брат один, а Лондон просто дополнительный факт."
+            },
+            {
+              "from": "The students who had finished the test left early.",
+              "to": "The students, who had finished the test, left early.",
+              "note": "Без запятых: ушли только те, кто закончил. С запятыми: закончили и ушли все студенты."
+            },
+            {
+              "from": "The passengers who were injured were taken to hospital.",
+              "to": "The passengers, who were injured, were taken to hospital.",
+              "note": "Без запятых: часть пассажиров. С запятыми: пострадали все пассажиры."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Формальные признаки двух типов",
+          "headers": [
+            "Признак",
+            "Defining",
+            "Non-defining"
+          ],
+          "rows": [
+            [
+              "Запятые",
+              "нет",
+              "обязательны с обеих сторон"
+            ],
+            [
+              "that вместо which/who",
+              "возможно",
+              "невозможно"
+            ],
+            [
+              "Пропуск местоимения-дополнения",
+              "возможен: the book (that) I read",
+              "невозможен"
+            ],
+            [
+              "Интонация в устной речи",
+              "единый поток",
+              "паузы, понижение тона"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "То же различие действует для приложений (appositives). **My friend John** означает одного из нескольких друзей; **my wife, Anna,** означает единственную жену, а имя добавлено как пояснение. Без запятых my wife Anna намекало бы на нескольких жён."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Non-defining clause в середине предложения закрывается второй запятой. Забытая закрывающая запятая (My boss, who rarely smiles was laughing) считается грубой ошибкой в редактируемом тексте."
+        }
+      ]
+    },
+    {
+      "heading": "Вставки: запятые, скобки или тире",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Parenthetical element (вставка) можно убрать без ущерба для грамматики. Её выделяют тремя способами, и выбор знака определяет, насколько заметна вставка."
+        },
+        {
+          "type": "table",
+          "caption": "Три уровня выделения вставки",
+          "headers": [
+            "Знак",
+            "Эффект",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "Запятые",
+              "нейтрально, вставка вплетена в текст",
+              "The proposal, in my view, needs more work."
+            ],
+            [
+              "Скобки",
+              "приглушённо, как реплика в сторону",
+              "The proposal (which nobody had read) was approved."
+            ],
+            [
+              "Пара тире",
+              "подчёркнуто, драматично, разговорно",
+              "то же предложение с тире вместо скобок звучит резче и эмоциональнее"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The results, however, were inconclusive.",
+              "translation": "Результаты, однако, оказались неоднозначными."
+            },
+            {
+              "en": "Her latest novel (her fifth in as many years) received mixed reviews.",
+              "translation": "Её последний роман (пятый за пять лет) получил неоднозначные отзывы."
+            },
+            {
+              "en": "The decision was, to put it mildly, controversial.",
+              "translation": "Решение было, мягко говоря, спорным."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Если вставка в скобках стоит внутри предложения, точка ставится после скобки. Если в скобках целое самостоятельное предложение, точка ставится внутри: (This was later disputed.)"
+        }
+      ]
+    },
+    {
+      "heading": "Точка с запятой",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Semicolon** соединяет два самостоятельных предложения, тесно связанных по смыслу, когда точка слишком резко разрывает мысль, а союза нет. В современном английском это знак скорее письменного, формального регистра."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Два связанных предложения",
+              "formula": "Clause 1; clause 2.",
+              "exampleEn": "Some people thrive under pressure; others fall apart.",
+              "exampleTranslation": "Одни расцветают под давлением, другие ломаются."
+            },
+            {
+              "label": "С наречием-связкой",
+              "formula": "Clause 1; however / therefore / moreover, clause 2.",
+              "exampleEn": "The results were promising; however, further research is needed.",
+              "exampleTranslation": "Результаты обнадёживают, однако нужны дальнейшие исследования."
+            },
+            {
+              "label": "Сложный перечень",
+              "formula": "A, detail; B, detail; and C, detail.",
+              "exampleEn": "The panel included Jane Doe, the chair; Mark Lee, the treasurer; and Ann Ford, the secretary.",
+              "exampleTranslation": "В комиссию вошли Джейн Доу (председатель), Марк Ли (казначей) и Энн Форд (секретарь)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После точки с запятой должно стоять полноценное предложение (кроме сложных перечней). Ошибка: I missed the bus; because it was late. Здесь нужна запятая или ничего."
+        }
+      ]
+    },
+    {
+      "heading": "Двоеточие",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Colon** обещает: дальше будет то, что раскрывает сказанное (объяснение, вывод, перечень, цитата). Перед двоеточием в аккуратном тексте стоит законченное предложение."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "There was only one explanation: someone had lied.",
+              "translation": "Объяснение было только одно: кто-то солгал."
+            },
+            {
+              "en": "You will need three documents: a passport, a visa and proof of funds.",
+              "translation": "Вам понадобятся три документа: паспорт, виза и подтверждение средств."
+            },
+            {
+              "en": "Her advice was simple: never sign anything you haven't read.",
+              "translation": "Её совет был прост: никогда не подписывай то, что не прочитал."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не ставьте двоеточие между глаголом и его дополнением: The ingredients are: flour, eggs and milk. Правильно без двоеточия или с законченным предложением перед ним: You need the following: flour, eggs and milk."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Заглавная буква после двоеточия: в британской практике обычно строчная (кроме имён собственных); в американской часто заглавная, если дальше идёт полное предложение."
+        }
+      ]
+    },
+    {
+      "heading": "Тире в английской типографике",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В английском есть два вида тире. **Em dash** (длинное, шириной с букву M) используется для вставок, резкого поворота мысли, пояснения в конце предложения. **En dash** (среднее, шириной с букву N) прежде всего обозначает диапазоны (страницы с 10 по 20, годы, часы) и отношения вроде маршрута London to Paris."
+        },
+        {
+          "type": "table",
+          "caption": "Американская и британская традиции",
+          "headers": [
+            "",
+            "US",
+            "UK"
+          ],
+          "rows": [
+            [
+              "Знак для вставок",
+              "em dash",
+              "en dash"
+            ],
+            [
+              "Пробелы вокруг",
+              "без пробелов, слитно со словами",
+              "с пробелами с обеих сторон"
+            ],
+            [
+              "Диапазоны",
+              "en dash без пробелов",
+              "en dash без пробелов"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Тире в английском встречается заметно реже, чем в русском. В русском тире ставится между подлежащим и сказуемым, выраженными существительными (в предложении «Москва» плюс «столица» глагола нет совсем), или на месте пропущенного глагола. В английском таких функций у тире нет, глагол всегда на месте: Moscow is the capital."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В формальном академическом стиле обилие тире выглядит разговорно; там предпочитают запятые, скобки, двоеточие. Дефис (hyphen) не тире: он соединяет части слова (well-known, twenty-one) и никогда не окружается пробелами."
+        }
+      ]
+    },
+    {
+      "heading": "Oxford comma",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Oxford (serial) comma** это запятая перед and или or в перечне из трёх и более элементов: red, white, and blue. Она обязательна по стилю Chicago и APA и в большинстве американских изданий; британская пресса и AP style её обычно опускают."
+        },
+        {
+          "type": "transform",
+          "title": "Когда запятая снимает двусмысленность",
+          "items": [
+            {
+              "from": "I'd like to thank my parents, Ayn Rand and God.",
+              "to": "I'd like to thank my parents, Ayn Rand, and God.",
+              "note": "Без запятой можно прочитать как приложение: мои родители, то есть Айн Рэнд и Бог."
+            },
+            {
+              "from": "The menu offered soup, salad, macaroni and cheese.",
+              "to": "The menu offered soup, salad, and macaroni and cheese.",
+              "note": "Запятая показывает, что macaroni and cheese одно блюдо."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Главное правило: последовательность. Выберите стиль и придерживайтесь его во всём тексте, а в спорном месте перестройте фразу так, чтобы двусмысленность исчезла."
+        }
+      ]
+    },
+    {
+      "heading": "Comma splice и run-on sentences",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Comma splice** означает два самостоятельных предложения, соединённые одной запятой: It was late, we went home. **Run-on (fused) sentence** означает два предложения вообще без знака: It was late we went home. В русском бессоюзное соединение через запятую нормально, в английском это ошибка."
+        },
+        {
+          "type": "steps",
+          "title": "Как исправить два склеенных предложения?",
+          "steps": [
+            {
+              "condition": "Мысли равноправны и тесно связаны, хочется формального тона",
+              "result": "semicolon",
+              "exampleEn": "It was late; we went home."
+            },
+            {
+              "condition": "Нужно явно показать логическую связь",
+              "result": "comma + and / but / so / yet / or",
+              "exampleEn": "It was late, so we went home."
+            },
+            {
+              "condition": "Одна мысль главная, другая причина или условие",
+              "result": "subordinating conjunction (because, since, although)",
+              "exampleEn": "Because it was late, we went home."
+            },
+            {
+              "condition": "Вторая часть поясняет первую",
+              "result": "colon",
+              "exampleEn": "We had no choice: the last train had gone."
+            },
+            {
+              "condition": "Используется however, therefore, otherwise",
+              "result": "semicolon or full stop + adverb + comma",
+              "exampleEn": "It was late; therefore, we went home."
+            },
+            {
+              "condition": "Предложения длинные или самостоятельные",
+              "result": "full stop",
+              "exampleEn": "It was late. We went home."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В художественной прозе короткие параллельные предложения иногда соединяют запятой намеренно: I came, I saw, I conquered. Это стилистический приём; в деловом и академическом письме он недопустим."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He said, that he was tired.",
+      "right": "He said that he was tired.",
+      "explanation": "В русском перед «что» всегда запятая. В английском перед that, вводящим дополнительное придаточное, запятая не ставится."
+    },
+    {
+      "wrong": "I was exhausted, I went straight to bed.",
+      "right": "I was exhausted, so I went straight to bed.",
+      "explanation": "Бессоюзное соединение через запятую в английском считается comma splice. Нужен союз, точка с запятой или точка."
+    },
+    {
+      "wrong": "The book, that I bought yesterday, is boring.",
+      "right": "The book that I bought yesterday is boring.",
+      "explanation": "That вводит только defining clause, а она не выделяется запятыми. Если информация дополнительная, нужно which с запятыми."
+    },
+    {
+      "wrong": "My mother who lives in Kyiv is coming to visit.",
+      "right": "My mother, who lives in Kyiv, is coming to visit.",
+      "explanation": "Мать одна, поэтому придаточное не уточняет, а добавляет сведения. Без запятых получается, что матерей несколько."
+    },
+    {
+      "wrong": "The prices rose, however demand stayed high.",
+      "right": "The prices rose; however, demand stayed high.",
+      "explanation": "However не союз, а наречие-связка. Перед ним нужна точка с запятой или точка, после него запятая."
+    },
+    {
+      "wrong": "What he told us, was completely untrue.",
+      "right": "What he told us was completely untrue.",
+      "explanation": "В английском запятая никогда не отделяет подлежащее от сказуемого, даже если подлежащее выражено длинным придаточным."
+    }
+  ],
+  "related": [
+    "relative_clauses",
+    "discourse_markers",
+    "registers",
+    "participle_clauses"
+  ]
+}

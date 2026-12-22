@@ -1,0 +1,301 @@
+{
+  "localName": "Глагол + -ing или to + инфинитив (основы)",
+  "summary": "Когда за одним глаголом идёт другой, второй глагол в английском принимает форму **-ing** (enjoy reading) или **to + V** (want to read). Какую форму выбрать, зависит от первого глагола, поэтому такие сочетания лучше запоминать парами. Здесь собраны самые частые глаголы для повседневной речи.",
+  "sections": [
+    {
+      "heading": "Два глагола подряд: в чём проблема",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В русском после глагола обычно стоит инфинитив: «хочу читать», «люблю читать». В английском второй глагол бывает в двух формах: **V-ing** или **to + V**. Форма зависит от первого глагола, а не от смысла."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Глагол + -ing",
+              "formula": "S + enjoy / finish / mind + V-ing",
+              "exampleEn": "I enjoy cooking.",
+              "exampleTranslation": "Мне нравится готовить."
+            },
+            {
+              "label": "Глагол + to-инфинитив",
+              "formula": "S + want / need / decide + to + V",
+              "exampleEn": "I want to cook dinner tonight.",
+              "exampleTranslation": "Я хочу приготовить ужин сегодня вечером."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Глаголы, после которых идёт -ing",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Частые глаголы + V-ing",
+          "headers": [
+            "Глагол",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "enjoy",
+              "получать удовольствие",
+              "She enjoys swimming."
+            ],
+            [
+              "finish",
+              "заканчивать",
+              "I finished reading the book."
+            ],
+            [
+              "mind",
+              "возражать (в вопросах и отрицаниях)",
+              "Do you mind waiting?"
+            ],
+            [
+              "like / love",
+              "нравиться / любить",
+              "I love dancing."
+            ],
+            [
+              "hate",
+              "ненавидеть",
+              "He hates getting up early."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We finished painting the kitchen yesterday.",
+              "translation": "Мы вчера закончили красить кухню."
+            },
+            {
+              "en": "Would you mind opening the window?",
+              "translation": "Вы не могли бы открыть окно?"
+            },
+            {
+              "en": "I don't mind working on Saturdays.",
+              "translation": "Я не против работать по субботам."
+            },
+            {
+              "en": "My kids hate doing homework.",
+              "translation": "Мои дети терпеть не могут делать домашку."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "После **like, love, hate** можно сказать и **to + V**: I like swimming = I like to swim. На уровне A2 смело используйте **-ing**, это самый естественный вариант для увлечений и привычек."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Правописание -ing: make → making (немая e уходит), swim → swimming (согласная удваивается после короткой ударной гласной), play → playing (без изменений)."
+        }
+      ]
+    },
+    {
+      "heading": "Глаголы, после которых идёт to + инфинитив",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Частые глаголы + to + V",
+          "headers": [
+            "Глагол",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "want",
+              "хотеть",
+              "I want to learn French."
+            ],
+            [
+              "need",
+              "нуждаться, нужно",
+              "You need to sleep more."
+            ],
+            [
+              "decide",
+              "решить",
+              "They decided to move to Kyiv."
+            ],
+            [
+              "hope",
+              "надеяться",
+              "We hope to see you soon."
+            ],
+            [
+              "plan",
+              "планировать",
+              "She plans to buy a car."
+            ],
+            [
+              "would like",
+              "хотел бы (вежливо)",
+              "I'd like to order, please."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Многие из этих глаголов смотрят **в будущее**: хочу, надеюсь, планирую, решил сделать. Действие ещё не произошло, поэтому нужен **to**, как стрелка вперёд."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I need to call my mum.",
+              "translation": "Мне нужно позвонить маме."
+            },
+            {
+              "en": "We decided to stay at home.",
+              "translation": "Мы решили остаться дома."
+            },
+            {
+              "en": "He doesn't want to go to the party.",
+              "translation": "Он не хочет идти на вечеринку."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Would like to или like -ing?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**I like swimming** значит «мне нравится плавать» вообще, всегда. **I'd like to swim** значит «я хотел бы поплавать» сейчас или в конкретной ситуации. Это вежливая замена want."
+        },
+        {
+          "type": "steps",
+          "title": "Like или would like?",
+          "steps": [
+            {
+              "condition": "Говорите об увлечении, привычке, общем отношении",
+              "result": "like + V-ing",
+              "exampleEn": "I like reading detective stories."
+            },
+            {
+              "condition": "Хотите что-то сделать сейчас или в конкретный раз",
+              "result": "would like + to + V",
+              "exampleEn": "I'd like to read this book."
+            },
+            {
+              "condition": "Вежливо предлагаете что-то собеседнику",
+              "result": "Would you like + to + V?",
+              "exampleEn": "Would you like to come with us?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После **would like** всегда **to + V**, никогда не -ing. Неправильно: I'd like going. Правильно: I'd like to go."
+        }
+      ]
+    },
+    {
+      "heading": "-ing после предлогов",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если после предлога (about, of, at, in, for, without, before, after) идёт глагол, он всегда в форме **-ing**. После предлога to-инфинитив не ставится."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Прилагательное + предлог",
+              "formula": "S + be + good at / interested in / afraid of + V-ing",
+              "exampleEn": "She's good at drawing.",
+              "exampleTranslation": "Она хорошо рисует."
+            },
+            {
+              "label": "Глагол + предлог",
+              "formula": "S + think about / talk about + V-ing",
+              "exampleEn": "We're thinking about buying a flat.",
+              "exampleTranslation": "Мы думаем о покупке квартиры."
+            },
+            {
+              "label": "Before / after / without",
+              "formula": "before / after / without + V-ing",
+              "exampleEn": "Wash your hands before eating.",
+              "exampleTranslation": "Мой руки перед едой."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'm interested in learning Spanish.",
+              "translation": "Мне интересно выучить испанский."
+            },
+            {
+              "en": "He left without saying goodbye.",
+              "translation": "Он ушёл, не попрощавшись."
+            },
+            {
+              "en": "Thank you for helping me.",
+              "translation": "Спасибо, что помог мне."
+            },
+            {
+              "en": "How about going to the cinema?",
+              "translation": "Как насчёт того, чтобы сходить в кино?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I enjoy to read books.",
+      "right": "I enjoy reading books.",
+      "explanation": "После **enjoy** только -ing. Русское «люблю читать» с инфинитивом сбивает с толку."
+    },
+    {
+      "wrong": "I want going home.",
+      "right": "I want to go home.",
+      "explanation": "После **want** нужен to + V."
+    },
+    {
+      "wrong": "I'd like going to the beach today.",
+      "right": "I'd like to go to the beach today.",
+      "explanation": "После **would like** всегда to + инфинитив."
+    },
+    {
+      "wrong": "She is good at cook.",
+      "right": "She is good at cooking.",
+      "explanation": "После предлога глагол ставится в форме -ing."
+    },
+    {
+      "wrong": "Thank you for help me.",
+      "right": "Thank you for helping me.",
+      "explanation": "В русском «спасибо, что помог» есть придаточное, а в английском после **for** нужен -ing."
+    },
+    {
+      "wrong": "I need go to the bank.",
+      "right": "I need to go to the bank.",
+      "explanation": "Частицу **to** нельзя пропускать после need, want, decide."
+    }
+  ],
+  "related": [
+    "verb_patterns_advanced",
+    "present_simple",
+    "be_going_to",
+    "prepositions_place_time"
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "localName": "Will, going to чи Present Continuous: як говорити про майбутнє",
+  "summary": "В англійській немає одного «майбутнього часу» на всі випадки: форма залежить від того, коли ви ухвалили рішення і наскільки все вже визначено. Will підходить для рішень «тут і зараз», обіцянок і думок, going to для планів і очевидних прогнозів, Present Continuous для домовленостей, а Present Simple для розкладів.",
+  "sections": [
+    {
+      "heading": "Чотири способи сказати про майбутнє",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Українською ми майже завжди кажемо просто «я зроблю» або «я робитиму». В англійській вибір форми показує, **як** ви думаєте про майбутнє: це раптове рішення, давній план, точна домовленість чи розклад."
+        },
+        {
+          "type": "table",
+          "caption": "Короткий огляд форм",
+          "headers": [
+            "Форма",
+            "Коли вживаємо",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "will + V",
+              "рішення в момент мовлення, обіцянка, пропозиція допомоги, думка",
+              "I'll help you."
+            ],
+            [
+              "be going to + V",
+              "план, намір (вирішили заздалегідь); прогноз за ознаками",
+              "I'm going to buy a car."
+            ],
+            [
+              "Present Continuous",
+              "домовленість: є час, місце, інші люди",
+              "I'm meeting Anna at six."
+            ],
+            [
+              "Present Simple",
+              "розклад, програма, графік",
+              "The train leaves at 7:15."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Will: вирішую просто зараз",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + will ('ll) + V",
+              "exampleEn": "I'll call you tonight.",
+              "exampleTranslation": "Я зателефоную тобі ввечері."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + won't + V",
+              "exampleEn": "I won't tell anyone.",
+              "exampleTranslation": "Я нікому не скажу."
+            },
+            {
+              "label": "Питання (пропозиція допомоги)",
+              "formula": "Shall I / Shall we + V?",
+              "exampleEn": "Shall I open the window?",
+              "exampleTranslation": "Відчинити вікно?"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The phone is ringing. I'll get it!",
+              "translation": "Телефон дзвонить. Я візьму! (рішення в момент мовлення)"
+            },
+            {
+              "en": "I'll pay you back tomorrow, I promise.",
+              "translation": "Я поверну тобі гроші завтра, обіцяю."
+            },
+            {
+              "en": "That bag looks heavy. I'll carry it for you.",
+              "translation": "Сумка, здається, важка. Давай я понесу."
+            },
+            {
+              "en": "I think it will be a great party.",
+              "translation": "Думаю, вечірка буде чудова."
+            },
+            {
+              "en": "Don't worry, you'll pass the exam.",
+              "translation": "Не хвилюйся, ти складеш іспит."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Сигнали для will: **I think**, **I'm sure**, **probably**, **maybe**, **I promise**. Якщо говорите про свою думку чи надію, майже завжди потрібен will."
+        }
+      ]
+    },
+    {
+      "heading": "Going to: план і очевидний прогноз",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + am/is/are + going to + V",
+              "exampleEn": "We're going to paint the kitchen.",
+              "exampleTranslation": "Ми збираємося пофарбувати кухню."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + am/is/are + not + going to + V",
+              "exampleEn": "She isn't going to change her job.",
+              "exampleTranslation": "Вона не збирається змінювати роботу."
+            },
+            {
+              "label": "Питання",
+              "formula": "Am/Is/Are + S + going to + V?",
+              "exampleEn": "Are you going to watch the match?",
+              "exampleTranslation": "Ти дивитимешся матч?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Going to вживаємо, коли рішення вже **ухвалене раніше**: ви думали про це і збираєтеся це зробити. Другий випадок: прогноз, для якого є **видимі ознаки** просто зараз."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'm going to learn Spanish next year.",
+              "translation": "Наступного року я збираюся вчити іспанську."
+            },
+            {
+              "en": "Look at those black clouds. It's going to rain.",
+              "translation": "Поглянь на ці чорні хмари. Зараз піде дощ."
+            },
+            {
+              "en": "Be careful! You're going to fall!",
+              "translation": "Обережно! Ти зараз упадеш!"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Одна ситуація: рішення зараз чи план заздалегідь",
+          "items": [
+            {
+              "from": "A: We have no milk. B: Oh, I'll buy some.",
+              "to": "A: Why are you taking a bag? B: I'm going to buy some milk.",
+              "note": "Ліворуч B вирішує в момент мовлення (will), праворуч рішення вже ухвалене (going to)."
+            },
+            {
+              "from": "I think it'll be sunny tomorrow.",
+              "to": "The sky is clear. It's going to be sunny.",
+              "note": "Думка (will) чи прогноз за тим, що бачимо (going to)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Present Continuous: усе вже домовлено",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо ви не просто вирішили, а вже **домовилися**: купили квиток, записалися, призначили зустріч, вживайте Present Continuous. Зазвичай поруч є час, а часто й місце."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'm seeing the dentist on Friday at 10.",
+              "translation": "У п'ятницю о 10 я йду до стоматолога."
+            },
+            {
+              "en": "We're flying to Rome on Saturday.",
+              "translation": "У суботу ми летимо до Рима."
+            },
+            {
+              "en": "What are you doing this evening?",
+              "translation": "Що ти робиш сьогодні ввечері?"
+            },
+            {
+              "en": "Tom is having a party on Sunday.",
+              "translation": "У неділю Том влаштовує вечірку."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Різниця між going to і Present Continuous для планів невелика. «I'm going to visit Mum» = я так вирішив. «I'm visiting Mum on Sunday» = мама на мене чекає, усе домовлено."
+        }
+      ]
+    },
+    {
+      "heading": "Present Simple: розклад",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Для потягів, літаків, фільмів, уроків та інших подій за **розкладом** беремо Present Simple. Ми не можемо цього змінити: так написано в програмі."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The film starts at 8 pm.",
+              "translation": "Фільм починається о 8 вечора."
+            },
+            {
+              "en": "Our plane lands at 6:30 tomorrow morning.",
+              "translation": "Наш літак приземляється завтра о 6:30 ранку."
+            },
+            {
+              "en": "The shop doesn't open until 10 on Sundays.",
+              "translation": "У неділю крамниця відчиняється лише о 10."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Один день подорожі: які форми описують майбутнє",
+          "events": [
+            {
+              "label": "Вирішив: going to travel",
+              "start": -6,
+              "end": -6
+            },
+            {
+              "label": "Зараз: I'll take a taxi",
+              "start": 0,
+              "end": 0
+            },
+            {
+              "label": "Train leaves 7:15 (розклад)",
+              "start": 3,
+              "end": 3
+            },
+            {
+              "label": "I'm meeting Anna (домовленість)",
+              "start": 6,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати форму",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Яку форму майбутнього вибрати?",
+          "steps": [
+            {
+              "condition": "Це розклад чи програма (потяг, фільм, урок)?",
+              "result": "Present Simple",
+              "exampleEn": "The bus leaves at 9."
+            },
+            {
+              "condition": "Є домовленість з іншими людьми, час і місце?",
+              "result": "Present Continuous",
+              "exampleEn": "I'm meeting Kate at the café at 5."
+            },
+            {
+              "condition": "Ви вирішили це раніше, це ваш план?",
+              "result": "be going to + V",
+              "exampleEn": "I'm going to fix the car this weekend."
+            },
+            {
+              "condition": "Ви бачите ознаки того, що зараз станеться?",
+              "result": "be going to + V",
+              "exampleEn": "Watch out! The glass is going to fall."
+            },
+            {
+              "condition": "Вирішуєте просто зараз, обіцяєте, пропонуєте допомогу?",
+              "result": "will + V",
+              "exampleEn": "OK, I'll have the soup."
+            },
+            {
+              "condition": "Висловлюєте думку чи припущення (I think, probably)?",
+              "result": "will + V",
+              "exampleEn": "I think she'll like it."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після **when**, **after**, **before**, **as soon as** про майбутнє говоримо в Present Simple, а не will: «I'll call you when I **get** home»."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I will meet my friends tonight, we booked a table.",
+      "right": "I'm meeting my friends tonight, we booked a table.",
+      "explanation": "Українською «я зустрінуся» звучить як майбутнє, але якщо все домовлено, англійці кажуть Present Continuous."
+    },
+    {
+      "wrong": "A: The door is open. B: I'm going to close it.",
+      "right": "A: The door is open. B: I'll close it.",
+      "explanation": "Рішення ухвалюється в момент мовлення, тому потрібен will, а не going to."
+    },
+    {
+      "wrong": "I think it is going to be fine, I don't know.",
+      "right": "I think it will be fine.",
+      "explanation": "Для думки без видимих ознак після I think вживаємо will."
+    },
+    {
+      "wrong": "I'll call you when I will arrive.",
+      "right": "I'll call you when I arrive.",
+      "explanation": "В українському «коли приїду» стоїть майбутній час, а в англійській після when потрібен Present Simple."
+    },
+    {
+      "wrong": "I going to visit my grandma.",
+      "right": "I'm going to visit my grandma.",
+      "explanation": "В українській немає дієслова-зв'язки в теперішньому часі, тому am/is/are часто губляться. У going to воно обов'язкове."
+    },
+    {
+      "wrong": "Will I help you with the bags?",
+      "right": "Shall I help you with the bags?",
+      "explanation": "Українське «Допомогти?» під час пропозиції допомоги передається через Shall I..., а не Will I..."
+    }
+  ],
+  "related": [
+    "future_simple",
+    "be_going_to",
+    "present_continuous",
+    "zero_first_conditional"
+  ]
+}

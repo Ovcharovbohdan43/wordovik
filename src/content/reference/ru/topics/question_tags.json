@@ -1,0 +1,283 @@
+{
+  "localName": "Разделительные вопросы (Question tags)",
+  "summary": "Question tags: это короткие «хвостики» в конце предложения, вроде русского «не так ли?», «правда?», «да?». С их помощью мы просим подтвердить то, что, как нам кажется, мы уже знаем, или по-настоящему уточняем информацию. В английском хвостик строится по строгим правилам: он зависит от вспомогательного глагола и от того, утвердительное предложение или отрицательное.",
+  "sections": [
+    {
+      "heading": "Основной принцип: плюс даёт минус, минус даёт плюс",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если основная часть предложения **утвердительная**, хвостик **отрицательный**. Если основная часть **отрицательная**, хвостик **утвердительный**. Хвостик состоит из вспомогательного глагола и местоимения."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение + отрицательный хвостик",
+              "formula": "S + aux + ..., aux + n't + pronoun?",
+              "exampleEn": "You're tired, aren't you?",
+              "exampleTranslation": "Ты устал, да?"
+            },
+            {
+              "label": "Отрицание + утвердительный хвостик",
+              "formula": "S + aux + not + ..., aux + pronoun?",
+              "exampleEn": "She isn't at home, is she?",
+              "exampleTranslation": "Её ведь нет дома?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В хвостике всегда стоит **местоимение**, а не существительное: Your brother lives in Kyiv, doesn't **he**? (не doesn't your brother)."
+        }
+      ]
+    },
+    {
+      "heading": "Какой вспомогательный глагол брать",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Хвостик повторяет вспомогательный или модальный глагол из основной части. Если его нет (Present Simple и Past Simple в утверждении), используем **do / does / did**."
+        },
+        {
+          "type": "table",
+          "caption": "Хвостики в разных временах и с модальными глаголами",
+          "headers": [
+            "В предложении",
+            "Хвостик",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "am / is / are",
+              "isn't / aren't / is / are",
+              "It's cold, isn't it?"
+            ],
+            [
+              "was / were",
+              "wasn't / weren't",
+              "They were late, weren't they?"
+            ],
+            [
+              "Present Simple",
+              "don't / doesn't",
+              "He works here, doesn't he?"
+            ],
+            [
+              "Past Simple",
+              "didn't",
+              "You called her, didn't you?"
+            ],
+            [
+              "have / has + V3",
+              "haven't / hasn't",
+              "She's left, hasn't she?"
+            ],
+            [
+              "will",
+              "won't",
+              "You'll help me, won't you?"
+            ],
+            [
+              "can / could / should / must",
+              "can't / couldn't / shouldn't / mustn't",
+              "We can park here, can't we?"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Сокращение **'s** может означать is или has, а **'d**: had или would. Смотрите на следующий глагол: She's working, **isn't** she? но She's finished, **hasn't** she? You'd better go, **hadn't** you? но You'd like tea, **wouldn't** you?"
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Слова с отрицательным смыслом (never, nobody, nothing, hardly) делают предложение отрицательным, поэтому хвостик утвердительный: You never eat meat, **do** you? С nobody, everybody, somebody в хвостике используем **they**: Nobody called, did **they**? Если подлежащее this или that, в хвостике **it**: That was great, wasn't it?"
+        }
+      ]
+    },
+    {
+      "heading": "Особые случаи: I am, Let's, повелительное наклонение",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Некоторые хвостики нужно просто запомнить. Самый известный: после **I am** хвостик **aren't I**, потому что формы amn't I в стандартном английском нет."
+        },
+        {
+          "type": "table",
+          "caption": "Нестандартные хвостики",
+          "headers": [
+            "Основная часть",
+            "Хвостик",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "I am ...",
+              "aren't I?",
+              "I'm right, aren't I?"
+            ],
+            [
+              "I'm not ...",
+              "am I?",
+              "I'm not late, am I?"
+            ],
+            [
+              "Let's ...",
+              "shall we?",
+              "Let's go to the cinema, shall we?"
+            ],
+            [
+              "Повелительное (просьба)",
+              "will you? / would you? / can you?",
+              "Close the window, will you?"
+            ],
+            [
+              "Don't + V (запрет)",
+              "will you?",
+              "Don't tell anyone, will you?"
+            ],
+            [
+              "There is / are ...",
+              "isn't there? / aren't there?",
+              "There's a bank near here, isn't there?"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Pass me the salt, would you?",
+              "translation": "Передай мне соль, пожалуйста."
+            },
+            {
+              "en": "Let's have a break, shall we?",
+              "translation": "Давай сделаем перерыв, а?"
+            },
+            {
+              "en": "Don't forget to call me, will you?",
+              "translation": "Не забудь мне позвонить, ладно?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "После повелительного наклонения хвостик не следует правилу «плюс даёт минус»: и после Open, и после Don't open обычно ставится **will you?**. Он смягчает просьбу, как русское «ладно?» или «хорошо?»."
+        }
+      ]
+    },
+    {
+      "heading": "Интонация: вопрос или подтверждение",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Один и тот же хвостик может значить разное в зависимости от интонации. **Повышение** голоса (rising) означает настоящий вопрос: я не уверен и жду ответа. **Понижение** (falling) означает, что я почти уверен и просто жду согласия или поддерживаю разговор."
+        },
+        {
+          "type": "steps",
+          "title": "Какую интонацию выбрать?",
+          "steps": [
+            {
+              "condition": "Вы действительно не знаете ответ и хотите проверить",
+              "result": "Rising intonation (голос вверх)",
+              "exampleEn": "The meeting is at three, isn't it?"
+            },
+            {
+              "condition": "Вы уверены и хотите, чтобы собеседник согласился",
+              "result": "Falling intonation (голос вниз)",
+              "exampleEn": "It's a lovely day, isn't it?"
+            },
+            {
+              "condition": "Вы смягчаете просьбу",
+              "result": "Imperative + will you / would you, обычно с повышением",
+              "exampleEn": "Help me with this box, would you?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Фразы о погоде, еде, общих впечатлениях (Nice weather, isn't it? The film was great, wasn't it?) почти всегда произносятся с **понижением**: это не вопрос, а способ начать или поддержать разговор."
+        }
+      ]
+    },
+    {
+      "heading": "Как отвечать на разделительный вопрос",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Отвечаем по факту, а не по форме вопроса. Если факт положительный, говорим **Yes** + утвердительная форма, если отрицательный, говорим **No** + отрицательная форма. Это отличается от русского, где мы часто соглашаемся с формой вопроса."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You don't smoke, do you? No, I don't.",
+              "translation": "Ты ведь не куришь? Да, не курю."
+            },
+            {
+              "en": "You don't smoke, do you? Yes, I do, actually.",
+              "translation": "Ты ведь не куришь? Вообще-то курю."
+            },
+            {
+              "en": "She's from Spain, isn't she? Yes, she is.",
+              "translation": "Она ведь из Испании? Да."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Русское «Да, не курю» нельзя переводить как Yes, I don't. Правильно: **No, I don't**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You like coffee, isn't it?",
+      "right": "You like coffee, don't you?",
+      "explanation": "Универсальное isn't it? (как русское «не так ли?» или «да?») подходит не всегда. Хвостик повторяет вспомогательный глагол и подлежащее: like в Present Simple, значит don't you."
+    },
+    {
+      "wrong": "I'm late, amn't I?",
+      "right": "I'm late, aren't I?",
+      "explanation": "После I am в утвердительном предложении хвостик aren't I. Формы amn't в стандартном английском нет."
+    },
+    {
+      "wrong": "You didn't see him, didn't you?",
+      "right": "You didn't see him, did you?",
+      "explanation": "Если основная часть отрицательная, хвостик утвердительный. Двойного отрицания быть не должно."
+    },
+    {
+      "wrong": "Your sister works in a bank, doesn't your sister?",
+      "right": "Your sister works in a bank, doesn't she?",
+      "explanation": "В хвостике всегда стоит местоимение, а не повтор существительного."
+    },
+    {
+      "wrong": "You aren't hungry, are you? Yes, I'm not.",
+      "right": "You aren't hungry, are you? No, I'm not.",
+      "explanation": "В русском «Да, не голоден» соглашается с вопросом. В английском Yes и No зависят от факта: если не голоден, то No, I'm not."
+    },
+    {
+      "wrong": "Let's start, don't we?",
+      "right": "Let's start, shall we?",
+      "explanation": "После Let's используется только хвостик shall we?, а не форма с do."
+    }
+  ],
+  "related": [
+    "to_be",
+    "present_simple",
+    "imperative",
+    "subject_object_questions"
+  ]
+}

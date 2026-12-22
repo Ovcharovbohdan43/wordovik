@@ -1,0 +1,163 @@
+{
+  "localName": "Простое прошедшее время",
+  "summary": "Past Simple описывает действие, которое произошло и закончилось в прошлом. Обычно понятно или указано, когда именно это было: вчера, в прошлом году, пять лет назад. Это основное время для рассказов о прошлом и для перечисления событий одно за другим.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + V2",
+      "example": {
+        "en": "I watched a film yesterday.",
+        "translation": "Я вчера смотрел фильм."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + did not (didn't) + V",
+      "example": {
+        "en": "She didn't call me last night.",
+        "translation": "Она не позвонила мне вчера вечером."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Did + S + V?",
+      "example": {
+        "en": "Did you see Tom at the party?",
+        "translation": "Ты видел Тома на вечеринке?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "yesterday",
+      "translation": "вчера"
+    },
+    {
+      "en": "last week / last year",
+      "translation": "на прошлой неделе / в прошлом году"
+    },
+    {
+      "en": "two days ago",
+      "translation": "два дня назад"
+    },
+    {
+      "en": "in 2015",
+      "translation": "в 2015 году"
+    },
+    {
+      "en": "last night",
+      "translation": "вчера вечером, прошлой ночью"
+    },
+    {
+      "en": "when I was a child",
+      "translation": "когда я был ребёнком"
+    },
+    {
+      "en": "the other day",
+      "translation": "на днях"
+    },
+    {
+      "en": "then",
+      "translation": "потом, тогда"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Законченное действие в конкретный момент прошлого",
+      "description": "Действие произошло и завершилось в прошлом, и время известно или указано.",
+      "examples": [
+        {
+          "en": "We moved to Kyiv in 2018.",
+          "translation": "Мы переехали в Киев в 2018 году."
+        },
+        {
+          "en": "He bought a new phone last week.",
+          "translation": "Он купил новый телефон на прошлой неделе."
+        }
+      ]
+    },
+    {
+      "title": "Цепочка действий в прошлом",
+      "description": "Несколько действий, которые происходили одно за другим. Так обычно рассказывают истории.",
+      "examples": [
+        {
+          "en": "I got up, had a shower and left the house.",
+          "translation": "Я встал, принял душ и вышел из дома."
+        },
+        {
+          "en": "She opened the door, looked around and went in.",
+          "translation": "Она открыла дверь, огляделась и вошла."
+        }
+      ]
+    },
+    {
+      "title": "Привычки и регулярные действия в прошлом",
+      "description": "То, что человек делал регулярно в прошлом, но сейчас уже не делает.",
+      "examples": [
+        {
+          "en": "When I was at school, I played football every day.",
+          "translation": "Когда я учился в школе, я играл в футбол каждый день."
+        },
+        {
+          "en": "My grandmother always baked bread on Sundays.",
+          "translation": "Моя бабушка всегда пекла хлеб по воскресеньям."
+        }
+      ]
+    },
+    {
+      "title": "Состояния и факты прошлого",
+      "description": "Ситуация, которая была верна в прошлом в течение какого-то времени, но закончилась.",
+      "examples": [
+        {
+          "en": "I lived in Poland for three years.",
+          "translation": "Я жил в Польше три года (сейчас уже не живу)."
+        },
+        {
+          "en": "She was very shy as a child.",
+          "translation": "В детстве она была очень застенчивой."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Did you went to the cinema?",
+      "right": "Did you go to the cinema?",
+      "explanation": "В вопросе прошедшее время уже показывает did, поэтому основной глагол стоит в начальной форме (V). В русском время видно в самом глаголе, отсюда желание поставить его в прошедшую форму дважды."
+    },
+    {
+      "wrong": "I didn't saw him.",
+      "right": "I didn't see him.",
+      "explanation": "После didn't глагол всегда в начальной форме. Прошедшее время выражается только один раз, через did."
+    },
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "explanation": "В русском одно прошедшее время, а в английском при указании законченного времени (yesterday, ago, last week) нужен только Past Simple, а не Present Perfect."
+    },
+    {
+      "wrong": "Where you were yesterday? / When you came?",
+      "right": "Where were you yesterday? / When did you come?",
+      "explanation": "В русском вопрос можно задать интонацией без изменения порядка слов. В английском нужен обратный порядок: was/were перед подлежащим или вспомогательный did."
+    },
+    {
+      "wrong": "Who did call you?",
+      "right": "Who called you?",
+      "explanation": "Если вопрос к подлежащему (кто? что?), did не нужен, а глагол стоит в форме V2."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_perfect",
+      "explanation": "Past Simple говорит о прошлом, отделённом от настоящего, часто с указанием времени (yesterday, in 2010). Present Perfect связывает прошлое с настоящим и не называет точное время: I lost my keys yesterday (просто факт прошлого), но I have lost my keys (ключей нет сейчас)."
+    },
+    {
+      "tenseId": "past_continuous",
+      "explanation": "Past Simple описывает завершённое действие целиком, а Past Continuous показывает действие в процессе в определённый момент прошлого. Часто они встречаются вместе: I was cooking when he called (готовил, процесс; позвонил, короткое событие)."
+    },
+    {
+      "tenseId": "past_perfect",
+      "explanation": "Past Perfect показывает действие, которое произошло раньше другого прошлого действия. Past Simple просто называет события по порядку: When I arrived, the train had left (поезд ушёл до моего прихода)."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "localName": "Модальні дієслова ймовірності: may, might, could, must, can't",
+  "summary": "За допомогою must, may, might, could і can't ми говоримо не про факти, а про те, наскільки ми в чомусь упевнені. Так можна зробити логічний висновок (\"він, мабуть, удома\") або обережно припустити (\"можливо, піде дощ\"). Ці дієслова описують теперішнє й майбутнє; про минуле говорять через must have, can't have тощо (окрема сторінка).",
+  "sections": [
+    {
+      "heading": "Як будуються речення",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Модальні дієслова ймовірності не змінюються за особами й завжди стоять перед **базовою формою дієслова** без to. Щоб сказати, що щось, імовірно, відбувається просто зараз, використовуйте **be + V-ing**."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Припущення про стан",
+              "formula": "S + must / may / might / could / can't + V",
+              "exampleEn": "She must be tired after such a long flight.",
+              "exampleTranslation": "Вона, мабуть, утомилася після такого довгого перельоту."
+            },
+            {
+              "label": "Припущення про дію зараз",
+              "formula": "S + modal + be + V-ing",
+              "exampleEn": "He isn't answering. He might be driving.",
+              "exampleTranslation": "Він не відповідає. Можливо, він за кермом."
+            },
+            {
+              "label": "Заперечення (можливо, ні)",
+              "formula": "S + may not / might not + V",
+              "exampleEn": "They might not know about the meeting.",
+              "exampleTranslation": "Можливо, вони не знають про зустріч."
+            },
+            {
+              "label": "Заперечення (точно ні)",
+              "formula": "S + can't / couldn't + V",
+              "exampleEn": "That can't be true.",
+              "exampleTranslation": "Не може бути, щоб це була правда."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Шкала впевненості",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Уявіть шкалу від \"майже точно так\" до \"майже точно ні\". Кожне дієслово посідає на ній своє місце. Якщо ви знаєте факт на 100%, модальне дієслово не потрібне: просто He is at home."
+        },
+        {
+          "type": "table",
+          "caption": "Наскільки мовець упевнений",
+          "headers": [
+            "Упевненість",
+            "Форма",
+            "Приклад",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "100% так (факт)",
+              "is / are",
+              "He is at home.",
+              "Він удома."
+            ],
+            [
+              "близько 90% так",
+              "must",
+              "He must be at home: the lights are on.",
+              "Він, мабуть, удома: світло горить."
+            ],
+            [
+              "близько 50%",
+              "may / might / could",
+              "He may be at home. He might be at work.",
+              "Може, він удома. А може, на роботі."
+            ],
+            [
+              "близько 50% ні",
+              "may not / might not",
+              "He might not be at home.",
+              "Можливо, його немає вдома."
+            ],
+            [
+              "близько 90% ні",
+              "can't / couldn't",
+              "He can't be at home: he's in Paris this week.",
+              "Не може бути, що він удома: цього тижня він у Парижі."
+            ],
+            [
+              "100% ні (факт)",
+              "isn't / aren't",
+              "He isn't at home.",
+              "Його немає вдома."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте пару протилежностей: **must** (напевно так) і **can't** (напевно ні). Обидва ґрунтуються на доказах. Усе, що посередині, це may, might, could."
+        }
+      ]
+    },
+    {
+      "heading": "Must і can't: логічний висновок",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Must** і **can't** уживають, коли у вас є причина, доказ: ви бачите, чуєте або знаєте щось, із чого робите висновок. Українською це \"мабуть\", \"напевно\", \"не може бути, щоб\"."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You've been working all day. You must be hungry.",
+              "translation": "Ти цілий день працюєш. Ти, мабуть, голодний."
+            },
+            {
+              "en": "Someone's knocking. It must be the delivery guy.",
+              "translation": "Хтось стукає. Напевно, це кур'єр."
+            },
+            {
+              "en": "This can't be the right address. There's no house here.",
+              "translation": "Це точно не та адреса. Тут немає жодного будинку."
+            },
+            {
+              "en": "She can't be serious! She's only joking.",
+              "translation": "Не може бути, щоб вона говорила серйозно! Вона просто жартує."
+            },
+            {
+              "en": "They must be having a party next door. Listen to that music!",
+              "translation": "У сусідів, схоже, вечірка. Послухай, яка музика!"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Протилежність must у значенні ймовірності це **can't**, а не mustn't. Mustn't означає заборону: You mustn't smoke here (тут не можна палити)."
+        }
+      ]
+    },
+    {
+      "heading": "May, might, could: просто можливо",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Коли доказів мало й ви лише допускаєте варіант, використовуйте **may**, **might** або **could**. Різниця між ними невелика: might звучить трохи менш упевнено, may трохи офіційніше, could часто пропонує один із варіантів. Усі три підходять і для теперішнього, і для майбутнього."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Take an umbrella. It might rain later.",
+              "translation": "Візьми парасольку. Пізніше може піти дощ."
+            },
+            {
+              "en": "I may be a bit late tonight.",
+              "translation": "Я, можливо, трохи запізнюся сьогодні ввечері."
+            },
+            {
+              "en": "Where's Tom? He could be in the garden, or he might be upstairs.",
+              "translation": "Де Том? Може, він у саду, а може, нагорі."
+            },
+            {
+              "en": "The new manager might not like these changes.",
+              "translation": "Новому менеджерові ці зміни можуть не сподобатися."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Заперечні форми поводяться по-різному: **might not / may not** означають \"можливо, ні\", а **couldn't** означає \"точно ні\" (як can't). Скорочення mightn't трапляється рідко, а mayn't майже не вживається."
+        }
+      ]
+    },
+    {
+      "heading": "Might not чи can't?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Обидві форми заперечні, але виражають різний ступінь упевненості. **Might not** залишає шанс: ви просто не знаєте. **Can't** означає, що ви майже впевнені, бо є вагома причина."
+        },
+        {
+          "type": "steps",
+          "title": "Яке заперечення вибрати?",
+          "steps": [
+            {
+              "condition": "Ви точно знаєте, що це не так",
+              "result": "isn't / doesn't (без модального дієслова)",
+              "exampleEn": "She isn't at work today."
+            },
+            {
+              "condition": "У вас є переконливий доказ, що це неможливо",
+              "result": "can't / couldn't",
+              "exampleEn": "She can't be at work: I just saw her at the gym."
+            },
+            {
+              "condition": "Ви допускаєте, що це не так, але не впевнені",
+              "result": "might not / may not",
+              "exampleEn": "She might not be at work: she said she felt ill."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Від сумніву до впевненості",
+          "items": [
+            {
+              "from": "He might not remember me.",
+              "to": "He can't remember me: we met only once, ten years ago.",
+              "note": "З'явилася причина, упевненість зросла: might not → can't"
+            },
+            {
+              "from": "The shop may not be open.",
+              "to": "The shop can't be open: it's 3 a.m.",
+              "note": "Факт про час робить висновок майже точним"
+            },
+            {
+              "from": "It might not be her phone.",
+              "to": "It can't be her phone: hers is red.",
+              "note": "Доказ (колір) перетворює здогад на висновок"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Запитання про ймовірність",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У запитаннях про ймовірність зазвичай використовують **could** або конструкцію Do you think...? Запитання з may і must у цьому значенні звучать неприродно, а Might he...? трапляється рідко й звучить дуже формально."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Could she be at her mum's?",
+              "translation": "Може, вона в мами?"
+            },
+            {
+              "en": "Who could that be at the door?",
+              "translation": "Хто б це міг бути за дверима?"
+            },
+            {
+              "en": "Do you think it'll snow tomorrow?",
+              "translation": "Як гадаєш, завтра піде сніг?"
+            },
+            {
+              "en": "Is it likely that they'll come?",
+              "translation": "Чи є ймовірність, що вони прийдуть?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It can rain tomorrow.",
+      "right": "It might rain tomorrow.",
+      "explanation": "Українське \"може піти дощ\" підштовхує до can. Але для припущення про конкретну ситуацію в майбутньому використовують might / may / could. Can говорить про загальну можливість: It can rain a lot here in autumn."
+    },
+    {
+      "wrong": "Her car isn't here. She mustn't be at work.",
+      "right": "Her car isn't here. She can't be at work.",
+      "explanation": "Mustn't означає заборону. Упевнений висновок \"точно ні\" виражається через can't."
+    },
+    {
+      "wrong": "He must to be at home now.",
+      "right": "He must be at home now.",
+      "explanation": "Після модальних дієслів to не ставиться, як і після can чи may."
+    },
+    {
+      "wrong": "Don't call him, he might sleep now.",
+      "right": "Don't call him, he might be sleeping now.",
+      "explanation": "Для дії, яка, можливо, відбувається просто зараз, потрібна форма be + V-ing. Might sleep стосується радше майбутнього."
+    },
+    {
+      "wrong": "May he be ill?",
+      "right": "Could he be ill?",
+      "explanation": "Калька з \"Може, він захворів?\". У запитаннях про ймовірність використовуйте could або Do you think he's ill?"
+    },
+    {
+      "wrong": "She might not be in London. I saw her here ten minutes ago.",
+      "right": "She can't be in London. I saw her here ten minutes ago.",
+      "explanation": "Є вагома причина, отже, упевненість висока: потрібне can't, а не невпевнене might not."
+    }
+  ],
+  "related": [
+    "must_have_to_should",
+    "modal_perfect",
+    "can_cant",
+    "present_continuous"
+  ]
+}

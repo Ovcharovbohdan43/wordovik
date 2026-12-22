@@ -1,0 +1,8031 @@
+[
+  {
+    "lemma": "be",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I am a teacher.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "have",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I have two brothers.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "not",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I am not hungry right now.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "have to",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I have to get up early tomorrow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "one",
+    "pos": "number",
+    "level": "A1",
+    "example": "I have one brother and two sisters.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "can",
+    "pos": "verb",
+    "level": "A1",
+    "example": "She can swim very well.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "will",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I will call you tomorrow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "just",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I just want a cup of tea.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "like",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I like coffee with milk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "about",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "The film starts at about eight o'clock.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "out",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Let's go out for dinner tonight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "when",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "When is your birthday?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "do",
+    "pos": "verb",
+    "level": "A1",
+    "example": "What do you do on Sundays?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "no",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "My new flat is no bigger than my old one.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "there",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "My office is over there.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "time",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What time is it?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "get",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I get up at seven.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "would",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Would you like some coffee?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "new",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I like your new bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "people",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Many people live in this city.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "how",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "How are you?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "also",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I speak English and also French.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "now",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I am busy now.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "good",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This soup is very good.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "only",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is an only child.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "first",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This is my first trip to London.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "know",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I know his phone number.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "see",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I can see the sea from my window.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "two",
+    "pos": "number",
+    "level": "A1",
+    "example": "I have two sisters.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "make",
+    "pos": "verb",
+    "level": "A1",
+    "example": "My mother makes good cakes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "think",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I think it is a good idea.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "then",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "We had lunch, and then we went shopping.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "could",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I could read when I was four.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "back",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Please come back soon.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "want",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I want a glass of water.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "go",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We go to school every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "well",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I was ill, but now I am well.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "way",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can you tell me the way to the station?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "much",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I feel much better today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "very",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "It is very cold today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "where",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Where do you live?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "should",
+    "pos": "verb",
+    "level": "A1",
+    "example": "You should drink more water.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "may",
+    "pos": "verb",
+    "level": "A1",
+    "example": "May I open the window?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "here",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Come here, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "need",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I need a new phone.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "really",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I really like this song.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "right",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Yes, that's right.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "work",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I go to work by bus.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "year",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She is ten years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "day",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Have a nice day!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "too",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I like pizza too.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "before",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I have been to Paris before.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "off",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The lights are off in the kitchen.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "to",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "I go to work by car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "why",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Why are you late?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "still",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Please keep still while I take your photo.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "take",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I take the bus to work.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "and",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "I have a cat and a dog.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "never",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I never drink coffee at night.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "of",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "She drank a glass of milk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "life",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He lived a long and happy life.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "say",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please say your name again.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "world",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I want to travel around the world.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "down",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Please sit down here.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "great",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The party was great!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "all right",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Are you all right?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "best",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Anna is my best friend.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "love",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Their love for each other is very strong.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "man",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The man in the blue shirt is my uncle.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "home",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I usually leave home at eight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "long",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She has long hair.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "look",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have a look at your photos?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "use",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I use my phone every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "same",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "We are in the same class.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "both",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "She is both clever and kind.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "come",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Come to my house on Sunday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "three",
+    "pos": "number",
+    "level": "A1",
+    "example": "I have three children.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "in",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "My keys are in my bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "always",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I always drink coffee in the morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "better",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This phone is better than my old one.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "find",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I can't find my keys.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "help",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you help me, please?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "high",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "That mountain is very high.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "little",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "They live in a little house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "old",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This is a very old church.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "own",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I want my own room.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "game",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This is a fun game.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "thing",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Put your things in the bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "give",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you give me the book?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "house",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Their house has a small garden.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "place",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This is a nice place for lunch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "school",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My son goes to school by bus.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "again",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Please say that again.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "end",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I liked the end of the film.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "must",
+    "pos": "verb",
+    "level": "A1",
+    "example": "You must wear a seat belt.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "show",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you show me your new bike?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "big",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "They live in a big house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "feel",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I feel tired today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sure",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Are you sure the door is locked?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "team",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our team won the game.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "family",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a big family.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "keep",
+    "pos": "verb",
+    "level": "A1",
+    "example": "You can keep the change.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "please",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "A coffee, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "put",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Put the milk in the fridge, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "money",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I don't have much money.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "free",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Are you free on Saturday?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "second",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "We live on the second floor.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "away",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "The cat ran away.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "left",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He writes with his left hand.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "number",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is your phone number?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "city",
+    "pos": "noun",
+    "level": "A1",
+    "example": "London is a very big city.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lot",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Thanks a lot for your help!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "name",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is your name?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "night",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Good night, see you tomorrow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "play",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We saw a play at the theatre.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "let",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Let me help you with that bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "real",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Is that a real flower?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "I",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I live in a small town.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "different",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "These two shirts are different.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "set",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please set the table for dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "group",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A group of students is waiting outside.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "top",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We walked to the top of the hill.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "business",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My father has a small business in town.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "care",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Babies need a lot of care.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "start",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We missed the start of the film.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "week",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I work five days a week.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "already",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I have already finished my homework.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "case",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I keep my glasses in a case.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "person",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She is a very kind person.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "today",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "What are you doing today?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "change",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's go to the sea for a change.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "full",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The bus is full today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "live",
+    "pos": "verb",
+    "level": "A1",
+    "example": "They live in a big city.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "point",
+    "pos": "noun",
+    "level": "A1",
+    "example": "That is a good point.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "read",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I read a book before bed.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yet",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I haven't eaten breakfast yet.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bad",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The weather is bad today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "four",
+    "pos": "number",
+    "level": "A1",
+    "example": "We have four children.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hard",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This test is very hard.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mean",
+    "pos": "verb",
+    "level": "A1",
+    "example": "What does this word mean?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "once",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I go to the gym once a week.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tell",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you tell me the time, please?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "music",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I listen to music on the bus.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "stop",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I get off at the next stop.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "water",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have some water?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "believe",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I don't believe his story.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "call",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I had a phone call from my mother.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "for",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "This present is for you.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "head",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My head hurts.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "small",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I have a small car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "that",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "I think that he is right.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "white",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I like white flowers.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "job",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He found a new job in a bank.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "side",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The shop is on the other side of the street.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "try",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It's difficult, but let's give it a try.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yes",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Yes, I would like some tea.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "good night",
+    "pos": "interjection",
+    "level": "A1",
+    "example": "Good night, sleep well!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "later",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I'll call you later.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "line",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Draw a line under the word.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "order",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The waiter took our order.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "party",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We are having a birthday party on Saturday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "run",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I go for a run every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "open",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The door is open.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "thank",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Thank you for the nice dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "you",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Are you a student?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "black",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He has a black car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "following",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "We met again the following day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "together",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "We often cook together.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "war",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My grandfather told me stories about the war.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "car",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My car is red.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "face",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Wash your face and hands.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "five",
+    "pos": "number",
+    "level": "A1",
+    "example": "I work five days a week.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "it",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I like this book because it is funny.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "kind",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What kind of music do you like?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "maybe",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Maybe it will rain tomorrow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "story",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Dad reads us a story every night.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "course",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I am taking an English course.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "health",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Fruit is good for your health.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hope",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is still hope.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "important",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Sleep is very important for children.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "news",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have some good news for you!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "book",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This book is very interesting.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "early",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I get up early on weekdays.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "information",
+    "pos": "noun",
+    "level": "A1",
+    "example": "You can find more information on our website.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "post",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Did you read her new post online?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "thanks",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Many thanks for your help.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "video",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We watched a funny video about cats.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "young",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "My brother is very young.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ago",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I met him two years ago.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "last name",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please write your last name here.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "social",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I don't use social media much.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "talk",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We talk on the phone every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "half",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I ate half of the pizza.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hand",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Wash your hands before lunch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mind",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I changed my mind about the trip.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "often",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "We often go to the park.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "on",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "The book is on the table.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "become",
+    "pos": "verb",
+    "level": "A1",
+    "example": "She wants to become a doctor.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "body",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Swimming is good for your body.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "food",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I love Italian food.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "guy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Who is that guy with your sister?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "office",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She works in an office in town.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pay",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The pay at this job is good.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "problem",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a problem with my computer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "true",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Is this story true?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "almost",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "It's almost time for dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "history",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I love learning about history.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "large",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "They live in a large house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "room",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My room is small but nice.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "win",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Our team won the match.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wrong",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Sorry, wrong number.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "along",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "We're going to the park. Come along!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "else",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Do you want anything else?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "girl",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The little girl is playing in the garden.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "matter",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What's the matter? You look sad.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pretty",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She has a pretty dress.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "remember",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I can't remember his name.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "friend",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Tom is my best friend.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "nice",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Your sister is very nice.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "class",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There are twenty students in my class.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "close",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The shop is close to my house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "idea",
+    "pos": "noun",
+    "level": "A1",
+    "example": "That is a good idea!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "past",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "A bus went past without stopping.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "due",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "My homework is due on Friday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "happy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is happy with her new job.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "move",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It's your move now.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "question",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I ask a question?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wait",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please wait here for five minutes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "with",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "I live with my parents.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "woman",
+    "pos": "noun",
+    "level": "A1",
+    "example": "That woman is my teacher.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ask",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can I ask a question?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "late",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Sorry I am late, the bus was slow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "leave",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I leave home at eight every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "saw",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He cut the wood with a saw.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "special",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Today is a special day for us.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "watch",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I looked at my watch. It was late.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "either",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I don't like it either.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "future",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Nobody knows the future.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "light",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This bag is very light.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "morning",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I run in the morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "short",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She has short hair.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "stay",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We stay at a small hotel.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "age",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is your age?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "buy",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I want to buy new shoes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "reason",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is the reason for this?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "red",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She has a red dress.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "soon",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "See you soon!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "this",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "This bag is mine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "turn",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Wait, it's my turn now!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "check",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The doctor did a quick check of my eyes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "form",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Fill in this form with your details.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "heart",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Her heart was beating fast.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "child",
+    "pos": "noun",
+    "level": "A1",
+    "example": "They have one child.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fire",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We sat by the fire and talked.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fun",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The party was really fun.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "living",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is my oldest living relative.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "phone",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Where is my phone?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "art",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I love modern art.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "behind",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Go ahead, I'll walk behind.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "building",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She lives in a tall building.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "easy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This exercise is easy.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "plan",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What are your plans for the weekend?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "six",
+    "pos": "number",
+    "level": "A1",
+    "example": "I have six cousins.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "front",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Please use the front door.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "list",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I made a shopping list.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ready",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Are you ready to go?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "son",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Their son is at school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "street",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I live on a quiet street.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "as",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "She works as a teacher.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bring",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please bring your passport tomorrow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "college",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My brother goes to college.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "example",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can you give me an example?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "meet",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Nice to meet you.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "program",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This computer program is easy to use.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "type",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What type of music do you like?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "baby",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The baby is sleeping.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "father",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My father likes cooking.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "good morning",
+    "pos": "interjection",
+    "level": "A1",
+    "example": "Good morning! How are you today?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "song",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I like this song.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "study",
+    "pos": "verb",
+    "level": "A1",
+    "example": "She studies English at university.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "word",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What does this word mean?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "action",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We need action, not words.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "month",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I start a new job next month.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "outside",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "The children are playing outside.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "self",
+    "pos": "noun",
+    "level": "A1",
+    "example": "After the holiday, he felt like his old self again.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "board",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The teacher wrote on the board.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cut",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please cut the bread.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "field",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Cows are eating grass in the field.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "moment",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Wait a moment, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mother",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My mother is a doctor.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "town",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I live in a small town.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fight",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The two boys had a fight at school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fine",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I'm fine, thank you.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hear",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you hear me?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "price",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is the price of this bag?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "summer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We go to the beach in summer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wife",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This is my wife, Anna.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "beautiful",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "What a beautiful garden!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "date",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What's the date today?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "miss",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Hurry, or we'll miss the bus!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "site",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This site has good recipes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "strong",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He is very strong.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "period",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It was a happy period in my life.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "above",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Our neighbours live in the flat above.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "at",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "I get up at seven.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "club",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I joined a chess club.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "personal",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "That is a personal question.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "share",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I share a flat with two friends.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "happen",
+    "pos": "verb",
+    "level": "A1",
+    "example": "What happened to your arm?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "he",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "He is my brother.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hold",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Take a hold of the rope.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "player",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He is a good football player.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "star",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I can see a bright star.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "test",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a maths test tomorrow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "break",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Be careful, don't break the glass.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "event",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The concert was a big event.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hour",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The film is two hours long.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "middle",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I sit in the middle seat.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "present",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I got a nice present for my birthday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "result",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The test result was very good.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sorry",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I'm sorry, I am late.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wish",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Close your eyes and make a wish.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "answer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I don't know the answer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "boy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The boy is playing in the park.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "design",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I really like the design of your bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "gold",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She wears a gold ring.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "guess",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you guess my age?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "king",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The king lives in a big castle.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "learn",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I want to learn French.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "alone",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "My grandfather lives alone.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bank",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need to go to the bank today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "by",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "This book is by a famous writer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "church",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is an old church in the village.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hot",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It is very hot in summer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "movie",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's watch a movie tonight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "park",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We walk in the park.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "role",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She plays the main role in the film.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cool",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Your new jacket looks really cool.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ground",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The ball fell to the ground.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "meeting",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a meeting at ten.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "usually",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I usually walk to work.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "reading",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Reading is my favourite hobby.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "save",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I am saving money for a new car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "stand",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He sells fruit at a small stand.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "blue",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The sky is blue.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "but",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "The hotel is nice but expensive.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "drive",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's go for a drive in the country.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "eat",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We eat lunch at one o'clock.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fast",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This is a very fast car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "feeling",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a good feeling about today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "from",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "I am from Ukraine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "green",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I have a green bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "match",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We watched the football match on TV.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "picture",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Look at this picture of my family.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "size",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Do you have these shoes in a bigger size?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "step",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please step back from the door.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "key",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Sleep is a key part of good health.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mom",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My mom makes great soup.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "page",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Open your books at page ten.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "review",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I read a review of the new film.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "science",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Science is my favourite subject at school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "brother",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My brother is ten years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "character",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Who is the main character in this book?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cup",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Would you like a cup of tea?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "football",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The boys play football after school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "vote",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Each student has one vote.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dog",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our dog loves long walks.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "language",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I speak two languages.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "stage",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The singer walked onto the stage.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "add",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Add some salt to the soup.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "article",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I read an interesting article about animals.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "enjoy",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I really enjoyed the concert.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "kill",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The cold weather killed my plants.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "poor",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "They were too poor to buy a car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "technology",
+    "pos": "noun",
+    "level": "A1",
+    "example": "New technology makes life easier.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "code",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is the code for the door?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cover",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The book has a red cover.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "door",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Someone is at the door.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "foreign",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Do you speak any foreign languages?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hair",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She has long black hair.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pick",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Pick a card, any card.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "seven",
+    "pos": "number",
+    "level": "A1",
+    "example": "There are seven days in a week.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sign",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The sign says no parking.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "super",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "We had a super time at the party.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "walk",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's go for a walk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bed",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I go to bed at eleven.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "daughter",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My daughter likes music.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "difficult",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This exercise is very difficult.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hospital",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She works as a nurse in a hospital.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "my",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "This is my brother.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "paper",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need a pen and some paper.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "forget",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Don't forget your keys!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "goal",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My main goal this year is to save money.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "listen",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I listen to music on the bus.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "practice",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We have football practice on Monday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sea",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The sea is warm in summer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sir",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Excuse me, sir, is this your bag?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "below",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Please read the notes below.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sleep",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Babies sleep a lot.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "table",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The keys are on the table.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ten",
+    "pos": "number",
+    "level": "A1",
+    "example": "The shop opens at ten.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ball",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children are playing with a red ball.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "box",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I put my old books in a box.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "build",
+    "pos": "verb",
+    "level": "A1",
+    "example": "They want to build a new house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "card",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I sent my mum a birthday card.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dark",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It gets dark early in winter.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "living room",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We watch TV in the living room.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "note",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I left a note on the kitchen table.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "or",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "Tea or coffee?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "piece",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have a piece of cake?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "straight",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Go straight on and turn left.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "visit",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My grandma enjoyed our visit last weekend.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wall",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a big picture on the wall.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "we",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "We live in Kyiv.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "culture",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I love learning about Japanese culture.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "officer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A police officer helped us find the station.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "river",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We walked along the river after lunch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "speak",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Do you speak English?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tonight",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "What are you doing tonight?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "write",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please write your name here.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "your",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Is this your phone?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "album",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Their new album is really good.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "all",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "All my friends came to the party.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cold",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The water is too cold.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "eight",
+    "pos": "number",
+    "level": "A1",
+    "example": "I get up at eight every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "eye",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She has beautiful green eyes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "funny",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He told us a very funny story.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "peace",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I just want some peace and quiet.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "so",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "It was raining, so we stayed at home.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "store",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need to go to the store for milk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "student",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I am a student.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tomorrow",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "See you tomorrow!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "brown",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He has short brown hair.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "difference",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can you see the difference between these two pictures?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "his",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Tom is washing his car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "island",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We spent our holiday on a small island.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "radio",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I listen to the radio in the car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "station",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The station is near here.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "focus",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please focus on your work now.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hi",
+    "pos": "interjection",
+    "level": "A1",
+    "example": "Hi, how are you today?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "husband",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Her husband is a doctor.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ice",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have some ice in my drink?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "interesting",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This book is very interesting.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "join",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Do you want to join our team?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "message",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I sent you a message this morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "quickly",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "She finished her homework quickly.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "section",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The answers are in the last section of the book.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "they",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "They are my friends.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "travel",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I love to travel.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "drop",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Be careful, don't drop the plates!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fair",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "That's not fair, it's my turn!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "kid",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The kids are playing in the garden.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sale",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This house is for sale.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "welcome",
+    "pos": "interjection",
+    "level": "A1",
+    "example": "Welcome to our home!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "me",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Can you help me, please?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "minute",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Wait five minutes, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sell",
+    "pos": "verb",
+    "level": "A1",
+    "example": "They sell fresh bread at that shop.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "agree",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I agree with you completely.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "clean",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "My room is clean now.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "computer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I use my computer every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "favorite",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Blue is my favorite color.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "if",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "If it rains, we will stay inside.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "photo",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I take a photo?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "spend",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I spend too much money on clothes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sun",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The sun is shining today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "coach",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our coach makes us run every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "collection",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He has a big collection of old coins.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "heavy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This suitcase is too heavy.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "subject",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Math is my favorite subject at school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "train",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The train leaves at six.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dad",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My dad cooks dinner on Sundays.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hotel",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our hotel is near the beach.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "interested",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I'm interested in history.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "judge",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Don't judge people by their clothes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lady",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A nice lady showed us the way.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "leader",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She is the leader of our group.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "letter",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I wrote a letter to my grandmother.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sister",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have one sister.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bar",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We met at a small bar near the station.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "brain",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The brain needs a lot of sleep.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "floor",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We live on the third floor.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hurt",
+    "pos": "verb",
+    "level": "A1",
+    "example": "My leg hurts when I walk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rule",
+    "pos": "noun",
+    "level": "A1",
+    "example": "You must follow the rules of the game.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "successful",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Her new business is very successful.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dance",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have this dance?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ship",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We saw a big ship in the sea.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "weekend",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What do you do at the weekend?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "band",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My brother plays guitar in a band.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "beach",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children played on the beach all day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fan",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It is hot, so please turn on the fan.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "imagine",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Imagine a house by the sea.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "spring",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The trees get new leaves in spring.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wear",
+    "pos": "verb",
+    "level": "A1",
+    "example": "She wears glasses for reading.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "address",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is your address?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "choose",
+    "pos": "verb",
+    "level": "A1",
+    "example": "You can choose any cake you like.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "color",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My favorite color is blue.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dream",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I had a strange dream last night.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "finish",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The runners are close to the finish.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "luck",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Good luck with your exam tomorrow!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rich",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He became rich after selling his company.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sweet",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This cake is very sweet.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "touch",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The screen works with one touch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yesterday",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I saw him yesterday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "closed",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The shop is closed on Sundays.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "doctor",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need to see a doctor.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "drink",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Would you like a cold drink?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fish",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We have fish for dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "glad",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I'm glad you came to the party.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grow",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Children grow very quickly.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "machine",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The coffee machine is in the kitchen.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sit",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please sit down.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "trip",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We took a trip to the mountains.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "carry",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you help me carry this bag?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "smith",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The smith made a gate from metal.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "spot",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This is a nice spot for a picnic.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "up",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "She walked up the stairs slowly.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "winter",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It is very cold in winter.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "block",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We live in a tall block of flats.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "broken",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "My phone is broken again.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shop",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The shop opens at nine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sick",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She stayed home because she was sick.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "teacher",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our teacher is very nice.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "what",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "What time is it now?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "camera",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I took a photo with my new camera.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "catch",
+    "pos": "noun",
+    "level": "A1",
+    "example": "That was a great catch!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hall",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Leave your shoes in the hall, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "nine",
+    "pos": "number",
+    "level": "A1",
+    "example": "My son is nine years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pop",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She likes to listen to pop.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "weather",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The weather is sunny today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "activity",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Swimming is my favorite activity.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "coffee",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A cup of coffee, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "evening",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We have dinner in the evening.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "interview",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a job interview tomorrow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "library",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I borrow books from the library.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "more",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Can I have more tea, please?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fat",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Our cat is very fat.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "glass",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have a glass of water?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mobile",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Call me on my mobile tonight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ride",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We went for a bike ride.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "slow",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The bus is very slow today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "speech",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He gave a short speech at the wedding.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tree",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a big tree in our garden.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wonderful",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "We had a wonderful holiday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "airport",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We took a taxi to the airport.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "begin",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The lesson begins at nine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bottom",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Your keys are at the bottom of the bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "famous",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is a famous singer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "partner",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Work with your partner on this exercise.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sad",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is sad today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "who",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Who is that girl?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wind",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The wind is very cold today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "worry",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Money is his biggest worry.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bus",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I go to work by bus.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mouth",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Don't talk with your mouth full.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "owner",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The owner of the shop is very kind.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "smart",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is a smart student.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "their",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "They love their new house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "throw",
+    "pos": "noun",
+    "level": "A1",
+    "example": "That was a good throw!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hill",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We walked up the hill together.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "push",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Push the door to open it.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rose",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He gave her a red rose.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "seat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please take a seat.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "animal",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The dog is my favorite animal.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "draw",
+    "pos": "verb",
+    "level": "A1",
+    "example": "My daughter likes to draw cats.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "memory",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have happy memories of my childhood holidays.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ring",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Your phone is ringing.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grade",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She got a good grade in maths.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "healthy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Try to eat healthy food every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "her",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Her brother lives in London.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "stone",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He threw a stone into the river.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "which",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Which bus goes to the station?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "window",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please open the window.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bag",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My bag is very heavy.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "camp",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children stayed at a summer camp by the lake.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "correct",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Is this the correct answer?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "television",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We watch television after dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My cat sleeps all day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dinner",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Dinner is at seven.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "gift",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She gave me a lovely gift.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "birth",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is your date of birth?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bridge",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We walked across the old bridge.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "copy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have a copy of the letter?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dear",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is a dear friend of mine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "garden",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My mother grows flowers in the garden.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lucky",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "You are lucky to have such good friends.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "apple",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I eat an apple every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "birthday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Happy birthday, Maria!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dress",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She is wearing a red dress today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "horse",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The boy rides a white horse.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "map",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can you show me on the map?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "she",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "She works in a bank.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wake",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Many people came to his wake after the funeral.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "busy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I am very busy at work today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "conversation",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We had a long conversation about music.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "corner",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The bank is on the corner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "driver",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The bus driver said good morning to us.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "farm",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My grandparents have cows on their farm.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "file",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please save the file on your computer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fly",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a fly on the window.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "surprise",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The party was a big surprise for her.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dry",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Keep the bread in a dry place.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "excited",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The kids are excited about the trip.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lovely",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "What a lovely day for a walk!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "magazine",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I read a magazine on the train.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "arm",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He broke his arm playing football.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "excellent",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Your English is excellent!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "medicine",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Take this medicine three times a day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mountain",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We walked to the top of the mountain.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sport",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Football is my favourite sport.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tea",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Would you like a cup of tea?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "afternoon",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I study in the afternoon.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "clothes",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need to buy some new clothes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "credit card",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I pay by credit card?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "festival",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We went to a music festival in July.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "flat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "They live in a small flat in the city.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hello",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Say hello to your sister from me.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "kick",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He gave the ball a hard kick.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mail",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Is there any mail for me today?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mobile phone",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I forgot my mobile phone at home.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pair",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need a new pair of shoes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "plane",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our plane leaves at six o'clock.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "prince",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The prince lives in a big castle.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "quarter",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I will meet you in a quarter of an hour.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sky",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The sky is blue today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bear",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We saw a big brown bear in the forest.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "boat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We took a boat across the river.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rain",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Take an umbrella, there will be rain later.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "terrible",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The weather was terrible yesterday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tired",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I'm tired after a long day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "warm",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Wear a warm coat today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "afraid",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "My little brother is afraid of dogs.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "good afternoon",
+    "pos": "interjection",
+    "level": "A1",
+    "example": "Good afternoon, how can I help you?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "moon",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The moon is very bright tonight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "some",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "I need some milk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "chair",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Sit on this chair.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "expensive",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "That car is too expensive for me.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "jump",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The children like to jump in the water.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "survey",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The survey shows most people prefer working from home.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "them",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I love my cats and play with them.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "writer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She wants to be a writer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yellow",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He has a yellow car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "email",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I sent you an email this morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "exercise",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I exercise in the park every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "girlfriend",
+    "pos": "noun",
+    "level": "A1",
+    "example": "His girlfriend is a teacher.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "restaurant",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This restaurant has great pizza.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shopping",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I do the shopping on Saturdays.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sugar",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Do you take sugar in your coffee?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "drama",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She studies drama at school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "feed",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The farmer bought feed for his chickens.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pool",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The hotel has a big swimming pool.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "smoke",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I can see smoke from the kitchen.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "teach",
+    "pos": "verb",
+    "level": "A1",
+    "example": "She teaches English at a school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "angry",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "My dad was angry because I was late.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "discuss",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We need to discuss the plan.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "everywhere",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I looked everywhere for my keys.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hole",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a hole in my sock.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "holiday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We are going on holiday to Spain.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "laugh",
+    "pos": "verb",
+    "level": "A1",
+    "example": "His jokes always make me laugh.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "leg",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My leg hurts after the long walk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lunch",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's have lunch together.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "milk",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I drink milk every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "other",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "The other students are in the garden.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "snow",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children are playing in the snow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "actor",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He is a famous actor.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cook",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My father is a very good cook.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cute",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "What a cute little dog!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "kitchen",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Mum is cooking in the kitchen.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "quiet",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The library is very quiet.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "twenty",
+    "pos": "number",
+    "level": "A1",
+    "example": "There are twenty students in my class.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fill",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please fill the glass with water.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "its",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "The dog is playing with its ball.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "our",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Our house is near the park.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "smile",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She has a beautiful smile.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "strange",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I heard a strange noise last night.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "truck",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A big truck stopped outside our house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bird",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A small bird is singing in the tree.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bowl",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He eats a bowl of soup every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "chicken",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We had chicken and rice for dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "false",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Is this sentence true or false?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "meat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I don't eat meat.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "neck",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My neck hurts after a long day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shirt",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He is wearing a white shirt today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "than",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "My brother is taller than I am.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cream",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Do you want cream in your coffee?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "orange",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She has a bright orange bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "after",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "Let's go for a walk after lunch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "breakfast",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have eggs for breakfast.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bright",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The room is bright and sunny.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "him",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I called him yesterday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "into",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "She walked into the kitchen.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ticket",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I bought a train ticket to London.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "newspaper",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My dad reads the newspaper every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "painting",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a big painting on the wall.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "row",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We sat in the front row.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bell",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The school bell rings at nine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "blow",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The wind is blowing hard today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "boyfriend",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Her boyfriend is a teacher.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "careful",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Be careful, the floor is wet.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cry",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We heard a cry from the next room.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dollar",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This book costs ten dollars.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "flag",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The flag has three colours.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "guest",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We have guests coming for dinner tonight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "kiss",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She gave her son a kiss.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "over",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "A plane flew over our house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sentence",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Write a sentence with this word.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "any",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Do you have any questions?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bottle",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I bought a bottle of water.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cheese",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I like bread with cheese.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fruit",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Eat more fruit and vegetables.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "item",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There are five items on the list.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "parent",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Every parent wants a happy child.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pleasure",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Thank you for your help. It was a pleasure!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tight",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "These jeans are too tight for me.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yard",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children are playing in the yard.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "basketball",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We play basketball after school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "button",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A button fell off my coat.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "describe",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you describe the man you saw?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "excuse",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He always has an excuse for being late.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tool",
+    "pos": "noun",
+    "level": "A1",
+    "example": "You need the right tool for this job.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "turkey",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We cook a turkey for the holiday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "circle",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Draw a circle on the paper.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "concert",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We went to a rock concert last night.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dirty",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Your shoes are dirty.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "factory",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My uncle works in a car factory.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "noise",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please don't make so much noise.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rice",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I'd like some rice with fish.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "baseball",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He plays baseball every summer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bathroom",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Where is the bathroom?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "exciting",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The film was very exciting.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hide",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The cat likes to hide under the bed.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sight",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The sea was a beautiful sight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sing",
+    "pos": "verb",
+    "level": "A1",
+    "example": "She sings very well.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "these",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "These shoes are new.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "us",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Can you help us, please?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "because",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "I'm happy because it's Friday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bike",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I ride my bike to work.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cake",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Mum made a chocolate cake for my birthday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "contest",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She won a singing contest.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He is wearing a black hat today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "princess",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The little girl wants to be a princess.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "paint",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We need some blue paint for the door.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pink",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She has a pink bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "singer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My sister is a good singer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "smoking",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Smoking is not allowed in this building.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tall",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "My brother is very tall.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cap",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He always wears a cap in summer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "nose",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My nose is cold.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bread",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We need bread and milk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dancing",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Dancing is her favourite hobby.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "engineer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My father works as an engineer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "most",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Most people in my town have a car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shoulder",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My left shoulder hurts.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shower",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a shower every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tower",
+    "pos": "noun",
+    "level": "A1",
+    "example": "You can see the whole city from the tower.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wheel",
+    "pos": "noun",
+    "level": "A1",
+    "example": "One wheel of my bike is broken.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "celebrate",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We celebrated her birthday at a restaurant.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "chocolate",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I love hot chocolate in winter.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "repeat",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you repeat that, please?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "smell",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I love the smell of fresh bread.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "topic",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Today's topic is food.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "May",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My birthday is in May.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "guitar",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He plays the guitar every evening.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "meal",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Dinner is my favourite meal of the day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pants",
+    "pos": "noun",
+    "level": "A1",
+    "example": "These pants are too long for me.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pocket",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My keys are in my pocket.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "soccer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The boys play soccer after school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bone",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The dog is eating a bone.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "everyday",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "We learn everyday words in this class.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fishing",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My grandfather likes fishing at the lake.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ice cream",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Do you want some ice cream?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lesson",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our English lesson starts at nine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "thin",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is tall and thin.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bedroom",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My bedroom is small but nice.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "carefully",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Please drive carefully.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cloud",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a big cloud over the hill.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "egg",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have two eggs for breakfast.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "thick",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This book is very thick.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wash",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The car needs a good wash.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "gray",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It is a gray and rainy day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hungry",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I'm hungry. Let's have lunch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "math",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Math is my favourite subject.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "palace",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The king lives in a big palace.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pet",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Do you have a pet?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "temple",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We visited an old temple in Japan.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "uncle",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My uncle lives in London.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bath",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I take a hot bath every evening.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ideal",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This is an ideal place for a holiday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "boring",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "The film was long and boring.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "clock",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The clock on the wall is slow.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "desk",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My laptop is on the desk.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ear",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She has a small ring in her ear.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pizza",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's order a pizza tonight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "swimming",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Swimming is good for your health.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "worker",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The factory has two hundred workers.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "flower",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He gave her a red flower.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ghost",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My son thinks there is a ghost upstairs.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "skill",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Good communication is an important skill.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "solve",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you solve this problem?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ugly",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I think this sofa is ugly.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cousin",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My cousin is coming to visit us.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "knife",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please cut the bread with this knife.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "many",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "There are many shops in this street.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mum",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My mum makes great soup.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "telephone",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The telephone is ringing.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "butter",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I like bread with butter.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "nurse",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The nurse gave me some water.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pray",
+    "pos": "verb",
+    "level": "A1",
+    "example": "She prays every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "those",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Those shoes are very nice.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "vacation",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We are going on vacation next week.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bye",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She said a quick bye and left.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "arrive",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The plane arrives at six o'clock.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grass",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children are playing on the grass.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pen",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I use your pen, please?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "thirty",
+    "pos": "number",
+    "level": "A1",
+    "example": "There are thirty students in my class.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "collect",
+    "pos": "verb",
+    "level": "A1",
+    "example": "My brother likes to collect old coins.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cop",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A cop helped us find the hotel.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "introduce",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Let me introduce you to my sister.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "spell",
+    "pos": "noun",
+    "level": "A1",
+    "example": "In the story, the witch puts a spell on the prince.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "through",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "We walked through the park to school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "coat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Put on your coat, it is cold outside.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "daddy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The little girl ran to her daddy.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "juice",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I drink orange juice every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tube",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need a new tube of toothpaste.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "reporter",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The reporter asked the teacher some questions.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tennis",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We play tennis every Saturday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "theater",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We saw a great play at the theater.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "twelve",
+    "pos": "number",
+    "level": "A1",
+    "example": "My son is twelve years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "delicious",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This soup is really delicious.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "glasses",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need my glasses to read this.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "reader",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She is a fast reader and loves books.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sum",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Ten dollars is a small sum of money.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "elementary",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This book is for elementary students.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "knee",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I hurt my knee when I fell.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shake",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He ordered a chocolate shake with his burger.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "jacket",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Take a jacket, it might be cool tonight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "purple",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Purple is my favourite colour.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mouse",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A small mouse lives in our garden.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "piano",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My daughter plays the piano very well.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "something",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I want something to eat.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "toilet",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Excuse me, where is the toilet?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A bat flew out of the dark cave.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tiger",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The tiger is sleeping in the zoo.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "toy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The baby is playing with a toy car.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "beef",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We had beef and potatoes for dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "candy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Too much candy is bad for your teeth.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "celebration",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We had a big celebration for her birthday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "every",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "I go for a walk every evening.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fifty",
+    "pos": "number",
+    "level": "A1",
+    "example": "The ticket costs fifty dollars.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "jet",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We flew to London on a big jet.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "around",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "We walked around the lake.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "between",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "The bank is between the café and the shop.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "opera",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My parents love going to the opera.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "autumn",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The leaves turn yellow in autumn.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "breathe",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Try to breathe slowly and relax.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lion",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The lion is the king of animals.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lonely",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He felt lonely in the new city.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "poem",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She wrote a short poem about the sea.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rude",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It is rude to talk with your mouth full.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "another",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Can I have another cup of tea?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grandfather",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My grandfather is eighty years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "habit",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Eating late at night is a bad habit.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lazy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I feel lazy on Sunday mornings.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shoe",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I can't find my other shoe.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "spy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The film is about a famous spy.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "brush",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She painted the door with a big brush.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "snake",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a snake in the grass!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "strict",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Our teacher is very strict.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "suggestion",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Thank you for your suggestion.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "swimming pool",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our hotel has a big swimming pool.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "under",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "The cat is under the table.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "climb",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It was a long climb to the top.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dig",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children found old coins on the dig.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fever",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The child has a high fever.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "handsome",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Her brother is tall and handsome.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "leaf",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A yellow leaf fell from the tree.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "clever",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She is a very clever girl.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dish",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This fish dish is very good.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "scientist",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My sister is a scientist.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "swim",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's go for a swim in the sea.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "forty",
+    "pos": "number",
+    "level": "A1",
+    "example": "My father is forty years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pollution",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Air pollution is a big problem in cities.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Mr",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Mr Brown is our new teacher.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "corn",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We had corn with our dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "each",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Each student has a book.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "poster",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a big poster on my wall.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sheep",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The farmer has many sheep.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "taxi",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We took a taxi to the station.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "garbage",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please take out the garbage.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cinema",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We went to the cinema last night.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "couch",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The cat is sleeping on the couch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grammar",
+    "pos": "noun",
+    "level": "A1",
+    "example": "English grammar is not very hard.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I saw a rat in the street.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "aunt",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My aunt lives in London.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "He is shy and does not talk much.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sunshine",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children are playing in the sunshine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "classroom",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our classroom has big windows.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "farmer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The farmer works in the fields every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "salad",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I want a green salad, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "soup",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This tomato soup is hot.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "awake",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Are you still awake?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "blank",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Write your name on the blank page.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cow",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The cow is in the field.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fifteen",
+    "pos": "number",
+    "level": "A1",
+    "example": "There are fifteen students in my class.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grandmother",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My grandmother makes great cakes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hurry",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Sorry, I am in a hurry.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pig",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The pig is eating its food.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "zoo",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We saw lions at the zoo.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "homework",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I do my homework after dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sandwich",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a cheese sandwich for lunch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "someone",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Someone is at the door.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dining room",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We eat in the dining room.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "eleven",
+    "pos": "number",
+    "level": "A1",
+    "example": "The shop opens at eleven.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "jewelry",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She keeps her jewelry in a small box.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "drum",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My son plays the drum.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grandma",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Grandma reads me a story every night.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "neighbor",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Our neighbor has a big dog.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "potato",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I would like a baked potato.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "until",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "The shop is open until nine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bee",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A bee is on the flower.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cafe",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's meet at the cafe for coffee.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "jeans",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He is wearing blue jeans.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cartoon",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The kids are watching a cartoon on TV.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "coke",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have a coke with ice?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fairy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The little girl wants to be a fairy.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tooth",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a bad tooth and need a dentist.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bucket",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He filled the bucket with water.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "burger",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I'd like a burger and fries.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cookie",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Would you like a chocolate cookie?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "monkey",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The monkey is eating a banana.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sunny",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It was a sunny day at the beach.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "doll",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My daughter loves her new doll.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "each other",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "They talk to each other every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "anything",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Do you need anything from the shop?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "nothing",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "There is nothing in the fridge.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rabbit",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The rabbit has long ears.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "subway",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I take the subway to work.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "everything",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Everything is ready for the party.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "o'clock",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I get up at seven o'clock.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cloth",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Clean the table with a wet cloth.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "paragraph",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please read the first paragraph.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dictionary",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I look up new words in my dictionary.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "shelf",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The books are on the top shelf.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "musician",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My brother is a musician in a small band.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "banana",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I eat a banana every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "borrow",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can I borrow your umbrella for a while?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bean",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She cooked rice and beans for dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bicycle",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He rides his bicycle to work.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "headache",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a bad headache today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "everyone",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Everyone in my class likes music.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "skirt",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She is wearing a long blue skirt.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lily",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a white lily in the garden.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pencil",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I borrow your pencil, please?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sixteen",
+    "pos": "number",
+    "level": "A1",
+    "example": "My sister is sixteen years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hobby",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Painting is my favourite hobby.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "towel",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Take a clean towel from the bathroom.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "vegetable",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Carrots are my favourite vegetable.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "butterfly",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A yellow butterfly sat on the flower.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sixty",
+    "pos": "number",
+    "level": "A1",
+    "example": "My grandmother is sixty years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "airplane",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The airplane lands at six o'clock.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hometown",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My hometown is small and quiet.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "frog",
+    "pos": "noun",
+    "level": "A1",
+    "example": "A green frog jumped into the water.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mommy",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The little girl called, \"Mommy, look at me!\"",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "thirteen",
+    "pos": "number",
+    "level": "A1",
+    "example": "There are thirteen students in our class.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "umbrella",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Take an umbrella because it is raining.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "anyone",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Does anyone have a pen?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fourteen",
+    "pos": "number",
+    "level": "A1",
+    "example": "The bus ticket costs fourteen dollars.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "seventeen",
+    "pos": "number",
+    "level": "A1",
+    "example": "He was seventeen when he learned to drive.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "surf",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We watched the surf from the beach.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tomato",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I put a tomato in my salad.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "volleyball",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We play volleyball on the beach in summer.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ruler",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Draw a straight line with a ruler.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "merry",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Merry Christmas to you and your family!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pardon",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I beg your pardon, can you say that again?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "eighteen",
+    "pos": "number",
+    "level": "A1",
+    "example": "You can vote when you are eighteen.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ribbon",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She has a red ribbon in her hair.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sofa",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We sat on the sofa and watched TV.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yourself",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Please help yourself to some cake.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grandpa",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My grandpa tells funny stories.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "picnic",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Let's have a picnic in the park.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "near",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "I live near the station.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "sailor",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The sailor works on a big ship.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "seventy",
+    "pos": "number",
+    "level": "A1",
+    "example": "The hotel has seventy rooms.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "supermarket",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I buy milk at the supermarket.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "March",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My birthday is in March.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "eighty",
+    "pos": "number",
+    "level": "A1",
+    "example": "My great-grandfather is eighty years old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "notebook",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Write the new words in your notebook.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rainy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It is a cold and rainy day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "greet",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The teacher greets the students every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "nationality",
+    "pos": "noun",
+    "level": "A1",
+    "example": "What is your nationality?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Miss",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Miss Brown is our new teacher.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "June",
+    "pos": "noun",
+    "level": "A1",
+    "example": "School ends in June.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ninety",
+    "pos": "number",
+    "level": "A1",
+    "example": "The trip takes ninety minutes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grape",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He ate a green grape.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "haircut",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I need a haircut this week.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "trousers",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He is wearing black trousers today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "April",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It often rains in April.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "inside",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "The keys are inside my bag.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "July",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We go to the sea in July.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "September",
+    "pos": "noun",
+    "level": "A1",
+    "example": "School starts in September.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "OK",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Is it OK if I sit here?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yogurt",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have yogurt and fruit for breakfast.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "October",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My birthday is in October.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "waiter",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The waiter brought us the menu.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "August",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It is very hot in August.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "November",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It often rains in November.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "January",
+    "pos": "noun",
+    "level": "A1",
+    "example": "January is the first month of the year.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "nineteen",
+    "pos": "number",
+    "level": "A1",
+    "example": "She is nineteen and studies at university.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "December",
+    "pos": "noun",
+    "level": "A1",
+    "example": "It snows a lot in December.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "whose",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Whose phone is this?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "waitress",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The waitress brought our coffee.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Internet",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I found the answer on the Internet.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cloudy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It is cloudy, so take an umbrella.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "kite",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children are flying a kite.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "mine",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "This bag is not mine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "vase",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Put the flowers in a vase.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "February",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My birthday is in February.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "interviewer",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The interviewer asked me about my work.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "foreigner",
+    "pos": "noun",
+    "level": "A1",
+    "example": "He is a foreigner, so he speaks a little Russian.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Friday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We often go out on Friday evening.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "snowy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It was a cold, snowy day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "biscuit",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Would you like a biscuit with your tea?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hamburger",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I want a hamburger and some chips.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Sunday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I visit my parents every Sunday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "bookstore",
+    "pos": "noun",
+    "level": "A1",
+    "example": "There is a small bookstore near my house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Mrs",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Mrs Brown is our new teacher.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Saturday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We go shopping on Saturday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "apron",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She always wears an apron when she cooks.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "classmate",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My classmate helps me with my homework.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "everybody",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Everybody in my family likes pizza.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Monday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I start work on Monday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yours",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Is this bag yours?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "foggy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It is foggy this morning, so drive slowly.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Tuesday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a piano lesson on Tuesday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Thursday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The shop is closed on Thursday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Wednesday",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I go swimming every Wednesday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "T-shirt",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I bought a blue T-shirt.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "anybody",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Does anybody have a pen?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "underline",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Draw an underline under the new words.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "Olympics",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She wants to swim in the Olympics.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "grandparent",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Each grandparent got a card from the children.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "CD player",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My old CD player still works.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "beside",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "Come and sit beside me.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ours",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "That car is not ours.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hers",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "This phone is hers, not mine.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "the",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "The bus is late again.",
+    "source": "ai"
+  },
+  {
+    "lemma": "i",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I am from Kyiv.",
+    "source": "ai"
+  },
+  {
+    "lemma": "favourite",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "Blue is my favourite colour.",
+    "source": "ai"
+  },
+  {
+    "lemma": "only",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I only have five dollars.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "first",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "First, wash your hands.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "back",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My back hurts after work.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "well",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "She speaks English very well.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "right",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Turn right at the bank.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "work",
+    "pos": "verb",
+    "level": "A1",
+    "example": "My father works in a bank.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "all right",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Is everything going all right at school?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "best",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I like summer best.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "love",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I love my family.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "look",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Look at this photo.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "same",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "The twins dress the same.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "little",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I sleep very little before exams.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "play",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The children play football after school.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "real",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "That was real good, thanks!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "start",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The film starts at eight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "today",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Today is my birthday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "change",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I want to change my phone number.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "hard",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "She works very hard every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "stop",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The bus stops near my house.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "that",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "I like that dress in the window.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "that",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "What is that on the table?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "white",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She often wears white.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "run",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I run in the park every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "open",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please open the window.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "black",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Black is my favourite colour.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "pay",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can I pay by card?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "close",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Close the door, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "late",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "The bus came late again.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "watch",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We watch TV in the evening.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "light",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Please turn on the light.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "short",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "She cut her hair short.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "this",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "This is my brother, Tom.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "turn",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Turn right at the bank.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fun",
+    "pos": "noun",
+    "level": "A1",
+    "example": "We had a lot of fun at the party.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "phone",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I will phone you tonight.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "answer",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please answer my question.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "blue",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Blue is the colour of the sky.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fast",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "He can run very fast.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "key",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I can't find my house key.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "walk",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I walk to school every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "practice",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I practice English every evening.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "note",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please note the time of the meeting.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "visit",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We visit my grandmother every Sunday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "all",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "All of my friends came.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cold",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I have a bad cold today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "tomorrow",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Tomorrow is Saturday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "his",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "This book is his.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "welcome",
+    "pos": "verb",
+    "level": "A1",
+    "example": "They welcomed us at the door.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "clean",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I clean my room every Saturday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "favorite",
+    "pos": "noun",
+    "level": "A1",
+    "example": "This song is my favorite.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "one",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "I have one sister.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "dance",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Do you like to dance?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "color",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The children colored the pictures.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "finish",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I finish work at six o'clock.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "like",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "She looks like her mother.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "about",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "This book is about cats.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "drink",
+    "pos": "verb",
+    "level": "A1",
+    "example": "She drinks tea every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "what",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "What do you want for dinner?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "catch",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Catch the ball!",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "when",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "Call me when you get home.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "more",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Can I have some more?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "no",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "There is no milk in the fridge.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "ride",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I ride my bike to work.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "her",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I see her every day.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "which",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Which do you want, tea or coffee?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "fly",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Birds fly south in winter.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "kick",
+    "pos": "verb",
+    "level": "A1",
+    "example": "The boy likes to kick the ball.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "rain",
+    "pos": "verb",
+    "level": "A1",
+    "example": "It often rains here in autumn.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "some",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I made cookies. Do you want some?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yellow",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Yellow is my favourite colour.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "cook",
+    "pos": "verb",
+    "level": "A1",
+    "example": "My father cooks dinner every Sunday.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "its",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "The dog is eating its dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "than",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "My brother is taller than me.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "orange",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She eats an orange every morning.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "any",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I need some milk, but there isn't any.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "these",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "These are my new shoes.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "paint",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We want to paint the kitchen blue.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "much",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "I don't have much time today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "much",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "He didn't eat much at lunch.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "where",
+    "pos": "conjunction",
+    "level": "A1",
+    "example": "This is the house where I live.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "wash",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please wash your hands before dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "gray",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Gray is a good colour for a coat.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "before",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "Wash your hands before dinner.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "many",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I have lots of books, but many are old.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "those",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Those are my keys on the table.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "same",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I'll have the same, please.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "both",
+    "pos": "determiner",
+    "level": "A1",
+    "example": "Both children like ice cream.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "both",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "I have two sisters, and both live in London.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "brush",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Brush your teeth before bed.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "swim",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you swim?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "each",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "The apples cost one euro each.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "lot",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Thanks, I learned a lot today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "past",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "It's ten past five.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "behind",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "The cat is sleeping behind the sofa.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "above",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "There is a lamp above the table.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "OK",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "Did the test go OK?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "whose",
+    "pos": "pronoun",
+    "level": "A1",
+    "example": "Whose is this bag?",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "below",
+    "pos": "preposition",
+    "level": "A1",
+    "example": "The temperature is below zero today.",
+    "source": "cefrj"
+  },
+  {
+    "lemma": "yes",
+    "pos": "interjection",
+    "level": "A1",
+    "example": "Yes, I like it.",
+    "source": "ai"
+  },
+  {
+    "lemma": "hello",
+    "pos": "interjection",
+    "level": "A1",
+    "example": "Hello, my name is Anna.",
+    "source": "ai"
+  }
+]

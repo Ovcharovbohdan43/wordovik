@@ -1,0 +1,364 @@
+{
+  "localName": "Прийменники руху",
+  "summary": "Прийменники руху показують, куди і як щось переміщується: всередину, назовні, через, повз, угору, униз. В українській ми часто змінюємо відмінок (у кімнаті / у кімнату), а в англійській змінюється сам прийменник: in → into. Тут ви дізнаєтеся головні прийменники руху та сталі сполучення на кшталт go home, arrive in, get on the bus.",
+  "sections": [
+    {
+      "heading": "Де? і Куди?: місце і рух",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Українське «в/у» відповідає і на питання «де?», і на питання «куди?». В англійській це різні прийменники: **in / at** для місця, **to / into** для руху."
+        },
+        {
+          "type": "transform",
+          "title": "Місце → рух",
+          "items": [
+            {
+              "from": "She is in the kitchen.",
+              "to": "She went into the kitchen.",
+              "note": "in (де?) → into (куди? всередину)"
+            },
+            {
+              "from": "The cat is on the sofa.",
+              "to": "The cat jumped onto the sofa.",
+              "note": "on (на чому?) → onto (на що?)"
+            },
+            {
+              "from": "I'm at school.",
+              "to": "I'm going to school.",
+              "note": "at (де?) → to (куди?)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Поставте питання українською. Відповідь на «де?» означає in/on/at, відповідь на «куди?» означає to/into/onto."
+        }
+      ]
+    },
+    {
+      "heading": "Всередину і назовні, на і з",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Чотири пари протилежностей",
+          "headers": [
+            "Прийменник",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "to",
+              "до, в (напрямок, мета)",
+              "We walked to the park."
+            ],
+            [
+              "into",
+              "в, всередину",
+              "He came into the room."
+            ],
+            [
+              "out of",
+              "з, зсередини назовні",
+              "She ran out of the house."
+            ],
+            [
+              "onto",
+              "на (на поверхню)",
+              "Put the box onto the shelf."
+            ],
+            [
+              "off",
+              "з (з поверхні)",
+              "The book fell off the table."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Get out of the water, it's cold!",
+              "translation": "Вилазь із води, вона холодна!"
+            },
+            {
+              "en": "The dog jumped onto the bed.",
+              "translation": "Собака застрибнув на ліжко."
+            },
+            {
+              "en": "Take your feet off the chair, please.",
+              "translation": "Прибери, будь ласка, ноги зі стільця."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Після дієслів put, jump, climb у розмовному мовленні часто кажуть просто **on** та **in**: Put it on the table. Це теж правильно."
+        }
+      ]
+    },
+    {
+      "heading": "Через, уздовж, повз, над, під",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Як пролягає шлях",
+          "headers": [
+            "Прийменник",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "across",
+              "через (поверхнею, з одного боку на інший)",
+              "We walked across the street."
+            ],
+            [
+              "through",
+              "через, крізь (усередині чогось)",
+              "The train went through the tunnel."
+            ],
+            [
+              "along",
+              "уздовж, по",
+              "They walked along the river."
+            ],
+            [
+              "past",
+              "повз",
+              "He drove past my house."
+            ],
+            [
+              "over",
+              "над, через (згори)",
+              "The plane flew over the city."
+            ],
+            [
+              "under",
+              "під",
+              "The cat ran under the bed."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Українське «через» буває двох видів. Якщо шлях пролягає плоскою поверхнею (вулиця, міст, поле), це **across**. Якщо ви всередині чогось (ліс, тунель, натовп, двері), це **through**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We swam across the lake.",
+              "translation": "Ми перепливли озеро."
+            },
+            {
+              "en": "I walked through the forest.",
+              "translation": "Я пройшов через ліс."
+            },
+            {
+              "en": "The horse jumped over the fence.",
+              "translation": "Кінь перестрибнув через паркан."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Угору, униз і в бік чогось",
+      "blocks": [
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She ran up the stairs.",
+              "translation": "Вона вибігла сходами нагору."
+            },
+            {
+              "en": "Go down this street and turn left.",
+              "translation": "Ідіть цією вулицею і поверніть ліворуч."
+            },
+            {
+              "en": "A man was walking towards me.",
+              "translation": "До мене йшов якийсь чоловік."
+            },
+            {
+              "en": "We climbed up the hill.",
+              "translation": "Ми піднялися на пагорб."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**to** показує мету: ви дійшли до місця. **towards** показує лише напрямок: ви рухаєтеся в той бік, але, можливо, ще не дійшли. У британському варіанті пишуть towards, в американському часто toward."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Up і down часто означають просто «по» вулиці чи дорозі: go up the road, walk down the street. Підйом тут не обов'язковий."
+        }
+      ]
+    },
+    {
+      "heading": "Go to, go home, arrive in / at",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Який прийменник після go та arrive?",
+          "steps": [
+            {
+              "condition": "Слово home, here, there, upstairs, downtown",
+              "result": "без прийменника",
+              "exampleEn": "Let's go home."
+            },
+            {
+              "condition": "Ідемо кудись (будь-яке інше місце)",
+              "result": "go to",
+              "exampleEn": "I go to work by bus."
+            },
+            {
+              "condition": "Прибуваємо до міста чи країни",
+              "result": "arrive in",
+              "exampleEn": "We arrived in London at six."
+            },
+            {
+              "condition": "Прибуваємо до будівлі, на станцію, в аеропорт, на захід",
+              "result": "arrive at",
+              "exampleEn": "She arrived at the station late."
+            },
+            {
+              "condition": "Прибуваємо додому",
+              "result": "arrive / get home",
+              "exampleEn": "I got home at ten."
+            }
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Рух до місця",
+              "formula": "S + go/walk/drive + to + місце",
+              "exampleEn": "They drove to the airport.",
+              "exampleTranslation": "Вони поїхали в аеропорт."
+            },
+            {
+              "label": "Додому",
+              "formula": "S + go/come/get + home",
+              "exampleEn": "When did you come home?",
+              "exampleTranslation": "Коли ти прийшов додому?"
+            },
+            {
+              "label": "Прибуття",
+              "formula": "S + arrive + in (місто, країна) / at (місце, будівля)",
+              "exampleEn": "Our plane arrived at Heathrow.",
+              "exampleTranslation": "Наш літак прибув до Гітроу."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після arrive **ніколи не ставиться to**. Порівняйте: go to Paris, але arrive in Paris."
+        }
+      ]
+    },
+    {
+      "heading": "Транспорт: get in чи get on?",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Сідаємо і виходимо",
+          "headers": [
+            "Транспорт",
+            "Сісти",
+            "Вийти"
+          ],
+          "rows": [
+            [
+              "car, taxi",
+              "get in / get into",
+              "get out of"
+            ],
+            [
+              "bus, train, plane, ship",
+              "get on",
+              "get off"
+            ],
+            [
+              "bike, motorbike, horse",
+              "get on",
+              "get off"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "У маленький транспорт, де не можна випростатися на повний зріст (машина, таксі), ви сідаєте **in**. Для великого транспорту, яким можна ходити, і для того, на що сідають згори (велосипед), використовують **on**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Get in the car, we're late!",
+              "translation": "Сідай у машину, ми запізнюємося!"
+            },
+            {
+              "en": "I got off the bus near the bank.",
+              "translation": "Я вийшов з автобуса біля банку."
+            },
+            {
+              "en": "He got on his bike and rode away.",
+              "translation": "Він сів на велосипед і поїхав."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I go to home after work.",
+      "right": "I go home after work.",
+      "explanation": "Перед home у значенні «додому» прийменник не потрібен, хоча українською так і хочеться додати «до»."
+    },
+    {
+      "wrong": "We arrived to Moscow in the evening.",
+      "right": "We arrived in Moscow in the evening.",
+      "explanation": "Після arrive немає прийменника to: arrive in (місто, країна) або arrive at (будівля, станція)."
+    },
+    {
+      "wrong": "She got in the bus at the corner.",
+      "right": "She got on the bus at the corner.",
+      "explanation": "В автобус, потяг, літак «сідають» з on, а in вживається для машини й таксі."
+    },
+    {
+      "wrong": "Get out from the car, please.",
+      "right": "Get out of the car, please.",
+      "explanation": "Українське «з» тут передається сполученням out of, а не from."
+    },
+    {
+      "wrong": "He came in the room and sat down.",
+      "right": "He came into the room and sat down.",
+      "explanation": "Для руху всередину краще вживати into, а in показує місце (де?)."
+    },
+    {
+      "wrong": "We walked through the bridge.",
+      "right": "We walked across the bridge.",
+      "explanation": "Міст, вулиця, площа: це поверхня, тому across. Through означає «крізь, усередині»."
+    }
+  ],
+  "related": [
+    "prepositions_place_time",
+    "imperative",
+    "past_simple",
+    "present_continuous"
+  ]
+}

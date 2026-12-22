@@ -1,0 +1,467 @@
+{
+  "localName": "Пассивный залог: все времена, модальные глаголы, безличные конструкции",
+  "summary": "Пассив нужен, когда важнее действие или его объект, а не тот, кто его совершил. На уровне B2 вы используете пассив во всех временах, с модальными глаголами, в инфинитиве и герундии, а также в безличных конструкциях вроде It is said that... и He is believed to have..., которые типичны для новостей и официального стиля.",
+  "sections": [
+    {
+      "heading": "Пассив во всех временах",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Принцип один: время показывает глагол **be**, а смысловой глагол всегда стоит в форме **V3**. Чтобы построить пассив в любом времени, поставьте be в нужное время и добавьте причастие."
+        },
+        {
+          "type": "table",
+          "caption": "Основные времена в пассиве",
+          "headers": [
+            "Время",
+            "Формула",
+            "Пример",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "Present Simple",
+              "am/is/are + V3",
+              "The office is cleaned every day.",
+              "Офис убирают каждый день."
+            ],
+            [
+              "Present Continuous",
+              "am/is/are being + V3",
+              "The office is being cleaned right now.",
+              "Офис как раз сейчас убирают."
+            ],
+            [
+              "Past Simple",
+              "was/were + V3",
+              "The office was cleaned yesterday.",
+              "Офис убрали вчера."
+            ],
+            [
+              "Past Continuous",
+              "was/were being + V3",
+              "The office was being cleaned when I arrived.",
+              "Когда я пришёл, в офисе шла уборка."
+            ],
+            [
+              "Present Perfect",
+              "have/has been + V3",
+              "The office has just been cleaned.",
+              "Офис только что убрали."
+            ],
+            [
+              "Past Perfect",
+              "had been + V3",
+              "The office had been cleaned before the meeting.",
+              "Офис убрали ещё до совещания."
+            ],
+            [
+              "Future Simple",
+              "will be + V3",
+              "The office will be cleaned tomorrow.",
+              "Офис уберут завтра."
+            ],
+            [
+              "Future Perfect",
+              "will have been + V3",
+              "The office will have been cleaned by nine.",
+              "К девяти офис уже уберут."
+            ],
+            [
+              "be going to",
+              "am/is/are going to be + V3",
+              "The office is going to be cleaned.",
+              "Офис собираются убрать."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В Continuous пассиве обязательно слово **being**: The bridge is being repaired. Без него получается либо ошибка, либо другой смысл: The bridge is repaired значит «мост отремонтирован» (состояние)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Пассив в Perfect Continuous (has been being built) и Future Continuous (will be being built) формально возможен, но в живой речи почти не встречается. Вместо него говорят has been under construction или используют актив."
+        }
+      ]
+    },
+    {
+      "heading": "Пассив с модальными глаголами",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После модального глагола идёт **be + V3** для настоящего и будущего и **have been + V3** для прошлого. Модальный глагол не меняется, меняется только инфинитив после него."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Настоящее / будущее",
+              "formula": "S + modal + be + V3",
+              "exampleEn": "All forms must be signed by Friday.",
+              "exampleTranslation": "Все бланки нужно подписать до пятницы."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + modal + not + be + V3",
+              "exampleEn": "This medicine shouldn't be taken on an empty stomach.",
+              "exampleTranslation": "Это лекарство не стоит принимать натощак."
+            },
+            {
+              "label": "Прошлое: упрёк, сожаление",
+              "formula": "S + should/could + have been + V3",
+              "exampleEn": "The problem should have been reported earlier.",
+              "exampleTranslation": "О проблеме следовало сообщить раньше."
+            },
+            {
+              "label": "Прошлое: предположение",
+              "formula": "S + must/might/can't + have been + V3",
+              "exampleEn": "The door must have been left open.",
+              "exampleTranslation": "Дверь, должно быть, оставили открытой."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The tickets can be booked online.",
+              "translation": "Билеты можно забронировать онлайн."
+            },
+            {
+              "en": "The results might be published next week.",
+              "translation": "Результаты, возможно, опубликуют на следующей неделе."
+            },
+            {
+              "en": "He can't have been invited; he doesn't know anyone there.",
+              "translation": "Не может быть, чтобы его пригласили: он там никого не знает."
+            },
+            {
+              "en": "The accident could have been avoided.",
+              "translation": "Аварии можно было избежать."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Пассивный инфинитив и герундий",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если после глагола нужен инфинитив или -ing, а смысл пассивный (действие совершают над подлежащим), используйте пассивные формы: **to be done** и **being done**."
+        },
+        {
+          "type": "table",
+          "caption": "Пассивные неличные формы",
+          "headers": [
+            "Форма",
+            "Когда",
+            "Пример",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "to be + V3",
+              "одновременно или в будущем",
+              "I expect to be paid on time.",
+              "Я рассчитываю, что мне заплатят вовремя."
+            ],
+            [
+              "to have been + V3",
+              "раньше другого действия",
+              "She was lucky to have been chosen.",
+              "Ей повезло, что её выбрали."
+            ],
+            [
+              "being + V3",
+              "после глаголов и предлогов, требующих -ing",
+              "He hates being interrupted.",
+              "Он терпеть не может, когда его перебивают."
+            ],
+            [
+              "having been + V3",
+              "раньше другого действия (формально)",
+              "Having been warned, we took umbrellas.",
+              "Нас предупредили, поэтому мы взяли зонты."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Nobody likes being told what to do.",
+              "translation": "Никто не любит, когда им указывают, что делать."
+            },
+            {
+              "en": "The report needs to be finished by Monday.",
+              "translation": "Отчёт нужно закончить к понедельнику."
+            },
+            {
+              "en": "She left without being noticed.",
+              "translation": "Она ушла незаметно."
+            },
+            {
+              "en": "The house is said to be haunted.",
+              "translation": "Говорят, в доме водятся привидения."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Проверка: может ли подлежащее само выполнить действие? I hate interrupting people (я перебиваю) против I hate **being interrupted** (меня перебивают)."
+        }
+      ]
+    },
+    {
+      "heading": "Глаголы с двумя дополнениями",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У глаголов give, send, offer, show, tell, teach, lend, promise, pay два дополнения: кому и что. В пассиве подлежащим обычно делают **человека**: это звучит естественнее."
+        },
+        {
+          "type": "transform",
+          "title": "Актив в пассив с двумя дополнениями",
+          "items": [
+            {
+              "from": "They offered her the job.",
+              "to": "She was offered the job.",
+              "note": "Подлежащее: человек (самый частый вариант)"
+            },
+            {
+              "from": "They offered her the job.",
+              "to": "The job was offered to her.",
+              "note": "Подлежащее: предмет, перед человеком нужен to"
+            },
+            {
+              "from": "Someone has sent me a strange email.",
+              "to": "I've been sent a strange email.",
+              "note": "Present Perfect: have been + V3"
+            },
+            {
+              "from": "They will show the visitors the new lab.",
+              "to": "The visitors will be shown the new lab.",
+              "note": "Future Simple: will be + V3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Глаголы **explain, describe, suggest, recommend, announce** не допускают человека в роли подлежащего. Нельзя: I was explained the rule. Правильно: **The rule was explained to me.**"
+        }
+      ]
+    },
+    {
+      "heading": "Get-passive",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В разговорной речи вместо be часто используют **get + V3**. Get-passive подчёркивает событие, изменение, часто неожиданное или неприятное."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My bike got stolen last night.",
+              "translation": "Вчера ночью у меня угнали велосипед."
+            },
+            {
+              "en": "He got fired for being late all the time.",
+              "translation": "Его уволили за постоянные опоздания."
+            },
+            {
+              "en": "Did anyone get hurt?",
+              "translation": "Кто-нибудь пострадал?"
+            },
+            {
+              "en": "They're getting married in June.",
+              "translation": "Они женятся в июне."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Вопросы и отрицания с get строятся через do: **Did** he get promoted? She **didn't** get invited. Get-passive не используют с глаголами состояния: The answer **is known** (не gets known), и он неуместен в официальном письме."
+        }
+      ]
+    },
+    {
+      "heading": "Безличный пассив: It is said that... / He is said to...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "С глаголами say, believe, think, know, report, expect, consider, claim, rumour пассив передаёт мнение или слухи, не называя источник. Это аналог русских «говорят, что», «считается, что», «по сообщениям». Есть две конструкции."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Безличная",
+              "formula": "It + is/was + V3 + that + clause",
+              "exampleEn": "It is believed that the company is in trouble.",
+              "exampleTranslation": "Считается, что у компании проблемы."
+            },
+            {
+              "label": "Личная, то же время",
+              "formula": "S + is/was + V3 + to V",
+              "exampleEn": "The company is believed to be in trouble.",
+              "exampleTranslation": "Считается, что у компании проблемы."
+            },
+            {
+              "label": "Личная, действие в процессе",
+              "formula": "S + is/was + V3 + to be V-ing",
+              "exampleEn": "The minister is reported to be considering resignation.",
+              "exampleTranslation": "По сообщениям, министр обдумывает отставку."
+            },
+            {
+              "label": "Личная, действие раньше",
+              "formula": "S + is/was + V3 + to have V3",
+              "exampleEn": "He is thought to have left the country.",
+              "exampleTranslation": "Полагают, что он уехал из страны."
+            },
+            {
+              "label": "Личная, пассив в прошлом",
+              "formula": "S + is/was + V3 + to have been V3",
+              "exampleEn": "The painting is said to have been stolen in 1990.",
+              "exampleTranslation": "Говорят, картину украли в 1990 году."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "He is believed to have left: люди считают сейчас, а уехал он раньше",
+          "events": [
+            {
+              "label": "he left (to have left)",
+              "start": -6,
+              "end": -6
+            },
+            {
+              "label": "people believe it (is believed)",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Какой инфинитив после is said / is believed?",
+          "steps": [
+            {
+              "condition": "Действие или состояние в то же время, что и мнение",
+              "result": "to V",
+              "exampleEn": "She is said to speak five languages."
+            },
+            {
+              "condition": "Действие идёт прямо в момент мнения",
+              "result": "to be V-ing",
+              "exampleEn": "The police are thought to be questioning him."
+            },
+            {
+              "condition": "Действие произошло раньше",
+              "result": "to have V3",
+              "exampleEn": "He is known to have worked for the CIA."
+            },
+            {
+              "condition": "Над подлежащим совершили действие раньше",
+              "result": "to have been V3",
+              "exampleEn": "Two men are reported to have been arrested."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Безличный пассив на практике",
+      "blocks": [
+        {
+          "type": "transform",
+          "title": "It is said that... в He is said to...",
+          "items": [
+            {
+              "from": "It is said that he lives in Paris.",
+              "to": "He is said to live in Paris.",
+              "note": "Одновременность: to V"
+            },
+            {
+              "from": "It is believed that the thief entered through the window.",
+              "to": "The thief is believed to have entered through the window.",
+              "note": "Действие раньше: to have V3"
+            },
+            {
+              "from": "It was reported that the talks were going well.",
+              "to": "The talks were reported to be going well.",
+              "note": "Процесс: to be V-ing"
+            },
+            {
+              "from": "It is thought that the files were destroyed.",
+              "to": "The files are thought to have been destroyed.",
+              "note": "Пассив в прошлом: to have been V3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "С there тоже работает: **There is said to be** a secret tunnel under the castle (Говорят, под замком есть тайный ход). Конструкция типична для новостей, отчётов и академических текстов."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не смешивайте две конструкции. Либо It is said **that** he is rich, либо He is said **to be** rich. Вариант He is said that he is rich невозможен."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The new school is building now.",
+      "right": "The new school is being built now.",
+      "explanation": "Русское «строится» звучит активно, но в английском нужен пассив, а в Continuous обязательно being."
+    },
+    {
+      "wrong": "I was explained the new rules.",
+      "right": "The new rules were explained to me.",
+      "explanation": "По аналогии с «мне объяснили» хочется сделать подлежащим человека, но explain так не работает: подлежащим становится то, что объяснили."
+    },
+    {
+      "wrong": "He is said that he is very rich.",
+      "right": "He is said to be very rich.",
+      "explanation": "Калька с «о нём говорят, что...». Выберите одну конструкцию: It is said that he is rich или He is said to be rich."
+    },
+    {
+      "wrong": "She is believed to leave the country last year.",
+      "right": "She is believed to have left the country last year.",
+      "explanation": "В русском «считается, что она уехала» прошлое видно из глагола; в английском прошлое показывает перфектный инфинитив to have V3."
+    },
+    {
+      "wrong": "The documents must be send today.",
+      "right": "The documents must be sent today.",
+      "explanation": "После modal + be всегда нужна форма V3, а не базовый глагол."
+    },
+    {
+      "wrong": "This question is discussed since the morning.",
+      "right": "This question has been discussed since the morning.",
+      "explanation": "С since и for нужен Present Perfect, в пассиве have/has been + V3, а не Present Simple, как в русском «обсуждается с утра»."
+    }
+  ],
+  "related": [
+    "passive_voice_basics",
+    "causative",
+    "modal_perfect",
+    "verb_patterns_advanced"
+  ]
+}

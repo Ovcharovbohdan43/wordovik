@@ -1,0 +1,330 @@
+[
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К пятнице я уже закончу этот отчёт.",
+    "uk": "До п'ятниці я вже закінчу цей звіт.",
+    "accepted": [
+      "I will have finished this report by Friday.",
+      "I will have completed this report by Friday.",
+      "By Friday I will have finished this report."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К тому времени, как ты придёшь, мы уже поужинаем.",
+    "uk": "На той час, як ти прийдеш, ми вже повечеряємо.",
+    "accepted": [
+      "By the time you come, we will have had dinner.",
+      "By the time you arrive, we'll have had dinner.",
+      "By the time you come, we will have eaten dinner.",
+      "We'll have finished dinner by the time you get here."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К концу года Анна прочитает двадцать книг.",
+    "uk": "До кінця року Анна прочитає двадцять книжок.",
+    "accepted": [
+      "By the end of the year, Anna will have read twenty books.",
+      "Anna will have read twenty books by the end of the year."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К следующему лету они уже построят новый дом.",
+    "uk": "До наступного літа вони вже збудують новий будинок.",
+    "accepted": [
+      "They will have built a new house by next summer.",
+      "By next summer they will have built a new house."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "Когда мы приедем на вокзал, поезд уже уйдёт.",
+    "uk": "Коли ми приїдемо на вокзал, потяг уже піде.",
+    "accepted": [
+      "By the time we get to the station, the train will have left.",
+      "When we arrive at the station, the train will already have left.",
+      "The train will have left by the time we reach the station.",
+      "By the time we get to the station, the train will have gone."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К десяти часам он уже починит машину.",
+    "uk": "До десятої години він уже полагодить машину.",
+    "accepted": [
+      "He will have fixed the car by ten o'clock.",
+      "He'll have repaired the car by ten o'clock.",
+      "By ten o'clock he will have fixed the car.",
+      "He will have repaired the car by ten."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К 2030 году этот город сильно изменится.",
+    "uk": "До 2030 року це місто дуже зміниться.",
+    "accepted": [
+      "By 2030 this city will have changed a lot.",
+      "This city will have changed a lot by 2030.",
+      "By 2030 this town will have changed greatly."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К тому моменту, когда начнётся фильм, вы уже купите попкорн?",
+    "uk": "На момент, коли почнеться фільм, ви вже купите попкорн?",
+    "accepted": [
+      "Will you have bought popcorn by the time the film starts?",
+      "Will you have bought the popcorn by the time the movie starts?",
+      "By the time the film begins, will you have bought popcorn?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "В следующем месяце мы будем женаты уже десять лет.",
+    "uk": "Наступного місяця ми будемо одружені вже десять років.",
+    "accepted": [
+      "Next month we will have been married for ten years.",
+      "We will have been married for ten years next month."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "Не звони мне в восемь, к этому времени я ещё не закончу тренировку.",
+    "uk": "Не телефонуй мені о восьмій, на той час я ще не закінчу тренування.",
+    "accepted": [
+      "Don't call me at eight, I won't have finished my workout by then.",
+      "Don't call me at eight; by then I will not have finished my training.",
+      "Don't ring me at eight, I won't have finished my workout by that time."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "Максим к понедельнику уже выучит все новые слова.",
+    "uk": "Максим до понеділка вже вивчить усі нові слова.",
+    "accepted": [
+      "Maxim will have learned all the new words by Monday.",
+      "Maxim'll have learnt all the new words by Monday.",
+      "By Monday Maxim will have learned all the new words."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К тому времени, как родители вернутся, дети уберут всю квартиру.",
+    "uk": "На той час, як батьки повернуться, діти вже приберуть усю квартиру.",
+    "accepted": [
+      "By the time their parents come back, the children will have cleaned the whole flat.",
+      "By the time the parents return, the kids will have cleaned the entire apartment.",
+      "The children will have tidied the whole flat by the time their parents get back."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К концу недели она потратит всю зарплату.",
+    "uk": "До кінця тижня вона витратить усю зарплату.",
+    "accepted": [
+      "By the end of the week, she will have spent all her salary.",
+      "She'll have spent her whole salary by the end of the week.",
+      "She will have spent all her wages by the end of the week."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "К полудню самолёт уже приземлится в Лондоне.",
+    "uk": "До полудня літак уже приземлиться в Лондоні.",
+    "accepted": [
+      "By noon the plane will have landed in London.",
+      "The plane will have landed in London by midday.",
+      "The plane will already have landed in London by noon."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B1",
+    "ru": "Как ты думаешь, к выходным снег уже растает?",
+    "uk": "Як ти думаєш, до вихідних сніг уже розтане?",
+    "accepted": [
+      "Do you think the snow will have melted by the weekend?",
+      "Do you think the snow will already have melted by the weekend?",
+      "Will the snow have melted by the weekend, do you think?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "К концу этого месяца я прочитаю все пять книг из списка.",
+    "uk": "До кінця цього місяця я прочитаю всі п'ять книжок зі списку.",
+    "accepted": [
+      "By the end of this month, I will have read all five books on the list.",
+      "I will have read all five books from the list by the end of this month."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Когда ты вернёшься из отпуска, мы уже переедем в новую квартиру.",
+    "uk": "Коли ти повернешся з відпустки, ми вже переїдемо до нової квартири.",
+    "accepted": [
+      "By the time you get back from your vacation, we will have moved to a new apartment.",
+      "By the time you return from your holiday, we'll have moved into a new flat.",
+      "When you come back from your vacation, we will already have moved into a new apartment."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "К 2030 году эта компания откроет более ста магазинов по всей стране.",
+    "uk": "До 2030 року ця компанія відкриє понад сто магазинів по всій країні.",
+    "accepted": [
+      "By 2030, this company will have opened more than a hundred stores across the country.",
+      "By 2030 this company will have opened over one hundred shops all over the country.",
+      "This company will have opened more than 100 stores nationwide by 2030."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Анна закончит отчёт до того, как начальник придёт в офис.",
+    "uk": "Анна закінчить звіт до того, як начальник прийде в офіс.",
+    "accepted": [
+      "Anna will have finished the report before the boss comes to the office.",
+      "Anna will have finished the report by the time the boss arrives at the office.",
+      "Anna'll have completed the report before her boss gets to the office."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "В следующем июне мои родители будут женаты уже тридцать лет.",
+    "uk": "Наступного червня мої батьки будуть одружені вже тридцять років.",
+    "accepted": [
+      "By next June, my parents will have been married for thirty years.",
+      "Next June my parents will have been married for thirty years.",
+      "My parents will have been married for 30 years by next June."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Не звони им в восемь: к тому времени они уже уедут в аэропорт.",
+    "uk": "Не телефонуй їм о восьмій: на той час вони вже поїдуть до аеропорту.",
+    "accepted": [
+      "Don't call them at eight: by then they will have left for the airport.",
+      "Don't phone them at eight, because by that time they'll have already left for the airport.",
+      "Don't call them at 8: they will already have left for the airport by then."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "К пятнице строители починят крышу, и мы сможем вернуться домой.",
+    "uk": "До п'ятниці будівельники полагодять дах, і ми зможемо повернутися додому.",
+    "accepted": [
+      "By Friday, the builders will have fixed the roof, and we'll be able to go back home.",
+      "By Friday the builders will have repaired the roof and we will be able to return home.",
+      "The builders will have fixed the roof by Friday, so we'll be able to go home."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "К полуночи гости уже разойдутся, так что можешь не спешить.",
+    "uk": "Опівночі гості вже розійдуться, тож можеш не поспішати.",
+    "accepted": [
+      "By midnight the guests will have left, so you don't need to hurry.",
+      "The guests will have gone home by midnight, so there's no need to rush.",
+      "By midnight all the guests will have already left, so take your time."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Ты думаешь, к утру снег растает?",
+    "uk": "Ти думаєш, до ранку сніг розтане?",
+    "accepted": [
+      "Do you think the snow will have melted by morning?",
+      "Do you think the snow will have melted by the morning?",
+      "Do you think that the snow will have melted by tomorrow morning?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "К моменту выхода на пенсию Олег проработает в этой школе сорок лет.",
+    "uk": "На момент виходу на пенсію Олег пропрацює в цій школі сорок років.",
+    "accepted": [
+      "By the time he retires, Oleg will have worked at this school for forty years.",
+      "When he retires, Oleg will have worked at this school for forty years.",
+      "Oleg will have worked at this school for 40 years by the time he retires."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Я надеюсь, что к концу курса студенты выучат хотя бы тысячу новых слов.",
+    "uk": "Я сподіваюся, що до кінця курсу студенти вивчать щонайменше тисячу нових слів.",
+    "accepted": [
+      "I hope that by the end of the course the students will have learned at least a thousand new words.",
+      "I hope the students will have learnt at least a thousand new words by the end of the course.",
+      "I hope that by the end of the course the students will have learned at least 1,000 new words."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Она, наверное, уже получит моё письмо к завтрашнему вечеру.",
+    "uk": "Вона, мабуть, уже отримає мого листа до завтрашнього вечора.",
+    "accepted": [
+      "She will probably have received my letter by tomorrow evening.",
+      "She'll probably have got my letter by tomorrow evening.",
+      "She will probably have already received my letter by tomorrow night."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Мы не сможем поужинать вместе, потому что к семи я ещё не закончу работу.",
+    "uk": "Ми не зможемо повечеряти разом, бо до сьомої я ще не закінчу роботу.",
+    "accepted": [
+      "We won't be able to have dinner together because I won't have finished work by seven.",
+      "We can't have dinner together because I won't have finished my work by seven o'clock."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Через десять лет учёные, скорее всего, уже найдут лекарство от этой болезни.",
+    "uk": "Через десять років науковці, найімовірніше, вже знайдуть ліки від цієї хвороби.",
+    "accepted": [
+      "In ten years, scientists will most likely have found a cure for this disease.",
+      "In ten years' time, scientists will probably have found a cure for this disease.",
+      "Scientists will most likely have already found a cure for this disease in ten years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "Сколько денег вы накопите к концу года, если будете откладывать по сто евро в месяц?",
+    "uk": "Скільки грошей ви накопичите до кінця року, якщо відкладатимете по сто євро на місяць?",
+    "accepted": [
+      "How much money will you have saved by the end of the year if you put aside a hundred euros a month?",
+      "How much will you have saved by the end of the year if you save 100 euros every month?",
+      "How much money will you have saved up by the end of the year if you set aside one hundred euros a month?"
+    ]
+  }
+]

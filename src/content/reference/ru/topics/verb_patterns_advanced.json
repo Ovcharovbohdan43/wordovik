@@ -1,0 +1,351 @@
+{
+  "localName": "Герундий или инфинитив: глаголы, которые меняют значение",
+  "summary": "После некоторых глаголов можно поставить и -ing, и to + V, но смысл предложения при этом заметно меняется: «бросил курить» и «остановился, чтобы покурить» выражаются одним и тем же глаголом stop. В этой статье разбираем такие пары, а также конструкции want someone to do и make/let + V без to.",
+  "sections": [
+    {
+      "heading": "Общий принцип: назад или вперёд",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У большинства таких глаголов работает одна логика. Форма **-ing** обычно смотрит назад или описывает само действие как процесс/факт. Форма **to + V** смотрит вперёд: это цель, задача, то, что ещё предстоит сделать."
+        },
+        {
+          "type": "timeline",
+          "caption": "I remember locking the door (помню, как запер) и Remember to lock the door (не забудь запереть)",
+          "events": [
+            {
+              "label": "locking: уже было",
+              "start": -5,
+              "end": -5
+            },
+            {
+              "label": "remember: сейчас",
+              "start": 0,
+              "end": 0
+            },
+            {
+              "label": "to lock: ещё предстоит",
+              "start": 4,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните: **to** похоже на стрелку вперёд (to = к чему-то). Если действие ещё впереди или это цель, скорее всего нужен инфинитив."
+        }
+      ]
+    },
+    {
+      "heading": "Stop, remember, forget, regret",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Значение меняется в зависимости от формы",
+          "headers": [
+            "Глагол",
+            "+ V-ing",
+            "+ to + V"
+          ],
+          "rows": [
+            [
+              "stop",
+              "прекратить делать: I stopped smoking.",
+              "остановиться, чтобы сделать: I stopped to smoke."
+            ],
+            [
+              "remember",
+              "помнить, что делал (прошлое): I remember meeting her.",
+              "не забыть сделать (задача): Remember to call her."
+            ],
+            [
+              "forget",
+              "забыть, что делал (обычно never forget / will never forget): I'll never forget seeing the ocean.",
+              "забыть сделать: I forgot to buy milk."
+            ],
+            [
+              "regret",
+              "жалеть о сделанном: I regret saying that.",
+              "с сожалением сообщать (официально): We regret to inform you..."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She stopped checking her phone and looked at me.",
+              "translation": "Она перестала смотреть в телефон и посмотрела на меня."
+            },
+            {
+              "en": "On the way home, we stopped to buy some bread.",
+              "translation": "По дороге домой мы остановились купить хлеба."
+            },
+            {
+              "en": "I don't remember signing this contract.",
+              "translation": "Я не помню, чтобы подписывал этот договор."
+            },
+            {
+              "en": "Did you remember to send the invoice?",
+              "translation": "Ты не забыл отправить счёт?"
+            },
+            {
+              "en": "We regret to inform you that your flight has been cancelled.",
+              "translation": "С сожалением сообщаем, что ваш рейс отменён."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Regret to** используется почти только с глаголами сообщения: inform, tell, announce, say. Это вежливый официальный стиль писем и объявлений."
+        }
+      ]
+    },
+    {
+      "heading": "Try, mean, go on, need",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Ещё четыре глагола с двумя значениями",
+          "headers": [
+            "Глагол",
+            "+ V-ing",
+            "+ to + V"
+          ],
+          "rows": [
+            [
+              "try",
+              "попробовать как способ, эксперимент: Try restarting the laptop.",
+              "стараться, прилагать усилия (может не получиться): I tried to open the window, but it was stuck."
+            ],
+            [
+              "mean",
+              "означать, влечь за собой: The new job means moving to Berlin.",
+              "намереваться: I didn't mean to hurt you."
+            ],
+            [
+              "go on",
+              "продолжать то же действие: He went on talking for an hour.",
+              "перейти к следующему действию: Then he went on to talk about the budget."
+            ],
+            [
+              "need",
+              "нужно сделать с предметом (пассивный смысл): The car needs washing.",
+              "нужно сделать самому: I need to wash the car."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If you can't sleep, try drinking some warm milk.",
+              "translation": "Если не можешь уснуть, попробуй выпить тёплого молока."
+            },
+            {
+              "en": "I tried to stay awake, but I fell asleep during the film.",
+              "translation": "Я старался не заснуть, но всё равно уснул во время фильма."
+            },
+            {
+              "en": "Missing the train means waiting another two hours.",
+              "translation": "Опоздать на поезд значит ждать ещё два часа."
+            },
+            {
+              "en": "After university, she went on to become a successful lawyer.",
+              "translation": "После университета она стала успешным юристом."
+            },
+            {
+              "en": "These shirts need ironing.",
+              "translation": "Эти рубашки нужно погладить."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**Needs doing** равно **needs to be done**: The roof needs repairing = The roof needs to be repaired. Сказать The roof needs to repair нельзя, ведь крыша сама себя не чинит."
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать форму",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "-ing или to + V?",
+          "steps": [
+            {
+              "condition": "Действие уже произошло раньше, вы его вспоминаете или жалеете о нём",
+              "result": "remember / forget / regret + V-ing",
+              "exampleEn": "I regret not studying harder."
+            },
+            {
+              "condition": "Действие ещё нужно выполнить, это задача",
+              "result": "remember / forget + to V",
+              "exampleEn": "Don't forget to water the plants."
+            },
+            {
+              "condition": "Вы прекращаете привычное или текущее действие",
+              "result": "stop + V-ing",
+              "exampleEn": "Stop interrupting me!"
+            },
+            {
+              "condition": "Вы прерываетесь ради другого действия (цель)",
+              "result": "stop + to V",
+              "exampleEn": "He stopped to tie his shoelace."
+            },
+            {
+              "condition": "Советуете способ решения проблемы",
+              "result": "try + V-ing",
+              "exampleEn": "Try adding a little salt."
+            },
+            {
+              "condition": "Речь о трудном усилии",
+              "result": "try + to V",
+              "exampleEn": "I'm trying to concentrate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Глагол + объект + to + V",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Когда мы хотим, чтобы действие совершил **другой человек**, в русском появляется придаточное с «чтобы». В английском вместо него используется объект + инфинитив: **want someone to do**. Местоимение стоит в объектной форме: me, him, her, us, them."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Желание",
+              "formula": "S + want / would like + O + to V",
+              "exampleEn": "I want you to tell me the truth.",
+              "exampleTranslation": "Я хочу, чтобы ты сказал мне правду."
+            },
+            {
+              "label": "Просьба, приказ",
+              "formula": "S + ask / tell / order + O + to V",
+              "exampleEn": "She asked me to wait outside.",
+              "exampleTranslation": "Она попросила меня подождать снаружи."
+            },
+            {
+              "label": "Ожидание, совет",
+              "formula": "S + expect / advise / encourage + O + to V",
+              "exampleEn": "Nobody expected him to win.",
+              "exampleTranslation": "Никто не ожидал, что он победит."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + V + O + not to V",
+              "exampleEn": "The doctor told me not to lift anything heavy.",
+              "exampleTranslation": "Врач сказал мне не поднимать ничего тяжёлого."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Так же ведут себя allow, persuade, remind, warn, invite, force, need: Can you remind me to call Anna? Обратите внимание на позицию **not**: оно стоит перед to."
+        }
+      ]
+    },
+    {
+      "heading": "Make и let + V без to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После **make** (заставлять) и **let** (позволять) инфинитив идёт без частицы to. Это одно из немногих мест, где to не нужно."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Заставить",
+              "formula": "S + make + O + V",
+              "exampleEn": "My boss made me redo the whole report.",
+              "exampleTranslation": "Начальник заставил меня переделать весь отчёт."
+            },
+            {
+              "label": "Позволить",
+              "formula": "S + let + O + V",
+              "exampleEn": "My parents never let me stay out late.",
+              "exampleTranslation": "Родители никогда не разрешали мне гулять допоздна."
+            },
+            {
+              "label": "Помочь (to по желанию)",
+              "formula": "S + help + O + (to) V",
+              "exampleEn": "Could you help me carry these boxes?",
+              "exampleTranslation": "Не поможешь мне донести эти коробки?"
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Актив в пассив: что происходит с to",
+          "items": [
+            {
+              "from": "They made him sign the document.",
+              "to": "He was made to sign the document.",
+              "note": "В пассиве после make частица to возвращается."
+            },
+            {
+              "from": "They let us leave early.",
+              "to": "We were allowed to leave early.",
+              "note": "Let в пассиве не используется, вместо него be allowed to."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Похожие по смыслу глаголы force и allow требуют to: They forced him **to** sign, They allowed us **to** leave. Без to работают только make, let (и по желанию help)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I want that you help me.",
+      "right": "I want you to help me.",
+      "explanation": "Русское «хочу, чтобы ты...» не переводится через that. После want используется объект + to + V."
+    },
+    {
+      "wrong": "He made me to apologise.",
+      "right": "He made me apologise.",
+      "explanation": "После make в активном залоге инфинитив без to. To появляется только в пассиве: I was made to apologise."
+    },
+    {
+      "wrong": "Let me to explain.",
+      "right": "Let me explain.",
+      "explanation": "Let всегда требует инфинитива без to."
+    },
+    {
+      "wrong": "I stopped to smoke last year.",
+      "right": "I stopped smoking last year.",
+      "explanation": "«Бросить курить» значит прекратить действие, нужен -ing. Stopped to smoke означает «остановился, чтобы покурить»."
+    },
+    {
+      "wrong": "I remember to visit this museum as a child.",
+      "right": "I remember visiting this museum as a child.",
+      "explanation": "Воспоминание о прошлом передаётся через remember + -ing. Remember to visit значит «не забыть посетить»."
+    },
+    {
+      "wrong": "My car needs to wash.",
+      "right": "My car needs washing. / My car needs to be washed.",
+      "explanation": "Машина сама себя не моет, поэтому нужен пассивный смысл: needs + -ing или needs to be + V3."
+    }
+  ],
+  "related": [
+    "verb_patterns_basic",
+    "causative",
+    "passive_voice_advanced",
+    "reported_speech"
+  ]
+}

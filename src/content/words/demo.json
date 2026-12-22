@@ -1,0 +1,158 @@
+[
+  {
+    "lemma": "cat",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The cat is sleeping on the sofa."
+  },
+  {
+    "lemma": "dog",
+    "pos": "noun",
+    "level": "A1",
+    "example": "My dog likes to run in the park."
+  },
+  {
+    "lemma": "house",
+    "pos": "noun",
+    "level": "A1",
+    "example": "They live in a big house."
+  },
+  {
+    "lemma": "water",
+    "pos": "noun",
+    "level": "A1",
+    "example": "Can I have a glass of water?"
+  },
+  {
+    "lemma": "book",
+    "pos": "noun",
+    "level": "A1",
+    "example": "I am reading a good book."
+  },
+  {
+    "lemma": "friend",
+    "pos": "noun",
+    "level": "A1",
+    "example": "She is my best friend."
+  },
+  {
+    "lemma": "eat",
+    "pos": "verb",
+    "level": "A1",
+    "example": "We eat breakfast at eight."
+  },
+  {
+    "lemma": "drink",
+    "pos": "verb",
+    "level": "A1",
+    "example": "I drink tea every morning."
+  },
+  {
+    "lemma": "go",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Let's go home."
+  },
+  {
+    "lemma": "read",
+    "pos": "verb",
+    "level": "A1",
+    "example": "He reads the news every day."
+  },
+  {
+    "lemma": "write",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Please write your name here."
+  },
+  {
+    "lemma": "sleep",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Babies sleep a lot."
+  },
+  {
+    "lemma": "big",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "This is a big city."
+  },
+  {
+    "lemma": "small",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I have a small car."
+  },
+  {
+    "lemma": "happy",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "She looks very happy today."
+  },
+  {
+    "lemma": "cold",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "It is cold outside."
+  },
+  {
+    "lemma": "often",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "I often walk to work."
+  },
+  {
+    "lemma": "today",
+    "pos": "adverb",
+    "level": "A1",
+    "example": "What are you doing today?"
+  },
+  {
+    "lemma": "apple",
+    "pos": "noun",
+    "level": "A1",
+    "example": "An apple a day is good for you."
+  },
+  {
+    "lemma": "school",
+    "pos": "noun",
+    "level": "A1",
+    "example": "The children are at school."
+  },
+  {
+    "lemma": "work",
+    "pos": "verb",
+    "level": "A1",
+    "example": "My parents work in a hospital."
+  },
+  {
+    "lemma": "open",
+    "pos": "verb",
+    "level": "A1",
+    "example": "Can you open the window, please?"
+  },
+  {
+    "lemma": "new",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "I bought a new phone."
+  },
+  {
+    "lemma": "old",
+    "pos": "adjective",
+    "level": "A1",
+    "example": "My grandfather is very old."
+  },
+  {
+    "lemma": "journey",
+    "pos": "noun",
+    "level": "A2",
+    "example": "The journey took three hours."
+  },
+  {
+    "lemma": "borrow",
+    "pos": "verb",
+    "level": "A2",
+    "example": "Can I borrow your pen?"
+  }
+]

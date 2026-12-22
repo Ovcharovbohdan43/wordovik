@@ -1,0 +1,357 @@
+{
+  "localName": "Модальні дієслова в минулому: must have, can't have, should have",
+  "summary": "Конструкція модальне дієслово + have + V3 дає змогу говорити про минуле не як про факт, а з певним ставленням до нього: робити висновки (мабуть, він пішов), критикувати й шкодувати (тобі слід було зателефонувати), обговорювати втрачені можливості (ми могли б виграти). Це одна з найуживаніших структур у живому мовленні, особливо в суперечках, вибаченнях і міркуваннях.",
+  "sections": [
+    {
+      "heading": "Загальна схема: модальне дієслово + have + V3",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після модального дієслова не можна вжити V2, тому, щоб перенести зміст у минуле, використовують **have + V3** (perfect infinitive). Модальне дієслово при цьому не змінюється: must, can't, might, could, should залишаються в тій самій формі. Have теж не змінюється на has чи had."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + modal + have + V3",
+              "exampleEn": "She must have forgotten about the meeting.",
+              "exampleTranslation": "Вона, мабуть, забула про зустріч."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + modal + not + have + V3",
+              "exampleEn": "They can't have seen us.",
+              "exampleTranslation": "Не може бути, щоб вони нас бачили."
+            },
+            {
+              "label": "Питання",
+              "formula": "Modal + S + have + V3?",
+              "exampleEn": "Could he have taken the wrong train?",
+              "exampleTranslation": "Може, він сів не на той потяг?"
+            },
+            {
+              "label": "Тривала дія",
+              "formula": "S + modal + have been + V-ing",
+              "exampleEn": "You must have been waiting for ages.",
+              "exampleTranslation": "Ти, мабуть, чекав цілу вічність."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У мовленні have скорочується: **must've, should've, could've, might've** (вимовляється приблизно як \"шудев\"). Носії іноді помилково пишуть \"should of\", але правильно лише **should have**."
+        }
+      ]
+    },
+    {
+      "heading": "Висновки про минуле: наскільки ви впевнені",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Коли ми точно не знаємо, що сталося, але міркуємо за ознаками, вибір модального дієслова показує ступінь упевненості. Сам висновок ми робимо зараз, а подія належить до минулого."
+        },
+        {
+          "type": "timeline",
+          "caption": "The grass is wet. It must have rained last night.",
+          "events": [
+            {
+              "label": "дощ (припущення)",
+              "start": -4,
+              "end": -3
+            },
+            {
+              "label": "бачимо мокру траву, робимо висновок",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Шкала впевненості для висновків про минуле",
+          "headers": [
+            "Форма",
+            "Упевненість",
+            "Український відповідник",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "must have + V3",
+              "майже 100% \"так\"",
+              "мабуть, напевно",
+              "He must have left already."
+            ],
+            [
+              "might / may / could have + V3",
+              "близько 50%",
+              "можливо, може бути",
+              "She might have missed the bus."
+            ],
+            [
+              "might not / may not have + V3",
+              "близько 50% \"ні\"",
+              "можливо, не",
+              "They may not have received the email."
+            ],
+            [
+              "can't / couldn't have + V3",
+              "майже 100% \"ні\"",
+              "не може бути, щоб",
+              "He can't have finished so quickly."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The lights are off. They must have gone to bed.",
+              "translation": "Світло вимкнене. Вони, мабуть, уже лягли спати."
+            },
+            {
+              "en": "I can't find my keys. I might have left them at work.",
+              "translation": "Не можу знайти ключі. Може, я залишив їх на роботі."
+            },
+            {
+              "en": "She couldn't have written this: she doesn't speak German.",
+              "translation": "Не могла вона цього написати: вона не знає німецької."
+            },
+            {
+              "en": "You must have been working all night, you look exhausted.",
+              "translation": "Ти, схоже, працював цілу ніч, вигляд у тебе виснажений."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Заперечення до must have у значенні висновку: **can't have**, а не mustn't have. Mustn't означає заборону, тому \"He mustn't have seen it\" звучить неприродно в значенні \"він не міг цього бачити\"."
+        }
+      ]
+    },
+    {
+      "heading": "Яке дієслово обрати для висновку",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Що, на вашу думку, сталося в минулому?",
+          "steps": [
+            {
+              "condition": "Ви майже впевнені, що це сталося (є явні ознаки)",
+              "result": "must have + V3",
+              "exampleEn": "Her eyes are red. She must have been crying."
+            },
+            {
+              "condition": "Ви припускаєте, що це сталося, але не впевнені",
+              "result": "might / may / could have + V3",
+              "exampleEn": "He may have called while we were out."
+            },
+            {
+              "condition": "Ви припускаєте, що це НЕ сталося",
+              "result": "might not / may not have + V3",
+              "exampleEn": "She might not have heard the doorbell."
+            },
+            {
+              "condition": "Ви майже впевнені, що це НЕ сталося (це неможливо)",
+              "result": "can't / couldn't have + V3",
+              "exampleEn": "You can't have met him in Rome: he was in London."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**Couldn't have** означає \"неможливо\", а **might not have** означає \"можливо, ні\". Це протилежні ступені впевненості, хоча українською обидва іноді перекладають як \"міг не...\"."
+        }
+      ]
+    },
+    {
+      "heading": "Should have і shouldn't have: критика та жаль",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Should have + V3** говорить про те, що правильно було зробити, але не зробили. **Shouldn't have + V3** говорить про те, що зробили, хоча не варто було. Уживається і щодо інших (докір), і щодо себе (жаль). Ought to have + V3 означає те саме, але звучить офіційніше."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Не зробили, а треба було",
+              "formula": "S + should have + V3",
+              "exampleEn": "You should have told me earlier.",
+              "exampleTranslation": "Треба було сказати мені раніше."
+            },
+            {
+              "label": "Зробили, а не треба було",
+              "formula": "S + shouldn't have + V3",
+              "exampleEn": "I shouldn't have eaten so much cake.",
+              "exampleTranslation": "Даремно я з'їв стільки торта."
+            },
+            {
+              "label": "Офіційний варіант",
+              "formula": "S + ought to have + V3",
+              "exampleEn": "The company ought to have informed its customers.",
+              "exampleTranslation": "Компанії слід було поінформувати клієнтів."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We should have booked a table, the place is packed.",
+              "translation": "Треба було забронювати столик, тут яблуку ніде впасти."
+            },
+            {
+              "en": "You shouldn't have shouted at him like that.",
+              "translation": "Не варто було так на нього кричати."
+            },
+            {
+              "en": "Oh, you shouldn't have! These flowers are beautiful.",
+              "translation": "Ой, ну навіщо ти! Які гарні квіти."
+            },
+            {
+              "en": "The parcel should have arrived by now.",
+              "translation": "Посилка вже мала б надійти."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Should have може означати й очікування, яке не справдилося: \"The train should have arrived at six\" (за розкладом він мав прибути о шостій, але, мабуть, запізнюється). А ввічливе \"You shouldn't have!\" є подякою за подарунок."
+        }
+      ]
+    },
+    {
+      "heading": "Could have: втрачена можливість",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Окрім припущення, **could have + V3** означає, що можливість була, але нею не скористалися або подія дивом не сталася. Часто вживається в докорах і разом з умовою (це близько до третього умовного)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You could have asked me for help.",
+              "translation": "Ти міг би попросити мене про допомогу (але не попросив)."
+            },
+            {
+              "en": "We could have won if Tom hadn't missed that penalty.",
+              "translation": "Ми могли виграти, якби Том не схибив з пенальті."
+            },
+            {
+              "en": "Be careful! You could have broken your neck.",
+              "translation": "Обережніше! Ти міг скрутити собі в'язи."
+            },
+            {
+              "en": "I couldn't have done it without you.",
+              "translation": "Без тебе я б не впорався."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Could have + V3 завжди говорить про те, чого **не було**. Якщо вам вдалося щось зробити в конкретній ситуації, використовуйте **was able to** або **managed to**: \"I managed to fix the car\" (зміг і полагодив)."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Контекст підкаже значення could have: \"He could have taken the keys\" буває і припущенням (може, це він узяв ключі), і втраченою можливістю (він міг узяти ключі, але не взяв). Зазвичай ситуація знімає двозначність."
+        }
+      ]
+    },
+    {
+      "heading": "Needn't have чи didn't need to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Обидві форми кажуть, що дія не була потрібна, але відрізняються тим, чи її виконали. **Needn't have + V3**: зробили, а виявилося, що даремно. **Didn't need to + V**: потреби не було, і зазвичай не робили (або неважливо, чи робили)."
+        },
+        {
+          "type": "table",
+          "caption": "Порівняння needn't have і didn't need to",
+          "headers": [
+            "Форма",
+            "Дія відбулася?",
+            "Приклад",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "needn't have + V3",
+              "так, але даремно",
+              "I needn't have cooked: they'd already eaten.",
+              "Даремно я готував: вони вже поїли."
+            ],
+            [
+              "didn't need to + V",
+              "зазвичай ні",
+              "I didn't need to cook: they'd already eaten.",
+              "Готувати не довелося: вони вже поїли."
+            ],
+            [
+              "didn't need to + V (з уточненням)",
+              "так, якщо це сказано прямо",
+              "I didn't need to cook, but I did anyway.",
+              "Готувати було не обов'язково, але я все одно приготував."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Needn't have звучить трохи по-британськи й книжно. В американській англійській і в розмовному мовленні часто кажуть **didn't have to / didn't need to** з поясненням: \"I didn't have to hurry, but I did\"."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He must went home early.",
+      "right": "He must have gone home early.",
+      "explanation": "Після модального дієслова не можна вживати V2. Минуле передається через have + V3."
+    },
+    {
+      "wrong": "She must be at home yesterday.",
+      "right": "She must have been at home yesterday.",
+      "explanation": "Українське \"мабуть\" не змінюється за часом, а в англійській для висновку про минуле потрібна форма have + V3."
+    },
+    {
+      "wrong": "He mustn't have seen the message, he didn't reply.",
+      "right": "He can't have seen the message, he didn't reply.",
+      "explanation": "Mustn't означає заборону. Упевнений заперечний висновок про минуле: can't have або couldn't have. Якщо впевненості немає: might not have."
+    },
+    {
+      "wrong": "You should to have called me.",
+      "right": "You should have called me.",
+      "explanation": "Після should частка to не вживається (на відміну від ought to have)."
+    },
+    {
+      "wrong": "The exam was hard, but I could have passed it. I'm so happy!",
+      "right": "The exam was hard, but I managed to pass it. I'm so happy!",
+      "explanation": "Українське \"зміг скласти\" означає реальний успіх. Could have passed означає \"міг би скласти, але не склав\"."
+    },
+    {
+      "wrong": "I didn't need to buy milk, so I wasted my money.",
+      "right": "I needn't have bought milk, so I wasted my money.",
+      "explanation": "Якщо дію виконано і вона виявилася непотрібною, краще needn't have + V3 (або didn't need to з явним уточненням, що ви все ж це зробили)."
+    }
+  ],
+  "related": [
+    "modals_of_probability",
+    "must_have_to_should",
+    "third_mixed_conditionals",
+    "wish_if_only"
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "localName": "Эллипсис и замена (one, do, so, not)",
+  "summary": "Эллипсис (пропуск слов) и замена (substitution) помогают не повторять уже сказанное: вместо целой фразы англичанин скажет one, do, so или просто оставит вспомогательный глагол. Русский язык охотно опускает слова, но английский требует оставить грамматический «след»: I think so, I'd love to, So do I. Владение этими приёмами делает речь естественной, а письменный текст сжатым и связным.",
+  "sections": [
+    {
+      "heading": "Общая идея: не повторять, но оставить опору",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В русском мы спокойно говорим: «Ты придёшь? Приду» или «Думаю, да». В английском так нельзя: предложению нужна **опора**, которая показывает, что именно опущено. Это либо слово-заместитель (one, do, so, not), либо вспомогательный глагол, либо частица to."
+        },
+        {
+          "type": "table",
+          "caption": "Основные способы избежать повтора",
+          "headers": [
+            "Что заменяем",
+            "Чем",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "Исчисляемое существительное",
+              "one / ones",
+              "I don't like this shirt. Have you got a blue one?"
+            ],
+            [
+              "Глагол или глагольную группу",
+              "do / does / did, do so",
+              "She plays chess better than I do."
+            ],
+            [
+              "Целое придаточное после think, hope и т.п.",
+              "so / not",
+              "Will it rain? I hope not."
+            ],
+            [
+              "Глагольную группу после модального или вспомогательного",
+              "эллипсис: can, have, will, be",
+              "I haven't read it yet, but I will."
+            ],
+            [
+              "Инфинитивную группу",
+              "эллипсис: to",
+              "Would you like to come? I'd love to."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "One и ones вместо существительного",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "После прилагательного",
+              "formula": "a / the + adjective + one(s)",
+              "exampleEn": "These boots are worn out. I need some new ones.",
+              "exampleTranslation": "Эти ботинки износились. Мне нужны новые."
+            },
+            {
+              "label": "С указательным словом",
+              "formula": "this / that / which + one",
+              "exampleEn": "Which one would you recommend?",
+              "exampleTranslation": "Какой бы вы посоветовали?"
+            },
+            {
+              "label": "С уточнением",
+              "formula": "the one(s) + who / that / with / prepositional phrase",
+              "exampleEn": "The candidates who applied early are the ones we'll interview first.",
+              "exampleTranslation": "Тех, кто подал заявку раньше, мы будем собеседовать первыми."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "One заменяет только **исчисляемые** существительные. С неисчисляемыми прилагательное просто остаётся без существительного или существительное повторяют: I prefer white wine to red (не red one)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "После притяжательных слов one обычно не ставят: не my one, а **mine**; не John's one, а **John's**. Сочетание a one без прилагательного невозможно: вместо I want a one говорят I want one."
+        }
+      ]
+    },
+    {
+      "heading": "Do, does, did и do so вместо глагола",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если в предыдущей фразе был смысловой глагол в Present Simple или Past Simple, его заменяют формой **do / does / did**. Так строятся сравнения, краткие ответы и реплики-согласия."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She earns more than her husband does.",
+              "translation": "Она зарабатывает больше, чем её муж."
+            },
+            {
+              "en": "\"Who left the door open?\" \"I did, sorry.\"",
+              "translation": "«Кто оставил дверь открытой?» «Я, извини»."
+            },
+            {
+              "en": "You said you'd call him. Did you?",
+              "translation": "Ты говорил, что позвонишь ему. Позвонил?"
+            },
+            {
+              "en": "The committee was asked to review the policy, and it has since done so.",
+              "translation": "Комитету поручили пересмотреть политику, что он с тех пор и сделал."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Do so** звучит формально и типично для академических и официальных текстов. Оно заменяет действие, совершённое намеренно: He promised to resign and did so the next day. С глаголами состояния (know, like, own) do so не используют."
+        }
+      ]
+    },
+    {
+      "heading": "So и not после think, hope, expect",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Русское «думаю, да» или «надеюсь, нет» переводится не через yes/no, а через **so** (утверждение) и **not** (отрицание). So и not заменяют целое придаточное предложение."
+        },
+        {
+          "type": "table",
+          "caption": "Утверждение и отрицание",
+          "headers": [
+            "Глагол",
+            "Да",
+            "Нет (нейтрально)",
+            "Нет (формальнее / иначе)"
+          ],
+          "rows": [
+            [
+              "think",
+              "I think so.",
+              "I don't think so.",
+              "I think not. (книжно)"
+            ],
+            [
+              "expect / suppose / believe",
+              "I expect so.",
+              "I don't expect so.",
+              "I suppose not."
+            ],
+            [
+              "hope",
+              "I hope so.",
+              "I hope not.",
+              "(I don't hope so: ошибка)"
+            ],
+            [
+              "be afraid",
+              "I'm afraid so.",
+              "I'm afraid not.",
+              "(I'm not afraid so: ошибка)"
+            ],
+            [
+              "guess / imagine",
+              "I guess so.",
+              "I guess not.",
+              "I imagine not."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните пару глаголов, у которых отрицание всегда на not: **hope** и **be afraid**. I hope not, I'm afraid not. С think, expect, believe отрицание естественнее переносить на сам глагол: I don't think so."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "После know и be sure so не ставят: «Он придёт?» «Я не знаю» будет I don't know, а «Я уверен» будет I'm sure (he will). Также говорят I told you so, So it seems, So I've heard."
+        }
+      ]
+    },
+    {
+      "heading": "So do I, Neither do I и So I do",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Согласие с утверждением",
+              "formula": "So + auxiliary + S",
+              "exampleEn": "\"I've finished the report.\" \"So have I.\"",
+              "exampleTranslation": "«Я закончил отчёт». «Я тоже»."
+            },
+            {
+              "label": "Согласие с отрицанием",
+              "formula": "Neither / Nor + auxiliary + S",
+              "exampleEn": "\"I can't stand jazz.\" \"Neither can I.\"",
+              "exampleTranslation": "«Терпеть не могу джаз». «Я тоже»."
+            },
+            {
+              "label": "Удивлённое подтверждение",
+              "formula": "So + S + auxiliary",
+              "exampleEn": "\"You're wearing odd socks.\" \"So I am!\"",
+              "exampleTranslation": "«У тебя разные носки». «И правда!»"
+            },
+            {
+              "label": "Несогласие",
+              "formula": "S + auxiliary (с противоположным знаком)",
+              "exampleEn": "\"I don't eat meat.\" \"I do.\"",
+              "exampleTranslation": "«Я не ем мясо». «А я ем»."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После So и Neither идёт **инверсия**, а вспомогательный глагол берётся из исходной фразы: is → so am I, went → so did I, will → so will I. После neither глагол стоит в утвердительной форме: Neither do I, а не Neither don't I."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В разговоре вместо этих конструкций часто говорят Me too и Me neither (американское также Me either). Они нейтральны и неформальны, но в письменной речи лучше полная форма."
+        }
+      ]
+    },
+    {
+      "heading": "Эллипсис после вспомогательных глаголов и to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Глагольную группу можно опустить, оставив **вспомогательный или модальный глагол**. Если опущен инфинитив, остаётся частица **to**. Без этой опоры английская фраза звучит оборванной."
+        },
+        {
+          "type": "transform",
+          "title": "Полная форма → эллипсис",
+          "items": [
+            {
+              "from": "I haven't replied to her yet, but I will reply to her.",
+              "to": "I haven't replied to her yet, but I will.",
+              "note": "Остался модальный will"
+            },
+            {
+              "from": "\"Are you coming tonight?\" \"I'd love to come tonight.\"",
+              "to": "\"Are you coming tonight?\" \"I'd love to.\"",
+              "note": "Остаётся частица to"
+            },
+            {
+              "from": "You can borrow my car if you want to borrow it.",
+              "to": "You can borrow my car if you want (to).",
+              "note": "После want и like в придаточных с if/when to можно опустить"
+            },
+            {
+              "from": "He should have warned us, and he could have warned us.",
+              "to": "He should have warned us, and he could have.",
+              "note": "Сохраняется вся цепочка вспомогательных до причастия"
+            },
+            {
+              "from": "She was told to leave, but she refused to leave.",
+              "to": "She was told to leave, but she refused to.",
+              "note": "После refuse, try, need, mean, plan to обязательно"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Если опускаемая часть стоит после глагола **be** как смыслового, be нужно оставить: She isn't ready, but I am. Нельзя: but I."
+        }
+      ]
+    },
+    {
+      "heading": "Пропуск подлежащего в речи и if so / if not",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В неформальной речи и переписке подлежащее и вспомогательный глагол в начале фразы часто опускают, если смысл ясен из ситуации. Это признак **разговорного регистра**: в официальном письме так не пишут."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Sounds good. See you at eight.",
+              "translation": "Звучит отлично. Увидимся в восемь."
+            },
+            {
+              "en": "Can't remember his name.",
+              "translation": "Не помню, как его зовут."
+            },
+            {
+              "en": "Want some coffee?",
+              "translation": "Кофе будешь?"
+            },
+            {
+              "en": "Been there, done that.",
+              "translation": "Плавали, знаем."
+            }
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Условие «если да»",
+              "formula": "Question / statement. If so, + clause",
+              "exampleEn": "Do you need a visa? If so, apply at least six weeks in advance.",
+              "exampleTranslation": "Вам нужна виза? Если да, подайте заявление минимум за шесть недель."
+            },
+            {
+              "label": "Условие «если нет»",
+              "formula": "Question / statement. If not, + clause",
+              "exampleEn": "Check whether the data are complete; if not, the analysis must be repeated.",
+              "exampleTranslation": "Проверьте, полны ли данные; если нет, анализ придётся повторить."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "If so и if not нейтральны и отлично работают в деловой и академической письменной речи. Русское «если да» никогда не переводится как if yes: только **if so**."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "\"Will he agree?\" \"I think yes.\"",
+      "right": "\"Will he agree?\" \"I think so.\"",
+      "explanation": "Калька с «думаю, да». После think, hope, expect придаточное заменяет so, а не yes."
+    },
+    {
+      "wrong": "\"Is it going to rain?\" \"I don't hope so.\"",
+      "right": "\"Is it going to rain?\" \"I hope not.\"",
+      "explanation": "С hope и be afraid отрицание выражается только через not после глагола."
+    },
+    {
+      "wrong": "\"I don't like horror films.\" \"Me too.\"",
+      "right": "\"I don't like horror films.\" \"Neither do I.\" / \"Me neither.\"",
+      "explanation": "Русское «я тоже» подходит к обоим случаям, но в английском согласие с отрицанием требует neither, nor или me neither."
+    },
+    {
+      "wrong": "\"Can you help me tomorrow?\" \"Yes, I'd love.\"",
+      "right": "\"Can you help me tomorrow?\" \"Yes, I'd love to.\"",
+      "explanation": "Когда опускается инфинитив, частица to остаётся. Ср. «С удовольствием» без всякого глагола в русском."
+    },
+    {
+      "wrong": "This dress is too short. Show me the longer.",
+      "right": "This dress is too short. Show me the longer one.",
+      "explanation": "Прилагательное в английском не может стоять вместо исчисляемого существительного: нужна замена one."
+    },
+    {
+      "wrong": "Do you need a receipt? If yes, please ask the cashier.",
+      "right": "Do you need a receipt? If so, please ask the cashier.",
+      "explanation": "Калька с «если да». Правильное выражение: if so (и if not для отрицания)."
+    }
+  ],
+  "related": [
+    "inversion",
+    "discourse_markers",
+    "registers",
+    "question_tags"
+  ]
+}

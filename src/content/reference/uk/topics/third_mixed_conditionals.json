@@ -1,0 +1,321 @@
+{
+  "localName": "Третій і змішаний типи умовних речень",
+  "summary": "Третій тип умовних речень потрібен, щоб говорити про минуле, яке вже не можна змінити: про жаль, втрачені шанси та уявні альтернативи. Змішані умовні речення поєднують різні часи: минулу умову з результатом зараз або постійну умову з результатом у минулому. Наприкінці статті є зведена таблиця всіх типів.",
+  "sections": [
+    {
+      "heading": "Third Conditional: уявне минуле",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Третій тип описує ситуацію в минулому, яка **не відбулася**, і її уявний результат, теж у минулому. Усе вже сталося (або не сталося), тому змінити нічого не можна: лишається тільки уявляти чи шкодувати."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "If + S + had + V3, S + would have + V3",
+              "exampleEn": "If I had left earlier, I would have caught the train.",
+              "exampleTranslation": "Якби я вийшов раніше, я встиг би на потяг."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "If + S + hadn't + V3, S + wouldn't have + V3",
+              "exampleEn": "If she hadn't helped me, I wouldn't have passed the exam.",
+              "exampleTranslation": "Якби вона мені не допомогла, я не склав би іспиту."
+            },
+            {
+              "label": "Питання",
+              "formula": "What would + S + have + V3 + if + S + had + V3?",
+              "exampleEn": "What would you have done if you had lost your passport?",
+              "exampleTranslation": "Що б ти зробив, якби загубив паспорт?"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "If I had left earlier, I would have caught the train: і умова, і результат у минулому",
+          "events": [
+            {
+              "label": "had left earlier (не було)",
+              "start": -7,
+              "end": -7
+            },
+            {
+              "label": "would have caught (не було)",
+              "start": -5,
+              "end": -5
+            },
+            {
+              "label": "зараз: лише жаль",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У розмовному мовленні форми скорочуються: **I'd** = I had (в if-частині) та I would (у головній частині). **would have** звучить як would've [ˈwʊdəv]. Писати would of не можна: це помилка навіть у носіїв мови."
+        }
+      ]
+    },
+    {
+      "heading": "Варіанти: could have, might have і порядок частин",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Замість **would have** можна вживати **could have** (була б можливість) або **might have** (можливо, сталося б). Так результат звучить менш категорично."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If we had booked in advance, we could have got better seats.",
+              "translation": "Якби ми забронювали заздалегідь, ми могли б отримати кращі місця."
+            },
+            {
+              "en": "If he had apologised, she might have forgiven him.",
+              "translation": "Якби він вибачився, вона, можливо, пробачила б йому."
+            },
+            {
+              "en": "I would have called you if I had known you were in town.",
+              "translation": "Я б тобі зателефонував, якби знав, що ти в місті."
+            },
+            {
+              "en": "If it hadn't been for your advice, I would have made a terrible mistake.",
+              "translation": "Якби не твоя порада, я зробив би жахливу помилку."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Частини можна міняти місцями. Якщо **if** стоїть на початку, після умови ставиться кома; якщо в середині, кома зазвичай не потрібна."
+        }
+      ]
+    },
+    {
+      "heading": "Mixed Conditionals: минуле й теперішнє разом",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Іноді умова й результат стосуються різного часу. Тоді частини беруться з різних типів: час у кожній половині обирається за змістом цієї половини."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Минула умова, результат зараз",
+              "formula": "If + S + had + V3, S + would + V",
+              "exampleEn": "If I had taken that job, I would live in London now.",
+              "exampleTranslation": "Якби я тоді погодився на ту роботу, я б зараз жив у Лондоні."
+            },
+            {
+              "label": "Постійна умова, результат у минулому",
+              "formula": "If + S + V2 (were), S + would have + V3",
+              "exampleEn": "If I were more organised, I wouldn't have missed the deadline.",
+              "exampleTranslation": "Якби я був організованішим, я не пропустив би дедлайну."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "If I had taken that job, I would live in London now: подія в минулому впливає на теперішнє",
+          "events": [
+            {
+              "label": "had taken the job (не було)",
+              "start": -6,
+              "end": -6
+            },
+            {
+              "label": "would live in London",
+              "start": -1,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Другий вид змішаної умови описує **рису характеру або постійний факт** (I'm not organised, she doesn't speak French), через який щось сталося чи не сталося в минулому."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If she spoke French, she would have understood the guide.",
+              "translation": "Якби вона знала французьку, вона зрозуміла б екскурсовода."
+            },
+            {
+              "en": "If you hadn't eaten all that cake, you wouldn't feel sick now.",
+              "translation": "Якби ти не з'їв увесь той торт, тебе б зараз не нудило."
+            },
+            {
+              "en": "If he weren't so shy, he would have asked her out ages ago.",
+              "translation": "Якби він не був таким сором'язливим, він уже давно запросив би її на побачення."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати тип",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Яке умовне речення потрібне?",
+          "steps": [
+            {
+              "condition": "Умова й результат у минулому, усе вже не змінити",
+              "result": "Third: If + had V3, would have V3",
+              "exampleEn": "If I had studied, I would have passed."
+            },
+            {
+              "condition": "Умова в минулому, результат видно зараз",
+              "result": "Mixed: If + had V3, would + V",
+              "exampleEn": "If I had studied medicine, I would be a doctor now."
+            },
+            {
+              "condition": "Умова постійна (характер, факт), результат у минулому",
+              "result": "Mixed: If + V2, would have V3",
+              "exampleEn": "If I were braver, I would have said something."
+            },
+            {
+              "condition": "Нереальна ситуація зараз або в майбутньому",
+              "result": "Second: If + V2, would + V",
+              "exampleEn": "If I had more time, I would travel."
+            },
+            {
+              "condition": "Реальна можливість у майбутньому",
+              "result": "First: If + Present Simple, will + V",
+              "exampleEn": "If it rains, we'll stay in."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Від факту до умовного речення",
+          "items": [
+            {
+              "from": "I didn't know about the party, so I didn't come.",
+              "to": "If I had known about the party, I would have come.",
+              "note": "Минулий факт: обидва дієслова переходять у Third, ствердження й заперечення міняються місцями."
+            },
+            {
+              "from": "I missed the flight, so I'm stuck at the airport.",
+              "to": "If I hadn't missed the flight, I wouldn't be stuck at the airport.",
+              "note": "Минула подія + теперішній результат: Mixed."
+            },
+            {
+              "from": "I'm not good with numbers, so I made a mistake in the report.",
+              "to": "If I were better with numbers, I wouldn't have made a mistake in the report.",
+              "note": "Постійний факт + минулий результат: Mixed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Зведена таблиця всіх типів",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Умовні речення: форми та значення",
+          "headers": [
+            "Тип",
+            "If-частина",
+            "Головна частина",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "Zero",
+              "Present Simple",
+              "Present Simple",
+              "загальні істини, закони",
+              "If you heat ice, it melts."
+            ],
+            [
+              "First",
+              "Present Simple",
+              "will + V",
+              "реальне майбутнє",
+              "If it rains, I'll take a taxi."
+            ],
+            [
+              "Second",
+              "Past Simple",
+              "would + V",
+              "нереальне теперішнє або майбутнє",
+              "If I had a car, I'd drive to work."
+            ],
+            [
+              "Third",
+              "Past Perfect",
+              "would have + V3",
+              "нереальне минуле",
+              "If I had seen you, I'd have said hello."
+            ],
+            [
+              "Mixed (минуле → зараз)",
+              "Past Perfect",
+              "would + V",
+              "минуле впливає на теперішнє",
+              "If I'd saved money, I'd be rich now."
+            ],
+            [
+              "Mixed (завжди → минуле)",
+              "Past Simple",
+              "would have + V3",
+              "постійний факт впливає на минуле",
+              "If I were taller, I'd have joined the team."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Просте правило: **would** ніколи не стоїть в if-частині. Час у головній частині визначається тим, де розташований результат: зараз (would + V) чи в минулому (would have + V3)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If I would have known, I would have helped you.",
+      "right": "If I had known, I would have helped you.",
+      "explanation": "В українській «якби» і «б» у головній частині виглядають схоже, тому хочеться поставити would в обидві частини. В англійській в if-частині потрібен Past Perfect, would там не вживається."
+    },
+    {
+      "wrong": "If I knew about the meeting yesterday, I would come.",
+      "right": "If I had known about the meeting yesterday, I would have come.",
+      "explanation": "Українська форма «якби знав, прийшов би» не показує часу. В англійській для минулого потрібні had + V3 і would have + V3, інакше вийде Second Conditional про теперішнє."
+    },
+    {
+      "wrong": "If I had taken that job, I would have lived in London now.",
+      "right": "If I had taken that job, I would live in London now.",
+      "explanation": "Слово now вказує на результат у теперішньому, тому потрібен Mixed: would + V, а не would have + V3."
+    },
+    {
+      "wrong": "If she had came on time, we wouldn't have missed the start.",
+      "right": "If she had come on time, we wouldn't have missed the start.",
+      "explanation": "Після had потрібна третя форма (V3), а не друга. У неправильних дієслів вони часто різняться: came / come, went / gone, wrote / written."
+    },
+    {
+      "wrong": "I would of told you if I had seen him.",
+      "right": "I would have told you if I had seen him.",
+      "explanation": "Скорочення would've на слух схоже на would of, але писати треба would have або would've."
+    }
+  ],
+  "related": [
+    "second_conditional",
+    "past_perfect",
+    "wish_if_only",
+    "modal_perfect"
+  ]
+}

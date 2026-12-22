@@ -1,0 +1,310 @@
+{
+  "localName": "Дієслово to be (am, is, are)",
+  "summary": "Дієслово to be означає «бути, бути кимось, перебувати десь». В українській мові ми його зазвичай пропускаємо («Я студент»), а в англійській воно потрібне майже в кожному простому реченні: коли ми називаємо ім'я, вік, професію, країну, почуття або місце.",
+  "sections": [
+    {
+      "heading": "Чому без to be не можна",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Українською ми кажемо «Я студент», «Вона вдома», і дієслово не потрібне. В англійському реченні **обов'язково** має бути дієслово. Якщо іншого дієслова немає, ставимо **am, is** або **are**."
+        },
+        {
+          "type": "transform",
+          "title": "Українська фраза і англійське речення",
+          "items": [
+            {
+              "from": "Я студент. (I student)",
+              "to": "I am a student.",
+              "note": "Додали am (і артикль a)"
+            },
+            {
+              "from": "Вона вдома. (She at home)",
+              "to": "She is at home.",
+              "note": "Додали is"
+            },
+            {
+              "from": "Ми втомилися. (We tired)",
+              "to": "We are tired.",
+              "note": "Додали are"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Уявіть, що am/is/are це знак «=» між підметом і словом після нього: **I = a student**, **She = at home**."
+        }
+      ]
+    },
+    {
+      "heading": "Форми: am, is, are",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Яку форму обрати",
+          "headers": [
+            "Підмет",
+            "Повна форма",
+            "Скорочення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "I",
+              "am",
+              "I'm",
+              "I'm Anna."
+            ],
+            [
+              "he / she / it",
+              "is",
+              "he's / she's / it's",
+              "She's a doctor."
+            ],
+            [
+              "we / you / they",
+              "are",
+              "we're / you're / they're",
+              "They're from Kyiv."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Слово в однині (my mum, the car, Tom) поводиться як he/she/it: **My mum is** a teacher. Слово в множині (my friends, the cars) поводиться як they: **My friends are** here."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "У розмові та в повідомленнях зазвичай використовують скорочення: **I'm, you're, it's**. Повні форми звучать офіційніше."
+        }
+      ]
+    },
+    {
+      "heading": "Ствердження, заперечення, питання",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + am/is/are + ...",
+              "exampleEn": "He is twenty.",
+              "exampleTranslation": "Йому двадцять років."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + am/is/are + not + ...",
+              "exampleEn": "I'm not hungry.",
+              "exampleTranslation": "Я не голодний."
+            },
+            {
+              "label": "Питання",
+              "formula": "Am/Is/Are + S + ...?",
+              "exampleEn": "Are you from Poland?",
+              "exampleTranslation": "Ти з Польщі?"
+            },
+            {
+              "label": "Питання з питальним словом",
+              "formula": "Wh- + am/is/are + S?",
+              "exampleEn": "Where is the bus stop?",
+              "exampleTranslation": "Де автобусна зупинка?"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Скорочення в запереченні",
+          "headers": [
+            "Повна форма",
+            "Скорочення 1",
+            "Скорочення 2"
+          ],
+          "rows": [
+            [
+              "I am not",
+              "I'm not",
+              "(немає)"
+            ],
+            [
+              "he is not",
+              "he's not",
+              "he isn't"
+            ],
+            [
+              "you are not",
+              "you're not",
+              "you aren't"
+            ],
+            [
+              "it is not",
+              "it's not",
+              "it isn't"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Форми «amn't» у звичайній англійській немає. Кажемо тільки **I'm not**."
+        }
+      ]
+    },
+    {
+      "heading": "Короткі відповіді",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "На питання «так/ні» англійці рідко відповідають одним словом Yes чи No. Зазвичай додають підмет і форму to be."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Are you tired? Yes, I am.",
+              "translation": "Ти втомився? Так."
+            },
+            {
+              "en": "Is she your sister? No, she isn't.",
+              "translation": "Вона твоя сестра? Ні."
+            },
+            {
+              "en": "Are they at work? Yes, they are.",
+              "translation": "Вони на роботі? Так."
+            },
+            {
+              "en": "Is it cold today? No, it's not.",
+              "translation": "Сьогодні холодно? Ні."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "У стверджувальній короткій відповіді скорочувати не можна: **Yes, I am.** (не Yes, I'm.), **Yes, he is.** (не Yes, he's.)."
+        }
+      ]
+    },
+    {
+      "heading": "Коли вживаємо to be",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Основні теми",
+          "headers": [
+            "Що кажемо",
+            "Приклад",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "Ім'я",
+              "My name is Oleg.",
+              "Мене звати Олег."
+            ],
+            [
+              "Вік",
+              "I'm thirty.",
+              "Мені тридцять років."
+            ],
+            [
+              "Професія",
+              "She's a nurse.",
+              "Вона медсестра."
+            ],
+            [
+              "Звідки",
+              "We're from Ukraine.",
+              "Ми з України."
+            ],
+            [
+              "Почуття і стан",
+              "I'm cold. They're happy.",
+              "Мені холодно. Вони щасливі."
+            ],
+            [
+              "Місце",
+              "The keys are on the table.",
+              "Ключі на столі."
+            ],
+            [
+              "Опис",
+              "The room is small.",
+              "Кімната маленька."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Вік і деякі почуття в англійській виражаються через to be, а не через «мати»: **I am 25** (не I have 25), **I'm hungry**, **I'm cold**, **I'm afraid**."
+        }
+      ]
+    },
+    {
+      "heading": "Погляд уперед: was і were",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У минулому часі to be має дві форми: **was** (I, he, she, it) і **were** (we, you, they). Докладно це розглянуто на сторінці Past Simple."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I was at home yesterday.",
+              "translation": "Учора я був удома."
+            },
+            {
+              "en": "They were very tired.",
+              "translation": "Вони дуже втомилися."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I student.",
+      "right": "I am a student.",
+      "explanation": "В українській дієслово «бути» пропускають, а в англійській воно обов'язкове. Також перед професією потрібен артикль a."
+    },
+    {
+      "wrong": "She from Italy.",
+      "right": "She is from Italy.",
+      "explanation": "Без дієслова речення неповне. Після she ставимо is."
+    },
+    {
+      "wrong": "I have 20 years.",
+      "right": "I am 20 (years old).",
+      "explanation": "Вік в англійській виражається через to be, а не через have."
+    },
+    {
+      "wrong": "You is my friend.",
+      "right": "You are my friend.",
+      "explanation": "З you завжди are, навіть коли йдеться про одну людину."
+    },
+    {
+      "wrong": "Where you are?",
+      "right": "Where are you?",
+      "explanation": "У питанні am/is/are ставимо перед підметом, а не після нього, як в українській."
+    },
+    {
+      "wrong": "Are you happy? Yes, I'm.",
+      "right": "Are you happy? Yes, I am.",
+      "explanation": "У короткій стверджувальній відповіді скорочення в кінці фрази не вживається."
+    }
+  ],
+  "related": [
+    "pronouns",
+    "articles_basics",
+    "there_is_there_are",
+    "present_simple"
+  ]
+}

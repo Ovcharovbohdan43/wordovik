@@ -1,0 +1,336 @@
+{
+  "localName": "Ступені порівняння прикметників",
+  "summary": "Ступені порівняння потрібні, щоб порівнювати людей, речі й місця: хто вищий, що дешевше, яке місто найбільше. В англійській є два способи: закінчення -er/-est для коротких слів і слова more/most для довгих. Також є конструкція as ... as для рівності та less/least для «менш» і «найменш».",
+  "sections": [
+    {
+      "heading": "Три форми прикметника",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Прикметник має три форми: звичайну (**tall**, високий), вищий ступінь (**taller**, вищий) і найвищий ступінь (**the tallest**, найвищий). Вищий ступінь уживаємо, коли порівнюємо двох, найвищий, коли вибираємо одного з групи."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Порівняння двох",
+              "formula": "S + be + adj-er / more adj + than + O",
+              "exampleEn": "My brother is taller than me.",
+              "exampleTranslation": "Мій брат вищий за мене."
+            },
+            {
+              "label": "Найбільш із групи",
+              "formula": "S + be + the + adj-est / the most adj + in/of ...",
+              "exampleEn": "This is the tallest building in the city.",
+              "exampleTranslation": "Це найвища будівля в місті."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Короткі та довгі прикметники",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Вибір залежить від кількості **складів**. Короткі слова (один склад) отримують -er/-est. Довгі (три склади й більше) отримують **more/most**. Двоскладові слова на -y поводяться як короткі."
+        },
+        {
+          "type": "table",
+          "caption": "Як утворити ступені порівняння",
+          "headers": [
+            "Тип прикметника",
+            "Звичайна форма",
+            "Вищий ступінь",
+            "Найвищий ступінь"
+          ],
+          "rows": [
+            [
+              "1 склад",
+              "cheap",
+              "cheaper",
+              "the cheapest"
+            ],
+            [
+              "2 склади на -y",
+              "easy",
+              "easier",
+              "the easiest"
+            ],
+            [
+              "2 склади (інші)",
+              "modern",
+              "more modern",
+              "the most modern"
+            ],
+            [
+              "3 склади й більше",
+              "expensive",
+              "more expensive",
+              "the most expensive"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Деякі двоскладові слова допускають обидва варіанти: **quieter** і **more quiet**, **simpler** і **more simple**. Але форма з -er звучить природніше."
+        }
+      ]
+    },
+    {
+      "heading": "Правила написання",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Правопис під час додавання -er/-est",
+          "headers": [
+            "Правило",
+            "Приклад",
+            "Вищий ступінь",
+            "Найвищий ступінь"
+          ],
+          "rows": [
+            [
+              "Слово на -e: додаємо лише -r/-st",
+              "nice",
+              "nicer",
+              "the nicest"
+            ],
+            [
+              "Приголосний + голосний + приголосний: подвоюємо останню літеру",
+              "big",
+              "bigger",
+              "the biggest"
+            ],
+            [
+              "Приголосний + -y: змінюємо y на i",
+              "happy",
+              "happier",
+              "the happiest"
+            ],
+            [
+              "Решта: просто -er/-est",
+              "fast",
+              "faster",
+              "the fastest"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Подвоєння буває в коротких словах на кшталт **hot, big, thin, fat, wet, sad**: hotter, bigger, thinner. Але не подвоюємо w та y в кінці: **new, newer**."
+        }
+      ]
+    },
+    {
+      "heading": "Неправильні форми",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Ці форми треба запам'ятати",
+          "headers": [
+            "Звичайна",
+            "Вищий ступінь",
+            "Найвищий ступінь"
+          ],
+          "rows": [
+            [
+              "good (добрий)",
+              "better",
+              "the best"
+            ],
+            [
+              "bad (поганий)",
+              "worse",
+              "the worst"
+            ],
+            [
+              "far (далекий)",
+              "farther / further",
+              "the farthest / the furthest"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Your phone is better than mine.",
+              "translation": "Твій телефон кращий за мій."
+            },
+            {
+              "en": "Today the weather is worse than yesterday.",
+              "translation": "Сьогодні погода гірша, ніж учора."
+            },
+            {
+              "en": "That was the best film of the year.",
+              "translation": "Це був найкращий фільм року."
+            },
+            {
+              "en": "The station is further than I thought.",
+              "translation": "Вокзал далі, ніж я думав."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не можна додавати more до неправильних форм: **better** уже означає «кращий», тому «more better» це помилка."
+        }
+      ]
+    },
+    {
+      "heading": "than, the ... in / of",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після вищого ступеня ставимо **than** (ніж). Перед найвищим ступенем майже завжди стоїть **the**. Місце чи групу вводимо через **in** (in the world, in my family), а кількість або період через **of** (of the three, of all, of the year)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Moscow is bigger than Kyiv.",
+              "translation": "Москва більша за Київ."
+            },
+            {
+              "en": "She is the youngest in our class.",
+              "translation": "Вона наймолодша в нашому класі."
+            },
+            {
+              "en": "This is the cheapest of the three hotels.",
+              "translation": "Це найдешевший із трьох готелів."
+            },
+            {
+              "en": "It's much warmer today.",
+              "translation": "Сьогодні набагато тепліше."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Щоб сказати «значно, набагато», використовуйте **much** або **a lot**: much cheaper, a lot faster. Слово very з вищим ступенем не вживається."
+        }
+      ]
+    },
+    {
+      "heading": "as ... as, not as ... as, less / least",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Однаково",
+              "formula": "S + be + as + adj + as + O",
+              "exampleEn": "Tom is as tall as his dad.",
+              "exampleTranslation": "Том такий самий високий, як його тато."
+            },
+            {
+              "label": "Не такий ... як",
+              "formula": "S + be + not as + adj + as + O",
+              "exampleEn": "The bus isn't as fast as the train.",
+              "exampleTranslation": "Автобус не такий швидкий, як потяг."
+            },
+            {
+              "label": "Менш",
+              "formula": "S + be + less + adj + than + O",
+              "exampleEn": "This sofa is less comfortable than the old one.",
+              "exampleTranslation": "Цей диван менш зручний, ніж старий."
+            },
+            {
+              "label": "Найменш",
+              "formula": "S + be + the least + adj + in/of ...",
+              "exampleEn": "It's the least expensive room in the hotel.",
+              "exampleTranslation": "Це найдешевший номер у готелі."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У розмові **not as ... as** звучить природніше, ніж less: «It isn't as expensive» краще, ніж «It's less expensive». Less зазвичай уживають із довгими прикметниками."
+        }
+      ]
+    },
+    {
+      "heading": "Яку форму вибрати?",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Як порівняти?",
+          "steps": [
+            {
+              "condition": "Два предмети однакові",
+              "result": "as + adj + as",
+              "exampleEn": "My bag is as heavy as yours."
+            },
+            {
+              "condition": "Один предмет поступається іншому",
+              "result": "not as + adj + as / less + adj + than",
+              "exampleEn": "Tea isn't as strong as coffee."
+            },
+            {
+              "condition": "Порівнюємо двох, коротке слово",
+              "result": "adj-er + than",
+              "exampleEn": "Cats are smaller than dogs."
+            },
+            {
+              "condition": "Порівнюємо двох, довге слово",
+              "result": "more + adj + than",
+              "exampleEn": "Gold is more expensive than silver."
+            },
+            {
+              "condition": "Вибираємо одного з групи",
+              "result": "the + adj-est / the most + adj",
+              "exampleEn": "It's the most popular cafe in town."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This book is more interesting then that one.",
+      "right": "This book is more interesting than that one.",
+      "explanation": "Після вищого ступеня потрібне **than** (ніж). Then означає «потім, тоді»; ці слова легко сплутати на письмі."
+    },
+    {
+      "wrong": "My English is more better now.",
+      "right": "My English is better now.",
+      "explanation": "Better уже є вищим ступенем. More і закінчення -er (чи неправильну форму) не можна вживати разом."
+    },
+    {
+      "wrong": "She is best student in the group.",
+      "right": "She is the best student in the group.",
+      "explanation": "В українській немає артиклів, тому the часто губиться. Перед найвищим ступенем майже завжди потрібен **the**."
+    },
+    {
+      "wrong": "It's the biggest city of the world.",
+      "right": "It's the biggest city in the world.",
+      "explanation": "Українське «у світі» чи «зі світу» збиває з пантелику. З місцем уживаємо **in**: in the world, in Europe, in my family."
+    },
+    {
+      "wrong": "This flat is very bigger than ours.",
+      "right": "This flat is much bigger than ours.",
+      "explanation": "«Набагато» з вищим ступенем передаємо через **much** або **a lot**, а не very."
+    },
+    {
+      "wrong": "He is as tall like his father.",
+      "right": "He is as tall as his father.",
+      "explanation": "Українське «такий самий, як» підштовхує до like. У конструкції рівності обидва слова **as**: as tall as."
+    }
+  ],
+  "related": [
+    "adverbs",
+    "articles_basics",
+    "to_be",
+    "quantifiers"
+  ]
+}

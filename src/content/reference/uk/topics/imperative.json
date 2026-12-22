@@ -1,0 +1,339 @@
+{
+  "localName": "Наказовий спосіб і Let's",
+  "summary": "Наказовий спосіб (Imperative) потрібен, щоб просити, радити, давати інструкції та попереджати: «Відчини вікно», «Не біжи». За допомогою Let's ми пропонуємо зробити щось разом: «Ходімо». Це одна з найпростіших тем: дієслово не змінюється, підмет не потрібен.",
+  "sections": [
+    {
+      "heading": "Ствердження: просто дієслово",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Щоб сказати «зроби» чи «зробіть», беремо **початкову форму дієслова** (V) без to. Підмет you не вживаємо. Форма та сама для однієї людини й для групи, на «ти» і на «ви»."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Команда, прохання, інструкція",
+              "formula": "V (+ O)",
+              "exampleEn": "Open the window.",
+              "exampleTranslation": "Відчини вікно. / Відчиніть вікно."
+            },
+            {
+              "label": "З be",
+              "formula": "Be + прикметник",
+              "exampleEn": "Be careful!",
+              "exampleTranslation": "Будь обережний! / Будьте обережні!"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Sit down.",
+              "translation": "Сідай. / Сідайте."
+            },
+            {
+              "en": "Turn left at the bank.",
+              "translation": "Біля банку поверніть ліворуч."
+            },
+            {
+              "en": "Drink some water.",
+              "translation": "Випий води."
+            },
+            {
+              "en": "Be quiet, please.",
+              "translation": "Тихіше, будь ласка."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В українській є «сядь» і «сядьте». В англійській лише **Sit down**. Одна форма на всі випадки."
+        }
+      ]
+    },
+    {
+      "heading": "Заперечення: Don't",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Щоб сказати «не роби», ставимо **Don't** (= do not) перед дієсловом. Це працює і з be: **Don't be** late."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Заборона, попередження",
+              "formula": "Don't + V (+ O)",
+              "exampleEn": "Don't touch it!",
+              "exampleTranslation": "Не чіпай!"
+            },
+            {
+              "label": "Заперечення з be",
+              "formula": "Don't be + прикметник",
+              "exampleEn": "Don't be sad.",
+              "exampleTranslation": "Не сумуй."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Don't run!",
+              "translation": "Не біжи!"
+            },
+            {
+              "en": "Don't forget your passport.",
+              "translation": "Не забудь паспорт."
+            },
+            {
+              "en": "Don't worry.",
+              "translation": "Не хвилюйся."
+            },
+            {
+              "en": "Don't be late.",
+              "translation": "Не запізнюйся."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Do not** звучить суворіше й офіційніше. Його часто пишуть на табличках: Do not enter. (Не входити.)"
+        }
+      ]
+    },
+    {
+      "heading": "Ввічливість: please",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Саме дієслово може звучати різко. Додайте **please** на початку або в кінці. У кінці зазвичай ставлять кому."
+        },
+        {
+          "type": "transform",
+          "title": "Команда у ввічливе прохання",
+          "items": [
+            {
+              "from": "Close the door.",
+              "to": "Close the door, please.",
+              "note": "please в кінці, перед ним кома"
+            },
+            {
+              "from": "Wait here.",
+              "to": "Please wait here.",
+              "note": "please на початку"
+            },
+            {
+              "from": "Don't smoke here.",
+              "to": "Please don't smoke here.",
+              "note": "please перед Don't"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Even with please, an imperative is still a request, not a question. Для дуже ввічливого прохання краще питання: **Can you** help me, please? (Чи не могли б ви допомогти?)"
+        }
+      ]
+    },
+    {
+      "heading": "Let's: зробімо разом",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Let's** (= let us) означає «давай / давайте» і пропонує зробити щось разом, включно з мовцем. Після Let's іде початкова форма дієслова. Заперечення: **Let's not**."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Пропозиція",
+              "formula": "Let's + V",
+              "exampleEn": "Let's go home.",
+              "exampleTranslation": "Ходімо додому."
+            },
+            {
+              "label": "Заперечна пропозиція",
+              "formula": "Let's not + V",
+              "exampleEn": "Let's not wait.",
+              "exampleTranslation": "Не чекаймо."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Let's have lunch.",
+              "translation": "Пообідаймо."
+            },
+            {
+              "en": "Let's take a taxi.",
+              "translation": "Візьмімо таксі."
+            },
+            {
+              "en": "Let's not talk about work.",
+              "translation": "Не говорімо про роботу."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Як відповісти: **Yes, let's!** (Так, давай!) або **Good idea!** (Гарна ідея!). М'яко відмовити: **Sorry, I can't.**"
+        }
+      ]
+    },
+    {
+      "heading": "Імператив чи Let's?",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Яку форму обрати?",
+          "steps": [
+            {
+              "condition": "Ви просите іншу людину або кажете їй щось зробити",
+              "result": "V (+ please)",
+              "exampleEn": "Help me, please."
+            },
+            {
+              "condition": "Ви забороняєте або попереджаєте",
+              "result": "Don't + V",
+              "exampleEn": "Don't open the door."
+            },
+            {
+              "condition": "Ви пропонуєте зробити щось разом",
+              "result": "Let's + V",
+              "exampleEn": "Let's dance."
+            },
+            {
+              "condition": "Ви пропонуєте разом чогось не робити",
+              "result": "Let's not + V",
+              "exampleEn": "Let's not go out tonight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Корисні фрази: на занятті й у подорожі",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Фрази на заняттях",
+          "headers": [
+            "English",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "Open your books.",
+              "Відкрийте підручники."
+            ],
+            [
+              "Listen and repeat.",
+              "Слухайте й повторюйте."
+            ],
+            [
+              "Read the text.",
+              "Прочитайте текст."
+            ],
+            [
+              "Work in pairs.",
+              "Працюйте в парах."
+            ],
+            [
+              "Don't speak Russian, please.",
+              "Будь ласка, не говоріть російською."
+            ],
+            [
+              "Let's start.",
+              "Почнімо."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Фрази в подорожі",
+          "headers": [
+            "English",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "Go straight on.",
+              "Ідіть прямо."
+            ],
+            [
+              "Take the first right.",
+              "На першому повороті поверніть праворуч."
+            ],
+            [
+              "Mind the gap.",
+              "Обережно, проміжок (між потягом і платформою)."
+            ],
+            [
+              "Keep your bag with you.",
+              "Тримайте сумку при собі."
+            ],
+            [
+              "Have a nice trip!",
+              "Гарної подорожі!"
+            ],
+            [
+              "Let's ask for directions.",
+              "Спитаймо дорогу."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "You sit down, please.",
+      "right": "Sit down, please.",
+      "explanation": "У звичайному проханні підмет you не потрібен. Починайте одразу з дієслова."
+    },
+    {
+      "wrong": "Not touch it!",
+      "right": "Don't touch it!",
+      "explanation": "Українською «Не чіпай», але в англійській перед дієсловом потрібне Don't, самого not замало."
+    },
+    {
+      "wrong": "Don't late!",
+      "right": "Don't be late!",
+      "explanation": "Late це прикметник, а не дієслово. Потрібне дієслово be: Don't be late, Don't be afraid."
+    },
+    {
+      "wrong": "Let's to go to the park.",
+      "right": "Let's go to the park.",
+      "explanation": "Після Let's іде дієслово без to."
+    },
+    {
+      "wrong": "Let's don't wait.",
+      "right": "Let's not wait.",
+      "explanation": "Заперечення з Let's утворюється через not: Let's not. Форма Let's don't вважається розмовною і неправильною для навчального мовлення."
+    },
+    {
+      "wrong": "Let's go! (= «Відпусти мене!»)",
+      "right": "Let me go!",
+      "explanation": "Let's означає «давай разом». Якщо просите дозволити щось вам, потрібне Let me: Let me help you (Дай я допоможу)."
+    }
+  ],
+  "related": [
+    "can_cant",
+    "word_order",
+    "present_simple",
+    "must_have_to_should"
+  ]
+}

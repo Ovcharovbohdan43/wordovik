@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+    --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --color-brand: var(--brand);
+    --color-brand-blue: var(--brand-blue);
+    --color-success: var(--success);
+    --color-success-soft: var(--success-soft);
+    --color-warning: var(--warning);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    /* Wordovik brand: coral from the mascot badge, blue from its eyes, warm neutrals.
+       Light theme: a muted warm grey page and soft paper cards (no pure white, it glares), borders and muted fills dark enough
+       to read on both the page and the cards, secondary text at AA contrast. */
+    --brand: #eb6767;
+    --brand-blue: #0b67a8;
+    --background: oklch(0.88 0.011 75);
+    --foreground: oklch(0.2 0.015 260);
+    --card: oklch(0.935 0.008 75);
+    --card-foreground: oklch(0.2 0.015 260);
+    --popover: oklch(0.95 0.007 75);
+    --popover-foreground: oklch(0.2 0.015 260);
+    --primary: #c4353b;
+    --primary-foreground: #ffffff;
+    --secondary: oklch(0.86 0.015 50);
+    --secondary-foreground: oklch(0.28 0.02 260);
+    --muted: oklch(0.86 0.012 70);
+    --muted-foreground: oklch(0.38 0.016 260);
+    --accent: oklch(0.86 0.045 25);
+    --accent-foreground: oklch(0.36 0.1 25);
+    --destructive: oklch(0.53 0.21 27);
+    --success: oklch(0.52 0.14 152);
+    --success-soft: oklch(0.86 0.06 152);
+    --warning: oklch(0.64 0.15 70);
+    --border: oklch(0.79 0.014 70);
+    --input: oklch(0.75 0.016 70);
+    --ring: #d9484c;
+    --chart-1: #d4434a;
+    --chart-2: #0b67a8;
+    --chart-3: oklch(0.7 0.02 260);
+    --chart-4: oklch(0.6 0.02 260);
+    --chart-5: oklch(0.5 0.02 260);
+    --radius: 0.875rem;
+    --sidebar: oklch(0.875 0.011 75);
+    --sidebar-foreground: oklch(0.2 0.015 260);
+    --sidebar-primary: #c4353b;
+    --sidebar-primary-foreground: #ffffff;
+    --sidebar-accent: oklch(0.86 0.045 25);
+    --sidebar-accent-foreground: oklch(0.36 0.1 25);
+    --sidebar-border: oklch(0.79 0.014 70);
+    --sidebar-ring: #d9484c;
+}
+
+.dark {
+    --background: #121318;
+    --foreground: oklch(0.96 0.005 260);
+    --card: #1a1c22;
+    --card-foreground: oklch(0.96 0.005 260);
+    --popover: #1a1c22;
+    --popover-foreground: oklch(0.96 0.005 260);
+    --primary: #ee6e6a;
+    --primary-foreground: #1a1c22;
+    --secondary: oklch(0.27 0.01 260);
+    --secondary-foreground: oklch(0.96 0.005 260);
+    --muted: oklch(0.25 0.01 260);
+    --muted-foreground: oklch(0.72 0.012 260);
+    --accent: oklch(0.3 0.04 25);
+    --accent-foreground: oklch(0.92 0.03 25);
+    --destructive: oklch(0.7 0.18 25);
+    --success: oklch(0.74 0.14 152);
+    --success-soft: oklch(0.3 0.05 152);
+    --warning: oklch(0.8 0.14 80);
+    --border: oklch(1 0 0 / 9%);
+    --input: oklch(1 0 0 / 14%);
+    --ring: #ee6e6a;
+    --chart-1: #ee6e6a;
+    --chart-2: #4aa3e0;
+    --chart-3: oklch(0.5 0.02 260);
+    --chart-4: oklch(0.6 0.02 260);
+    --chart-5: oklch(0.7 0.02 260);
+    --sidebar: #16171c;
+    --sidebar-foreground: oklch(0.96 0.005 260);
+    --sidebar-primary: #ee6e6a;
+    --sidebar-primary-foreground: #1a1c22;
+    --sidebar-accent: oklch(0.3 0.04 25);
+    --sidebar-accent-foreground: oklch(0.92 0.03 25);
+    --sidebar-border: oklch(1 0 0 / 9%);
+    --sidebar-ring: #ee6e6a;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  button:not(:disabled), [role="button"]:not(:disabled) {
+    cursor: pointer;
+    }
+  html {
+    @apply font-sans antialiased;
+    }
+  h1, h2, h3 {
+    @apply tracking-tight;
+    }
+}

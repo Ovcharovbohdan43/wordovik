@@ -1,0 +1,185 @@
+{
+  "localName": "Простий майбутній час",
+  "summary": "Future Simple описує дію, яка відбудеться в майбутньому. Його вживають для рішень, ухвалених просто під час розмови, для припущень і прогнозів, для обіцянок, пропозицій і прохань. Форма дуже проста: will + дієслово в початковій формі, однаково для всіх осіб.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + will + V",
+      "example": {
+        "en": "She will call you tomorrow.",
+        "translation": "Вона зателефонує тобі завтра."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + will not (won't) + V",
+      "example": {
+        "en": "I won't tell anyone.",
+        "translation": "Я нікому не скажу."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Will + S + V?",
+      "example": {
+        "en": "Will you help me?",
+        "translation": "Ти мені допоможеш?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "tomorrow",
+      "translation": "завтра"
+    },
+    {
+      "en": "tonight",
+      "translation": "сьогодні ввечері"
+    },
+    {
+      "en": "next week",
+      "translation": "наступного тижня"
+    },
+    {
+      "en": "next year",
+      "translation": "наступного року"
+    },
+    {
+      "en": "in two hours",
+      "translation": "через дві години"
+    },
+    {
+      "en": "soon",
+      "translation": "незабаром"
+    },
+    {
+      "en": "one day",
+      "translation": "колись, одного дня"
+    },
+    {
+      "en": "I think",
+      "translation": "я думаю"
+    },
+    {
+      "en": "probably",
+      "translation": "мабуть, імовірно"
+    },
+    {
+      "en": "I'm sure",
+      "translation": "я впевнений"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Рішення під час розмови",
+      "description": "Ви вирішуєте щось зробити саме зараз, без попереднього плану.",
+      "examples": [
+        {
+          "en": "The phone is ringing. I'll answer it.",
+          "translation": "Телефон дзвонить. Я відповім."
+        },
+        {
+          "en": "I'm cold. I'll close the window.",
+          "translation": "Мені холодно. Я зачиню вікно."
+        }
+      ]
+    },
+    {
+      "title": "Прогнози та припущення",
+      "description": "Думка про майбутнє, часто після I think, I'm sure, probably, I hope.",
+      "examples": [
+        {
+          "en": "I think it will rain tomorrow.",
+          "translation": "Думаю, завтра буде дощ."
+        },
+        {
+          "en": "People will probably live on Mars one day.",
+          "translation": "Люди, мабуть, колись житимуть на Марсі."
+        }
+      ]
+    },
+    {
+      "title": "Обіцянки, пропозиції, відмови",
+      "description": "Коли ви щось обіцяєте, пропонуєте допомогу або відмовляєтеся (won't).",
+      "examples": [
+        {
+          "en": "I won't be late again, I promise.",
+          "translation": "Я більше не запізнюся, обіцяю."
+        },
+        {
+          "en": "Don't worry, I'll carry your bag.",
+          "translation": "Не хвилюйся, я понесу твою сумку."
+        }
+      ]
+    },
+    {
+      "title": "Прохання",
+      "description": "Ввічливе прохання у формі запитання з will.",
+      "examples": [
+        {
+          "en": "Will you open the door, please?",
+          "translation": "Відчиніть, будь ласка, двері."
+        },
+        {
+          "en": "Will you marry me?",
+          "translation": "Ти вийдеш за мене заміж?"
+        }
+      ]
+    },
+    {
+      "title": "Майбутні факти",
+      "description": "Те, що неодмінно станеться і від нас не залежить.",
+      "examples": [
+        {
+          "en": "She will be thirty next month.",
+          "translation": "Наступного місяця їй виповниться тридцять."
+        },
+        {
+          "en": "Winter will come soon.",
+          "translation": "Незабаром настане зима."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I will come home, I will call you.",
+      "right": "When I come home, I will call you.",
+      "explanation": "В українській після «коли» стоїть майбутній час («коли прийду»). В англійській після when, after, before, until, as soon as вживається Present Simple, а will лише в головній частині."
+    },
+    {
+      "wrong": "If it will rain, we will stay at home.",
+      "right": "If it rains, we will stay at home.",
+      "explanation": "Після if в умові про майбутнє ставиться Present Simple, хоча українською ми кажемо «якщо піде дощ»."
+    },
+    {
+      "wrong": "I will can help you tomorrow.",
+      "right": "I will be able to help you tomorrow.",
+      "explanation": "Два модальні дієслова поспіль уживати не можна. Замість can після will використовують be able to."
+    },
+    {
+      "wrong": "Will I open the window?",
+      "right": "Shall I open the window?",
+      "explanation": "Пропонуючи допомогу («Мені відчинити вікно?»), у запитаннях з I та we вживають shall, а не will."
+    },
+    {
+      "wrong": "She wills go to Paris.",
+      "right": "She will go to Paris.",
+      "explanation": "Will не змінюється за особами, закінчення -s не додається ні до will, ні до дієслова після нього."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_continuous",
+      "explanation": "Якщо ви вже домовилися і все організовано (квитки куплено, зустріч призначено), вживайте Present Continuous: I'm meeting Tom at six. Future Simple підходить для рішень під час розмови та припущень: OK, I'll meet him."
+    },
+    {
+      "tenseId": "future_continuous",
+      "explanation": "Future Simple повідомляє про сам факт дії в майбутньому (I will work tomorrow). Future Continuous показує процес у певний момент майбутнього: At 10 tomorrow I will be working."
+    },
+    {
+      "tenseId": "present_simple",
+      "explanation": "Для розкладів (потяги, уроки, фільми) зазвичай вживають Present Simple: The train leaves at 8. Також Present Simple, а не will, ставиться після when та if у значенні майбутнього."
+    }
+  ]
+}

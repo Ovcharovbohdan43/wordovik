@@ -1,0 +1,185 @@
+{
+  "localName": "Минулий доконаний час (передминулий)",
+  "summary": "Past Perfect показує дію, яка відбулася раніше за іншу дію або раніше за певний момент у минулому. Це «минуле в минулому»: ми вже розповідаємо про минуле й підкреслюємо, що щось сталося ще раніше. В українській мові окремого такого часу немає, тому послідовність подій передаємо словами «вже», «до цього», «раніше». В англійській же Past Perfect потрібен, щоб слухач одразу зрозумів, що було спочатку.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + had + V3",
+      "example": {
+        "en": "She had left before I arrived.",
+        "translation": "Вона пішла до того, як я прийшов."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + had not (hadn't) + V3",
+      "example": {
+        "en": "We hadn't finished dinner when the guests came.",
+        "translation": "Ми ще не закінчили вечеряти, коли прийшли гості."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Had + S + V3?",
+      "example": {
+        "en": "Had you ever seen the sea before that trip?",
+        "translation": "Ти коли-небудь бачив море до тієї подорожі?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "before",
+      "translation": "до того як, перед тим як"
+    },
+    {
+      "en": "after",
+      "translation": "після того як"
+    },
+    {
+      "en": "by the time",
+      "translation": "на той час, коли"
+    },
+    {
+      "en": "already",
+      "translation": "вже"
+    },
+    {
+      "en": "just",
+      "translation": "щойно"
+    },
+    {
+      "en": "by 6 o'clock",
+      "translation": "до шостої години"
+    },
+    {
+      "en": "never ... before",
+      "translation": "ніколи ... раніше"
+    },
+    {
+      "en": "when",
+      "translation": "коли"
+    },
+    {
+      "en": "no sooner ... than",
+      "translation": "ледве ... як"
+    },
+    {
+      "en": "until",
+      "translation": "доки не, аж поки"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Дія раніше за іншу дію в минулому",
+      "description": "Є дві події в минулому. Ту, що сталася раніше, ставимо в Past Perfect, а пізнішу в Past Simple.",
+      "examples": [
+        {
+          "en": "When we got to the station, the train had already left.",
+          "translation": "Коли ми приїхали на вокзал, потяг уже поїхав."
+        },
+        {
+          "en": "I realized that I had forgotten my keys.",
+          "translation": "Я зрозумів, що забув ключі."
+        }
+      ]
+    },
+    {
+      "title": "Результат до певного моменту в минулому",
+      "description": "Дія завершилася до якогось моменту в минулому. Часто з прийменником by (до, на).",
+      "examples": [
+        {
+          "en": "By 2010, he had visited twenty countries.",
+          "translation": "До 2010 року він побував у двадцяти країнах."
+        },
+        {
+          "en": "By noon, she had answered all the emails.",
+          "translation": "До полудня вона відповіла на всі листи."
+        }
+      ]
+    },
+    {
+      "title": "Непряма мова",
+      "description": "Коли ми переказуємо чужі слова з дієсловом said або told у минулому часі, то Past Simple і Present Perfect із прямої мови зазвичай перетворюються на Past Perfect.",
+      "examples": [
+        {
+          "en": "He said he had lost his phone.",
+          "translation": "Він сказав, що загубив телефон."
+        },
+        {
+          "en": "She told me she had never been to London.",
+          "translation": "Вона сказала мені, що ніколи не була в Лондоні."
+        }
+      ]
+    },
+    {
+      "title": "Нереальне минуле: умови та жаль",
+      "description": "В умовних реченнях про минуле (третій тип) і після I wish, коли ми шкодуємо про минуле.",
+      "examples": [
+        {
+          "en": "If I had known, I would have helped you.",
+          "translation": "Якби я знав, я б тобі допоміг."
+        },
+        {
+          "en": "I wish I had studied harder at school.",
+          "translation": "Шкода, що я погано вчився в школі."
+        }
+      ]
+    },
+    {
+      "title": "Стан, що тривав до моменту в минулому",
+      "description": "З дієсловами стану (know, be, have, live) і словами for, since показує, скільки щось тривало до певного моменту в минулому.",
+      "examples": [
+        {
+          "en": "They had known each other for ten years before they got married.",
+          "translation": "Вони були знайомі десять років, перш ніж одружилися."
+        },
+        {
+          "en": "How long had you lived there before you moved?",
+          "translation": "Скільки ти прожив там, перш ніж переїхав?"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I came home, my brother already left.",
+      "right": "When I came home, my brother had already left.",
+      "explanation": "Українською обидві дії стоять у звичайному минулому часі: «прийшов», «пішов». В англійській раніша дія має бути в Past Perfect, інакше незрозуміло, що відбулося спочатку."
+    },
+    {
+      "wrong": "He said that he has finished the report.",
+      "right": "He said that he had finished the report.",
+      "explanation": "В українській мові в непрямій мові час не змінюється. В англійській після said час «зсувається назад»: has finished стає had finished."
+    },
+    {
+      "wrong": "If I knew about the party, I would have come.",
+      "right": "If I had known about the party, I would have come.",
+      "explanation": "Українське «якби я знав» не показує час. Для нереальної умови в минулому англійська вимагає Past Perfect: if I had known."
+    },
+    {
+      "wrong": "I had seen this film a long time ago.",
+      "right": "I saw this film a long time ago.",
+      "explanation": "Past Perfect не означає «дуже давно». Якщо немає другої, пізнішої події чи моменту в минулому, вживаємо звичайний Past Simple."
+    },
+    {
+      "wrong": "She had wrote the letter before lunch.",
+      "right": "She had written the letter before lunch.",
+      "explanation": "Після had потрібна третя форма дієслова (V3), а не друга. У неправильних дієслів вони часто різні: wrote (V2), written (V3)."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "past_simple",
+      "explanation": "Past Simple просто повідомляє про подію в минулому або про низку подій за порядком. Past Perfect потрібен, коли ми «повертаємося назад» і говоримо про те, що сталося раніше за іншу минулу подію. Порівняйте: When she arrived, we ate (спочатку прийшла, потім поїли). When she arrived, we had eaten (поїли до її приходу)."
+    },
+    {
+      "tenseId": "present_perfect",
+      "explanation": "Present Perfect пов'язує минуле з теперішнім моментом (I have lost my keys: ключів немає зараз). Past Perfect пов'язує дію з моментом у минулому (I had lost my keys: ключів не було тоді)."
+    },
+    {
+      "tenseId": "past_perfect_continuous",
+      "explanation": "Past Perfect підкреслює результат або завершеність до моменту в минулому (She had written three letters). Past Perfect Continuous підкреслює тривалість процесу до цього моменту (She had been writing for two hours)."
+    }
+  ]
+}

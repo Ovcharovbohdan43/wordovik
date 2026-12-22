@@ -1,0 +1,372 @@
+{
+  "localName": "Инверсия для усиления (Never have I..., Hardly had I...)",
+  "summary": "Инверсия: это обратный порядок слов (вспомогательный глагол перед подлежащим) после отрицательных и ограничительных наречий, вынесенных в начало предложения. Она придаёт высказыванию драматизм, подчёркивает исключительность события и характерна для формальной, академической и литературной речи. В разговоре её используют редко и обычно ради эффекта.",
+  "sections": [
+    {
+      "heading": "Как устроена инверсия",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если предложение начинается с отрицательного или ограничительного выражения (never, rarely, not only, only then и т.п.), порядок слов становится **как в вопросе**: сначала вспомогательный глагол, потом подлежащее. Само предложение при этом остаётся утвердительным, вопросительного знака нет."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Общая схема",
+              "formula": "Negative adverbial + auxiliary + S + V",
+              "exampleEn": "Never have I seen such a mess.",
+              "exampleTranslation": "Никогда в жизни не видел такого беспорядка."
+            },
+            {
+              "label": "Present / Past Simple: нужен do/does/did",
+              "formula": "Adverbial + do/does/did + S + V",
+              "exampleEn": "Rarely does she complain.",
+              "exampleTranslation": "Она редко жалуется."
+            },
+            {
+              "label": "С to be: меняем местами be и подлежащее",
+              "formula": "Adverbial + am/is/are/was/were + S",
+              "exampleEn": "Seldom was he late for work.",
+              "exampleTranslation": "Он редко опаздывал на работу."
+            },
+            {
+              "label": "С модальным глаголом",
+              "formula": "Adverbial + modal + S + V",
+              "exampleEn": "Under no circumstances should you open this door.",
+              "exampleTranslation": "Ни при каких обстоятельствах не открывайте эту дверь."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Нейтральный порядок слов в инверсию",
+          "items": [
+            {
+              "from": "I have never heard such nonsense.",
+              "to": "Never have I heard such nonsense.",
+              "note": "never в начало, have перед I"
+            },
+            {
+              "from": "We rarely see such talent.",
+              "to": "Rarely do we see such talent.",
+              "note": "в Present Simple появляется do"
+            },
+            {
+              "from": "She didn't realise the danger at all.",
+              "to": "Little did she realise the danger.",
+              "note": "didn't ... at all заменяется на little + did"
+            },
+            {
+              "from": "You must not leave the room on any account.",
+              "to": "On no account must you leave the room.",
+              "note": "отрицание переходит в наречие, глагол становится утвердительным"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Отрицание выражается **один раз**: в наречии. Поэтому после Never, Rarely, Under no circumstances глагол стоит в утвердительной форме: Never have I seen..., а не Never haven't I seen..."
+        }
+      ]
+    },
+    {
+      "heading": "Never, Rarely, Seldom, Little",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Never**, **rarely**, **seldom** подчёркивают, насколько событие необычно. **Little** с глаголами know, realise, suspect, imagine, think означает «и не подозревал» и почти всегда относится к прошлому: Little did I know..."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Never before had the company faced such a crisis.",
+              "translation": "Никогда прежде компания не сталкивалась с таким кризисом."
+            },
+            {
+              "en": "Rarely do we find a solution that satisfies everyone.",
+              "translation": "Редко удаётся найти решение, которое устроит всех."
+            },
+            {
+              "en": "Seldom has a single discovery changed the field so profoundly.",
+              "translation": "Редко одно открытие так глубоко меняло всю область."
+            },
+            {
+              "en": "Little did I know that this meeting would change my life.",
+              "translation": "Я и представить не мог, что эта встреча изменит мою жизнь."
+            },
+            {
+              "en": "Nowhere is this more evident than in modern cities.",
+              "translation": "Нигде это не проявляется так ярко, как в современных городах."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Сюда же относятся **nowhere**, **at no time**, **in no way**, **not once**: At no time was the public informed. Not once did he apologise."
+        }
+      ]
+    },
+    {
+      "heading": "Hardly / Scarcely ... when, No sooner ... than",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Эти конструкции описывают два события, которые произошли **почти одновременно**: «едва..., как...». Первое событие обычно стоит в Past Perfect с инверсией, второе в Past Simple без инверсии."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Hardly / Scarcely",
+              "formula": "Hardly/Scarcely + had + S + V3 + when + Past Simple",
+              "exampleEn": "Hardly had I sat down when the phone rang.",
+              "exampleTranslation": "Не успел я сесть, как зазвонил телефон."
+            },
+            {
+              "label": "No sooner",
+              "formula": "No sooner + had + S + V3 + than + Past Simple",
+              "exampleEn": "No sooner had we left than it started to rain.",
+              "exampleTranslation": "Едва мы вышли, как начался дождь."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "Hardly had I sat down when the phone rang: второе событие следует сразу за первым",
+          "events": [
+            {
+              "label": "I had sat down",
+              "start": -4,
+              "end": -4
+            },
+            {
+              "label": "the phone rang",
+              "start": -3.5,
+              "end": -3.5
+            },
+            {
+              "label": "now",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните пары: **hardly / scarcely + when**, **no sooner + than**. No sooner содержит сравнительную степень (sooner), поэтому после неё идёт than, как после любого сравнения."
+        }
+      ]
+    },
+    {
+      "heading": "Only ..., Not until ...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После **Only + обстоятельство** (only then, only after, only when, only if, only by, only in this way) и **Not until** инверсия происходит в **главном** предложении. Если после only стоит придаточное, оно сохраняет прямой порядок слов, а инверсия появляется во второй части."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Only + наречие / предложная группа",
+              "formula": "Only then / Only in this way + aux + S + V",
+              "exampleEn": "Only then did I understand what she meant.",
+              "exampleTranslation": "Только тогда я понял, что она имела в виду."
+            },
+            {
+              "label": "Only + придаточное",
+              "formula": "Only after/when/if + S + V, aux + S + V",
+              "exampleEn": "Only after the results were published did the scale of the problem become clear.",
+              "exampleTranslation": "Лишь после публикации результатов стал ясен масштаб проблемы."
+            },
+            {
+              "label": "Not until",
+              "formula": "Not until + S + V / time, aux + S + V",
+              "exampleEn": "Not until the 1990s did the theory gain wide acceptance.",
+              "exampleTranslation": "Лишь в 1990-х годах теория получила широкое признание."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Если only относится к подлежащему, инверсии **нет**: Only Anna knew the answer (Только Анна знала ответ). Инверсия нужна, лишь когда only вводит обстоятельство."
+        }
+      ]
+    },
+    {
+      "heading": "Not only ... but also; Under no circumstances и др.",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В **Not only ... but also** инверсия есть только в первой части, вторая часть идёт с обычным порядком слов. Выражения с **no** (under no circumstances, on no account, in no way) звучат категорично и типичны для правил, инструкций и официальных заявлений."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Not only did he forget the meeting, but he also lost the documents.",
+              "translation": "Он не только забыл о встрече, но ещё и потерял документы."
+            },
+            {
+              "en": "Not only is the method cheaper, but it is also more reliable.",
+              "translation": "Этот метод не только дешевле, но и надёжнее."
+            },
+            {
+              "en": "Under no circumstances will refunds be given after 30 days.",
+              "translation": "По истечении 30 дней деньги ни при каких обстоятельствах не возвращаются."
+            },
+            {
+              "en": "On no account should passwords be shared with third parties.",
+              "translation": "Ни в коем случае нельзя передавать пароли третьим лицам."
+            },
+            {
+              "en": "In no way does this decision reflect the views of the board.",
+              "translation": "Это решение никоим образом не отражает позицию совета директоров."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Не путайте **in no way** (никоим образом, с инверсией) и **in no time** (очень быстро, без инверсии): In no time we were home."
+        }
+      ]
+    },
+    {
+      "heading": "Нужна ли инверсия?",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Ставить ли вспомогательный глагол перед подлежащим?",
+          "steps": [
+            {
+              "condition": "Отрицательное или ограничительное наречие стоит в начале и относится ко всему действию",
+              "result": "Инверсия: aux + S + V",
+              "exampleEn": "Rarely do I eat out."
+            },
+            {
+              "condition": "То же наречие стоит в середине предложения",
+              "result": "Обычный порядок слов",
+              "exampleEn": "I rarely eat out."
+            },
+            {
+              "condition": "Only относится к подлежащему",
+              "result": "Без инверсии",
+              "exampleEn": "Only my brother came."
+            },
+            {
+              "condition": "Only + придаточное в начале",
+              "result": "Инверсия в главной части",
+              "exampleEn": "Only when I arrived did I see the problem."
+            },
+            {
+              "condition": "Not only ... but also",
+              "result": "Инверсия только в первой части",
+              "exampleEn": "Not only did she win, but she also set a record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Регистр и стиль",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Где уместна инверсия",
+          "headers": [
+            "Конструкция",
+            "Регистр",
+            "Типичный контекст"
+          ],
+          "rows": [
+            [
+              "Never / Rarely / Seldom have I...",
+              "формальный, литературный",
+              "эссе, речи, художественный текст"
+            ],
+            [
+              "Little did I know...",
+              "нейтральный, повествовательный",
+              "рассказы, воспоминания, блоги"
+            ],
+            [
+              "No sooner / Hardly had...",
+              "формальный, книжный",
+              "повествование, экзаменационные эссе"
+            ],
+            [
+              "Under no circumstances / On no account",
+              "официальный",
+              "правила, инструкции, договоры"
+            ],
+            [
+              "Not only ... but also",
+              "формальный и нейтральный",
+              "академические тексты, презентации"
+            ],
+            [
+              "Only then / Only after / Not until",
+              "формальный",
+              "академический стиль, журналистика"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Одна-две инверсии на эссе выглядят эффектно, пять подряд выглядят искусственно. В обычном разговоре естественнее сказать I've never seen anything like it, чем Never have I seen anything like it, если вы не хотите намеренно прозвучать драматично или иронично."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Never I have seen such a beautiful view.",
+      "right": "Never have I seen such a beautiful view.",
+      "explanation": "В русском порядок слов после «никогда» не меняется, поэтому вспомогательный глагол забывают поставить перед подлежащим."
+    },
+    {
+      "wrong": "Rarely she complains about her job.",
+      "right": "Rarely does she complain about her job.",
+      "explanation": "В Present и Past Simple для инверсии нужен do/does/did, а основной глагол возвращается в форму V."
+    },
+    {
+      "wrong": "Only after he left did I realised my mistake.",
+      "right": "Only after he left did I realise my mistake.",
+      "explanation": "После did глагол стоит в базовой форме, прошедшее время уже выражено в did."
+    },
+    {
+      "wrong": "No sooner had we arrived when the show began.",
+      "right": "No sooner had we arrived than the show began.",
+      "explanation": "Русское «едва..., как» провоцирует смешение пар. Правильно: no sooner ... than, hardly ... when."
+    },
+    {
+      "wrong": "Only when did I read the letter I understood everything.",
+      "right": "Only when I read the letter did I understand everything.",
+      "explanation": "Инверсия происходит в главной части, а придаточное после only when сохраняет прямой порядок слов."
+    },
+    {
+      "wrong": "Not only he is clever, but also he is kind.",
+      "right": "Not only is he clever, but he is also kind.",
+      "explanation": "После not only в начале нужна инверсия, а also обычно стоит после подлежащего и вспомогательного глагола во второй части."
+    }
+  ],
+  "related": [
+    "cleft_sentences",
+    "conditionals_without_if",
+    "registers",
+    "past_perfect"
+  ]
+}

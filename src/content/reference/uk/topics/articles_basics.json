@@ -1,0 +1,396 @@
+{
+  "localName": "Артиклі: a/an, the та нульовий артикль",
+  "summary": "В українській мові артиклів немає, а в англійській вони стоять майже перед кожним іменником. Артикль a/an означає «якийсь, один із багатьох», артикль the означає «той самий, зрозуміло який». Іноді артикль зовсім не потрібен: це нульовий артикль.",
+  "sections": [
+    {
+      "heading": "Три варіанти: a/an, the, нічого",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Перед іменником в англійській зазвичай стоїть маленьке слово: **a/an** або **the**. Іноді там немає нічого, це називають **нульовим артиклем**."
+        },
+        {
+          "type": "table",
+          "caption": "Короткий огляд",
+          "headers": [
+            "Артикль",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "a / an",
+              "один, якийсь, будь-який",
+              "a cat, an apple"
+            ],
+            [
+              "the",
+              "той самий, відомий",
+              "the cat, the sun"
+            ],
+            [
+              "(без артикля)",
+              "загалом; багато або не можна полічити",
+              "cats, water, tea"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**a/an** ставимо лише перед одним предметом, який можна полічити: a book, an egg. Перед словами в множині (books) і перед незлічуваними (water) його немає."
+        }
+      ]
+    },
+    {
+      "heading": "A чи an: вирішує звук",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо слово починається з **голосного звука**, пишемо **an**. Якщо з приголосного звука, пишемо **a**. Важить не літера, а те, як слово звучить."
+        },
+        {
+          "type": "table",
+          "caption": "Літера і звук",
+          "headers": [
+            "Слово",
+            "Перший звук",
+            "Артикль"
+          ],
+          "rows": [
+            [
+              "apple, egg, orange",
+              "голосний",
+              "an apple, an egg"
+            ],
+            [
+              "book, dog, car",
+              "приголосний",
+              "a book, a dog"
+            ],
+            [
+              "hour, honest",
+              "голосний (h не читається)",
+              "an hour, an honest man"
+            ],
+            [
+              "university, uniform",
+              "приголосний [j] (ю)",
+              "a university, a uniform"
+            ],
+            [
+              "European",
+              "приголосний [j] (ю)",
+              "a European city"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Вимовте слово вголос. Чуєте на початку «а, е, о, і»? Ставте **an**. Чуєте «ю» або приголосний? Ставте **a**."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Артикль залежить від наступного слова, навіть якщо це прикметник: an apple, але **a** red apple; a car, але **an** old car."
+        }
+      ]
+    },
+    {
+      "heading": "Уперше a, потім the",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Коли ми говоримо про предмет **уперше**, співрозмовник ще не знає, який він. Ставимо **a/an**. Коли предмет уже згадували, ставимо **the**: тепер зрозуміло, про який ідеться."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I have a dog and a cat. The dog is black.",
+              "translation": "У мене є собака і кіт. Собака чорний."
+            },
+            {
+              "en": "I bought a book. The book is very good.",
+              "translation": "Я купив книжку. Книжка дуже добра."
+            },
+            {
+              "en": "There is a man at the door.",
+              "translation": "Біля дверей стоїть якийсь чоловік."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**the** ставимо і тоді, коли обом зрозуміло, про що йдеться, навіть без першої згадки: у кімнаті одні двері, у домі одна кухня."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Please close the door.",
+              "translation": "Зачини, будь ласка, двері."
+            },
+            {
+              "en": "Mum is in the kitchen.",
+              "translation": "Мама на кухні."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**a** схоже на «один, якийсь», **the** схоже на «цей, той самий»."
+        }
+      ]
+    },
+    {
+      "heading": "The для єдиних у світі речей",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо предмет **один для всіх**, ставимо **the**: усі знають, про який ідеться."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The sun is hot.",
+              "translation": "Сонце гаряче."
+            },
+            {
+              "en": "Look at the moon!",
+              "translation": "Подивися на місяць!"
+            },
+            {
+              "en": "I like the sea.",
+              "translation": "Я люблю море."
+            },
+            {
+              "en": "He works on the internet.",
+              "translation": "Він працює в інтернеті."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Так само кажуть: the sky, the world, the earth, the first, the best."
+        }
+      ]
+    },
+    {
+      "heading": "Нульовий артикль",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Артикль **не потрібен**, коли ми говоримо про щось **загалом**, а не про конкретні предмети. Це стосується множини та незлічуваних слів."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I like cats.",
+              "translation": "Я люблю котів (загалом)."
+            },
+            {
+              "en": "Water is important.",
+              "translation": "Вода важлива."
+            },
+            {
+              "en": "Children like ice cream.",
+              "translation": "Діти люблять морозиво."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Без артикля зазвичай говорять про...",
+          "headers": [
+            "Що",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "прийоми їжі",
+              "have breakfast, at lunch, after dinner"
+            ],
+            [
+              "мови",
+              "I speak English. She learns French."
+            ],
+            [
+              "види спорту та ігри",
+              "play football, play tennis, play chess"
+            ],
+            [
+              "більшість країн і міст",
+              "in France, from Ukraine, to London"
+            ],
+            [
+              "імена",
+              "Anna, Mr Brown"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Деякі країни все ж уживаються з **the**: the USA, the UK, the Netherlands. Зазвичай це назви зі словами states, kingdom або в множині."
+        }
+      ]
+    },
+    {
+      "heading": "Сталі вирази",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Багато частих виразів треба просто запам'ятати. Найчастіше в них **немає артикля**."
+        },
+        {
+          "type": "table",
+          "caption": "Запам'ятайте цілком",
+          "headers": [
+            "Вираз",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "go to school / at school",
+              "ходити до школи / у школі"
+            ],
+            [
+              "go to work / at work",
+              "іти на роботу / на роботі"
+            ],
+            [
+              "go to bed",
+              "лягати спати"
+            ],
+            [
+              "at home / go home",
+              "удома / іти додому"
+            ],
+            [
+              "by bus, by car, by train",
+              "автобусом, машиною, поїздом"
+            ],
+            [
+              "on foot",
+              "пішки"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Кажемо **go home** без to і без артикля: I go home at six. Але: go to **the** shop, go to **the** park, go to **the** cinema."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I go to work by bus.",
+              "translation": "Я їжджу на роботу автобусом."
+            },
+            {
+              "en": "She is at home now.",
+              "translation": "Вона зараз удома."
+            },
+            {
+              "en": "We have dinner at seven.",
+              "translation": "Ми вечеряємо о сьомій."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати артикль",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Який артикль поставити?",
+          "steps": [
+            {
+              "condition": "Це ім'я, мова, спорт, прийом їжі, країна чи місто?",
+              "result": "без артикля",
+              "exampleEn": "I play tennis in Kyiv."
+            },
+            {
+              "condition": "Предмет єдиний у світі або вже зрозуміло, який?",
+              "result": "the",
+              "exampleEn": "The sun is bright."
+            },
+            {
+              "condition": "Предмет уже згадували?",
+              "result": "the",
+              "exampleEn": "I see a bird. The bird is small."
+            },
+            {
+              "condition": "Один злічуваний предмет, уперше, якийсь?",
+              "result": "a / an",
+              "exampleEn": "I want an apple."
+            },
+            {
+              "condition": "Множина або незлічуване, у загальному значенні?",
+              "result": "без артикля",
+              "exampleEn": "I like apples and milk."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Професії теж уживаються з **a/an**: I am a teacher. She is an engineer."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I am teacher.",
+      "right": "I am a teacher.",
+      "explanation": "Українською «Я вчитель» без артикля, але в англійській перед одним злічуваним предметом і професією потрібен a/an."
+    },
+    {
+      "wrong": "I have car.",
+      "right": "I have a car.",
+      "explanation": "Злічуваний іменник в однині не може стояти сам: потрібен a, the або my/this."
+    },
+    {
+      "wrong": "I like the music.",
+      "right": "I like music.",
+      "explanation": "Коли говоримо про щось загалом, артикль не потрібен. The music означає «ця конкретна музика»."
+    },
+    {
+      "wrong": "Sun is hot.",
+      "right": "The sun is hot.",
+      "explanation": "Сонце одне у світі, тому потрібен the."
+    },
+    {
+      "wrong": "I speak the English.",
+      "right": "I speak English.",
+      "explanation": "З назвами мов артикль не ставимо."
+    },
+    {
+      "wrong": "I wait for a hour.",
+      "right": "I wait for an hour.",
+      "explanation": "У слові hour літера h не читається, слово починається з голосного звука, тому an."
+    }
+  ],
+  "related": [
+    "nouns_plural_countable",
+    "there_is_there_are",
+    "to_be",
+    "articles_advanced"
+  ]
+}

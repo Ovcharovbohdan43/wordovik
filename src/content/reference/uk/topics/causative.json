@@ -1,0 +1,326 @@
+{
+  "localName": "Каузатив: have / get something done",
+  "summary": "Каузатив показує, що дію для вас виконав хтось інший: ви підстриглися в перукарні, полагодили машину на СТО, отримали доставку. Та сама конструкція описує неприємності, які сталися з вами з чужої вини (у мене вкрали сумку). Окремі форми have someone do і get someone to do вказують, хто саме виконав дію.",
+  "sections": [
+    {
+      "heading": "Основна ідея: послуги й чужі руки",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Українською ми кажемо «я підстригся» або «я полагодив машину», навіть якщо все зробив майстер. В англійській так не можна: **I cut my hair** означає, що ви стригли себе самі. Якщо роботу зробив фахівець, використовують каузатив **have something done**."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + have + O + V3",
+              "exampleEn": "I had my hair cut yesterday.",
+              "exampleTranslation": "Я вчора підстриглася (у перукарні)."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + don't/didn't + have + O + V3",
+              "exampleEn": "We didn't have the car washed.",
+              "exampleTranslation": "Ми не мили машину на мийці."
+            },
+            {
+              "label": "Питання",
+              "formula": "Do/Did + S + have + O + V3?",
+              "exampleEn": "Where do you have your suits made?",
+              "exampleTranslation": "Де вам шиють костюми?"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She's having her nails done right now.",
+              "translation": "Їй зараз роблять манікюр."
+            },
+            {
+              "en": "We need to have the boiler serviced before winter.",
+              "translation": "До зими треба віддати котел на обслуговування."
+            },
+            {
+              "en": "I had my eyes tested last week.",
+              "translation": "Минулого тижня я перевіряв зір."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Порядок слів змінює зміст",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Головне правило: додаток стоїть **між** have і V3. Якщо поставити V3 одразу після have, вийде звичайний Past Perfect або Present Perfect, і зміст стане «я зробив сам»."
+        },
+        {
+          "type": "table",
+          "caption": "Порівняйте",
+          "headers": [
+            "Речення",
+            "Хто зробив",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "I had my hair cut.",
+              "перукар",
+              "Я підстригся (у салоні)."
+            ],
+            [
+              "I had cut my hair.",
+              "я сам (Past Perfect)",
+              "Я (вже) підстриг себе сам."
+            ],
+            [
+              "I've had the windows cleaned.",
+              "клінінгова служба",
+              "Мені помили вікна."
+            ],
+            [
+              "I've cleaned the windows.",
+              "я сам",
+              "Я помив вікна."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Каузатив у різних часах",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Час показує тільки дієслово **have**, а V3 ніколи не змінюється. Тому питання й заперечення будують як зі звичайним смисловим дієсловом have: через do/does/did, а не через інверсію."
+        },
+        {
+          "type": "table",
+          "caption": "Форми have something done",
+          "headers": [
+            "Час / форма",
+            "Приклад",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "Present Simple",
+              "I have my car serviced every year.",
+              "Я щороку віддаю машину на ТО."
+            ],
+            [
+              "Present Continuous",
+              "We're having our kitchen redone.",
+              "Нам зараз переробляють кухню."
+            ],
+            [
+              "Past Simple",
+              "She had her phone screen replaced.",
+              "Їй замінили екран телефона."
+            ],
+            [
+              "Past Continuous",
+              "We were having the roof fixed when the storm hit.",
+              "Нам якраз лагодили дах, коли налетів шторм."
+            ],
+            [
+              "Present Perfect",
+              "I've just had my teeth cleaned.",
+              "Мені щойно почистили зуби."
+            ],
+            [
+              "be going to",
+              "They're going to have the house painted.",
+              "Вони збираються пофарбувати будинок (найнявши малярів)."
+            ],
+            [
+              "Модальні дієслова",
+              "You should have that mole checked.",
+              "Тобі варто показати цю родимку лікареві."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У Present Perfect have трапляється двічі: **I've had** my bike repaired. Це нормально: перше have допоміжне, друге каузативне."
+        }
+      ]
+    },
+    {
+      "heading": "Get something done: розмовний варіант",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Get something done** означає майже те саме, але звучить розмовніше. Часто get додає відтінок зусиль, клопоту або того, що справу нарешті вдалося зрушити з місця."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I finally got my visa extended.",
+              "translation": "Мені нарешті продовжили візу."
+            },
+            {
+              "en": "You should get that tooth looked at.",
+              "translation": "Тобі треба показати цей зуб лікареві."
+            },
+            {
+              "en": "Where did you get your hair done? It looks great.",
+              "translation": "Де ти робила зачіску? Має чудовий вигляд."
+            },
+            {
+              "en": "Let's get this report finished before lunch.",
+              "translation": "Давай закінчимо цей звіт до обіду."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В останньому прикладі ніхто сторонній не потрібен: **get it done** часто означає просто «довести справу до кінця». В офіційному листі краще обрати have: We will have the documents delivered to your office."
+        }
+      ]
+    },
+    {
+      "heading": "Неприємні події: had my bag stolen",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Та сама структура описує те, що з вами зробили проти вашої волі: крадіжки, пошкодження, скасування. Тут використовують переважно **have**, а українською зазвичай кажуть «у мене вкрали», «мені розбили»."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I had my bag stolen on the metro.",
+              "translation": "У мене вкрали сумку в метро."
+            },
+            {
+              "en": "He had his licence taken away for speeding.",
+              "translation": "У нього забрали права за перевищення швидкості."
+            },
+            {
+              "en": "We had our flight cancelled at the last minute.",
+              "translation": "Наш рейс скасували в останню хвилину."
+            },
+            {
+              "en": "She had her car window smashed overnight.",
+              "translation": "Уночі їй розбили вікно в машині."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Можна сказати й пасивом: My bag was stolen. Каузатив наголошує на людині, якій не пощастило: у центрі уваги «я», а не сумка."
+        }
+      ]
+    },
+    {
+      "heading": "Have someone do / get someone to do",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо важливо назвати виконавця, додатком стає людина. Після **have** іде інфінітив без to, а після **get** обов'язково **to**. Get someone to do часто означає «умовити, домогтися»."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Доручити (нейтрально, часто про роботу)",
+              "formula": "S + have + someone + V",
+              "exampleEn": "I'll have my assistant send you the contract.",
+              "exampleTranslation": "Я попрошу асистента надіслати вам договір."
+            },
+            {
+              "label": "Умовити, домогтися",
+              "formula": "S + get + someone + to + V",
+              "exampleEn": "I finally got my brother to help me move.",
+              "exampleTranslation": "Я таки вмовив брата допомогти з переїздом."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Яку форму обрати?",
+          "steps": [
+            {
+              "condition": "Важливий результат, виконавець неважливий, нейтральний стиль",
+              "result": "have + O + V3",
+              "exampleEn": "We had the locks changed."
+            },
+            {
+              "condition": "Те саме, але розмовно або із зусиллям",
+              "result": "get + O + V3",
+              "exampleEn": "I need to get my passport renewed."
+            },
+            {
+              "condition": "З вами сталося щось погане",
+              "result": "have + O + V3",
+              "exampleEn": "I had my wallet stolen."
+            },
+            {
+              "condition": "Ви доручаєте конкретній людині (часто по роботі)",
+              "result": "have + someone + V",
+              "exampleEn": "I'll have the plumber call you."
+            },
+            {
+              "condition": "Ви переконуєте когось, долаючи опір",
+              "result": "get + someone + to + V",
+              "exampleEn": "Can you get him to sign it?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I cut my hair at the hairdresser's yesterday.",
+      "right": "I had my hair cut at the hairdresser's yesterday.",
+      "explanation": "Українське «я підстригся» перекладають дослівно. Без каузатива виходить, що ви стригли себе самі."
+    },
+    {
+      "wrong": "I have repaired my car at the garage.",
+      "right": "I've had my car repaired at the garage.",
+      "explanation": "Якщо роботу зробив механік, потрібен каузатив: have + додаток + V3."
+    },
+    {
+      "wrong": "I had cut my hair last week.",
+      "right": "I had my hair cut last week.",
+      "explanation": "Додаток має стояти між have і V3. Інакше це Past Perfect і зміст «зробив сам»."
+    },
+    {
+      "wrong": "I had stolen my phone.",
+      "right": "I had my phone stolen.",
+      "explanation": "Калька з «у мене вкрали телефон» з неправильним порядком слів звучить як «я вкрав свій телефон»."
+    },
+    {
+      "wrong": "I got him fix the tap.",
+      "right": "I got him to fix the tap.",
+      "explanation": "Після get someone потрібен інфінітив з to. Після have someone, навпаки, to не ставлять: I had him fix the tap."
+    },
+    {
+      "wrong": "Have you your car washed regularly?",
+      "right": "Do you have your car washed regularly?",
+      "explanation": "Каузативне have поводиться як смислове дієслово: питання й заперечення утворюються з do/does/did."
+    }
+  ],
+  "related": [
+    "passive_voice_basics",
+    "passive_voice_advanced",
+    "verb_patterns_advanced",
+    "present_perfect"
+  ]
+}

@@ -1,0 +1,82 @@
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { ChevronRight, Clock } from "lucide-react";
+import { Link } from "@/i18n/navigation";
+import type { Locale } from "@/i18n/locales";
+import { catalogByLevel, GRAMMAR_LEVELS } from "@/modules/grammar/catalog";
+import { LevelBadge } from "@/modules/grammar/ui/LevelBadge";
+import { localTitle } from "@/modules/grammar/ui/TopicArticle";
+
+export async function generateMetadata({ params }: PageProps<"/[locale]/reference">): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "reference" });
+  return { title: t("title"), description: t("intro") };
+}
+
+export default async function ReferenceIndexPage({ params }: PageProps<"/[locale]/reference">) {
+  const { locale } = (await params) as { locale: Locale };
+  setRequestLocale(locale);
+  const t = await getTranslations("reference");
+  const levels = await Promise.all(
+    GRAMMAR_LEVELS.map(async (level) => ({
+      level,
+      entries: await Promise.all(catalogByLevel(level).map(async (entry) => ({ entry, title: await localTitle(locale, entry.id) }))),
+    })),
+  );
+
+  return (
+    <>
+      <h1 className="text-3xl font-extrabold">{t("title")}</h1>
+      <p className="mt-2 max-w-2xl text-muted-foreground">{t("intro")}</p>
+
+      <nav aria-label={t("levelsNav")} className="sticky top-16 z-10 -mx-4 mt-6 flex gap-2 overflow-x-auto bg-background/85 px-4 py-3 backdrop-blur sm:mx-0 sm:px-0">
+        {levels.map(({ level, entries }) => (
+          <a key={level} href={`#${level}`} className="flex shrink-0 items-center gap-2 rounded-full border bg-card px-3.5 py-1.5 text-sm font-semibold hover:bg-muted">
+            {level} <span className="text-xs font-normal text-muted-foreground">{entries.length}</span>
+          </a>
+        ))}
+      </nav>
+
+      <div className="mt-4 flex flex-col gap-12">
+        {levels.map(({ level, entries }) => (
+          <section key={level} id={level} className="scroll-mt-32" aria-labelledby={`${level}-title`}>
+            <div className="flex items-center gap-3">
+              <LevelBadge level={level} className="px-3 py-1 text-sm" />
+              <h2 id={`${level}-title`} className="text-2xl font-bold">
+                {t(`levels.${level}.title`)}
+              </h2>
+            </div>
+            <p className="mt-2 max-w-3xl text-muted-foreground">{t(`levels.${level}.description`)}</p>
+            <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {entries.map(({ entry, title }) =>
+                title ? (
+                  <Link
+                    key={entry.id}
+                    href={`/reference/${entry.id}`}
+                    className="group flex items-center justify-between gap-3 rounded-2xl border bg-card p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
+                  >
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-1.5 font-bold">
+                        {entry.kind === "tense" && <Clock className="size-3.5 shrink-0 text-brand-blue" aria-label={t("tense")} />}
+                        <span lang="en">{entry.name}</span>
+                      </div>
+                      <div className="text-sm text-muted-foreground">{title}</div>
+                    </div>
+                    <ChevronRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                ) : (
+                  <div key={entry.id} className="flex items-center justify-between gap-3 rounded-2xl border border-dashed p-4 text-muted-foreground" aria-disabled="true">
+                    <span lang="en" className="font-bold">
+                      {entry.name}
+                    </span>
+                    <span className="shrink-0 rounded-full bg-muted px-2 py-0.5 text-xs font-semibold">{t("soon")}</span>
+                  </div>
+                ),
+              )}
+            </div>
+          </section>
+        ))}
+      </div>
+    </>
+  );
+}

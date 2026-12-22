@@ -1,0 +1,167 @@
+{
+  "localName": "Теперішній доконаний тривалий час",
+  "summary": "Present Perfect Continuous показує дію, яка почалася в минулому і триває досі або щойно закінчилася. Головне в цьому часі: тривалість процесу, тобто як довго щось відбувається. Українською зазвичай перекладається теперішнім часом, часто зі словом «вже»: «Я чекаю вже годину».",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + have/has + been + V-ing",
+      "example": {
+        "en": "I have been learning English for two years.",
+        "translation": "Я вчу англійську вже два роки."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + have/has + not + been + V-ing",
+      "example": {
+        "en": "She hasn't been sleeping well lately.",
+        "translation": "Останнім часом вона погано спить."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Have/Has + S + been + V-ing?",
+      "example": {
+        "en": "Have you been waiting long?",
+        "translation": "Ти давно чекаєш?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "for two hours",
+      "translation": "(уже) дві години"
+    },
+    {
+      "en": "since Monday",
+      "translation": "з понеділка"
+    },
+    {
+      "en": "all day",
+      "translation": "увесь день"
+    },
+    {
+      "en": "all morning",
+      "translation": "увесь ранок"
+    },
+    {
+      "en": "lately",
+      "translation": "останнім часом"
+    },
+    {
+      "en": "recently",
+      "translation": "нещодавно, останнім часом"
+    },
+    {
+      "en": "how long",
+      "translation": "як довго, скільки часу"
+    },
+    {
+      "en": "for a long time",
+      "translation": "тривалий час, давно"
+    },
+    {
+      "en": "the whole week",
+      "translation": "увесь тиждень"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Дія почалася в минулому і триває зараз",
+      "description": "Вживається, коли ми кажемо, скільки часу триває дія. Зазвичай є слова for, since або питання how long. Українською тут теперішній час.",
+      "examples": [
+        {
+          "en": "We have been living in Kyiv since 2015.",
+          "translation": "Ми живемо в Києві з 2015 року."
+        },
+        {
+          "en": "He has been working here for ten years.",
+          "translation": "Він працює тут уже десять років."
+        }
+      ]
+    },
+    {
+      "title": "Дія щойно закінчилася, і видно її слід",
+      "description": "Процес уже завершився, але його наслідок помітний зараз: людина втомлена, мокра, має червоні очі тощо. Важливий саме процес, а не результат.",
+      "examples": [
+        {
+          "en": "Your eyes are red. Have you been crying?",
+          "translation": "У тебе червоні очі. Ти плакав?"
+        },
+        {
+          "en": "I'm tired because I've been running.",
+          "translation": "Я втомився, бо бігав."
+        }
+      ]
+    },
+    {
+      "title": "Повторювана дія останнім часом",
+      "description": "Описує те, що відбувається регулярно протягом недавнього періоду і, можливо, триватиме далі. Часто зі словами lately, recently.",
+      "examples": [
+        {
+          "en": "I've been going to the gym a lot lately.",
+          "translation": "Останнім часом я часто ходжу до спортзалу."
+        },
+        {
+          "en": "It has been raining a lot this week.",
+          "translation": "Цього тижня часто йдуть дощі."
+        }
+      ]
+    },
+    {
+      "title": "Невдоволення або роздратування",
+      "description": "Підкреслює, що дія триває надто довго або хтось робив щось небажане.",
+      "examples": [
+        {
+          "en": "Who has been eating my chocolate?",
+          "translation": "Хто їв мій шоколад?"
+        },
+        {
+          "en": "You've been playing computer games all evening!",
+          "translation": "Ти весь вечір граєш у комп'ютерні ігри!"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I am living here for five years.",
+      "right": "I have been living here for five years.",
+      "explanation": "Українською ми кажемо «живу» (теперішній час), але якщо вказано, як довго триває дія (for, since), в англійській потрібен Present Perfect Continuous, а не Present Continuous."
+    },
+    {
+      "wrong": "How long are you waiting?",
+      "right": "How long have you been waiting?",
+      "explanation": "Питання «Скільки ти вже чекаєш?» українською звучить у теперішньому часі, але в англійській питання how long про тривалість вимагає have/has been + V-ing."
+    },
+    {
+      "wrong": "I have been knowing him for years.",
+      "right": "I have known him for years.",
+      "explanation": "Дієслова стану (know, like, want, believe, own та інші) не вживаються в тривалих часах. З ними використовуємо Present Perfect."
+    },
+    {
+      "wrong": "She has been working here since three years.",
+      "right": "She has been working here for three years.",
+      "explanation": "Українські «вже три роки» і «з 2021 року» перекладаються по-різному: for + період (for three years), since + момент початку (since 2021)."
+    },
+    {
+      "wrong": "I have been read this book all day.",
+      "right": "I have been reading this book all day.",
+      "explanation": "Після been обов'язково потрібна форма V-ing. Не можна пропускати закінчення -ing або ставити V3."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_perfect",
+      "explanation": "Present Perfect говорить про результат або кількість: I have read three books (прочитав три книжки). Present Perfect Continuous говорить про процес і його тривалість: I have been reading all day (читаю весь день). З дієсловами стану можливий лише Present Perfect."
+    },
+    {
+      "tenseId": "present_continuous",
+      "explanation": "Present Continuous описує дію саме зараз, без зазначення, як довго вона триває: I am waiting. Щойно з'являються for, since або how long, потрібен Present Perfect Continuous: I have been waiting for an hour."
+    },
+    {
+      "tenseId": "past_perfect_continuous",
+      "explanation": "Present Perfect Continuous рахує тривалість до теперішнього моменту: I have been waiting for an hour. Past Perfect Continuous рахує тривалість до певного моменту в минулому: I had been waiting for an hour when she arrived."
+    }
+  ]
+}

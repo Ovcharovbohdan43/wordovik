@@ -1,0 +1,363 @@
+{
+  "localName": "I wish / If only: сожаления и желания",
+  "summary": "Конструкции I wish и If only помогают сказать о том, что вы хотели бы изменить: настоящее, прошлое или чужое поведение. Главный принцип: после wish глагол делает шаг назад во времени (настоящее становится Past Simple, прошлое становится Past Perfect). На русский такие фразы часто переводятся через «жаль, что...» или «вот бы...».",
+  "sections": [
+    {
+      "heading": "Главная идея: шаг назад во времени",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После **wish** мы говорим о нереальном, о том, чего нет. Поэтому глагол сдвигается в прошлое: это сигнал «на самом деле всё не так». Прошедшая форма здесь не означает прошлого времени, она означает **нереальность**."
+        },
+        {
+          "type": "table",
+          "caption": "Обзор конструкций с wish",
+          "headers": [
+            "О чём желание",
+            "Форма после wish",
+            "Пример",
+            "Реальность"
+          ],
+          "rows": [
+            [
+              "Настоящее",
+              "Past Simple",
+              "I wish I lived closer.",
+              "Я живу далеко."
+            ],
+            [
+              "Прошлое",
+              "Past Perfect",
+              "I wish I had listened.",
+              "Я не послушал."
+            ],
+            [
+              "Умение, возможность сейчас",
+              "could + V",
+              "I wish I could drive.",
+              "Я не умею водить."
+            ],
+            [
+              "Раздражение, чужое поведение",
+              "would + V",
+              "I wish you would stop.",
+              "Ты не прекращаешь."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Русское «жаль, что **не**...» превращается в английское утверждение, и наоборот. «Жаль, что я не знаю» = I wish I **knew**. «Жаль, что я это сказал» = I wish I **hadn't said** that."
+        }
+      ]
+    },
+    {
+      "heading": "Желания о настоящем: wish + Past Simple",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Хочу, чтобы сейчас было иначе",
+              "formula": "S + wish + S + V2",
+              "exampleEn": "I wish I had more free time.",
+              "exampleTranslation": "Жаль, что у меня так мало свободного времени."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + wish + S + didn't + V",
+              "exampleEn": "I wish I didn't have to work on Saturdays.",
+              "exampleTranslation": "Вот бы мне не нужно было работать по субботам."
+            },
+            {
+              "label": "Глагол to be",
+              "formula": "S + wish + S + were",
+              "exampleEn": "I wish it were warmer today.",
+              "exampleTranslation": "Жаль, что сегодня не теплее."
+            },
+            {
+              "label": "Длительное действие сейчас",
+              "formula": "S + wish + S + were + V-ing",
+              "exampleEn": "I wish I were lying on a beach right now.",
+              "exampleTranslation": "Вот бы сейчас лежать на пляже."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "С to be грамматически правильнее **were** для всех лиц: I wish he were here. В разговорной речи часто слышно I wish he **was** here, и это тоже нормально. В письменной и формальной речи выбирайте were."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I wish I knew the answer.",
+              "translation": "Жаль, что я не знаю ответа."
+            },
+            {
+              "en": "She wishes she didn't live with her parents.",
+              "translation": "Ей бы хотелось не жить с родителями."
+            },
+            {
+              "en": "I wish I weren't so tired.",
+              "translation": "Жаль, что я так устал."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Сожаления о прошлом: wish + Past Perfect",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Жаль, что это (не) случилось",
+              "formula": "S + wish + S + had + V3",
+              "exampleEn": "I wish I had studied harder at school.",
+              "exampleTranslation": "Жаль, что я плохо учился в школе."
+            },
+            {
+              "label": "Жаль, что я это сделал",
+              "formula": "S + wish + S + hadn't + V3",
+              "exampleEn": "I wish I hadn't eaten so much.",
+              "exampleTranslation": "Зря я столько съел."
+            },
+            {
+              "label": "Не смог в прошлом",
+              "formula": "S + wish + S + could have + V3",
+              "exampleEn": "I wish I could have come to your wedding.",
+              "exampleTranslation": "Жаль, что я не смог прийти на твою свадьбу."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "I wish I hadn't sold my old car: продажа уже в прошлом, сожаление сейчас",
+          "events": [
+            {
+              "label": "sold the car",
+              "start": -6,
+              "end": -6
+            },
+            {
+              "label": "regret now: I wish...",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Сам глагол wish может стоять в любом времени, а форма после него показывает, о каком моменте сожаление: She **wished** she **had taken** the job (тогда она жалела о ещё более раннем решении)."
+        }
+      ]
+    },
+    {
+      "heading": "Жалобы и раздражение: wish + would",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Wish + would** выражает недовольство тем, что кто-то (или что-то) ведёт себя определённым образом, и желание, чтобы это изменилось. Часто звучит как упрёк или просьба с раздражением."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Хочу, чтобы кто-то перестал / начал",
+              "formula": "S + wish + O/S + would (not) + V",
+              "exampleEn": "I wish you wouldn't leave your socks on the floor.",
+              "exampleTranslation": "Ну сколько можно разбрасывать носки по полу!"
+            },
+            {
+              "label": "Раздражающая ситуация",
+              "formula": "S + wish + it + would + V",
+              "exampleEn": "I wish it would stop raining.",
+              "exampleTranslation": "Когда уже кончится этот дождь."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не используйте would о себе: не *I wish I would...*, а I wish I **could** или I wish I **didn't**. Также would не сочетается с глаголами состояния: не *I wish he would be taller*, а I wish he **were** taller."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I wish my neighbours would turn the music down.",
+              "translation": "Вот бы соседи сделали музыку потише."
+            },
+            {
+              "en": "I wish you would listen to me for once.",
+              "translation": "Хоть бы раз ты меня послушал."
+            },
+            {
+              "en": "I wish the bus would come.",
+              "translation": "Ну где же этот автобус."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "I wish I could: умения и возможности",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Когда речь о том, что вы не умеете или не можете сделать сейчас, используйте **could + V**. Для прошлого: **could have + V3**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I wish I could speak Japanese.",
+              "translation": "Вот бы мне говорить по-японски."
+            },
+            {
+              "en": "I wish I could stay longer, but I have to go.",
+              "translation": "Я бы с радостью остался подольше, но мне пора."
+            },
+            {
+              "en": "I wish I could have helped you yesterday.",
+              "translation": "Жаль, что вчера я не смог тебе помочь."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "I wish I could stay longer звучит естественнее и вежливее, чем I wish I stayed longer: это стандартная формула вежливого отказа."
+        }
+      ]
+    },
+    {
+      "heading": "If only: более сильная эмоция",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**If only** строится точно так же, как wish, но звучит эмоциональнее и драматичнее. На русский: «если бы только...», «эх, если бы...»."
+        },
+        {
+          "type": "transform",
+          "title": "I wish → If only",
+          "items": [
+            {
+              "from": "I wish I had more money.",
+              "to": "If only I had more money!",
+              "note": "Настоящее: Past Simple, эмоция сильнее"
+            },
+            {
+              "from": "I wish I hadn't missed the train.",
+              "to": "If only I hadn't missed the train!",
+              "note": "Прошлое: Past Perfect"
+            },
+            {
+              "from": "I wish he would call.",
+              "to": "If only he would call!",
+              "note": "Нетерпеливое ожидание: would"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "If only может открывать нереальное условие: If only I had known, I would have helped you. Подробнее о таких предложениях на странице про третий и смешанный тип условных."
+        }
+      ]
+    },
+    {
+      "heading": "Wish или hope?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Hope** говорит о реальном, возможном будущем или о том, чего мы не знаем. После hope используются обычные времена (часто Present Simple в значении будущего). **Wish** говорит о нереальном."
+        },
+        {
+          "type": "steps",
+          "title": "Что выбрать?",
+          "steps": [
+            {
+              "condition": "Это может случиться, вы надеетесь на хороший исход",
+              "result": "hope + Present / will",
+              "exampleEn": "I hope you pass the exam."
+            },
+            {
+              "condition": "Реальность другая, вы хотите изменить настоящее",
+              "result": "wish + Past Simple",
+              "exampleEn": "I wish I were on holiday."
+            },
+            {
+              "condition": "Сожаление о том, что уже случилось",
+              "result": "wish + Past Perfect",
+              "exampleEn": "I wish I had called her."
+            },
+            {
+              "condition": "Кто-то раздражает вас своим поведением",
+              "result": "wish + would",
+              "exampleEn": "I wish he would stop interrupting."
+            },
+            {
+              "condition": "Пожелание кому-то чего-то (существительное)",
+              "result": "wish + O + noun",
+              "exampleEn": "I wish you a happy birthday."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Русское «желаю тебе сдать экзамен» по-английски будет **I hope you pass**, а не *I wish you will pass*. Wish + существительное подходит только для готовых пожеланий: wish you luck, wish you all the best."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I wish I have a car.",
+      "right": "I wish I had a car.",
+      "explanation": "После wish о настоящем глагол сдвигается в Past Simple, это знак нереальности."
+    },
+    {
+      "wrong": "I wish I didn't have a car. (в значении «жаль, что у меня нет машины»)",
+      "right": "I wish I had a car.",
+      "explanation": "Русское «жаль, что не...» в английском становится утверждением. Отрицание переворачивается."
+    },
+    {
+      "wrong": "I wish I didn't say that.",
+      "right": "I wish I hadn't said that.",
+      "explanation": "Сожаление о прошлом требует Past Perfect, а не Past Simple."
+    },
+    {
+      "wrong": "I wish I would be taller.",
+      "right": "I wish I were taller.",
+      "explanation": "Would не используется о себе и с глаголами состояния. Для состояния нужен were или Past Simple."
+    },
+    {
+      "wrong": "I wish you will pass your exam.",
+      "right": "I hope you pass your exam.",
+      "explanation": "Пожелание реального будущего выражается через hope. Wish с will не употребляется."
+    },
+    {
+      "wrong": "I wish I can swim.",
+      "right": "I wish I could swim.",
+      "explanation": "Can после wish превращается в could, так же как другие глаголы сдвигаются в прошлое."
+    }
+  ],
+  "related": [
+    "second_conditional",
+    "third_mixed_conditionals",
+    "past_perfect",
+    "subjunctive"
+  ]
+}

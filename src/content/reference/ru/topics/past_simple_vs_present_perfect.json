@@ -1,0 +1,395 @@
+{
+  "localName": "Past Simple или Present Perfect",
+  "summary": "Оба времени говорят о прошлых действиях, но с разных точек зрения. Past Simple рассказывает о законченном прошлом, отрезанном от сейчас, а Present Perfect связывает прошлое с настоящим моментом: результатом, опытом или незаконченным периодом. В русском языке обе идеи передаются одним прошедшим временем, поэтому выбор приходится делать осознанно.",
+  "sections": [
+    {
+      "heading": "Главное различие: когда и что сейчас",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Past Simple** отвечает на вопрос «когда?»: действие произошло в законченный период времени (вчера, в 2010 году, неделю назад). **Present Perfect** отвечает на вопрос «что мы имеем сейчас?»: время не названо или период ещё не закончился."
+        },
+        {
+          "type": "timeline",
+          "caption": "I lived in Kyiv for five years (закончено). I have lived in Lviv since 2020 (продолжается до сейчас)",
+          "events": [
+            {
+              "label": "lived in Kyiv (Past Simple)",
+              "start": -9,
+              "end": -4
+            },
+            {
+              "label": "have lived in Lviv (Present Perfect)",
+              "start": -3,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I lost my keys yesterday.",
+              "translation": "Я вчера потерял ключи. (рассказ о прошлом, сейчас их, возможно, уже нашли)"
+            },
+            {
+              "en": "I've lost my keys. I can't get in.",
+              "translation": "Я потерял ключи. Не могу попасть домой. (результат сейчас)"
+            },
+            {
+              "en": "She wrote three novels. She died in 1990.",
+              "translation": "Она написала три романа. Она умерла в 1990 году. (жизнь закончилась)"
+            },
+            {
+              "en": "She has written three novels so far.",
+              "translation": "На данный момент она написала три романа. (может написать ещё)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Задайте себе вопрос: можно ли добавить к предложению точное законченное время? Если да и оно важно, это Past Simple. Если важен итог к настоящему моменту, это Present Perfect."
+        }
+      ]
+    },
+    {
+      "heading": "Формы, которые нужны для выбора",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Past Simple",
+              "formula": "S + V2",
+              "exampleEn": "We visited Rome last summer.",
+              "exampleTranslation": "Прошлым летом мы были в Риме."
+            },
+            {
+              "label": "Past Simple: вопрос",
+              "formula": "Did + S + V?",
+              "exampleEn": "When did you arrive?",
+              "exampleTranslation": "Когда ты приехал?"
+            },
+            {
+              "label": "Present Perfect",
+              "formula": "S + have/has + V3",
+              "exampleEn": "We have visited Rome twice.",
+              "exampleTranslation": "Мы были в Риме дважды."
+            },
+            {
+              "label": "Present Perfect: вопрос",
+              "formula": "Have/Has + S + V3?",
+              "exampleEn": "Have you finished the report?",
+              "exampleTranslation": "Ты закончил отчёт?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Подробно образование каждого времени разобрано на отдельных страницах. Здесь важно помнить: у неправильных глаголов V2 и V3 часто различаются (went / gone, saw / seen, wrote / written)."
+        }
+      ]
+    },
+    {
+      "heading": "Слова-маркеры",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Какие слова подсказывают время",
+          "headers": [
+            "Маркер",
+            "Время",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "yesterday, last week/year",
+              "Past Simple",
+              "I called her yesterday."
+            ],
+            [
+              "... ago",
+              "Past Simple",
+              "They moved here two years ago."
+            ],
+            [
+              "in 2010, on Monday, at 5 o'clock",
+              "Past Simple",
+              "He graduated in 2010."
+            ],
+            [
+              "When...? / What time...?",
+              "Past Simple",
+              "When did you buy it?"
+            ],
+            [
+              "just, already, yet",
+              "Present Perfect",
+              "I've already eaten."
+            ],
+            [
+              "ever, never",
+              "Present Perfect",
+              "Have you ever tried sushi?"
+            ],
+            [
+              "so far, recently, lately",
+              "Present Perfect",
+              "It's been quiet so far."
+            ],
+            [
+              "today, this week/month/year (период не закончен)",
+              "Present Perfect",
+              "I've drunk three coffees today."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Слова вроде **this morning** зависят от момента речи. В 10 утра: I've had two meetings this morning. В 3 часа дня утро закончилось: I had two meetings this morning."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Has the bus left yet? Yes, it left five minutes ago.",
+              "translation": "Автобус уже ушёл? Да, ушёл пять минут назад."
+            },
+            {
+              "en": "I've never been skiing.",
+              "translation": "Я никогда не катался на лыжах."
+            },
+            {
+              "en": "I didn't see Tom last week, but I've seen him twice this week.",
+              "translation": "На прошлой неделе я не видел Тома, а на этой видел его дважды."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать время",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Past Simple или Present Perfect?",
+          "steps": [
+            {
+              "condition": "Названо или подразумевается законченное время (yesterday, ago, in 2015, when?)",
+              "result": "Past Simple",
+              "exampleEn": "I met him in 2015."
+            },
+            {
+              "condition": "Рассказываете историю, цепочку событий в прошлом",
+              "result": "Past Simple",
+              "exampleEn": "I got up, had a shower and left."
+            },
+            {
+              "condition": "Важен результат сейчас, время не важно",
+              "result": "Present Perfect",
+              "exampleEn": "Someone has broken the window."
+            },
+            {
+              "condition": "Жизненный опыт до настоящего момента (ever, never, ... times)",
+              "result": "Present Perfect",
+              "exampleEn": "Have you ever been to Japan?"
+            },
+            {
+              "condition": "Период ещё идёт (today, this year, so far, since)",
+              "result": "Present Perfect",
+              "exampleEn": "It has rained a lot this month."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Часто разговор начинается с **Present Perfect** (общий факт), а затем переходит в **Past Simple**, когда появляются подробности: где, когда, как."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I've been to Egypt. I went there in 2019 and stayed in Hurghada.",
+              "translation": "Я был в Египте. Ездил туда в 2019 году, жил в Хургаде."
+            },
+            {
+              "en": "Have you heard? Anna has got a new job. She started on Monday.",
+              "translation": "Слышал? Анна нашла новую работу. Вышла в понедельник."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "For и since",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если действие или состояние началось в прошлом и **продолжается сейчас**, используем Present Perfect с **for** (длительность) или **since** (точка начала). Русское настоящее время здесь не подходит."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Длительность",
+              "formula": "S + have/has + V3 + for + период",
+              "exampleEn": "I've known her for ten years.",
+              "exampleTranslation": "Я знаю её десять лет."
+            },
+            {
+              "label": "Точка начала",
+              "formula": "S + have/has + V3 + since + момент",
+              "exampleEn": "He has worked here since March.",
+              "exampleTranslation": "Он работает здесь с марта."
+            },
+            {
+              "label": "Вопрос о длительности",
+              "formula": "How long + have/has + S + V3?",
+              "exampleEn": "How long have you lived in Warsaw?",
+              "exampleTranslation": "Сколько ты уже живёшь в Варшаве?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**For** бывает и с Past Simple, если период закончился: I worked in a bank for five years (сейчас не работаю). Сравните: I've worked in a bank for five years (работаю до сих пор)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "После since часто стоит придаточное в Past Simple: I've lived here since I was a child. Для длительных действий нередко выбирают Present Perfect Continuous: I've been waiting for an hour."
+        }
+      ]
+    },
+    {
+      "heading": "Been или gone",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Две формы глагола go в Present Perfect",
+          "headers": [
+            "Форма",
+            "Значение",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "has/have been (to)",
+              "съездил и вернулся; опыт",
+              "She has been to London. (сейчас она дома)"
+            ],
+            [
+              "has/have gone (to)",
+              "уехал и ещё не вернулся",
+              "She has gone to London. (сейчас она там или в пути)"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Where's Max? He's gone to the shop.",
+              "translation": "Где Макс? Он ушёл в магазин."
+            },
+            {
+              "en": "Where have you been? I've been to the gym.",
+              "translation": "Где ты был? Ходил в спортзал."
+            },
+            {
+              "en": "I've never been to Canada.",
+              "translation": "Я никогда не был в Канаде."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**Gone** значит «ушёл и нет», **been** значит «был и вернулся». О себе в настоящий момент нельзя сказать I have gone: вы же здесь."
+        }
+      ]
+    },
+    {
+      "heading": "Американский вариант",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В американском разговорном английском с **just, already, yet** часто используют Past Simple там, где британцы скажут Present Perfect. Оба варианта правильны, но в экзаменах британского формата надёжнее Present Perfect."
+        },
+        {
+          "type": "table",
+          "caption": "Британский и американский разговорный вариант",
+          "headers": [
+            "British English",
+            "American English (разговорный)"
+          ],
+          "rows": [
+            [
+              "I've just seen him.",
+              "I just saw him."
+            ],
+            [
+              "Have you eaten yet?",
+              "Did you eat yet?"
+            ],
+            [
+              "I've already told you.",
+              "I already told you."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Правило о законченном времени общее для всех вариантов: с yesterday, ago, in 2010 Present Perfect невозможен ни в Британии, ни в США."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "explanation": "Yesterday называет законченное время, поэтому нужен Past Simple."
+    },
+    {
+      "wrong": "I live here for five years.",
+      "right": "I have lived here for five years.",
+      "explanation": "По-русски «живу пять лет» в настоящем времени, но в английском период от прошлого до сейчас требует Present Perfect."
+    },
+    {
+      "wrong": "I am here since Monday.",
+      "right": "I have been here since Monday.",
+      "explanation": "Since с действием, которое длится до сейчас, требует Present Perfect, а не Present Simple."
+    },
+    {
+      "wrong": "When have you arrived?",
+      "right": "When did you arrive?",
+      "explanation": "Вопрос when спрашивает о конкретном моменте в прошлом, поэтому Past Simple."
+    },
+    {
+      "wrong": "Did you ever be in London?",
+      "right": "Have you ever been to London?",
+      "explanation": "Жизненный опыт до настоящего момента передаётся через Present Perfect; с местом обычно используется been to."
+    },
+    {
+      "wrong": "Where is Olga? She has been to the bank.",
+      "right": "Where is Olga? She has gone to the bank.",
+      "explanation": "Если человек ещё не вернулся, нужен gone; been значит, что он уже вернулся."
+    }
+  ],
+  "related": [
+    "past_simple",
+    "present_perfect",
+    "present_perfect_continuous",
+    "past_perfect"
+  ]
+}

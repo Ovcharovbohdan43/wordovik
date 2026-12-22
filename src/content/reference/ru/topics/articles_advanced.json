@@ -1,0 +1,364 @@
+{
+  "localName": "Артикли: тонкости употребления",
+  "summary": "Базовые правила артиклей работают в большинстве случаев, но на продвинутом уровне важны исключения и оттенки: артикли с географическими названиями и именами людей, абстрактные существительные в общем и конкретном смысле, обобщающий the, учреждения вроде school и hospital, а также названия, должности и заголовки. Здесь собраны случаи, в которых ошибаются даже уверенные пользователи языка.",
+  "sections": [
+    {
+      "heading": "Артикли с географическими названиями",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Общее правило: имена собственные обычно употребляются **без артикля**. The появляется, когда название стоит во множественном числе, содержит нарицательное слово (republic, kingdom, canal) или конструкцию с of, а также у целых групп объектов: рек, морей, горных цепей."
+        },
+        {
+          "type": "table",
+          "caption": "С the или без артикля",
+          "headers": [
+            "С the",
+            "Без артикля"
+          ],
+          "rows": [
+            [
+              "реки, моря, океаны, каналы: the Thames, the Dnieper, the Black Sea, the Pacific, the Suez Canal",
+              "озера: Lake Baikal, Lake Geneva"
+            ],
+            [
+              "горные цепи и группы островов: the Alps, the Carpathians, the Canaries",
+              "отдельные горы и острова: Mount Everest, Elbrus, Crete"
+            ],
+            [
+              "страны во множественном числе или с republic, kingdom, states: the Netherlands, the USA, the UK, the Czech Republic",
+              "большинство стран и городов: Ukraine, France, Japan, Kyiv"
+            ],
+            [
+              "пустыни: the Sahara, the Gobi",
+              "континенты: Europe, Asia, Africa"
+            ],
+            [
+              "названия с of: the University of Oxford, the Gulf of Mexico",
+              "то же без of: Oxford University, Harvard"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Вариант **the Ukraine** устарел и сегодня считается некорректным: с 1991 года правильно Ukraine без артикля. Точно так же сейчас говорят Sudan и Lebanon, хотя в старых текстах встречается the Sudan, the Lebanon. Исключение, закрепленное официально: The Gambia."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Если в названии есть слово, которое само по себе обычное существительное (republic, kingdom, emirates, islands), ставьте the: the United Arab Emirates, the Philippine Islands. Если название состоит только из имени, артикль не нужен: Canada, Brazil."
+        }
+      ]
+    },
+    {
+      "heading": "Имена людей с артиклем",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Имя человека перестает быть просто именем и получает артикль, когда приобретает дополнительный смысл. **a + имя** означает «некий» или «произведение, экземпляр»; **the + имя** означает «тот самый», семью или конкретный период жизни человека или города."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The Smiths are coming for dinner on Saturday.",
+              "translation": "Смиты (семья Смит) придут на ужин в субботу."
+            },
+            {
+              "en": "There's a Mr Brown on the phone for you.",
+              "translation": "Вам звонит некий мистер Браун."
+            },
+            {
+              "en": "The museum has just bought a Picasso.",
+              "translation": "Музей только что купил картину Пикассо."
+            },
+            {
+              "en": "Wait, you mean the Tom Hanks?",
+              "translation": "Подожди, ты про того самого Тома Хэнкса? (the произносится с ударением: /ðiː/)"
+            },
+            {
+              "en": "This is not the London I remember.",
+              "translation": "Это не тот Лондон, который я помню."
+            },
+            {
+              "en": "She's a real Einstein when it comes to maths.",
+              "translation": "В математике она настоящий Эйнштейн."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Названия газет, кораблей, музеев, отелей и театров обычно с the: The Times, the Titanic, the British Museum, the Hilton, the Globe. Названия компаний, аэропортов и большинства университетов без артикля: Google, Heathrow, Cambridge University."
+        }
+      ]
+    },
+    {
+      "heading": "Абстрактные и уникальные существительные",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Абстрактное существительное в общем смысле артикля не берет: **Life is short. History repeats itself.** Как только смысл ограничивается конструкцией с of или придаточным, нужен the. Если прилагательное описывает разновидность, нужен a."
+        },
+        {
+          "type": "table",
+          "caption": "Одно слово, три артикля",
+          "headers": [
+            "Артикль",
+            "Пример",
+            "Смысл"
+          ],
+          "rows": [
+            [
+              "нулевой",
+              "History repeats itself.",
+              "история вообще"
+            ],
+            [
+              "the",
+              "the history of Ukraine",
+              "конкретная история, ограниченная of"
+            ],
+            [
+              "a",
+              "She has a long history of illness.",
+              "одна из возможных историй"
+            ],
+            [
+              "нулевой",
+              "Nature is fragile.",
+              "природа как мир вокруг нас"
+            ],
+            [
+              "the",
+              "the nature of the problem",
+              "суть проблемы"
+            ],
+            [
+              "a",
+              "We need a better understanding of grammar.",
+              "разновидность понимания с прилагательным"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Society, nature, history, life, art, science, music в общем смысле употребляются без артикля, хотя по-русски кажется, что речь идет о чем-то определенном. Ошибка: The nature must be protected. Правильно: Nature must be protected."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The sun rises in the east.",
+              "translation": "Солнце встает на востоке. (единственный объект: the)"
+            },
+            {
+              "en": "There was a full moon last night.",
+              "translation": "Прошлой ночью было полнолуние. (прилагательное описывает вид: a)"
+            },
+            {
+              "en": "We live in a very different world now.",
+              "translation": "Сейчас мы живем в совсем другом мире."
+            },
+            {
+              "en": "The first astronauts went into space in 1961.",
+              "translation": "Первые космонавты полетели в космос в 1961 году. (space в значении «космос» без артикля)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Обобщающий артикль: the tiger, a tiger, tigers",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Вид как класс (научный, книжный стиль)",
+              "formula": "The + N (singular)",
+              "exampleEn": "The tiger is an endangered species.",
+              "exampleTranslation": "Тигр относится к исчезающим видам."
+            },
+            {
+              "label": "Любой представитель вида",
+              "formula": "A/An + N (singular)",
+              "exampleEn": "A tiger can eat up to 40 kilograms of meat at once.",
+              "exampleTranslation": "Тигр может съесть до 40 килограммов мяса за раз."
+            },
+            {
+              "label": "Нейтральное обобщение (самый частый вариант)",
+              "formula": "N-s (plural, no article)",
+              "exampleEn": "Tigers are solitary animals.",
+              "exampleTranslation": "Тигры живут поодиночке."
+            },
+            {
+              "label": "Группа людей по признаку",
+              "formula": "The + adjective (plural verb)",
+              "exampleEn": "The rich get richer and the poor get poorer.",
+              "exampleTranslation": "Богатые богатеют, а бедные беднеют."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Обобщающее a/an невозможно, когда речь идет о виде в целом, а не о каждом представителе: **The tiger is in danger of extinction**, но не A tiger is in danger of extinction. Вымирает вид, а не отдельный тигр."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Изобретения и музыкальные инструменты как явление тоже берут обобщающий the: The computer has changed our lives. She plays the violin. В американском английском возможно и plays violin, особенно о профессиональных музыкантах."
+        }
+      ]
+    },
+    {
+      "heading": "Учреждения: go to hospital или go to the hospital",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "School, university, college, hospital, prison, church, court, bed употребляются **без артикля**, когда речь об их основной функции: учиться, лечиться, сидеть в тюрьме, молиться, спать. Если имеется в виду здание или предмет как место, нужен артикль."
+        },
+        {
+          "type": "transform",
+          "title": "Функция → здание или предмет",
+          "items": [
+            {
+              "from": "He was sent to prison for fraud.",
+              "to": "His wife went to the prison to visit him.",
+              "note": "Он отбывает срок (функция); жена пришла в здание тюрьмы"
+            },
+            {
+              "from": "My son is at school.",
+              "to": "There's a parents' meeting at the school tonight.",
+              "note": "Он учится; собрание проходит в здании школы"
+            },
+            {
+              "from": "She's in hospital with pneumonia.",
+              "to": "Is there a café in the hospital?",
+              "note": "Она лечится (брит.); вопрос о здании. В американском английском in the hospital в обоих случаях"
+            },
+            {
+              "from": "It's time for bed.",
+              "to": "Don't sit on the bed with your shoes on.",
+              "note": "Сон; кровать как предмет мебели"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Устойчивые сочетания без артикля",
+          "headers": [
+            "Сочетание",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "by + транспорт",
+              "by car, by train (но in the car, on the train)"
+            ],
+            [
+              "at + время суток",
+              "at night, at dawn, at noon (но in the morning)"
+            ],
+            [
+              "парные выражения",
+              "from top to bottom, hand in hand, day after day"
+            ],
+            [
+              "go to / be at work",
+              "She is at work. (но at the office)"
+            ],
+            [
+              "приемы пищи",
+              "have breakfast (но a delicious breakfast, the breakfast we had)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Должности, титулы и заголовки",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Единственная в своем роде должность после глаголов elect, appoint, become, make, а также после as употребляется **без артикля**. Титул перед именем тоже без артикля: Queen Victoria, President Lincoln. Но если должность стоит сама по себе как подлежащее, нужен the: The President said..."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "She was appointed chair of the committee.",
+              "translation": "Ее назначили председателем комитета."
+            },
+            {
+              "en": "As captain, he was responsible for the whole team.",
+              "translation": "Как капитан, он отвечал за всю команду."
+            },
+            {
+              "en": "The President will visit Kyiv next week.",
+              "translation": "Президент посетит Киев на следующей неделе."
+            },
+            {
+              "en": "Queen Victoria ruled for 63 years.",
+              "translation": "Королева Виктория правила 63 года."
+            },
+            {
+              "en": "Fire destroys historic theatre",
+              "translation": "Пожар уничтожил исторический театр (заголовок: артикли опущены)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В газетных заголовках, на вывесках, в инструкциях и конспектах артикли опускают ради краткости: Man bites dog, Keep door closed, Add salt to taste. В обычном связном тексте так делать нельзя."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The life is beautiful.",
+      "right": "Life is beautiful.",
+      "explanation": "Абстрактное существительное в общем смысле употребляется без артикля. The нужен только при ограничении: the life of a soldier."
+    },
+    {
+      "wrong": "Last summer I saw the Lake Geneva and the Mount Elbrus.",
+      "right": "Last summer I saw Lake Geneva and Mount Elbrus.",
+      "explanation": "С названиями озер (Lake + имя) и отдельных гор (Mount + имя) артикль не ставится, в отличие от рек и горных цепей."
+    },
+    {
+      "wrong": "We crossed Danube by boat.",
+      "right": "We crossed the Danube by boat.",
+      "explanation": "Реки всегда употребляются с the, даже если слово river опущено."
+    },
+    {
+      "wrong": "He was elected the president of the club.",
+      "right": "He was elected president of the club.",
+      "explanation": "Единственная в своем роде должность после elect, appoint, become, as употребляется без артикля."
+    },
+    {
+      "wrong": "A tiger is dying out.",
+      "right": "The tiger is dying out. / Tigers are dying out.",
+      "explanation": "Вымирает вид в целом, а не отдельный представитель, поэтому обобщающее a/an здесь невозможно."
+    },
+    {
+      "wrong": "The unemployed needs more support.",
+      "right": "The unemployed need more support.",
+      "explanation": "The + прилагательное обозначает группу людей и требует глагола во множественном числе."
+    }
+  ],
+  "related": [
+    "articles_basics",
+    "nouns_plural_countable",
+    "registers"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "localName": "Теперішній тривалий час",
+  "summary": "Present Continuous показує дію, яка відбувається просто зараз, у момент мовлення, або в теперішній період часу. Це дія в процесі: вона почалася і ще не закінчилася. Також цей час уживають для заздалегідь домовлених планів на найближче майбутнє. Українською ми просто кажемо «я читаю», а в англійській важливо показати, що дія триває саме зараз.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + am/is/are + V-ing",
+      "example": {
+        "en": "I am reading a book now.",
+        "translation": "Я зараз читаю книжку."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + am/is/are + not + V-ing",
+      "example": {
+        "en": "She isn't working today.",
+        "translation": "Сьогодні вона не працює."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Am/Is/Are + S + V-ing?",
+      "example": {
+        "en": "Are you listening to me?",
+        "translation": "Ти мене слухаєш?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "now",
+      "translation": "зараз"
+    },
+    {
+      "en": "right now",
+      "translation": "просто зараз"
+    },
+    {
+      "en": "at the moment",
+      "translation": "цієї миті, саме зараз"
+    },
+    {
+      "en": "currently",
+      "translation": "наразі"
+    },
+    {
+      "en": "today",
+      "translation": "сьогодні"
+    },
+    {
+      "en": "this week",
+      "translation": "цього тижня"
+    },
+    {
+      "en": "these days",
+      "translation": "цими днями, останнім часом"
+    },
+    {
+      "en": "Look!",
+      "translation": "Подивися!"
+    },
+    {
+      "en": "Listen!",
+      "translation": "Послухай!"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Дія відбувається просто зараз",
+      "description": "Людина щось робить саме тоді, коли ми про це говоримо.",
+      "examples": [
+        {
+          "en": "I'm cooking dinner right now.",
+          "translation": "Я просто зараз готую вечерю."
+        },
+        {
+          "en": "Why are you laughing?",
+          "translation": "Чому ти смієшся?"
+        }
+      ]
+    },
+    {
+      "title": "Тимчасова ситуація в теперішній період",
+      "description": "Дія не обов'язково триває цієї секунди, але відбувається цими днями, цього тижня, і вона тимчасова.",
+      "examples": [
+        {
+          "en": "He's living with his parents this month.",
+          "translation": "Цього місяця він живе в батьків."
+        },
+        {
+          "en": "I'm reading a great book these days.",
+          "translation": "Останнім часом я читаю чудову книжку."
+        }
+      ]
+    },
+    {
+      "title": "Домовлені плани на майбутнє",
+      "description": "Коли все вже вирішено й домовлено (є час, місце, квитки), уживають Present Continuous замість майбутнього часу.",
+      "examples": [
+        {
+          "en": "We're meeting Anna tomorrow at six.",
+          "translation": "Ми зустрічаємося з Анною завтра о шостій."
+        },
+        {
+          "en": "I'm flying to London on Friday.",
+          "translation": "У п'ятницю я лечу до Лондона."
+        }
+      ]
+    },
+    {
+      "title": "Зміни та розвиток",
+      "description": "Ситуація поступово змінюється: щось зростає, покращується, погіршується.",
+      "examples": [
+        {
+          "en": "Prices are going up.",
+          "translation": "Ціни зростають."
+        },
+        {
+          "en": "Your English is getting better.",
+          "translation": "Твоя англійська стає кращою."
+        }
+      ]
+    },
+    {
+      "title": "Дратівлива звичка (зі словом always)",
+      "description": "Зі словом always цей час виражає невдоволення: людина постійно робить щось неприємне.",
+      "examples": [
+        {
+          "en": "He's always losing his keys.",
+          "translation": "Він вічно губить ключі."
+        },
+        {
+          "en": "You're always interrupting me!",
+          "translation": "Ти постійно мене перебиваєш!"
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I reading now.",
+      "right": "I am reading now.",
+      "explanation": "В українській мові дієслово «бути» в теперішньому часі зазвичай не вживаємо, тому його часто пропускають. В англійській am/is/are обов'язкове: без нього речення неправильне."
+    },
+    {
+      "wrong": "What do you do now?",
+      "right": "What are you doing now?",
+      "explanation": "Українською «Що ти робиш?» звучить однаково і для звички, і для цієї миті. Але якщо йдеться про те, що відбувається зараз, потрібен Present Continuous. «What do you do?» означає «Ким ти працюєш?»."
+    },
+    {
+      "wrong": "I am knowing the answer.",
+      "right": "I know the answer.",
+      "explanation": "Дієслова стану (know, like, want, understand, believe, need) зазвичай не вживають у Continuous, навіть якщо йдеться про «зараз»."
+    },
+    {
+      "wrong": "Is she work now?",
+      "right": "Is she working now?",
+      "explanation": "Після am/is/are завжди потрібна форма V-ing. Не можна ставити дієслово в початковій формі."
+    },
+    {
+      "wrong": "I am living here for five years.",
+      "right": "I have been living here for five years.",
+      "explanation": "Українською кажемо «Я живу тут п'ять років» у теперішньому часі. В англійській, якщо вказано термін (for, since), потрібен Present Perfect Continuous."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "present_simple",
+      "explanation": "Present Simple описує звички, регулярні дії та постійні факти (I work in a bank). Present Continuous описує те, що відбувається зараз або тимчасово (I'm working from home this week)."
+    },
+    {
+      "tenseId": "present_perfect_continuous",
+      "explanation": "Якщо ви кажете, як довго триває дія (for two hours, since morning), потрібен Present Perfect Continuous: I've been waiting for an hour. Present Continuous просто показує процес зараз: I'm waiting for the bus."
+    },
+    {
+      "tenseId": "future_simple",
+      "explanation": "Present Continuous уживають для заздалегідь домовлених планів (I'm seeing the doctor tomorrow). Future Simple з will уживають для рішень, ухвалених у момент мовлення, і передбачень (I'll call you later)."
+    }
+  ]
+}

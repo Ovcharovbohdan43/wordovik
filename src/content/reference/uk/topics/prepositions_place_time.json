@@ -1,0 +1,348 @@
+{
+  "localName": "Прийменники місця і часу",
+  "summary": "Прийменники місця показують, де перебуває людина чи предмет: in the box, on the table, at home. Прийменники часу показують, коли щось відбувається: at 7 o'clock, on Monday, in May. В англійській мові їхній вибір часто не збігається з українським, тому ці правила краще просто запам'ятати.",
+  "sections": [
+    {
+      "heading": "In, on, at: де?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Три головні прийменники місця: **in** (всередині), **on** (на поверхні) та **at** (у точці, біля місця, де щось відбувається)."
+        },
+        {
+          "type": "table",
+          "caption": "Три головні прийменники місця",
+          "headers": [
+            "Прийменник",
+            "Значення",
+            "Приклади"
+          ],
+          "rows": [
+            [
+              "in",
+              "всередині, в",
+              "in the box, in the room, in London, in Ukraine"
+            ],
+            [
+              "on",
+              "на поверхні",
+              "on the table, on the wall, on the floor"
+            ],
+            [
+              "at",
+              "у точці, біля, на (місці дії)",
+              "at home, at work, at school, at the door, at the bus stop"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The keys are in my bag.",
+              "translation": "Ключі в моїй сумці."
+            },
+            {
+              "en": "The cup is on the table.",
+              "translation": "Чашка на столі."
+            },
+            {
+              "en": "I am at work now.",
+              "translation": "Я зараз на роботі."
+            },
+            {
+              "en": "She lives in Kyiv.",
+              "translation": "Вона живе в Києві."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Українське «на» не завжди **on**. Кажемо **at work** (на роботі), **at the station** (на вокзалі), **at a party** (на вечірці)."
+        }
+      ]
+    },
+    {
+      "heading": "Under, next to, between, behind, in front of, opposite",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Інші прийменники місця",
+          "headers": [
+            "Прийменник",
+            "Переклад",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "under",
+              "під",
+              "The cat is under the bed."
+            ],
+            [
+              "next to",
+              "поруч із",
+              "The bank is next to the café."
+            ],
+            [
+              "between",
+              "між",
+              "The shop is between the bank and the school."
+            ],
+            [
+              "behind",
+              "за, позаду",
+              "The garden is behind the house."
+            ],
+            [
+              "in front of",
+              "перед",
+              "The car is in front of the house."
+            ],
+            [
+              "opposite",
+              "навпроти",
+              "The park is opposite the hotel."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My shoes are under the chair.",
+              "translation": "Мої черевики під стільцем."
+            },
+            {
+              "en": "Sit next to me.",
+              "translation": "Сідай поруч зі мною."
+            },
+            {
+              "en": "I sit between Anna and Tom.",
+              "translation": "Я сиджу між Анною і Томом."
+            },
+            {
+              "en": "There is a bus stop in front of the school.",
+              "translation": "Перед школою є автобусна зупинка."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Після **between** зазвичай два предмети, з'єднані словом **and**: between the bank and the school."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Після **opposite** не потрібно to чи of: opposite the hotel. А от **next to** та **in front of** завжди вживаються разом із to та of."
+        }
+      ]
+    },
+    {
+      "heading": "At, on, in: коли?",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Прийменники часу",
+          "headers": [
+            "Прийменник",
+            "Коли вживаємо",
+            "Приклади"
+          ],
+          "rows": [
+            [
+              "at",
+              "точний час, ніч, вихідні",
+              "at 7 o'clock, at noon, at night, at the weekend"
+            ],
+            [
+              "on",
+              "дні тижня, дати, конкретний день",
+              "on Monday, on 5 May, on my birthday"
+            ],
+            [
+              "in",
+              "місяці, роки, пори року, частини доби",
+              "in May, in 2024, in summer, in the morning"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запам'ятайте піраміду: **at** для найменшої точки (година), **on** для дня, **in** для великих періодів (місяць, рік, сезон)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The lesson starts at 9 o'clock.",
+              "translation": "Урок починається о 9 годині."
+            },
+            {
+              "en": "I play football on Saturday.",
+              "translation": "Я граю у футбол у суботу."
+            },
+            {
+              "en": "My birthday is in June.",
+              "translation": "Мій день народження в червні."
+            },
+            {
+              "en": "It's cold in winter.",
+              "translation": "Узимку холодно."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Частини доби та вихідні",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Ранок, день і вечір уживаються з **in the**: in the morning, in the afternoon, in the evening. Але ніч особлива: **at night**, без the."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I drink coffee in the morning.",
+              "translation": "Зранку я п'ю каву."
+            },
+            {
+              "en": "We watch TV in the evening.",
+              "translation": "Увечері ми дивимося телевізор."
+            },
+            {
+              "en": "I sleep at night.",
+              "translation": "Уночі я сплю."
+            },
+            {
+              "en": "What do you do at the weekend?",
+              "translation": "Що ти робиш на вихідних?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**At the weekend** кажуть у Британії. В американській англійській частіше **on the weekend**. Обидва варіанти правильні."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Якщо частина доби стосується конкретного дня, беремо **on**: on Monday morning, on Friday evening."
+        }
+      ]
+    },
+    {
+      "heading": "Без прийменника: this, next, last, every",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Перед словами **this, next, last, every** прийменник не потрібен. Те саме зі словами **today, tomorrow, yesterday**."
+        },
+        {
+          "type": "transform",
+          "title": "Прибираємо зайвий прийменник",
+          "items": [
+            {
+              "from": "I see him on every Monday.",
+              "to": "I see him every Monday.",
+              "note": "перед every прийменник не ставимо"
+            },
+            {
+              "from": "We go to Spain in next summer.",
+              "to": "We go to Spain next summer.",
+              "note": "перед next прийменник не ставимо"
+            },
+            {
+              "from": "I was in Paris in last year.",
+              "to": "I was in Paris last year.",
+              "note": "перед last прийменник не ставимо"
+            },
+            {
+              "from": "I'm busy on this Friday.",
+              "to": "I'm busy this Friday.",
+              "note": "перед this прийменник не ставимо"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Як вибрати прийменник часу",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "At, on, in чи нічого?",
+          "steps": [
+            {
+              "condition": "Є this, next, last, every, today, tomorrow, yesterday",
+              "result": "без прийменника",
+              "exampleEn": "See you next week."
+            },
+            {
+              "condition": "Точний час або night",
+              "result": "at",
+              "exampleEn": "I get up at 7."
+            },
+            {
+              "condition": "День тижня, дата, святковий день",
+              "result": "on",
+              "exampleEn": "The party is on Sunday."
+            },
+            {
+              "condition": "Місяць, рік, пора року, ранок, день, вечір",
+              "result": "in",
+              "exampleEn": "I was born in 1995."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I have English in Monday.",
+      "right": "I have English on Monday.",
+      "explanation": "Українською «у понеділок», але з днями тижня в англійській завжди **on**."
+    },
+    {
+      "wrong": "The film starts in 8 o'clock.",
+      "right": "The film starts at 8 o'clock.",
+      "explanation": "Українське «о 8 годині» перекладається через **at**, а не in."
+    },
+    {
+      "wrong": "I am on work.",
+      "right": "I am at work.",
+      "explanation": "«На роботі» це **at work**. On означає «на поверхні»."
+    },
+    {
+      "wrong": "We meet on next Friday.",
+      "right": "We meet next Friday.",
+      "explanation": "Перед next, last, this, every прийменник не ставиться."
+    },
+    {
+      "wrong": "I can't sleep in the night.",
+      "right": "I can't sleep at night.",
+      "explanation": "Ранок і вечір з in the, але ніч: **at night**."
+    },
+    {
+      "wrong": "The bank is opposite to the park.",
+      "right": "The bank is opposite the park.",
+      "explanation": "Під впливом «навпроти чогось» додають to, але після **opposite** воно не потрібне."
+    }
+  ],
+  "related": [
+    "prepositions_movement",
+    "there_is_there_are",
+    "articles_basics",
+    "to_be"
+  ]
+}

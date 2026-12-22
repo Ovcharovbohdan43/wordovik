@@ -1,0 +1,302 @@
+{
+  "localName": "Квантифікатори: some, any, much, many, a lot of, a few, a little",
+  "summary": "Ці слова показують, скільки чогось є: трохи, багато, зовсім нічого. Вибір залежить від двох речей: чи можна предмет полічити (apples чи water) і яке речення ви будуєте (ствердження, заперечення, запитання).",
+  "sections": [
+    {
+      "heading": "Some та any: трохи, якісь",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Some** зазвичай вживаємо у ствердженнях, **any** у запереченнях і запитаннях. Обидва слова поєднуються і з обчислюваними іменниками в множині (apples), і з необчислюваними (milk). Українською часто взагалі не перекладаються."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "S + V + some + noun",
+              "exampleEn": "I have some apples.",
+              "exampleTranslation": "У мене є яблука."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + don't/doesn't + V + any + noun",
+              "exampleEn": "We don't have any milk.",
+              "exampleTranslation": "У нас немає молока."
+            },
+            {
+              "label": "Запитання",
+              "formula": "Do/Does + S + V + any + noun?",
+              "exampleEn": "Do you have any questions?",
+              "exampleTranslation": "У вас є запитання?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Із there is / there are те саме правило: There are some chairs. There aren't any chairs. Are there any chairs?"
+        }
+      ]
+    },
+    {
+      "heading": "Some у запитаннях: пропозиції та прохання",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо ви щось **пропонуєте** або **просите** й очікуєте відповіді «так», уживайте some навіть у запитанні."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Would you like some tea?",
+              "translation": "Хочете чаю?"
+            },
+            {
+              "en": "Can I have some water, please?",
+              "translation": "Можна мені води, будь ласка?"
+            },
+            {
+              "en": "Could you give me some help?",
+              "translation": "Чи не могли б ви мені трохи допомогти?"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Some чи any?",
+          "steps": [
+            {
+              "condition": "Ствердження",
+              "result": "some",
+              "exampleEn": "I need some eggs."
+            },
+            {
+              "condition": "Пропозиція або прохання",
+              "result": "some",
+              "exampleEn": "Would you like some cake?"
+            },
+            {
+              "condition": "Звичайне запитання",
+              "result": "any",
+              "exampleEn": "Is there any bread?"
+            },
+            {
+              "condition": "Заперечення з not",
+              "result": "any",
+              "exampleEn": "I don't have any money."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Much, many, a lot of: багато",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Що з чим поєднується",
+          "headers": [
+            "Слово",
+            "З чим",
+            "Де зазвичай",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "many",
+              "обчислювані (books, people)",
+              "запитання, заперечення",
+              "I don't have many friends."
+            ],
+            [
+              "much",
+              "необчислювані (time, money)",
+              "запитання, заперечення",
+              "We don't have much time."
+            ],
+            [
+              "a lot of / lots of",
+              "і ті, й інші",
+              "усюди, особливо у ствердженнях",
+              "She has a lot of books. He drinks a lot of coffee."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Якщо сумніваєтеся у ствердженні, кажіть **a lot of**: воно пасує до всього. Фраза «I have much money» звучить неприродно, краще I have a lot of money."
+        }
+      ]
+    },
+    {
+      "heading": "How much? How many?",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Обчислювані",
+              "formula": "How many + plural noun + question?",
+              "exampleEn": "How many children do you have?",
+              "exampleTranslation": "Скільки у вас дітей?"
+            },
+            {
+              "label": "Необчислювані",
+              "formula": "How much + uncountable noun + question?",
+              "exampleEn": "How much sugar do you take?",
+              "exampleTranslation": "Скільки цукру ви кладете?"
+            },
+            {
+              "label": "Ціна",
+              "formula": "How much + is/are + noun?",
+              "exampleEn": "How much is this jacket?",
+              "exampleTranslation": "Скільки коштує ця куртка?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після **How many** іменник завжди в множині: How many books, а не How many book."
+        }
+      ]
+    },
+    {
+      "heading": "A few, a little та few, little",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Трохи: добре чи погано",
+          "headers": [
+            "",
+            "Обчислювані",
+            "Необчислювані",
+            "Значення"
+          ],
+          "rows": [
+            [
+              "З артиклем a",
+              "a few friends",
+              "a little money",
+              "трохи, але достатньо (позитивно)"
+            ],
+            [
+              "Без артикля",
+              "few friends",
+              "little money",
+              "мало, майже немає (негативно)"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I have a few friends here, so I'm not lonely.",
+              "translation": "У мене тут є кілька друзів, тож я не самотній."
+            },
+            {
+              "en": "He has few friends, and he often feels lonely.",
+              "translation": "У нього мало друзів, і він часто почувається самотнім."
+            },
+            {
+              "en": "There's a little coffee left. Do you want it?",
+              "translation": "Лишилося трохи кави. Хочеш?"
+            },
+            {
+              "en": "We have very little time.",
+              "translation": "У нас дуже мало часу."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Артикль **a** як маленький плюс: a few, a little означає «трохи є». Без a склянка радше порожня. У розмові замість few/little часто кажуть not many / not much."
+        }
+      ]
+    },
+    {
+      "heading": "No та none: зовсім немає",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**No** стоїть перед іменником і замінює not any. Дієслово при цьому стверджувальне. **None** уживається без іменника (або з of) і означає «жодного, нітрохи»."
+        },
+        {
+          "type": "transform",
+          "title": "Not any та no",
+          "items": [
+            {
+              "from": "I don't have any money.",
+              "to": "I have no money.",
+              "note": "not any замінили на no, don't прибрали"
+            },
+            {
+              "from": "There aren't any eggs.",
+              "to": "There are no eggs.",
+              "note": "заперечення переходить у no"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "How many tickets are left? None.",
+              "translation": "Скільки квитків лишилося? Жодного."
+            },
+            {
+              "en": "None of my friends can come.",
+              "translation": "Ніхто з моїх друзів не може прийти."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I don't have no time.",
+      "right": "I don't have any time. / I have no time.",
+      "explanation": "В українській подвійне заперечення нормальне («немає ніякого»), а в англійській у реченні лише одне заперечення."
+    },
+    {
+      "wrong": "How many money do you need?",
+      "right": "How much money do you need?",
+      "explanation": "Money в англійській необчислюване, тому much, хоча українською гроші ми лічимо."
+    },
+    {
+      "wrong": "I have much friends.",
+      "right": "I have a lot of friends.",
+      "explanation": "Friends обчислюване (потрібне many), а у ствердженнях природніше a lot of."
+    },
+    {
+      "wrong": "Can you give me an advice?",
+      "right": "Can you give me some advice?",
+      "explanation": "Advice, information, news необчислювані: без a/an і без -s, уживаємо some."
+    },
+    {
+      "wrong": "Would you like any coffee?",
+      "right": "Would you like some coffee?",
+      "explanation": "У реченні-пригощанні потрібне some, а не any."
+    },
+    {
+      "wrong": "There is few water.",
+      "right": "There is little water.",
+      "explanation": "Water необчислюване: little/a little, а few лише з обчислюваними."
+    }
+  ],
+  "related": [
+    "nouns_plural_countable",
+    "there_is_there_are",
+    "articles_basics",
+    "question_words"
+  ]
+}

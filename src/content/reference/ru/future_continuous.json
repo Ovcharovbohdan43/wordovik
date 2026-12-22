@@ -1,0 +1,177 @@
+{
+  "localName": "Будущее длительное время",
+  "summary": "Future Continuous показывает, что действие будет происходить (будет в процессе) в определённый момент или период в будущем. Мы как бы смотрим на будущее и видим человека в середине действия. Также это время используют для вежливых вопросов о чужих планах и для действий, которые произойдут сами собой, по обычному ходу событий.",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + will be + V-ing",
+      "example": {
+        "en": "This time tomorrow I will be flying to London.",
+        "translation": "Завтра в это время я буду лететь в Лондон."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + will not (won't) be + V-ing",
+      "example": {
+        "en": "She won't be working tomorrow, so you can call her.",
+        "translation": "Завтра она не будет работать, так что можешь ей позвонить."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Will + S + be + V-ing?",
+      "example": {
+        "en": "Will you be using the car tonight?",
+        "translation": "Ты будешь пользоваться машиной сегодня вечером?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "this time tomorrow",
+      "translation": "завтра в это время"
+    },
+    {
+      "en": "this time next week",
+      "translation": "на следующей неделе в это время"
+    },
+    {
+      "en": "at 5 o'clock tomorrow",
+      "translation": "завтра в 5 часов"
+    },
+    {
+      "en": "all day tomorrow",
+      "translation": "весь завтрашний день"
+    },
+    {
+      "en": "all evening",
+      "translation": "весь вечер"
+    },
+    {
+      "en": "from 6 to 8 tomorrow",
+      "translation": "завтра с 6 до 8"
+    },
+    {
+      "en": "when you arrive",
+      "translation": "когда ты приедешь"
+    },
+    {
+      "en": "tomorrow at noon",
+      "translation": "завтра в полдень"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Действие в процессе в конкретный момент будущего",
+      "description": "Называем точное время в будущем и говорим, что в этот момент действие будет идти.",
+      "examples": [
+        {
+          "en": "At 10 a.m. tomorrow I'll be sitting in a meeting.",
+          "translation": "Завтра в 10 утра я буду сидеть на совещании."
+        },
+        {
+          "en": "This time next week we'll be lying on the beach.",
+          "translation": "Через неделю в это время мы будем лежать на пляже."
+        }
+      ]
+    },
+    {
+      "title": "Фон для другого будущего действия",
+      "description": "Длительное действие уже будет идти, когда произойдёт другое, короткое действие. Короткое действие после when ставится в Present Simple.",
+      "examples": [
+        {
+          "en": "When you arrive, I'll be cooking dinner.",
+          "translation": "Когда ты приедешь, я буду готовить ужин."
+        },
+        {
+          "en": "I'll be waiting for you when you get off the train.",
+          "translation": "Я буду ждать тебя, когда ты выйдешь из поезда."
+        }
+      ]
+    },
+    {
+      "title": "Действие, которое продлится весь период",
+      "description": "Подчёркиваем, что действие займёт весь отрезок времени в будущем.",
+      "examples": [
+        {
+          "en": "I'll be working all day tomorrow.",
+          "translation": "Завтра я буду работать весь день."
+        },
+        {
+          "en": "They'll be travelling around Europe all summer.",
+          "translation": "Всё лето они будут путешествовать по Европе."
+        }
+      ]
+    },
+    {
+      "title": "Вежливый вопрос о планах",
+      "description": "Так мягко узнают о планах человека, не давя на него и не делая прямой просьбы.",
+      "examples": [
+        {
+          "en": "Will you be staying for dinner?",
+          "translation": "Вы останетесь на ужин?"
+        },
+        {
+          "en": "Will you be using the printer this afternoon?",
+          "translation": "Вы будете пользоваться принтером сегодня днём?"
+        }
+      ]
+    },
+    {
+      "title": "Действие, которое произойдёт само собой",
+      "description": "Действие запланировано или случится по обычному ходу событий, без особого решения говорящего.",
+      "examples": [
+        {
+          "en": "I'll be seeing Tom at work tomorrow, so I can give him the message.",
+          "translation": "Я завтра всё равно увижу Тома на работе, так что могу передать ему сообщение."
+        },
+        {
+          "en": "We will shortly be landing at Heathrow.",
+          "translation": "Вскоре мы совершим посадку в аэропорту Хитроу."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Tomorrow at 5 I will work.",
+      "right": "Tomorrow at 5 I will be working.",
+      "explanation": "По-русски «буду работать» звучит одинаково и для факта, и для процесса. Если речь о процессе в конкретный момент будущего, нужен Future Continuous, а не Future Simple."
+    },
+    {
+      "wrong": "I will working at 8 tonight.",
+      "right": "I will be working at 8 tonight.",
+      "explanation": "В русском «буду работать» только один вспомогательный глагол, поэтому be часто теряют. В английском нужны оба: will и be."
+    },
+    {
+      "wrong": "When you will come, I will be sleeping.",
+      "right": "When you come, I will be sleeping.",
+      "explanation": "В русском после «когда» ставим будущее время («когда придёшь»). В английском после when, if, as soon as в значении будущего используется Present Simple."
+    },
+    {
+      "wrong": "Will be you working tomorrow?",
+      "right": "Will you be working tomorrow?",
+      "explanation": "В вопросе вперёд выносится только will, а be остаётся после подлежащего."
+    },
+    {
+      "wrong": "This time tomorrow I will be knowing the results.",
+      "right": "By this time tomorrow I will know the results.",
+      "explanation": "Глаголы состояния (know, want, like, believe) обычно не используются в длительных временах, даже если по-русски хочется сказать «буду знать»."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "future_simple",
+      "explanation": "Future Simple сообщает факт, решение или обещание в будущем (I will call you). Future Continuous показывает процесс в определённый момент будущего (At 8 I will be calling clients)."
+    },
+    {
+      "tenseId": "future_perfect",
+      "explanation": "Future Perfect говорит, что действие будет уже завершено к моменту в будущем (By 6 I will have finished). Future Continuous говорит, что действие в этот момент ещё будет идти (At 6 I will be working)."
+    },
+    {
+      "tenseId": "present_continuous",
+      "explanation": "Present Continuous тоже может говорить о будущем, но о личной договорённости (I'm meeting Anna tomorrow). Future Continuous подчёркивает процесс в момент будущего или то, что действие случится само собой."
+    }
+  ]
+}

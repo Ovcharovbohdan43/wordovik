@@ -1,0 +1,393 @@
+{
+  "localName": "Умовний спосіб (Subjunctive)",
+  "summary": "Subjunctive у сучасній англійській потрібен, щоб висловити вимогу, рекомендацію, необхідність або нереальну умову. Найчастіше він трапляється в офіційному, діловому та академічному мовленні, а також у кількох сталих фразах. Форма проста: гола основа дієслова (be, go, have) без закінчення -s і без do, а для нереальності вживається were.",
+  "sections": [
+    {
+      "heading": "Що таке subjunctive і який він має вигляд",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В англійській немає окремого набору закінчень для умовного способу. Present subjunctive збігається з **base form** (інфінітивом без to) для всіх осіб, а past subjunctive зводиться до однієї форми **were**."
+        },
+        {
+          "type": "table",
+          "caption": "Дійсний спосіб і subjunctive: у чому різниця",
+          "headers": [
+            "Indicative (звичайна форма)",
+            "Subjunctive",
+            "Що змінилося"
+          ],
+          "rows": [
+            [
+              "he goes",
+              "(that) he go",
+              "немає закінчення -s"
+            ],
+            [
+              "she is",
+              "(that) she be",
+              "be замість is/am/are"
+            ],
+            [
+              "he doesn't smoke",
+              "(that) he not smoke",
+              "not без do"
+            ],
+            [
+              "I was",
+              "(if) I were",
+              "were для всіх осіб"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Subjunctive не залежить від часу головного речення: She **insists** that he **be** present і She **insisted** that he **be** present. Узгодження часів тут немає."
+        }
+      ]
+    },
+    {
+      "heading": "Mandative subjunctive: вимоги та рекомендації",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після дієслів і прикметників зі значенням вимоги, поради, необхідності в підрядному реченні з **that** вживається гола основа дієслова. Це відповідник українського «щоб він був / прийшов»."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Після дієслова",
+              "formula": "S + suggest/recommend/insist/demand + (that) + S + V",
+              "exampleEn": "The board recommended that the CEO resign.",
+              "exampleTranslation": "Рада директорів рекомендувала генеральному директорові піти у відставку."
+            },
+            {
+              "label": "Після прикметника",
+              "formula": "It is vital/essential/important + that + S + V",
+              "exampleEn": "It is essential that every applicant submit a full CV.",
+              "exampleTranslation": "Украй важливо, щоб кожен кандидат подав повне резюме."
+            },
+            {
+              "label": "Після іменника",
+              "formula": "S + make a request/proposal + that + S + V",
+              "exampleEn": "They rejected the proposal that the meeting be postponed.",
+              "exampleTranslation": "Вони відхилили пропозицію перенести зустріч."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Слова, після яких зазвичай вживається subjunctive",
+          "headers": [
+            "Тип",
+            "Приклади"
+          ],
+          "rows": [
+            [
+              "Дієслова",
+              "suggest, recommend, insist, demand, propose, request, require, urge, ask, advise, order"
+            ],
+            [
+              "Прикметники",
+              "vital, essential, crucial, imperative, important, necessary, advisable, desirable"
+            ],
+            [
+              "Іменники",
+              "suggestion, recommendation, demand, insistence, requirement, proposal"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The doctor suggested that she take a few days off.",
+              "translation": "Лікар порадив їй узяти кілька вихідних."
+            },
+            {
+              "en": "We insist that he be informed immediately.",
+              "translation": "Ми наполягаємо, щоб його негайно повідомили."
+            },
+            {
+              "en": "It is imperative that the data remain confidential.",
+              "translation": "Необхідно, щоб дані залишалися конфіденційними."
+            },
+            {
+              "en": "The union demanded that wages be raised by ten percent.",
+              "translation": "Профспілка вимагала підвищити зарплату на десять відсотків."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Заперечення і пасив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У запереченні **not** ставиться безпосередньо перед дієсловом, допоміжне do не потрібне. У пасиві вживається **be + V3** для всіх осіб."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Заперечення",
+              "formula": "... that + S + not + V",
+              "exampleEn": "I recommend that you not sign the contract yet.",
+              "exampleTranslation": "Раджу вам поки що не підписувати договір."
+            },
+            {
+              "label": "Пасив",
+              "formula": "... that + S + be + V3",
+              "exampleEn": "The committee requested that the report be revised.",
+              "exampleTranslation": "Комітет попросив доопрацювати звіт."
+            },
+            {
+              "label": "Заперечення в пасиві",
+              "formula": "... that + S + not + be + V3",
+              "exampleEn": "It is vital that the patient not be moved.",
+              "exampleTranslation": "Украй важливо не переміщати пацієнта."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Конструкція that he **not go** здається дивною, але вона цілком граматична. Форми that he doesn't go або that he don't go у цій моделі вважаються помилкою в офіційному стилі."
+        }
+      ]
+    },
+    {
+      "heading": "Британська альтернатива: should і дійсний спосіб",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В американській англійській subjunctive звучить нейтрально і трапляється навіть у розмові. У британській він характерний для офіційного стилю, а в звичайному мовленні його часто замінюють на **should + V** або на звичайний дійсний спосіб."
+        },
+        {
+          "type": "transform",
+          "title": "Три варіанти однієї вимоги",
+          "items": [
+            {
+              "from": "They insisted that he be present.",
+              "to": "They insisted that he should be present.",
+              "note": "британський варіант зі should, нейтрально-офіційний"
+            },
+            {
+              "from": "It is important that she arrive on time.",
+              "to": "It is important that she arrives on time.",
+              "note": "дійсний спосіб, розмовна британська"
+            },
+            {
+              "from": "I suggest that he not call her.",
+              "to": "I suggest that he shouldn't call her.",
+              "note": "should усуває незвичність заперечення"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Яку форму обрати після suggest, insist тощо?",
+          "steps": [
+            {
+              "condition": "Офіційний або академічний текст, американська англійська",
+              "result": "subjunctive: that + S + V",
+              "exampleEn": "We recommend that the policy be reviewed."
+            },
+            {
+              "condition": "Британський текст, нейтральний стиль",
+              "result": "should + V",
+              "exampleEn": "We recommend that the policy should be reviewed."
+            },
+            {
+              "condition": "Розмовне британське мовлення",
+              "result": "indicative",
+              "exampleEn": "I suggest he talks to his boss."
+            },
+            {
+              "condition": "Ви стверджуєте факт, а не висуваєте вимогу",
+              "result": "ordinary indicative",
+              "exampleEn": "The evidence suggests that he was lying."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Порівняйте: She **insisted** that he **was** innocent (вона стверджувала, що він невинний: факт) і She **insisted** that he **be** examined (вона вимагала, щоб його оглянули: вимога). Дієслово одне, а зміст різний."
+        }
+      ]
+    },
+    {
+      "heading": "Were-subjunctive: нереальні ситуації",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Past subjunctive зберігся лише в дієслова be: **were** для всіх осіб. Він виражає нереальність після if, as if, as though, wish, if only та в офіційній інверсії."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Нереальна умова",
+              "formula": "If + S + were ..., S + would + V",
+              "exampleEn": "If I were in your position, I would decline the offer.",
+              "exampleTranslation": "На вашому місці я б відмовився від пропозиції."
+            },
+            {
+              "label": "Порівняння",
+              "formula": "S + V + as if / as though + S + were ...",
+              "exampleEn": "He talks as if he were an expert on everything.",
+              "exampleTranslation": "Він говорить так, ніби знається на всьому."
+            },
+            {
+              "label": "Бажання",
+              "formula": "S + wish / If only + S + were ...",
+              "exampleEn": "I wish it were that simple.",
+              "exampleTranslation": "Хотілося б, щоб усе було так просто."
+            },
+            {
+              "label": "Інверсія без if",
+              "formula": "Were + S + to V / Were it not for + N",
+              "exampleEn": "Were it not for her support, the project would have failed.",
+              "exampleTranslation": "Якби не її підтримка, проєкт би провалився."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "У розмовному мовленні замість were часто кажуть **was**: If I was you... Це нормально в неофіційному спілкуванні, але в есе, діловому листі та на іспитах обирайте **were**. Лише were можливе в інверсії та у фразі If I were you як сталій пораді."
+        }
+      ]
+    },
+    {
+      "heading": "Сталі фрази з subjunctive",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Деякі давні форми subjunctive застигли в ідіомах. Їх не треба аналізувати, їх треба впізнавати й уживати як ціле."
+        },
+        {
+          "type": "table",
+          "caption": "Поширені застиглі вирази",
+          "headers": [
+            "Вираз",
+            "Значення",
+            "Регістр"
+          ],
+          "rows": [
+            [
+              "God save the King / the Queen",
+              "Боже, храни короля / королеву",
+              "офіційний, гімн"
+            ],
+            [
+              "So be it.",
+              "Хай буде так. Ну то й нехай.",
+              "книжний, іронічний"
+            ],
+            [
+              "Long live the King!",
+              "Хай живе король!",
+              "урочистий"
+            ],
+            [
+              "Heaven forbid / God forbid",
+              "Не дай Боже",
+              "нейтральний"
+            ],
+            [
+              "Be that as it may",
+              "Хай там як",
+              "офіційний"
+            ],
+            [
+              "Come what may",
+              "Будь що буде",
+              "книжний"
+            ],
+            [
+              "Suffice it to say",
+              "Досить сказати",
+              "офіційний, академічний"
+            ],
+            [
+              "as it were",
+              "так би мовити",
+              "нейтрально-книжний"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Be that as it may, the deadline cannot be extended.",
+              "translation": "Хай там як, термін продовжити не можна."
+            },
+            {
+              "en": "Suffice it to say, the negotiations did not go well.",
+              "translation": "Досить сказати, що переговори пройшли невдало."
+            },
+            {
+              "en": "If they want to leave, so be it.",
+              "translation": "Якщо вони хочуть піти, нехай ідуть."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Простий орієнтир: якщо українською хочеться сказати «щоб він був / зробив» після слів вимоги або «ніби він був», в англійській, найімовірніше, потрібен subjunctive."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The manager suggested him to rewrite the report.",
+      "right": "The manager suggested that he rewrite the report.",
+      "explanation": "Під впливом українського «запропонував йому переписати» додають додаток + to. Після suggest така модель неможлива: потрібне that-clause (або suggested rewriting)."
+    },
+    {
+      "wrong": "They demanded him to apologise publicly.",
+      "right": "They demanded that he apologise publicly.",
+      "explanation": "Demand не вживається з моделлю додаток + to-інфінітив. Вимога до людини виражається через that + subjunctive."
+    },
+    {
+      "wrong": "It is essential that she doesn't miss the deadline.",
+      "right": "It is essential that she not miss the deadline.",
+      "explanation": "В офіційному subjunctive заперечення будується без do: not + base form. У британському мовленні можливо також that she shouldn't miss."
+    },
+    {
+      "wrong": "The committee insisted that the rules are followed.",
+      "right": "The committee insisted that the rules be followed.",
+      "explanation": "З are речення звучить як твердження факту («наполягав, що правил дотримуються»). Для вимоги потрібне be."
+    },
+    {
+      "wrong": "I recommend that he should to consult a lawyer.",
+      "right": "I recommend that he consult a lawyer. / I recommend that he should consult a lawyer.",
+      "explanation": "Після модального should частка to не ставиться. Або should + V, або чистий subjunctive."
+    },
+    {
+      "wrong": "Was I in charge, I would change the policy.",
+      "right": "Were I in charge, I would change the policy.",
+      "explanation": "В умовній інверсії можлива лише форма were, навіть з I та he/she/it."
+    }
+  ],
+  "related": [
+    "wish_if_only",
+    "second_conditional",
+    "conditionals_without_if",
+    "registers"
+  ]
+}

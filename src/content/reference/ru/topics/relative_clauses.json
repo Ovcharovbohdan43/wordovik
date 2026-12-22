@@ -1,0 +1,306 @@
+{
+  "localName": "Относительные придаточные (Relative clauses)",
+  "summary": "Relative clauses помогают уточнить, о ком или о чём идёт речь, не начиная новое предложение: the man **who lives next door**, the book **that I bought**. В русском языке для этого служат слова «который», «где», «чей», а в английском нужно выбрать правильное слово: who, which, that, where, whose или when.",
+  "sections": [
+    {
+      "heading": "Что такое relative clause",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Relative clause (относительное придаточное) стоит сразу после существительного и объясняет, какого именно человека или предмет мы имеем в виду. Оно начинается с **relative pronoun**: who, which, that и других."
+        },
+        {
+          "type": "transform",
+          "title": "Два предложения в одно",
+          "items": [
+            {
+              "from": "I have a friend. She speaks four languages.",
+              "to": "I have a friend who speaks four languages.",
+              "note": "she заменяется на who"
+            },
+            {
+              "from": "This is the phone. I bought it yesterday.",
+              "to": "This is the phone that I bought yesterday.",
+              "note": "it заменяется на that и исчезает из конца"
+            },
+            {
+              "from": "That's the café. We met there.",
+              "to": "That's the café where we met.",
+              "note": "there заменяется на where"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Какое слово выбрать",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Основные relative pronouns",
+          "headers": [
+            "Слово",
+            "Для чего",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "who",
+              "люди",
+              "the woman who called you"
+            ],
+            [
+              "which",
+              "предметы, животные",
+              "the car which broke down"
+            ],
+            [
+              "that",
+              "люди и предметы (в defining clauses)",
+              "the film that won the prize"
+            ],
+            [
+              "where",
+              "места",
+              "the hotel where we stayed"
+            ],
+            [
+              "whose",
+              "принадлежность (чей)",
+              "the boy whose bike was stolen"
+            ],
+            [
+              "when",
+              "время",
+              "the day when we arrived"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Who, which, that, where, whose или when?",
+          "steps": [
+            {
+              "condition": "Речь о человеке",
+              "result": "who (или that)",
+              "exampleEn": "The doctor who helped me was very kind."
+            },
+            {
+              "condition": "Речь о предмете или животном",
+              "result": "which (или that)",
+              "exampleEn": "The dog which bit him belongs to my neighbour."
+            },
+            {
+              "condition": "Значение «чей», «у которого»",
+              "result": "whose",
+              "exampleEn": "I know a girl whose father is a pilot."
+            },
+            {
+              "condition": "Место, где что-то происходит",
+              "result": "where",
+              "exampleEn": "This is the street where I grew up."
+            },
+            {
+              "condition": "Время, когда что-то происходит",
+              "result": "when",
+              "exampleEn": "I remember the summer when we went to Italy."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**That** универсально для людей и предметов в разговорной речи. Если сомневаетесь между who и which в defining clause, that почти всегда подойдёт."
+        }
+      ]
+    },
+    {
+      "heading": "Defining clauses: без запятых",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Defining clause** даёт необходимую информацию: без неё непонятно, о ком речь. Запятые здесь не ставятся, хотя в русском перед «который» запятая обязательна."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "People who exercise regularly usually sleep better.",
+              "translation": "Люди, которые регулярно занимаются спортом, обычно лучше спят."
+            },
+            {
+              "en": "The bus that goes to the airport leaves every 20 minutes.",
+              "translation": "Автобус, который идёт в аэропорт, отходит каждые 20 минут."
+            },
+            {
+              "en": "Do you know anyone whose car we could borrow?",
+              "translation": "Ты знаешь кого-нибудь, у кого можно одолжить машину?"
+            },
+            {
+              "en": "Saturday is the only day when I can relax.",
+              "translation": "Суббота единственный день, когда я могу отдохнуть."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Когда местоимение можно опустить",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если who, which или that является **дополнением** (после него идёт другое подлежащее), его можно опустить. Если оно **подлежащее** (сразу после него идёт глагол), опускать нельзя."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Местоимение = подлежащее (нельзя опустить)",
+              "formula": "noun + who/which/that + V ...",
+              "exampleEn": "The man who lives upstairs is a musician.",
+              "exampleTranslation": "Мужчина, который живёт этажом выше, музыкант."
+            },
+            {
+              "label": "Местоимение = дополнение (можно опустить)",
+              "formula": "noun + (who/which/that) + S + V ...",
+              "exampleEn": "The man (that) I met yesterday is a musician.",
+              "exampleTranslation": "Мужчина, с которым я вчера познакомился, музыкант."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Простая проверка: посмотрите на слово после who/which/that. Если это **I, you, she, my friend** и т.п., местоимение можно убрать. Если это глагол, оставьте его."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Is this the book you were talking about?",
+              "translation": "Это та книга, о которой ты говорил?"
+            },
+            {
+              "en": "Everything she said was true.",
+              "translation": "Всё, что она сказала, было правдой."
+            },
+            {
+              "en": "The pizza we ordered was cold.",
+              "translation": "Пицца, которую мы заказали, была холодной."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Предлог в конце: the city I live in",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В русском предлог стоит перед «который»: город, **в котором** я живу. В разговорном английском предлог обычно уходит **в конец** придаточного, а местоимение часто опускается."
+        },
+        {
+          "type": "table",
+          "caption": "Разговорный и формальный вариант",
+          "headers": [
+            "Разговорный (обычный)",
+            "Формальный"
+          ],
+          "rows": [
+            [
+              "the city (that) I live in",
+              "the city in which I live"
+            ],
+            [
+              "the people I work with",
+              "the people with whom I work"
+            ],
+            [
+              "the job she applied for",
+              "the job for which she applied"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После предлога нельзя использовать that или who: говорят **in which** и **with whom**, но не *in that* и не *with who*. Вместо the city in which можно сказать просто **the city where I live**."
+        }
+      ]
+    },
+    {
+      "heading": "Non-defining clauses: с запятыми (введение)",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Non-defining clause** добавляет лишнюю, необязательную информацию о том, что уже понятно. Оно выделяется **запятыми**, и в нём нельзя использовать that или опускать местоимение."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My mother, who is a teacher, lives in Kyiv.",
+              "translation": "Моя мама, которая работает учителем, живёт в Киеве."
+            },
+            {
+              "en": "We visited Rome, which is my favourite city.",
+              "translation": "Мы побывали в Риме, моём любимом городе."
+            },
+            {
+              "en": "He failed the exam, which surprised everyone.",
+              "translation": "Он провалил экзамен, что всех удивило."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Сравните: My brother **who lives in London** is a doctor (у меня несколько братьев, речь о том, что в Лондоне). My brother**,** who lives in London**,** is a doctor (брат один, Лондон просто дополнительная деталь)."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This is the book which I bought it yesterday.",
+      "right": "This is the book which I bought yesterday.",
+      "explanation": "Which уже заменяет it. Повторять местоимение нельзя, хотя в русском «которую я купил её» звучит так же неправильно, ошибка частая на письме."
+    },
+    {
+      "wrong": "The man which called you is my boss.",
+      "right": "The man who called you is my boss.",
+      "explanation": "Русское «который» подходит и для людей, и для предметов, а в английском для людей нужно who (или that), не which."
+    },
+    {
+      "wrong": "The city in that I live is very old.",
+      "right": "The city I live in is very old.",
+      "explanation": "Калька с «в котором». После предлога that невозможно; естественнее перенести предлог в конец или сказать where I live."
+    },
+    {
+      "wrong": "The film, that we watched, was boring.",
+      "right": "The film that we watched was boring.",
+      "explanation": "В русском перед «который» всегда запятая, в английском defining clause запятыми не выделяется. А в non-defining clause нельзя использовать that."
+    },
+    {
+      "wrong": "My sister, that lives in Lviv, is a nurse.",
+      "right": "My sister, who lives in Lviv, is a nurse.",
+      "explanation": "В non-defining clause (с запятыми) that не используется: только who или which."
+    },
+    {
+      "wrong": "I know a girl which father is a pilot.",
+      "right": "I know a girl whose father is a pilot.",
+      "explanation": "Значение «у которой», «чей» передаётся словом whose, а не which или who."
+    }
+  ],
+  "related": [
+    "pronouns",
+    "question_words",
+    "participle_clauses",
+    "prepositions_place_time"
+  ]
+}

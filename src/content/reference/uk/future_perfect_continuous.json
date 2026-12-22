@@ -1,0 +1,167 @@
+{
+  "localName": "Майбутній доконаний тривалий час",
+  "summary": "Future Perfect Continuous показує, що дія почнеться (або вже почалася) раніше певного моменту в майбутньому і на той момент триватиме вже якийсь час. Головне тут: тривалість, тобто «скільки часу» дія триватиме до тієї точки в майбутньому. Цей час доволі рідкісний, його вживають, коли хочуть наголосити на довгому процесі. В українській мові йому зазвичай відповідає майбутній або теперішній час зі словом «вже».",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + will have been + V-ing",
+      "example": {
+        "en": "By 6 p.m., she will have been working for ten hours.",
+        "translation": "До шостої вечора вона працюватиме вже десять годин."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + will not (won't) have been + V-ing",
+      "example": {
+        "en": "By Christmas, they won't have been dating for long.",
+        "translation": "До Різдва вони зустрічатимуться ще зовсім недовго."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Will + S + have been + V-ing?",
+      "example": {
+        "en": "How long will you have been studying English by the end of this year?",
+        "translation": "Скільки часу ти вивчатимеш англійську до кінця цього року?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "by the time",
+      "translation": "на той час, коли"
+    },
+    {
+      "en": "by then",
+      "translation": "на той час"
+    },
+    {
+      "en": "by next year",
+      "translation": "до наступного року"
+    },
+    {
+      "en": "by the end of the month",
+      "translation": "до кінця місяця"
+    },
+    {
+      "en": "by Friday",
+      "translation": "до п'ятниці"
+    },
+    {
+      "en": "by 2030",
+      "translation": "до 2030 року"
+    },
+    {
+      "en": "for two hours",
+      "translation": "(вже) дві години"
+    },
+    {
+      "en": "for a long time",
+      "translation": "(вже) довгий час"
+    },
+    {
+      "en": "how long",
+      "translation": "як довго, скільки часу"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Тривалість дії до моменту в майбутньому",
+      "description": "Кажемо, скільки часу дія триватиме до певної точки в майбутньому. Зазвичай є «by + час» і «for + період».",
+      "examples": [
+        {
+          "en": "By June, I will have been working here for ten years.",
+          "translation": "До червня я працюватиму тут уже десять років."
+        },
+        {
+          "en": "Next month, we will have been living in this city for five years.",
+          "translation": "Наступного місяця буде п'ять років, як ми живемо в цьому місті."
+        }
+      ]
+    },
+    {
+      "title": "Дія, що триває до іншої майбутньої події",
+      "description": "Одна дія триватиме якийсь час, коли станеться інша. Після «by the time» і «when» ставимо Present Simple, а не will.",
+      "examples": [
+        {
+          "en": "By the time you arrive, I will have been waiting for an hour.",
+          "translation": "Поки ти приїдеш, я чекатиму вже годину."
+        },
+        {
+          "en": "When he retires, he will have been teaching for forty years.",
+          "translation": "Коли він вийде на пенсію, він викладатиме вже сорок років."
+        }
+      ]
+    },
+    {
+      "title": "Причина стану в майбутньому",
+      "description": "Пояснюємо, чому в майбутньому хтось буде втомленим, голодним тощо: бо довго щось робив до цього моменту.",
+      "examples": [
+        {
+          "en": "She will be exhausted tonight because she will have been driving all day.",
+          "translation": "Увечері вона буде знесилена, адже весь день буде за кермом."
+        },
+        {
+          "en": "The kids will be hungry, they will have been playing outside for hours.",
+          "translation": "Діти будуть голодні, адже кілька годин гратимуться надворі."
+        }
+      ]
+    },
+    {
+      "title": "Припущення про те, що, ймовірно, відбувалося",
+      "description": "Іноді (особливо в британській англійській) так висловлюють упевнене припущення про дію, яка, найімовірніше, тривала до теперішнього моменту.",
+      "examples": [
+        {
+          "en": "Don't call him now, he will have been working all night.",
+          "translation": "Не телефонуй йому зараз, він, мабуть, працював усю ніч."
+        },
+        {
+          "en": "You look tired. You'll have been studying for hours.",
+          "translation": "Ти маєш утомлений вигляд. Мабуть, ти навчався кілька годин."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "By the time he will arrive, we will have been waiting for two hours.",
+      "right": "By the time he arrives, we will have been waiting for two hours.",
+      "explanation": "Українською кажемо «коли він приїде» (майбутній час), але в англійській після by the time, when, before, until майбутнє передається через Present Simple."
+    },
+    {
+      "wrong": "By June, I will be working here for ten years.",
+      "right": "By June, I will have been working here for ten years.",
+      "explanation": "Українське «працюватиму вже десять років» хочеться перекласти через will be working. Але якщо важливо, скільки часу мине до моменту, потрібен Future Perfect Continuous."
+    },
+    {
+      "wrong": "By next year, I will have been knowing her for five years.",
+      "right": "By next year, I will have known her for five years.",
+      "explanation": "Дієслова стану (know, like, own, believe) не вживаються в тривалих часах. З ними беремо Future Perfect."
+    },
+    {
+      "wrong": "She will have working here for a year.",
+      "right": "She will have been working here for a year.",
+      "explanation": "У формулі обов'язково є been. В українській мові немає таких допоміжних дієслів, тому їх легко пропустити."
+    },
+    {
+      "wrong": "By May, we will have been studying English during three years.",
+      "right": "By May, we will have been studying English for three years.",
+      "explanation": "Українське «протягом трьох років» або «вже три роки» перекладається через for, а не during. During вживається з подією: during the lesson."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "future_perfect",
+      "explanation": "Future Perfect (will have done) наголошує на результаті: що буде зроблено до моменту. Future Perfect Continuous наголошує на процесі та його тривалості. By May, I will have written the book (книжка буде готова). By May, I will have been writing the book for a year (пишу вже рік)."
+    },
+    {
+      "tenseId": "future_continuous",
+      "explanation": "Future Continuous (will be doing) показує, що дія відбуватиметься в певний момент у майбутньому, без зазначення, скільки вона вже триває. At 8 p.m., I will be working. Якщо додаємо «вже стільки-то часу», потрібен Future Perfect Continuous: By 8 p.m., I will have been working for twelve hours."
+    },
+    {
+      "tenseId": "present_perfect_continuous",
+      "explanation": "Present Perfect Continuous рахує тривалість до теперішнього моменту: I have been working here for five years (зараз). Future Perfect Continuous рахує її до моменту в майбутньому: By June, I will have been working here for six years."
+    }
+  ]
+}

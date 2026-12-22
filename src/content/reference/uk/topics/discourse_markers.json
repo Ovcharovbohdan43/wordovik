@@ -1,0 +1,352 @@
+{
+  "localName": "Сполучні слова та просунуті способи зв'язку в тексті",
+  "summary": "Сполучні слова (discourse markers, linkers) показують логіку тексту: допуст, причину, наслідок, мету і спосіб. На рівні C1 важливо не лише знати їхнє значення, а й розуміти, що йде після кожного (підрядне речення, іменник чи -ing), як їх відокремлювати комами і в якому регістрі вони доречні.",
+  "sections": [
+    {
+      "heading": "Головне правило: три граматичні типи зв'язок",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Майже всі помилки зі зв'язками виникають через те, що їх плутають за граматичним типом. **Сполучник** вводить підрядне речення (S + V), **прийменник** вимагає іменника або -ing, а **прислівник** пов'язує два окремі речення і не може з'єднати їх без крапки чи крапки з комою."
+        },
+        {
+          "type": "table",
+          "caption": "Що йде після зв'язки",
+          "headers": [
+            "Тип",
+            "Зв'язки",
+            "Що після",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "Сполучник (conjunction)",
+              "although, even though, since, inasmuch as, whereby",
+              "підрядне речення: S + V",
+              "Although the data were limited, the trend was clear."
+            ],
+            [
+              "Прийменник (preposition)",
+              "notwithstanding, owing to, despite, in spite of",
+              "noun / -ing / the fact that",
+              "Owing to heavy rain, the match was cancelled."
+            ],
+            [
+              "Прислівник (adverb)",
+              "nevertheless, thus, hence, consequently",
+              "нове речення (після . або ;)",
+              "The plan was risky; nevertheless, it worked."
+            ],
+            [
+              "Особливі випадки",
+              "albeit, so as to",
+              "albeit + прикметник/прислівник/фраза; so as to + V",
+              "The economy grew, albeit slowly."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Перевірка: якщо після зв'язки можна поставити повне речення з підметом і присудком, це сполучник. Якщо лише іменник, це прийменник. Якщо зв'язка спокійно переїжджає в середину чи кінець речення, це прислівник."
+        }
+      ]
+    },
+    {
+      "heading": "Допуст: although, even though, albeit, notwithstanding, nevertheless",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Сполучник + підрядне речення",
+              "formula": "Although / Even though + S + V, S + V",
+              "exampleEn": "Even though the evidence was overwhelming, the jury hesitated.",
+              "exampleTranslation": "Хоча докази були незаперечними, присяжні вагалися."
+            },
+            {
+              "label": "Albeit + слово або фраза (без дієслова)",
+              "formula": "S + V, albeit + adj / adv / noun phrase",
+              "exampleEn": "The reform brought a significant, albeit temporary, improvement.",
+              "exampleTranslation": "Реформа принесла помітне, хоч і тимчасове, покращення."
+            },
+            {
+              "label": "Notwithstanding + іменник",
+              "formula": "Notwithstanding + noun, S + V  |  noun + notwithstanding",
+              "exampleEn": "Notwithstanding the lack of funding, the project was completed on time.",
+              "exampleTranslation": "Попри брак фінансування, проєкт завершили вчасно."
+            },
+            {
+              "label": "Прислівник між реченнями",
+              "formula": "S + V. / ; Nevertheless, S + V",
+              "exampleEn": "The task seemed impossible. Nevertheless, the team succeeded.",
+              "exampleTranslation": "Завдання здавалося нездійсненним. Проте команда впоралася."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Even though** сильніше, ніж although: підкреслює, що факт реальний і дивовижно суперечить результату. **Notwithstanding** може стояти й після іменника: These objections notwithstanding, the bill was passed. Це дуже офіційний, юридичний стиль."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В українській звично «хоча..., але...». В англійській although і but в одному реченні не поєднуються: оберіть щось одне. Натомість можна although ..., ... still: Although he apologised, she was still angry."
+        }
+      ]
+    },
+    {
+      "heading": "Причина: since, inasmuch as, owing to",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Since: відома причина",
+              "formula": "Since + S + V, S + V",
+              "exampleEn": "Since the deadline has passed, we cannot accept your application.",
+              "exampleTranslation": "Оскільки термін минув, ми не можемо прийняти вашу заявку."
+            },
+            {
+              "label": "Inasmuch as: «оскільки, тією мірою, якою»",
+              "formula": "S + V + inasmuch as + S + V",
+              "exampleEn": "The findings are important inasmuch as they challenge earlier assumptions.",
+              "exampleTranslation": "Результати важливі остільки, оскільки вони ставлять під сумнів попередні припущення."
+            },
+            {
+              "label": "Owing to + іменник",
+              "formula": "Owing to + noun / the fact that + S + V",
+              "exampleEn": "Owing to a technical fault, the flight was delayed by three hours.",
+              "exampleTranslation": "Через технічну несправність рейс затримали на три години."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Since** зазвичай вводить причину, яку читач уже знає або легко сприйме; тому часто стоїть на початку. **Inasmuch as** звучить книжно і трапляється в академічних і юридичних текстах. **Owing to** і **due to** близькі, але due to за традицією ставлять після be: The delay was due to fog. Owing to частіше відкриває речення."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Після owing to не можна ставити підрядне речення безпосередньо. Не owing to it rained, а owing to the rain або owing to the fact that it rained."
+        }
+      ]
+    },
+    {
+      "heading": "Наслідок: thus, hence, consequently",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Consequently: нове речення",
+              "formula": "S + V. Consequently, S + V",
+              "exampleEn": "Interest rates rose. Consequently, many firms postponed investment.",
+              "exampleTranslation": "Процентні ставки зросли. Унаслідок цього багато компаній відклали інвестиції."
+            },
+            {
+              "label": "Thus + -ing: результат тієї самої дії",
+              "formula": "S + V, thus + V-ing",
+              "exampleEn": "The company cut its prices, thus attracting new customers.",
+              "exampleTranslation": "Компанія знизила ціни, тим самим залучивши нових клієнтів."
+            },
+            {
+              "label": "Hence + іменник (без дієслова)",
+              "formula": "S + V; hence + noun",
+              "exampleEn": "The drug is cheap and effective; hence its popularity.",
+              "exampleTranslation": "Ліки дешеві й ефективні, звідси і їхня популярність."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Thus** також означає «отже, таким чином, так»: Thus, the hypothesis was confirmed. **Hence** без дієслова після себе дуже характерне для академічного стилю, за змістом це «звідси». З повним реченням після hence частіше обирають therefore або consequently."
+        }
+      ]
+    },
+    {
+      "heading": "Мета і спосіб: so as to, whereby",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Мета",
+              "formula": "S + V + so as to + V",
+              "exampleEn": "We left early so as to avoid the rush-hour traffic.",
+              "exampleTranslation": "Ми виїхали раніше, щоб не потрапити в годину пік."
+            },
+            {
+              "label": "Заперечна мета",
+              "formula": "S + V + so as not to + V",
+              "exampleEn": "She spoke quietly so as not to wake the baby.",
+              "exampleTranslation": "Вона говорила тихо, щоб не розбудити дитину."
+            },
+            {
+              "label": "Спосіб, механізм",
+              "formula": "noun + whereby + S + V",
+              "exampleEn": "The firm introduced a scheme whereby employees can buy shares at a discount.",
+              "exampleTranslation": "Фірма запровадила систему, за якою працівники можуть купувати акції зі знижкою."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**So as to** і **in order to** майже синоніми, обидва трохи формальніші за просте to. **Whereby** це відносне слово зі значенням «за допомогою якого, за яким»; воно стоїть після іменників на кшталт system, process, agreement, arrangement, mechanism."
+        }
+      ]
+    },
+    {
+      "heading": "Пунктуація та перебудова речень",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Який розділовий знак ставити?",
+          "steps": [
+            {
+              "condition": "Прислівник-зв'язка (however, nevertheless, consequently) з'єднує два повні речення",
+              "result": "крапка або крапка з комою перед ним, кома після",
+              "exampleEn": "Costs rose; consequently, profits fell."
+            },
+            {
+              "condition": "Сполучник (although, since) на початку речення",
+              "result": "кома після підрядного речення",
+              "exampleEn": "Although it was late, she kept working."
+            },
+            {
+              "condition": "Сполучник у середині речення",
+              "result": "зазвичай без коми (although іноді з комою)",
+              "exampleEn": "She kept working even though it was late."
+            },
+            {
+              "condition": "Albeit, thus + -ing після головного речення",
+              "result": "кома перед зв'язкою",
+              "exampleEn": "Sales improved, albeit modestly."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Одна думка, різні зв'язки",
+          "items": [
+            {
+              "from": "Although he was ill, he gave the lecture.",
+              "to": "Notwithstanding his illness, he gave the lecture.",
+              "note": "сполучник + підрядне речення перетворилися на прийменник + іменник"
+            },
+            {
+              "from": "The bridge closed because the weather was bad.",
+              "to": "Owing to bad weather, the bridge was closed.",
+              "note": "причину виражено іменниковою групою"
+            },
+            {
+              "from": "Prices fell, so sales increased.",
+              "to": "Prices fell; consequently, sales increased.",
+              "note": "розмовне so замінено формальним прислівником, потрібна крапка з комою"
+            },
+            {
+              "from": "He is very experienced, and that is why he was promoted.",
+              "to": "He is very experienced; hence his promotion.",
+              "note": "hence + іменник замість цілого речення"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Регістр: що де доречно",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Від розмовного до офіційного",
+          "headers": [
+            "Значення",
+            "Розмовний / нейтральний",
+            "Формальний",
+            "Дуже офіційний / академічний"
+          ],
+          "rows": [
+            [
+              "Допуст",
+              "but, though (у кінці)",
+              "although, even though, nevertheless",
+              "albeit, notwithstanding"
+            ],
+            [
+              "Причина",
+              "because, cos",
+              "since, owing to, due to",
+              "inasmuch as"
+            ],
+            [
+              "Наслідок",
+              "so",
+              "therefore, consequently",
+              "thus, hence"
+            ],
+            [
+              "Мета",
+              "to",
+              "in order to, so as to",
+              "with a view to + -ing"
+            ],
+            [
+              "Спосіб",
+              "how, by which",
+              "through which",
+              "whereby"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Не перевантажуйте текст: одна-дві формальні зв'язки на абзац звучать переконливо, а hence, thus і notwithstanding поспіль роблять есе важким. У листі колезі доречніші so і though, у науковій статті thus і hence."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Although the hotel was expensive, but we stayed there.",
+      "right": "Although the hotel was expensive, we stayed there.",
+      "explanation": "Калька з «хоча..., але...». В англійській although і but не вживаються разом в одному реченні."
+    },
+    {
+      "wrong": "The results were disappointing, nevertheless we continued.",
+      "right": "The results were disappointing; nevertheless, we continued.",
+      "explanation": "Nevertheless це прислівник, а не сполучник, тому однієї коми між двома реченнями недостатньо. Потрібна крапка або крапка з комою."
+    },
+    {
+      "wrong": "Owing to the train was late, I missed the meeting.",
+      "right": "Owing to the late train, I missed the meeting.",
+      "explanation": "Owing to це прийменник, як українське «через»: після нього іменник або the fact that + підрядне речення."
+    },
+    {
+      "wrong": "The method worked, albeit it was slow.",
+      "right": "The method worked, albeit slowly.",
+      "explanation": "Albeit зазвичай не вводить повне підрядне речення: після нього прикметник, прислівник або коротка фраза. Для підрядного речення вживайте although."
+    },
+    {
+      "wrong": "I took notes so as to not forget anything.",
+      "right": "I took notes so as not to forget anything.",
+      "explanation": "Заперечення not ставиться перед to: so as not to, in order not to."
+    },
+    {
+      "wrong": "It is a system where with users can exchange data.",
+      "right": "It is a system whereby users can exchange data.",
+      "explanation": "Українське «за допомогою якого» передається одним словом whereby (або by which), а не дослівною конструкцією."
+    }
+  ],
+  "related": [
+    "punctuation_and_syntax",
+    "registers",
+    "relative_clauses",
+    "participle_clauses"
+  ]
+}

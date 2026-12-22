@@ -1,0 +1,352 @@
+{
+  "localName": "Связующие слова и продвинутые способы связи в тексте",
+  "summary": "Связующие слова (discourse markers, linkers) показывают логику текста: уступку, причину, следствие, цель и способ. На уровне C1 важно не только знать их значение, но и понимать, что идёт после каждого (придаточное, существительное или -ing), как их отделять запятыми и в каком регистре они уместны.",
+  "sections": [
+    {
+      "heading": "Главное правило: три грамматических типа связок",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Почти все ошибки со связками происходят из-за того, что их путают по грамматическому типу. **Союз** вводит придаточное (S + V), **предлог** требует существительного или -ing, а **наречие** связывает два отдельных предложения и не может соединить их без точки или точки с запятой."
+        },
+        {
+          "type": "table",
+          "caption": "Что идёт после связки",
+          "headers": [
+            "Тип",
+            "Связки",
+            "Что после",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "Союз (conjunction)",
+              "although, even though, since, inasmuch as, whereby",
+              "придаточное: S + V",
+              "Although the data were limited, the trend was clear."
+            ],
+            [
+              "Предлог (preposition)",
+              "notwithstanding, owing to, despite, in spite of",
+              "noun / -ing / the fact that",
+              "Owing to heavy rain, the match was cancelled."
+            ],
+            [
+              "Наречие (adverb)",
+              "nevertheless, thus, hence, consequently",
+              "новое предложение (после . или ;)",
+              "The plan was risky; nevertheless, it worked."
+            ],
+            [
+              "Особые случаи",
+              "albeit, so as to",
+              "albeit + прилагательное/наречие/фраза; so as to + V",
+              "The economy grew, albeit slowly."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Проверка: если после связки можно поставить полное предложение с подлежащим и глаголом, это союз. Если только существительное, это предлог. Если связка спокойно переезжает в середину или конец предложения, это наречие."
+        }
+      ]
+    },
+    {
+      "heading": "Уступка: although, even though, albeit, notwithstanding, nevertheless",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Союз + придаточное",
+              "formula": "Although / Even though + S + V, S + V",
+              "exampleEn": "Even though the evidence was overwhelming, the jury hesitated.",
+              "exampleTranslation": "Хотя доказательства были неопровержимыми, присяжные колебались."
+            },
+            {
+              "label": "Albeit + слово или фраза (без глагола)",
+              "formula": "S + V, albeit + adj / adv / noun phrase",
+              "exampleEn": "The reform brought a significant, albeit temporary, improvement.",
+              "exampleTranslation": "Реформа принесла заметное, хотя и временное, улучшение."
+            },
+            {
+              "label": "Notwithstanding + существительное",
+              "formula": "Notwithstanding + noun, S + V  |  noun + notwithstanding",
+              "exampleEn": "Notwithstanding the lack of funding, the project was completed on time.",
+              "exampleTranslation": "Несмотря на нехватку финансирования, проект завершили в срок."
+            },
+            {
+              "label": "Наречие между предложениями",
+              "formula": "S + V. / ; Nevertheless, S + V",
+              "exampleEn": "The task seemed impossible. Nevertheless, the team succeeded.",
+              "exampleTranslation": "Задача казалась невыполнимой. Тем не менее команда справилась."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Even though** сильнее, чем although: подчёркивает, что факт реален и удивительно противоречит результату. **Notwithstanding** может стоять и после существительного: These objections notwithstanding, the bill was passed. Это очень официальный, юридический стиль."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В русском привычно «хотя..., но...». В английском although и but в одном предложении не сочетаются: выберите что-то одно. Зато можно although ..., ... still: Although he apologised, she was still angry."
+        }
+      ]
+    },
+    {
+      "heading": "Причина: since, inasmuch as, owing to",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Since: известная причина",
+              "formula": "Since + S + V, S + V",
+              "exampleEn": "Since the deadline has passed, we cannot accept your application.",
+              "exampleTranslation": "Поскольку срок истёк, мы не можем принять вашу заявку."
+            },
+            {
+              "label": "Inasmuch as: «поскольку, в той мере, в какой»",
+              "formula": "S + V + inasmuch as + S + V",
+              "exampleEn": "The findings are important inasmuch as they challenge earlier assumptions.",
+              "exampleTranslation": "Результаты важны постольку, поскольку они ставят под сомнение прежние допущения."
+            },
+            {
+              "label": "Owing to + существительное",
+              "formula": "Owing to + noun / the fact that + S + V",
+              "exampleEn": "Owing to a technical fault, the flight was delayed by three hours.",
+              "exampleTranslation": "Из-за технической неисправности рейс задержали на три часа."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Since** обычно вводит причину, которую читатель уже знает или легко примет; поэтому часто стоит в начале. **Inasmuch as** звучит книжно и встречается в академических и юридических текстах. **Owing to** и **due to** близки, но due to по традиции ставят после be: The delay was due to fog. Owing to чаще открывает предложение."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После owing to нельзя ставить придаточное напрямую. Не owing to it rained, а owing to the rain или owing to the fact that it rained."
+        }
+      ]
+    },
+    {
+      "heading": "Следствие: thus, hence, consequently",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Consequently: новое предложение",
+              "formula": "S + V. Consequently, S + V",
+              "exampleEn": "Interest rates rose. Consequently, many firms postponed investment.",
+              "exampleTranslation": "Процентные ставки выросли. Вследствие этого многие компании отложили инвестиции."
+            },
+            {
+              "label": "Thus + -ing: результат того же действия",
+              "formula": "S + V, thus + V-ing",
+              "exampleEn": "The company cut its prices, thus attracting new customers.",
+              "exampleTranslation": "Компания снизила цены, тем самым привлекая новых клиентов."
+            },
+            {
+              "label": "Hence + существительное (без глагола)",
+              "formula": "S + V; hence + noun",
+              "exampleEn": "The drug is cheap and effective; hence its popularity.",
+              "exampleTranslation": "Лекарство дешёвое и эффективное, отсюда и его популярность."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Thus** также значит «таким образом, так»: Thus, the hypothesis was confirmed. **Hence** без глагола после себя очень характерен для академического стиля, по смыслу это «отсюда». С полным предложением после hence чаще выбирают therefore или consequently."
+        }
+      ]
+    },
+    {
+      "heading": "Цель и способ: so as to, whereby",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Цель",
+              "formula": "S + V + so as to + V",
+              "exampleEn": "We left early so as to avoid the rush-hour traffic.",
+              "exampleTranslation": "Мы выехали пораньше, чтобы не попасть в час пик."
+            },
+            {
+              "label": "Отрицательная цель",
+              "formula": "S + V + so as not to + V",
+              "exampleEn": "She spoke quietly so as not to wake the baby.",
+              "exampleTranslation": "Она говорила тихо, чтобы не разбудить ребёнка."
+            },
+            {
+              "label": "Способ, механизм",
+              "formula": "noun + whereby + S + V",
+              "exampleEn": "The firm introduced a scheme whereby employees can buy shares at a discount.",
+              "exampleTranslation": "Фирма ввела систему, по которой сотрудники могут покупать акции со скидкой."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**So as to** и **in order to** почти синонимы, оба чуть формальнее простого to. **Whereby** это относительное слово со значением «посредством которого, по которому»; оно стоит после существительных вроде system, process, agreement, arrangement, mechanism."
+        }
+      ]
+    },
+    {
+      "heading": "Пунктуация и перестройка предложений",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какой знак ставить?",
+          "steps": [
+            {
+              "condition": "Наречие-связка (however, nevertheless, consequently) соединяет два полных предложения",
+              "result": "точка или точка с запятой перед ним, запятая после",
+              "exampleEn": "Costs rose; consequently, profits fell."
+            },
+            {
+              "condition": "Союз (although, since) в начале предложения",
+              "result": "запятая после придаточного",
+              "exampleEn": "Although it was late, she kept working."
+            },
+            {
+              "condition": "Союз в середине предложения",
+              "result": "обычно без запятой (although иногда с запятой)",
+              "exampleEn": "She kept working even though it was late."
+            },
+            {
+              "condition": "Albeit, thus + -ing после основного предложения",
+              "result": "запятая перед связкой",
+              "exampleEn": "Sales improved, albeit modestly."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "Одна мысль, разные связки",
+          "items": [
+            {
+              "from": "Although he was ill, he gave the lecture.",
+              "to": "Notwithstanding his illness, he gave the lecture.",
+              "note": "союз + придаточное превратился в предлог + существительное"
+            },
+            {
+              "from": "The bridge closed because the weather was bad.",
+              "to": "Owing to bad weather, the bridge was closed.",
+              "note": "причина выражена существительной группой"
+            },
+            {
+              "from": "Prices fell, so sales increased.",
+              "to": "Prices fell; consequently, sales increased.",
+              "note": "разговорное so заменено формальным наречием, нужна точка с запятой"
+            },
+            {
+              "from": "He is very experienced, and that is why he was promoted.",
+              "to": "He is very experienced; hence his promotion.",
+              "note": "hence + существительное вместо целого предложения"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Регистр: что куда уместно",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "От разговорного к официальному",
+          "headers": [
+            "Значение",
+            "Разговорный / нейтральный",
+            "Формальный",
+            "Очень официальный / академический"
+          ],
+          "rows": [
+            [
+              "Уступка",
+              "but, though (в конце)",
+              "although, even though, nevertheless",
+              "albeit, notwithstanding"
+            ],
+            [
+              "Причина",
+              "because, cos",
+              "since, owing to, due to",
+              "inasmuch as"
+            ],
+            [
+              "Следствие",
+              "so",
+              "therefore, consequently",
+              "thus, hence"
+            ],
+            [
+              "Цель",
+              "to",
+              "in order to, so as to",
+              "with a view to + -ing"
+            ],
+            [
+              "Способ",
+              "how, by which",
+              "through which",
+              "whereby"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Не перегружайте текст: одна-две формальные связки на абзац звучат убедительно, а hence, thus и notwithstanding подряд делают эссе тяжеловесным. В письме коллеге уместнее so и though, в научной статье thus и hence."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Although the hotel was expensive, but we stayed there.",
+      "right": "Although the hotel was expensive, we stayed there.",
+      "explanation": "Калька с «хотя..., но...». В английском although и but не используются вместе в одном предложении."
+    },
+    {
+      "wrong": "The results were disappointing, nevertheless we continued.",
+      "right": "The results were disappointing; nevertheless, we continued.",
+      "explanation": "Nevertheless это наречие, а не союз, поэтому одной запятой между двумя предложениями недостаточно. Нужна точка или точка с запятой."
+    },
+    {
+      "wrong": "Owing to the train was late, I missed the meeting.",
+      "right": "Owing to the late train, I missed the meeting.",
+      "explanation": "Owing to это предлог, как русское «из-за»: после него существительное или the fact that + придаточное."
+    },
+    {
+      "wrong": "The method worked, albeit it was slow.",
+      "right": "The method worked, albeit slowly.",
+      "explanation": "Albeit обычно не вводит полное придаточное: после него прилагательное, наречие или короткая фраза. Для придаточного используйте although."
+    },
+    {
+      "wrong": "I took notes so as to not forget anything.",
+      "right": "I took notes so as not to forget anything.",
+      "explanation": "Отрицание not ставится перед to: so as not to, in order not to."
+    },
+    {
+      "wrong": "It is a system where with users can exchange data.",
+      "right": "It is a system whereby users can exchange data.",
+      "explanation": "Русское «посредством которого» передаётся одним словом whereby (или by which), а не дословной конструкцией."
+    }
+  ],
+  "related": [
+    "punctuation_and_syntax",
+    "registers",
+    "relative_clauses",
+    "participle_clauses"
+  ]
+}

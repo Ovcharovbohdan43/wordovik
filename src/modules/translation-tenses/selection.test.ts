@@ -1,0 +1,73 @@
+import type { Db } from "@/lib/db/client";
+import { attempt } from "@/lib/db/schema";
+import { createTestDb, createTestUser } from "../../../tests/helpers/db";
+import { bankItemId, importBank, type BankItem } from "./bank";
+import { pickNextExercise, pickWeighted, tenseWeight } from "./selection";
+
+describe("tenseWeight", () => {
+  it("prefers new and weak tenses", () => {
+    expect(tenseWeight(undefined)).toBe(3);
+    expect(tenseWeight({ tenseId: "x", attempts: 10, correct: 10 })).toBe(1);
+    expect(tenseWeight({ tenseId: "x", attempts: 10, correct: 0 })).toBe(3);
+    expect(tenseWeight({ tenseId: "x", attempts: 2, correct: 2 })).toBe(2);
+  });
+});
+
+describe("pickWeighted", () => {
+  it("picks proportionally to weight", () => {
+    const items = ["a", "b"];
+    const w = (x: string) => (x === "a" ? 1 : 3);
+    expect(pickWeighted(items, w, () => 0.1)).toBe("a");
+    expect(pickWeighted(items, w, () => 0.5)).toBe("b");
+    expect(pickWeighted(items, w, () => 0.999)).toBe("b");
+  });
+});
+
+describe("pickNextExercise", () => {
+  const items: BankItem[] = [
+    { tenseId: "past_simple", level: "A1", ru: "Я пришёл.", uk: "Я прийшов.", accepted: ["I came."] },
+    { tenseId: "past_simple", level: "A1", ru: "Он ушёл.", uk: "Він пішов.", accepted: ["He left."] },
+    { tenseId: "future_simple", level: "A1", ru: "Я приду.", uk: "Я прийду.", accepted: ["I will come."] },
+  ];
+  let db: Db;
+  let userId: string;
+
+  beforeAll(async () => {
+    db = await createTestDb();
+    userId = await createTestUser(db);
+    await importBank(db, items);
+  });
+
+  it("returns null when no tenses are selected", async () => {
+    expect(await pickNextExercise(db, { userId, tenseIds: [], locale: "ru" })).toBeNull();
+  });
+
+  it("returns the source text in the requested locale", async () => {
+    const ex = await pickNextExercise(db, { userId, tenseIds: ["future_simple"], locale: "uk" });
+    expect(ex).toMatchObject({ tenseId: "future_simple", sourceText: "Я прийду." });
+  });
+
+  it("skips exercises solved correctly in the last week", async () => {
+    const solvedId = bankItemId(items[0]!);
+    await db.insert(attempt).values({
+      id: "a1",
+      userId,
+      exerciseId: solvedId,
+      tenseId: "past_simple",
+      answer: "I came.",
+      normalizedAnswer: "i came",
+      isCorrect: true,
+      feedbackLocale: "ru",
+      checkedBy: "exact",
+    });
+    for (let i = 0; i < 10; i++) {
+      const ex = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru" });
+      expect(ex!.id).toBe(bankItemId(items[1]!));
+    }
+  });
+
+  it("falls back to solved exercises when nothing else is left", async () => {
+    const ex = await pickNextExercise(db, { userId: "nobody", tenseIds: ["future_simple"], locale: "ru" });
+    expect(ex).not.toBeNull();
+  });
+});

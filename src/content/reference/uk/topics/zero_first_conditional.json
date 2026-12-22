@@ -1,0 +1,299 @@
+{
+  "localName": "Нульовий і перший тип умовних речень (Zero and First Conditional)",
+  "summary": "Умовні речення повідомляють, що відбувається або відбудеться за певної умови. Zero Conditional описує факти й загальні істини (якщо нагріти лід, він тане). First Conditional описує реальні ситуації в майбутньому (якщо піде дощ, я залишуся вдома).",
+  "sections": [
+    {
+      "heading": "Дві частини умовного речення",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Умовне речення складається з двох частин: **умова** (частина з if) і **результат** (головна частина). Частини можна міняти місцями, зміст не змінюється."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If it rains, we stay at home.",
+              "translation": "Якщо йде дощ, ми сидимо вдома."
+            },
+            {
+              "en": "We stay at home if it rains.",
+              "translation": "Ми сидимо вдома, якщо йде дощ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Zero Conditional: факти й загальні істини",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Zero Conditional уживають, коли результат **завжди** настає за цієї умови: закони природи, наукові факти, звички, правила. В обох частинах стоїть **Present Simple**."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Факт або загальна істина",
+              "formula": "If + S + Present Simple, S + Present Simple",
+              "exampleEn": "If you heat ice, it melts.",
+              "exampleTranslation": "Якщо нагріти лід, він тане."
+            },
+            {
+              "label": "Звичка",
+              "formula": "If + S + Present Simple, S + Present Simple",
+              "exampleEn": "If I drink coffee at night, I can't sleep.",
+              "exampleTranslation": "Якщо я п'ю каву ввечері, то не можу заснути."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "У Zero Conditional if можна замінити на **when** (коли), і зміст майже не зміниться: If you mix red and white, you get pink = When you mix red and white, you get pink."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "If you don't water plants, they die.",
+              "translation": "Якщо не поливати рослини, вони гинуть."
+            },
+            {
+              "en": "If my son is ill, he stays in bed all day.",
+              "translation": "Коли мій син хворіє, він цілий день лежить у ліжку."
+            },
+            {
+              "en": "Water boils if you heat it to 100 degrees.",
+              "translation": "Вода кипить, якщо нагріти її до 100 градусів."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "First Conditional: реальне майбутнє",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "First Conditional говорить про **конкретну ситуацію в майбутньому**, яка цілком може статися. У частині з if стоїть **Present Simple**, а в головній частині **will + V**."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Ствердження",
+              "formula": "If + S + Present Simple, S + will + V",
+              "exampleEn": "If it rains tomorrow, I'll take a taxi.",
+              "exampleTranslation": "Якщо завтра буде дощ, я візьму таксі."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "If + S + don't/doesn't + V, S + won't + V",
+              "exampleEn": "If you don't hurry, you'll miss the bus.",
+              "exampleTranslation": "Якщо не поквапишся, то спізнишся на автобус."
+            },
+            {
+              "label": "Питання",
+              "formula": "What will + S + V + if + S + Present Simple?",
+              "exampleEn": "What will you do if the shop is closed?",
+              "exampleTranslation": "Що ти робитимеш, якщо крамниця буде зачинена?"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "If I finish work early, I'll call you: умова й результат обидва в майбутньому",
+          "events": [
+            {
+              "label": "Зараз: говоримо про плани",
+              "start": 0,
+              "end": 0
+            },
+            {
+              "label": "I finish work early",
+              "start": 3,
+              "end": 3
+            },
+            {
+              "label": "I'll call you",
+              "start": 5,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Замість will у головній частині можна вжити can, may, must або наказовий спосіб: If you see Anna, tell her to call me. (Якщо побачиш Анну, скажи їй, щоб мені зателефонувала.)"
+        }
+      ]
+    },
+    {
+      "heading": "Zero чи First?",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Порівняння двох типів",
+          "headers": [
+            "",
+            "Zero Conditional",
+            "First Conditional"
+          ],
+          "rows": [
+            [
+              "Зміст",
+              "так буває завжди",
+              "може статися один раз у майбутньому"
+            ],
+            [
+              "Частина з if",
+              "Present Simple",
+              "Present Simple"
+            ],
+            [
+              "Головна частина",
+              "Present Simple",
+              "will + V"
+            ],
+            [
+              "Приклад",
+              "If I'm tired, I go to bed early.",
+              "If I'm tired tonight, I'll go to bed early."
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Який тип обрати?",
+          "steps": [
+            {
+              "condition": "Це факт, закон природи або те, що буває завжди",
+              "result": "Zero: Present Simple + Present Simple",
+              "exampleEn": "If you press this button, the light goes on."
+            },
+            {
+              "condition": "Це конкретна можлива ситуація в майбутньому",
+              "result": "First: Present Simple + will + V",
+              "exampleEn": "If you press this button, the alarm will start."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Головне правило: жодного will після if",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Українською ми кажемо «якщо завтра **буде** дощ», але в англійській після if майбутній час **не вживається**. Майбутнє показує лише головна частина: If it **rains** tomorrow, we**'ll** stay at home."
+        },
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Те саме правило діє після слів часу й умови: **when** (коли), **as soon as** (щойно), **unless** (якщо не), **before**, **after**, **until**."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I'll call you when I get home.",
+              "translation": "Я зателефоную тобі, коли прийду додому."
+            },
+            {
+              "en": "As soon as she arrives, we'll start dinner.",
+              "translation": "Щойно вона приїде, ми почнемо вечеряти."
+            },
+            {
+              "en": "We'll go to the beach unless it rains.",
+              "translation": "Ми підемо на пляж, якщо не буде дощу."
+            },
+            {
+              "en": "I won't leave until you come back.",
+              "translation": "Я не піду, доки ти не повернешся."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**Unless** = if not. Тому після unless дієслово зазвичай стверджувальне: unless you hurry = if you don't hurry."
+        }
+      ]
+    },
+    {
+      "heading": "Кома",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо речення **починається з if** (або when, unless, as soon as), після цієї частини ставимо **кому**. Якщо if стоїть у середині, кома зазвичай не потрібна."
+        },
+        {
+          "type": "transform",
+          "title": "Міняємо порядок частин",
+          "items": [
+            {
+              "from": "If you're hungry, I'll make a sandwich.",
+              "to": "I'll make a sandwich if you're hungry.",
+              "note": "if у середині: кома не потрібна"
+            },
+            {
+              "from": "When the film ends, I'll go to bed.",
+              "to": "I'll go to bed when the film ends.",
+              "note": "when у середині: кома не потрібна"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "В українській кома ставиться завжди, а в англійській лише тоді, коли if-частина йде першою."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "If it will rain tomorrow, I will stay at home.",
+      "right": "If it rains tomorrow, I will stay at home.",
+      "explanation": "Після if не можна вживати will, навіть коли йдеться про майбутнє. Українською «буде дощ», а англійською Present Simple."
+    },
+    {
+      "wrong": "I'll text you when I will arrive.",
+      "right": "I'll text you when I arrive.",
+      "explanation": "Після when, as soon as, before, until майбутнє теж виражається через Present Simple."
+    },
+    {
+      "wrong": "Unless you don't study, you won't pass the exam.",
+      "right": "Unless you study, you won't pass the exam.",
+      "explanation": "Unless уже означає «якщо не», друге заперечення не потрібне."
+    },
+    {
+      "wrong": "If you will heat water to 100 degrees, it will boil.",
+      "right": "If you heat water to 100 degrees, it boils.",
+      "explanation": "Це науковий факт, тому вживаємо Zero Conditional: Present Simple в обох частинах."
+    },
+    {
+      "wrong": "If he come, we will start.",
+      "right": "If he comes, we will start.",
+      "explanation": "У Present Simple з he, she, it потрібне закінчення -s."
+    },
+    {
+      "wrong": "I will be happy, if you come to my party.",
+      "right": "I will be happy if you come to my party.",
+      "explanation": "Коли if-частина стоїть другою, кома зазвичай не потрібна (на відміну від української)."
+    }
+  ],
+  "related": [
+    "present_simple",
+    "future_simple",
+    "second_conditional",
+    "future_forms"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "localName": "Прошедшее длительное время",
+  "summary": "Past Continuous показывает действие, которое было в процессе в определённый момент в прошлом. Нам важно не то, что действие закончилось, а то, что оно длилось, шло. Часто его используют вместе с Past Simple: длинное действие (Past Continuous) прерывается коротким (Past Simple).",
+  "formulas": [
+    {
+      "kind": "affirmative",
+      "formula": "S + was/were + V-ing",
+      "example": {
+        "en": "I was reading a book at 8 pm.",
+        "translation": "В 8 вечера я читал книгу."
+      }
+    },
+    {
+      "kind": "negative",
+      "formula": "S + was/were + not + V-ing",
+      "example": {
+        "en": "They weren't listening to me.",
+        "translation": "Они меня не слушали."
+      }
+    },
+    {
+      "kind": "question",
+      "formula": "Was/Were + S + V-ing?",
+      "example": {
+        "en": "Were you sleeping when I called?",
+        "translation": "Ты спал, когда я звонил?"
+      }
+    }
+  ],
+  "markers": [
+    {
+      "en": "at 5 o'clock yesterday",
+      "translation": "вчера в 5 часов"
+    },
+    {
+      "en": "at that moment",
+      "translation": "в тот момент"
+    },
+    {
+      "en": "at this time last week",
+      "translation": "в это время на прошлой неделе"
+    },
+    {
+      "en": "while",
+      "translation": "пока, в то время как"
+    },
+    {
+      "en": "when (+ Past Simple)",
+      "translation": "когда (+ Past Simple)"
+    },
+    {
+      "en": "all day yesterday",
+      "translation": "весь вчерашний день"
+    },
+    {
+      "en": "all evening",
+      "translation": "весь вечер"
+    },
+    {
+      "en": "from 6 to 8 yesterday",
+      "translation": "вчера с 6 до 8"
+    }
+  ],
+  "usage": [
+    {
+      "title": "Действие в процессе в конкретный момент прошлого",
+      "description": "Мы называем точное время в прошлом и говорим, чем человек был занят именно тогда.",
+      "examples": [
+        {
+          "en": "At 7 o'clock yesterday I was having dinner.",
+          "translation": "Вчера в 7 часов я ужинал."
+        },
+        {
+          "en": "What were you doing at midnight?",
+          "translation": "Что ты делал в полночь?"
+        }
+      ]
+    },
+    {
+      "title": "Длинное действие, которое прервали",
+      "description": "Одно действие длилось (Past Continuous), и в этот момент произошло другое, короткое (Past Simple).",
+      "examples": [
+        {
+          "en": "I was taking a shower when the phone rang.",
+          "translation": "Я принимал душ, когда зазвонил телефон."
+        },
+        {
+          "en": "When we arrived, they were watching TV.",
+          "translation": "Когда мы пришли, они смотрели телевизор."
+        }
+      ]
+    },
+    {
+      "title": "Два действия одновременно",
+      "description": "Два процесса шли параллельно в прошлом. Часто используется слово while.",
+      "examples": [
+        {
+          "en": "While I was cooking, my husband was washing the dishes.",
+          "translation": "Пока я готовила, муж мыл посуду."
+        },
+        {
+          "en": "The kids were playing while their parents were talking.",
+          "translation": "Дети играли, пока родители разговаривали."
+        }
+      ]
+    },
+    {
+      "title": "Фон, обстановка в рассказе",
+      "description": "В начале истории Past Continuous описывает картину: погоду, атмосферу, что происходило вокруг.",
+      "examples": [
+        {
+          "en": "The sun was shining and the birds were singing.",
+          "translation": "Светило солнце, и пели птицы."
+        },
+        {
+          "en": "It was raining, and people were hurrying home.",
+          "translation": "Шёл дождь, и люди спешили домой."
+        }
+      ]
+    },
+    {
+      "title": "Раздражающая привычка в прошлом",
+      "description": "С наречием always выражает недовольство чьей-то постоянной привычкой в прошлом.",
+      "examples": [
+        {
+          "en": "He was always losing his keys.",
+          "translation": "Он вечно терял ключи."
+        },
+        {
+          "en": "She was always complaining about her job.",
+          "translation": "Она постоянно жаловалась на работу."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "When I came home, my mother cooked dinner.",
+      "right": "When I came home, my mother was cooking dinner.",
+      "explanation": "В русском «готовила» подходит в обоих случаях. В английском Past Simple здесь значит, что мама начала готовить после моего прихода. Если действие уже шло в тот момент, нужен Past Continuous."
+    },
+    {
+      "wrong": "I was knowing the answer.",
+      "right": "I knew the answer.",
+      "explanation": "Глаголы состояния (know, want, like, believe, understand) обычно не используются в Continuous, даже если по-русски состояние «длилось»."
+    },
+    {
+      "wrong": "They was playing football.",
+      "right": "They were playing football.",
+      "explanation": "Was ставится с I, he, she, it; were ставится с you, we, they. В русском глагол «был» не меняется так, поэтому эту пару легко перепутать."
+    },
+    {
+      "wrong": "I reading a book at 9 yesterday.",
+      "right": "I was reading a book at 9 yesterday.",
+      "explanation": "В русском нет вспомогательного глагола, поэтому was/were часто пропускают. Без него предложение неправильное."
+    },
+    {
+      "wrong": "Last year I was going to the gym every day.",
+      "right": "Last year I went to the gym every day.",
+      "explanation": "Русский несовершенный вид («ходил») передаёт и процесс, и регулярность. В английском повторяющиеся действия в прошлом выражаются Past Simple или used to, а не Past Continuous."
+    }
+  ],
+  "comparison": [
+    {
+      "tenseId": "past_simple",
+      "explanation": "Past Simple сообщает факт или законченное действие (I read a book yesterday: я прочитал книгу). Past Continuous показывает процесс в определённый момент (I was reading at 8: в 8 я был занят чтением). Вместе: длинный процесс + короткое событие."
+    },
+    {
+      "tenseId": "past_perfect_continuous",
+      "explanation": "Past Perfect Continuous показывает действие, которое длилось до момента в прошлом и подчёркивает его продолжительность (I had been waiting for an hour when he came). Past Continuous просто показывает, что действие шло в тот момент (I was waiting when he came)."
+    }
+  ]
+}

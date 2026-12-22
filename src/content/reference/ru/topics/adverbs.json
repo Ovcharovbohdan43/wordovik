@@ -1,0 +1,346 @@
+{
+  "localName": "Наречия образа действия и частотности",
+  "summary": "Наречия образа действия отвечают на вопрос «как?» (quickly, well, hard), а наречия частотности на вопрос «как часто?» (always, usually, never). Здесь вы узнаете, как образовать наречие от прилагательного, чем отличается good от well и где ставить always и never в предложении.",
+  "sections": [
+    {
+      "heading": "Как образовать наречие: -ly",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Прилагательное описывает предмет или человека (a **quick** answer), а наречие описывает действие (answer **quickly**). Чаще всего наречие образуется так: прилагательное + **-ly**."
+        },
+        {
+          "type": "table",
+          "caption": "Правила написания -ly",
+          "headers": [
+            "Прилагательное",
+            "Правило",
+            "Наречие"
+          ],
+          "rows": [
+            [
+              "slow, quiet, careful",
+              "просто + -ly",
+              "slowly, quietly, carefully"
+            ],
+            [
+              "easy, happy, noisy",
+              "согласная + y: y меняется на i + ly",
+              "easily, happily, noisily"
+            ],
+            [
+              "gentle, terrible, possible",
+              "-le: e меняется на y",
+              "gently, terribly, possibly"
+            ],
+            [
+              "automatic, basic",
+              "-ic: + ally",
+              "automatically, basically"
+            ],
+            [
+              "true, full",
+              "исключения",
+              "truly, fully"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Please speak slowly.",
+              "translation": "Пожалуйста, говорите медленно."
+            },
+            {
+              "en": "She passed the test easily.",
+              "translation": "Она легко сдала тест."
+            },
+            {
+              "en": "He closed the door quietly.",
+              "translation": "Он тихо закрыл дверь."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Не каждое слово на -ly является наречием: **friendly, lovely, lonely, ugly** это прилагательные. Нельзя сказать «friendlily», говорят **in a friendly way**."
+        }
+      ]
+    },
+    {
+      "heading": "Неправильные наречия: fast, hard, well",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У некоторых наречий форма совпадает с прилагательным: **fast, hard, early, late**. А наречие от good совсем другое слово: **well**."
+        },
+        {
+          "type": "table",
+          "caption": "Прилагательное и наречие",
+          "headers": [
+            "Прилагательное",
+            "Наречие",
+            "Пример с наречием"
+          ],
+          "rows": [
+            [
+              "good",
+              "well",
+              "She sings well."
+            ],
+            [
+              "fast",
+              "fast",
+              "He drives fast."
+            ],
+            [
+              "hard",
+              "hard",
+              "They work hard."
+            ],
+            [
+              "early",
+              "early",
+              "I get up early."
+            ],
+            [
+              "late",
+              "late",
+              "The bus came late."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Слов «fastly» и «goodly» в английском нет. Говорим просто **fast** и **well**."
+        }
+      ]
+    },
+    {
+      "heading": "Hard или hardly, late или lately",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Иногда -ly полностью меняет смысл. **Hard** значит «усердно, сильно», а **hardly** значит «едва, почти не». **Late** значит «поздно», а **lately** значит «в последнее время»."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I work hard every day.",
+              "translation": "Я усердно работаю каждый день."
+            },
+            {
+              "en": "I can hardly hear you.",
+              "translation": "Я тебя почти не слышу."
+            },
+            {
+              "en": "She hardly eats meat.",
+              "translation": "Она почти не ест мясо."
+            },
+            {
+              "en": "He came home late.",
+              "translation": "Он пришёл домой поздно."
+            },
+            {
+              "en": "I haven't seen him lately.",
+              "translation": "Я не видел его в последнее время."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Hardly уже звучит как отрицание, поэтому **not** с ним не нужен: I can hardly hear, а не «I can't hardly hear»."
+        }
+      ]
+    },
+    {
+      "heading": "Прилагательное или наречие после глагола",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После обычных глаголов действия (play, speak, drive, work) ставим **наречие**. Но после глаголов состояния и восприятия (**be, look, feel, sound, smell, taste, seem, become**) ставим **прилагательное**, потому что оно описывает подлежащее, а не действие."
+        },
+        {
+          "type": "steps",
+          "title": "Good или well?",
+          "steps": [
+            {
+              "condition": "Описываем, как выполняется действие",
+              "result": "наречие (well, quickly)",
+              "exampleEn": "He plays football well."
+            },
+            {
+              "condition": "После be, look, feel, sound, smell, taste, seem",
+              "result": "прилагательное (good, nice)",
+              "exampleEn": "This soup smells good."
+            },
+            {
+              "condition": "Говорим о здоровье: «я хорошо себя чувствую»",
+              "result": "well (здесь это прилагательное «здоров»)",
+              "exampleEn": "I'm not very well today."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You look great!",
+              "translation": "Ты отлично выглядишь!"
+            },
+            {
+              "en": "That sounds interesting.",
+              "translation": "Звучит интересно."
+            },
+            {
+              "en": "She speaks English fluently.",
+              "translation": "Она бегло говорит по-английски."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "По-русски мы говорим «выглядит хорошо», «пахнет вкусно» (наречие), а по-английски нужно прилагательное: **looks good**, **smells delicious**."
+        }
+      ]
+    },
+    {
+      "heading": "Наречия частотности",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Эти наречия показывают, как часто что-то происходит. Обычно они используются с Present Simple, когда речь идёт о привычках."
+        },
+        {
+          "type": "table",
+          "caption": "От «всегда» до «никогда»",
+          "headers": [
+            "Наречие",
+            "Перевод",
+            "Примерно"
+          ],
+          "rows": [
+            [
+              "always",
+              "всегда",
+              "100%"
+            ],
+            [
+              "usually",
+              "обычно",
+              "90%"
+            ],
+            [
+              "often",
+              "часто",
+              "70%"
+            ],
+            [
+              "sometimes",
+              "иногда",
+              "50%"
+            ],
+            [
+              "rarely / seldom",
+              "редко",
+              "10%"
+            ],
+            [
+              "never",
+              "никогда",
+              "0%"
+            ]
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "С обычным глаголом: перед глаголом",
+              "formula": "S + always/never + V",
+              "exampleEn": "I usually walk to work.",
+              "exampleTranslation": "Я обычно хожу на работу пешком."
+            },
+            {
+              "label": "С to be: после am/is/are",
+              "formula": "S + am/is/are + always/never",
+              "exampleEn": "She is always late.",
+              "exampleTranslation": "Она всегда опаздывает."
+            },
+            {
+              "label": "С вспомогательным или модальным глаголом: после него",
+              "formula": "S + don't/can/will + often + V",
+              "exampleEn": "I don't often eat out.",
+              "exampleTranslation": "Я нечасто ем в кафе."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "Do/Does + S + ever/often + V?",
+              "exampleEn": "Do you ever play tennis?",
+              "exampleTranslation": "Ты когда-нибудь играешь в теннис?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните: **перед** обычным глаголом, но **после** be. Sometimes и usually можно также поставить в начало: Sometimes I cook dinner."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Never уже отрицательное: I never drink coffee (не «I don't never drink»). Такие выражения, как **every day, once a week, twice a month**, ставятся в конец предложения: I go swimming twice a week."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He speaks English very good.",
+      "right": "He speaks English very well.",
+      "explanation": "Speak это глагол действия, поэтому нужно наречие well, а не прилагательное good."
+    },
+    {
+      "wrong": "You look very well in this dress.",
+      "right": "You look very good in this dress.",
+      "explanation": "После look ставим прилагательное, хотя по-русски говорим «выглядишь хорошо»."
+    },
+    {
+      "wrong": "I always am tired after work.",
+      "right": "I am always tired after work.",
+      "explanation": "С глаголом to be наречие частотности стоит после него."
+    },
+    {
+      "wrong": "I go always to the gym on Monday.",
+      "right": "I always go to the gym on Monday.",
+      "explanation": "В русском порядок свободный, а в английском наречие частотности ставится перед обычным глаголом."
+    },
+    {
+      "wrong": "He works hardly, he is very tired.",
+      "right": "He works hard, he is very tired.",
+      "explanation": "Hardly значит «почти не». «Усердно работать» это work hard."
+    },
+    {
+      "wrong": "I don't never eat fast food.",
+      "right": "I never eat fast food.",
+      "explanation": "В английском одно отрицание: never уже отрицательное, don't не нужен."
+    }
+  ],
+  "related": [
+    "present_simple",
+    "word_order",
+    "comparison_of_adjectives",
+    "to_be"
+  ]
+}

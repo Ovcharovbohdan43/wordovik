@@ -1,0 +1,393 @@
+{
+  "localName": "Сослагательное наклонение (Subjunctive)",
+  "summary": "Subjunctive в современном английском нужен, чтобы выразить требование, рекомендацию, необходимость или нереальное условие. Чаще всего он встречается в официальной, деловой и академической речи, а также в нескольких устойчивых фразах. Форма проста: голая основа глагола (be, go, have) без окончания -s и без do, а для нереальности используется were.",
+  "sections": [
+    {
+      "heading": "Что такое subjunctive и как он выглядит",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В английском нет отдельного набора окончаний для сослагательного наклонения. Present subjunctive совпадает с **base form** (инфинитивом без to) для всех лиц, а past subjunctive сводится к одной форме **were**."
+        },
+        {
+          "type": "table",
+          "caption": "Индикатив и subjunctive: в чём разница",
+          "headers": [
+            "Indicative (обычная форма)",
+            "Subjunctive",
+            "Что изменилось"
+          ],
+          "rows": [
+            [
+              "he goes",
+              "(that) he go",
+              "нет окончания -s"
+            ],
+            [
+              "she is",
+              "(that) she be",
+              "be вместо is/am/are"
+            ],
+            [
+              "he doesn't smoke",
+              "(that) he not smoke",
+              "not без do"
+            ],
+            [
+              "I was",
+              "(if) I were",
+              "were для всех лиц"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Subjunctive не зависит от времени главного предложения: She **insists** that he **be** present и She **insisted** that he **be** present. Согласования времён здесь нет."
+        }
+      ]
+    },
+    {
+      "heading": "Mandative subjunctive: требования и рекомендации",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После глаголов и прилагательных со значением требования, совета, необходимости в придаточном с **that** используется голая основа глагола. Это аналог русского «чтобы он был / пришёл»."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "После глагола",
+              "formula": "S + suggest/recommend/insist/demand + (that) + S + V",
+              "exampleEn": "The board recommended that the CEO resign.",
+              "exampleTranslation": "Совет директоров рекомендовал генеральному директору уйти в отставку."
+            },
+            {
+              "label": "После прилагательного",
+              "formula": "It is vital/essential/important + that + S + V",
+              "exampleEn": "It is essential that every applicant submit a full CV.",
+              "exampleTranslation": "Крайне важно, чтобы каждый кандидат представил полное резюме."
+            },
+            {
+              "label": "После существительного",
+              "formula": "S + make a request/proposal + that + S + V",
+              "exampleEn": "They rejected the proposal that the meeting be postponed.",
+              "exampleTranslation": "Они отклонили предложение перенести встречу."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Слова, после которых обычно идёт subjunctive",
+          "headers": [
+            "Тип",
+            "Примеры"
+          ],
+          "rows": [
+            [
+              "Глаголы",
+              "suggest, recommend, insist, demand, propose, request, require, urge, ask, advise, order"
+            ],
+            [
+              "Прилагательные",
+              "vital, essential, crucial, imperative, important, necessary, advisable, desirable"
+            ],
+            [
+              "Существительные",
+              "suggestion, recommendation, demand, insistence, requirement, proposal"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The doctor suggested that she take a few days off.",
+              "translation": "Врач предложил ей взять несколько выходных."
+            },
+            {
+              "en": "We insist that he be informed immediately.",
+              "translation": "Мы настаиваем, чтобы ему сообщили немедленно."
+            },
+            {
+              "en": "It is imperative that the data remain confidential.",
+              "translation": "Необходимо, чтобы данные оставались конфиденциальными."
+            },
+            {
+              "en": "The union demanded that wages be raised by ten percent.",
+              "translation": "Профсоюз потребовал повысить зарплату на десять процентов."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Отрицание и пассив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В отрицании **not** ставится прямо перед глаголом, вспомогательный do не нужен. В пассиве используется **be + V3** для всех лиц."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Отрицание",
+              "formula": "... that + S + not + V",
+              "exampleEn": "I recommend that you not sign the contract yet.",
+              "exampleTranslation": "Я рекомендую вам пока не подписывать договор."
+            },
+            {
+              "label": "Пассив",
+              "formula": "... that + S + be + V3",
+              "exampleEn": "The committee requested that the report be revised.",
+              "exampleTranslation": "Комитет попросил доработать отчёт."
+            },
+            {
+              "label": "Отрицание в пассиве",
+              "formula": "... that + S + not + be + V3",
+              "exampleEn": "It is vital that the patient not be moved.",
+              "exampleTranslation": "Крайне важно не перемещать пациента."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Конструкция that he **not go** кажется странной, но она полностью грамматична. Формы that he doesn't go или that he don't go в этой модели считаются ошибкой в формальном стиле."
+        }
+      ]
+    },
+    {
+      "heading": "Британская альтернатива: should и индикатив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В американском английском subjunctive звучит нейтрально и встречается даже в разговоре. В британском он характерен для официального стиля, а в обычной речи его часто заменяют на **should + V** или на обычный индикатив."
+        },
+        {
+          "type": "transform",
+          "title": "Три варианта одного требования",
+          "items": [
+            {
+              "from": "They insisted that he be present.",
+              "to": "They insisted that he should be present.",
+              "note": "British should-вариант, нейтрально-формальный"
+            },
+            {
+              "from": "It is important that she arrive on time.",
+              "to": "It is important that she arrives on time.",
+              "note": "индикатив, разговорный британский"
+            },
+            {
+              "from": "I suggest that he not call her.",
+              "to": "I suggest that he shouldn't call her.",
+              "note": "should снимает странность отрицания"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Какую форму выбрать после suggest, insist и т.п.?",
+          "steps": [
+            {
+              "condition": "Формальный или академический текст, американский английский",
+              "result": "subjunctive: that + S + V",
+              "exampleEn": "We recommend that the policy be reviewed."
+            },
+            {
+              "condition": "Британский текст, нейтральный стиль",
+              "result": "should + V",
+              "exampleEn": "We recommend that the policy should be reviewed."
+            },
+            {
+              "condition": "Разговорная британская речь",
+              "result": "индикатив",
+              "exampleEn": "I suggest he talks to his boss."
+            },
+            {
+              "condition": "Вы утверждаете факт, а не требование",
+              "result": "обычный индикатив",
+              "exampleEn": "The evidence suggests that he was lying."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Сравните: She **insisted** that he **was** innocent (она утверждала, что он невиновен: факт) и She **insisted** that he **be** examined (она требовала, чтобы его осмотрели: требование). Глагол один, смысл разный."
+        }
+      ]
+    },
+    {
+      "heading": "Were-subjunctive: нереальные ситуации",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Past subjunctive сохранился только у глагола be: **were** для всех лиц. Он выражает нереальность после if, as if, as though, wish, if only и в формальной инверсии."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Нереальное условие",
+              "formula": "If + S + were ..., S + would + V",
+              "exampleEn": "If I were in your position, I would decline the offer.",
+              "exampleTranslation": "На вашем месте я бы отказался от предложения."
+            },
+            {
+              "label": "Сравнение",
+              "formula": "S + V + as if / as though + S + were ...",
+              "exampleEn": "He talks as if he were an expert on everything.",
+              "exampleTranslation": "Он говорит так, будто разбирается во всём."
+            },
+            {
+              "label": "Желание",
+              "formula": "S + wish / If only + S + were ...",
+              "exampleEn": "I wish it were that simple.",
+              "exampleTranslation": "Хотелось бы, чтобы всё было так просто."
+            },
+            {
+              "label": "Инверсия без if",
+              "formula": "Were + S + to V / Were it not for + N",
+              "exampleEn": "Were it not for her support, the project would have failed.",
+              "exampleTranslation": "Если бы не её поддержка, проект бы провалился."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В разговорной речи вместо were часто говорят **was**: If I was you... Это нормально в неформальном общении, но в эссе, деловом письме и на экзаменах выбирайте **were**. Только were возможно в инверсии и в фразе If I were you как устойчивом совете."
+        }
+      ]
+    },
+    {
+      "heading": "Устойчивые фразы с subjunctive",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Некоторые старые формы subjunctive застыли в идиомах. Их не нужно анализировать, их нужно узнавать и употреблять как целое."
+        },
+        {
+          "type": "table",
+          "caption": "Распространённые застывшие выражения",
+          "headers": [
+            "Выражение",
+            "Значение",
+            "Регистр"
+          ],
+          "rows": [
+            [
+              "God save the King / the Queen",
+              "Боже, храни короля / королеву",
+              "официальный, гимн"
+            ],
+            [
+              "So be it.",
+              "Да будет так. Ну и пусть.",
+              "книжный, ироничный"
+            ],
+            [
+              "Long live the King!",
+              "Да здравствует король!",
+              "торжественный"
+            ],
+            [
+              "Heaven forbid / God forbid",
+              "Не дай бог",
+              "нейтральный"
+            ],
+            [
+              "Be that as it may",
+              "Как бы то ни было",
+              "формальный"
+            ],
+            [
+              "Come what may",
+              "Будь что будет",
+              "книжный"
+            ],
+            [
+              "Suffice it to say",
+              "Достаточно сказать",
+              "формальный, академический"
+            ],
+            [
+              "as it were",
+              "так сказать",
+              "нейтрально-книжный"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Be that as it may, the deadline cannot be extended.",
+              "translation": "Как бы то ни было, срок продлить нельзя."
+            },
+            {
+              "en": "Suffice it to say, the negotiations did not go well.",
+              "translation": "Достаточно сказать, что переговоры прошли неудачно."
+            },
+            {
+              "en": "If they want to leave, so be it.",
+              "translation": "Если они хотят уйти, пусть уходят."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Простой ориентир: если в русском хочется сказать «чтобы он был / сделал» после слов требования или «будто бы он был», в английском, скорее всего, нужен subjunctive."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The manager suggested him to rewrite the report.",
+      "right": "The manager suggested that he rewrite the report.",
+      "explanation": "Под влиянием русского «предложил ему переписать» добавляют объект + to. После suggest такая модель невозможна: нужен that-clause (или suggested rewriting)."
+    },
+    {
+      "wrong": "They demanded him to apologise publicly.",
+      "right": "They demanded that he apologise publicly.",
+      "explanation": "Demand не употребляется с моделью объект + to-инфинитив. Требование к человеку выражается через that + subjunctive."
+    },
+    {
+      "wrong": "It is essential that she doesn't miss the deadline.",
+      "right": "It is essential that she not miss the deadline.",
+      "explanation": "В формальном subjunctive отрицание строится без do: not + base form. В британской речи возможно также that she shouldn't miss."
+    },
+    {
+      "wrong": "The committee insisted that the rules are followed.",
+      "right": "The committee insisted that the rules be followed.",
+      "explanation": "С are предложение звучит как утверждение факта («настаивал, что правила соблюдаются»). Для требования нужен be."
+    },
+    {
+      "wrong": "I recommend that he should to consult a lawyer.",
+      "right": "I recommend that he consult a lawyer. / I recommend that he should consult a lawyer.",
+      "explanation": "После модального should частица to не ставится. Либо should + V, либо чистый subjunctive."
+    },
+    {
+      "wrong": "Was I in charge, I would change the policy.",
+      "right": "Were I in charge, I would change the policy.",
+      "explanation": "В условной инверсии возможна только форма were, даже с I и he/she/it."
+    }
+  ],
+  "related": [
+    "wish_if_only",
+    "second_conditional",
+    "conditionals_without_if",
+    "registers"
+  ]
+}

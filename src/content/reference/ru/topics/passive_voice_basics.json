@@ -1,0 +1,274 @@
+{
+  "localName": "Страдательный залог: основы",
+  "summary": "Страдательный залог (Passive voice) нужен, когда важнее не тот, кто совершил действие, а то, что произошло с предметом или человеком. Он строится по схеме be + V3, а время показывает форма глагола be. Пассив часто встречается в новостях, инструкциях, описаниях процессов и официальных текстах.",
+  "sections": [
+    {
+      "heading": "Зачем нужен пассив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В активном залоге подлежащее **делает** действие: *Someone stole my bike.* В пассиве подлежащее **испытывает** действие на себе: *My bike was stolen.* Мы выбираем пассив, когда исполнитель неизвестен, неважен или очевиден, или когда хотим поставить в центр внимания сам предмет."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My bike was stolen last night.",
+              "translation": "Вчера вечером у меня украли велосипед. (кто украл, неизвестно)"
+            },
+            {
+              "en": "This bridge was built in 1890.",
+              "translation": "Этот мост построили в 1890 году. (строители неважны)"
+            },
+            {
+              "en": "English is spoken all over the world.",
+              "translation": "На английском говорят во всём мире. (исполнитель: люди вообще)"
+            },
+            {
+              "en": "The suspect has been arrested.",
+              "translation": "Подозреваемый арестован. (очевидно, что полицией)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В русском языке ту же мысль часто передают неопределённо-личной фразой: «мост построили», «велосипед украли». В английском так сказать нельзя без подлежащего, поэтому используется **пассив**."
+        }
+      ]
+    },
+    {
+      "heading": "Формула: be + V3",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Пассив всегда состоит из двух частей: глагол **be** в нужном времени и **V3** (третья форма, past participle). Смысловой глагол в форме V3 не меняется; меняется только be."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Present Simple",
+              "formula": "S + am/is/are + V3",
+              "exampleEn": "These cars are made in Germany.",
+              "exampleTranslation": "Эти машины производят в Германии."
+            },
+            {
+              "label": "Past Simple",
+              "formula": "S + was/were + V3",
+              "exampleEn": "The letters were sent yesterday.",
+              "exampleTranslation": "Письма отправили вчера."
+            },
+            {
+              "label": "Future Simple",
+              "formula": "S + will be + V3",
+              "exampleEn": "The results will be announced on Monday.",
+              "exampleTranslation": "Результаты объявят в понедельник."
+            },
+            {
+              "label": "Present Perfect",
+              "formula": "S + have/has been + V3",
+              "exampleEn": "The room has been cleaned.",
+              "exampleTranslation": "Комнату уже убрали."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Правильные глаголы образуют V3 с помощью -ed (cleaned, opened), неправильные надо помнить по таблице (write, wrote, **written**; build, built, **built**)."
+        }
+      ]
+    },
+    {
+      "heading": "Отрицания и вопросы",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Отрицание и вопрос строятся по правилам глагола be (или will, have). Вспомогательный do/did в пассиве **не нужен**."
+        },
+        {
+          "type": "table",
+          "caption": "Пассив в четырёх временах: утверждение, отрицание, вопрос",
+          "headers": [
+            "Время",
+            "Утверждение",
+            "Отрицание",
+            "Вопрос"
+          ],
+          "rows": [
+            [
+              "Present Simple",
+              "It is made here.",
+              "It isn't made here.",
+              "Is it made here?"
+            ],
+            [
+              "Past Simple",
+              "They were invited.",
+              "They weren't invited.",
+              "Were they invited?"
+            ],
+            [
+              "Future Simple",
+              "It will be fixed.",
+              "It won't be fixed.",
+              "Will it be fixed?"
+            ],
+            [
+              "Present Perfect",
+              "It has been sold.",
+              "It hasn't been sold.",
+              "Has it been sold?"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "When was this photo taken?",
+              "translation": "Когда был сделан этот снимок?"
+            },
+            {
+              "en": "Where are these phones produced?",
+              "translation": "Где производят эти телефоны?"
+            },
+            {
+              "en": "The tickets haven't been booked yet.",
+              "translation": "Билеты ещё не забронированы."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "By + исполнитель: когда нужен, а когда нет",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Исполнителя действия (agent) вводят предлогом **by**. Его добавляют, только если это новая или важная информация. В большинстве пассивных предложений by не используется вообще."
+        },
+        {
+          "type": "steps",
+          "title": "Добавлять ли by + agent?",
+          "steps": [
+            {
+              "condition": "Исполнитель неизвестен",
+              "result": "Без by",
+              "exampleEn": "My wallet was stolen."
+            },
+            {
+              "condition": "Исполнитель очевиден или это «люди вообще»",
+              "result": "Без by",
+              "exampleEn": "The thief was arrested."
+            },
+            {
+              "condition": "Исполнитель важен, это главная новость",
+              "result": "by + agent",
+              "exampleEn": "Hamlet was written by Shakespeare."
+            },
+            {
+              "condition": "Нужно указать инструмент или средство",
+              "result": "with + предмет",
+              "exampleEn": "The door was opened with a key."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не добавляйте пустых исполнителей: *by someone*, *by people*, *by them* звучат неестественно. Просто опустите их."
+        }
+      ]
+    },
+    {
+      "heading": "Как превратить актив в пассив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Схема из трёх шагов: 1) дополнение (O) активного предложения становится подлежащим; 2) ставим **be** в том же времени, что и активный глагол, плюс V3; 3) бывшее подлежащее либо уходит в by-фразу, либо опускается."
+        },
+        {
+          "type": "transform",
+          "title": "Active to passive",
+          "items": [
+            {
+              "from": "They clean the office every day.",
+              "to": "The office is cleaned every day.",
+              "note": "Present Simple: clean → is cleaned; they опущено"
+            },
+            {
+              "from": "Picasso painted this picture.",
+              "to": "This picture was painted by Picasso.",
+              "note": "Past Simple: painted → was painted; исполнитель важен, оставляем by"
+            },
+            {
+              "from": "The company will open a new shop.",
+              "to": "A new shop will be opened.",
+              "note": "Future Simple: will open → will be opened"
+            },
+            {
+              "from": "Someone has broken the window.",
+              "to": "The window has been broken.",
+              "note": "Present Perfect: has broken → has been broken; someone опущено"
+            },
+            {
+              "from": "They invited us to the party.",
+              "to": "We were invited to the party.",
+              "note": "Местоимение меняет форму: us → we; were под we"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Пассив возможен только с переходными глаголами, то есть с глаголами, у которых есть дополнение. Глаголы вроде happen, arrive, die, sleep в пассив не ставятся: нельзя сказать *It was happened*."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The house built in 1950.",
+      "right": "The house was built in 1950.",
+      "explanation": "В русском «дом построен» обходится без связки, а в английском be обязателен: без него предложение читается как «дом построил»."
+    },
+    {
+      "wrong": "In this shop sell fresh bread.",
+      "right": "Fresh bread is sold in this shop.",
+      "explanation": "Калька с русского «продают хлеб» без подлежащего. В английском нужно подлежащее, поэтому используется пассив (или They sell...)."
+    },
+    {
+      "wrong": "Did the letter sent yesterday?",
+      "right": "Was the letter sent yesterday?",
+      "explanation": "В пассиве вопрос строится с be, а не с do/did."
+    },
+    {
+      "wrong": "The accident was happened at night.",
+      "right": "The accident happened at night.",
+      "explanation": "Happen не имеет дополнения, поэтому пассив с ним невозможен."
+    },
+    {
+      "wrong": "This book was written from a famous writer.",
+      "right": "This book was written by a famous writer.",
+      "explanation": "Русское «кем-то» передаётся предлогом by, а не from или творительным падежом без предлога."
+    },
+    {
+      "wrong": "The cake was ate by the kids.",
+      "right": "The cake was eaten by the kids.",
+      "explanation": "После be нужна именно третья форма (V3), а не вторая: eat, ate, eaten."
+    }
+  ],
+  "related": [
+    "passive_voice_advanced",
+    "to_be",
+    "present_perfect",
+    "causative"
+  ]
+}

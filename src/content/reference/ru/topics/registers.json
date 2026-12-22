@@ -1,0 +1,349 @@
+{
+  "localName": "Грамматика регистров: академический, публицистический и разговорный английский",
+  "summary": "Одну и ту же мысль в английском можно выразить грамматически по-разному в зависимости от ситуации. Академический и юридический текст опирается на пассив, номинализацию и полные формы, публицистика ищет живость и краткость, а разговорная речь допускает сокращения, предлог в конце и эллипсис. Здесь разобрано, какие грамматические решения выдают регистр и какие «школьные запреты» на самом деле зависят от стиля.",
+  "sections": [
+    {
+      "heading": "Три регистра: общая картина",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Регистр** означает выбор грамматики и лексики под ситуацию. На уровне C2 грамматика оценивается не только по шкале «правильно или неправильно», но и по шкале «уместно или неуместно»: безупречная фраза из договора прозвучит странно в разговоре с другом, а живая разговорная фраза испортит научную статью."
+        },
+        {
+          "type": "table",
+          "caption": "Одна мысль в трех регистрах",
+          "headers": [
+            "Регистр",
+            "Пример",
+            "Что выдает регистр"
+          ],
+          "rows": [
+            [
+              "Академический / юридический",
+              "It has been demonstrated that prolonged exposure to noise may result in hearing impairment.",
+              "безличное it, пассив, номинализация (exposure, impairment), осторожное may"
+            ],
+            [
+              "Публицистический",
+              "Too much noise can damage your hearing, scientists have found.",
+              "активный залог, конкретный деятель, ссылка на источник в конце фразы"
+            ],
+            [
+              "Разговорный",
+              "Loud music'll wreck your ears, you know.",
+              "сокращения, эмоциональная лексика, вводное you know"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Быстрая проверка регистра: прочитайте фразу вслух. Если ее невозможно произнести в разговоре с другом, перед вами письменный формальный регистр."
+        }
+      ]
+    },
+    {
+      "heading": "Номинализация и пассив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Формальный текст превращает глаголы и прилагательные в существительные: decide → decision, fail → failure, important → importance. Это называется **номинализацией**. Вместе с пассивом она делает текст безличным: на первый план выходит процесс, а не тот, кто его выполняет."
+        },
+        {
+          "type": "transform",
+          "title": "Глагольный стиль → именной стиль",
+          "items": [
+            {
+              "from": "We analysed the data and found that prices rose because demand increased.",
+              "to": "Analysis of the data revealed that the rise in prices was attributable to increased demand.",
+              "note": "analysed → analysis, rose → the rise, because → attributable to; деятель we исчез"
+            },
+            {
+              "from": "If you don't pay on time, we will cancel the contract.",
+              "to": "Failure to make timely payment will result in termination of the contract.",
+              "note": "Условие превратилось в существительное failure, отмена в termination"
+            },
+            {
+              "from": "People widely believe that the scheme failed.",
+              "to": "The scheme is widely believed to have failed.",
+              "note": "Личный пассив с инфинитивом вместо people believe"
+            }
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Безличный пассив",
+              "formula": "It is + V3 + that + clause",
+              "exampleEn": "It is assumed that the sample is representative.",
+              "exampleTranslation": "Предполагается, что выборка репрезентативна."
+            },
+            {
+              "label": "Личный пассив с инфинитивом",
+              "formula": "S + is + V3 + to V / to have V3",
+              "exampleEn": "The ship is reported to have sunk.",
+              "exampleTranslation": "Сообщается, что корабль затонул."
+            },
+            {
+              "label": "Юридическое shall (обязанность)",
+              "formula": "S + shall + V",
+              "exampleEn": "The Tenant shall keep the premises in good repair.",
+              "exampleTranslation": "Арендатор обязан содержать помещение в надлежащем состоянии."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Перегруженная номинализация (the implementation of the introduction of the new procedure) делает текст тяжелым даже для академического стиля. Хороший формальный текст использует ее дозированно и не нагромождает цепочки of."
+        }
+      ]
+    },
+    {
+      "heading": "Мифы школьной грамматики: что зависит от регистра",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Некоторые «правила», которые учат в школе, на самом деле стилистические условности XVIII и XIX веков. Современные справочники (Oxford, Cambridge, Merriam-Webster) их не поддерживают, но в консервативных формальных текстах их по-прежнему лучше соблюдать."
+        },
+        {
+          "type": "table",
+          "caption": "Спорные явления в разных регистрах",
+          "headers": [
+            "Явление",
+            "Разговорный и нейтральный стиль",
+            "Строгий формальный стиль"
+          ],
+          "rows": [
+            [
+              "Предлог в конце",
+              "Who did you talk to? This is the house I grew up in.",
+              "To whom did you speak? This is the house in which I grew up."
+            ],
+            [
+              "Расщепленный инфинитив (split infinitive)",
+              "to boldly go, to really understand",
+              "допустим, если иначе теряется смысл; осторожные авторы переставляют: to understand fully"
+            ],
+            [
+              "who / whom в роли дополнения",
+              "Who did you invite?",
+              "Whom did you invite?"
+            ],
+            [
+              "they в единственном числе",
+              "Someone left their umbrella.",
+              "принято в большинстве современных руководств; в старых юридических текстах he or she"
+            ],
+            [
+              "And или But в начале предложения",
+              "But nobody listened.",
+              "допустимо в публицистике; в академическом тексте чаще However,"
+            ],
+            [
+              "Сокращения",
+              "it's, don't, we'll",
+              "it is, do not, we will"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Фраза, которую приписывают Черчиллю, This is the sort of nonsense up with which I will not put, высмеивает слепое следование запрету на предлог в конце. В фразовых глаголах (put up with, look forward to) частицу от глагола отрывать нельзя вообще."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**Whom** остается обязательным сразу после предлога: to whom, with whom, for whom. В остальных случаях в современной речи who звучит естественнее, и это не ошибка."
+        }
+      ]
+    },
+    {
+      "heading": "Порядок слов и выделение в разных регистрах",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Формальный стиль выносит важное вперед с помощью инверсии и fronting, сжимает предложения причастными оборотами и длинными именными группами. Публицистика ставит цитату в начало, а глагол речи после нее (said the minister), и имеет особую грамматику заголовков. Разговорная речь выносит тему в начало или в конец фразы и повторяет ее местоимением."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Of particular concern is the lack of transparency.",
+              "translation": "Особую озабоченность вызывает недостаток прозрачности. (формальный fronting)"
+            },
+            {
+              "en": "\"We will not back down,\" said the minister.",
+              "translation": "«Мы не отступим», заявил министр. (публицистика: инверсия после цитаты)"
+            },
+            {
+              "en": "That film, I didn't like it at all.",
+              "translation": "Этот фильм мне совсем не понравился. (разговорное вынесение темы вперед)"
+            },
+            {
+              "en": "He's really clever, your brother.",
+              "translation": "Он очень умный, твой брат. (разговорное вынесение темы в конец)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Грамматика газетных заголовков",
+          "headers": [
+            "Правило",
+            "Заголовок",
+            "Полная форма"
+          ],
+          "rows": [
+            [
+              "Present Simple вместо прошедшего",
+              "Storm hits coast",
+              "A storm hit the coast."
+            ],
+            [
+              "to + V вместо будущего",
+              "Minister to resign",
+              "The minister is going to resign."
+            ],
+            [
+              "V3 вместо пассива",
+              "Three arrested after protest",
+              "Three people were arrested after the protest."
+            ],
+            [
+              "Нет артиклей и be",
+              "Bank chief under pressure",
+              "The head of the bank is under pressure."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Грамматика разговорной речи",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У живой речи своя грамматика, а не «неправильная» письменная. В ней опускаются вспомогательные глаголы и подлежащее (эллипсис), используются сокращения вроде gonna и wanna, разделительные вопросы, расплывчатые выражения (and stuff, or something) и be like для передачи чужих слов."
+        },
+        {
+          "type": "transform",
+          "title": "Письменная форма → разговорная",
+          "items": [
+            {
+              "from": "Do you want some coffee?",
+              "to": "Want some coffee?",
+              "note": "Опущены вспомогательный глагол и подлежащее"
+            },
+            {
+              "from": "I am going to call her.",
+              "to": "I'm gonna call her.",
+              "note": "gonna только в речи и неформальной переписке"
+            },
+            {
+              "from": "She said, \"That is impossible.\"",
+              "to": "She was like, \"No way!\"",
+              "note": "be like вводит чужие слова в молодежной речи"
+            },
+            {
+              "from": "It seems good to me.",
+              "to": "Sounds good.",
+              "note": "Эллипсис подлежащего"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Разговорные формы gonna, wanna, ain't и двойное отрицание (I ain't done nothing) уместны только в живой речи, песнях и репликах персонажей. В эссе, письме работодателю или на экзамене они снижают оценку."
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать регистр",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Какую грамматику выбрать?",
+          "steps": [
+            {
+              "condition": "Договор, закон, официальная инструкция",
+              "result": "shall, passive, nominalisation, no contractions",
+              "exampleEn": "The Licensee shall not sublicense the Software."
+            },
+            {
+              "condition": "Научная статья, эссе, отчет",
+              "result": "impersonal passive, hedging (may, appear to), full forms",
+              "exampleEn": "The findings appear to suggest a causal link."
+            },
+            {
+              "condition": "Новость или статья для широкой аудитории",
+              "result": "active voice, reporting verbs, short sentences",
+              "exampleEn": "Prices rose sharply last month, officials said."
+            },
+            {
+              "condition": "Деловое письмо коллеге",
+              "result": "neutral: some contractions, polite modals",
+              "exampleEn": "Could you send me the figures by Friday?"
+            },
+            {
+              "condition": "Разговор, чат с друзьями",
+              "result": "contractions, ellipsis, tags, phrasal verbs",
+              "exampleEn": "Fancy a coffee later?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Главное правило: не смешивайте регистры в одном тексте. Фраза Failure to comply will result in termination, guys звучит комично именно потому, что начало и конец принадлежат разным мирам."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "In this essay I'm gonna show that the theory doesn't work.",
+      "right": "This essay will demonstrate that the theory does not hold.",
+      "explanation": "Сокращения и gonna недопустимы в академическом тексте. Кроме того, формальный стиль часто делает подлежащим сам текст (this essay), а не автора."
+    },
+    {
+      "wrong": "Whom is calling, please?",
+      "right": "Who is calling, please?",
+      "explanation": "Whom это форма дополнения. Когда слово выполняет роль подлежащего, нужно who. Неуместное whom (гиперкоррекция) звучит хуже, чем простое who."
+    },
+    {
+      "wrong": "To who should I address the letter?",
+      "right": "To whom should I address the letter?",
+      "explanation": "Сразу после предлога нужен whom. Если хочется who, перенесите предлог в конец: Who should I address the letter to? Это нормальный нейтральный вариант."
+    },
+    {
+      "wrong": "Dear Sir, I wanna ask about the vacancy.",
+      "right": "Dear Sir or Madam, I am writing to enquire about the vacancy.",
+      "explanation": "Формальное письмо требует полных форм и устойчивых формул вроде I am writing to enquire about. Разговорное wanna разрушает регистр с первой строки."
+    },
+    {
+      "wrong": "The contract will be terminated by us if the payment will not be made.",
+      "right": "The contract shall be terminated if payment is not made.",
+      "explanation": "В условной части будущее выражается Present Simple даже в юридическом тексте. Деятель by us в формальном пассиве обычно опускают."
+    },
+    {
+      "wrong": "Analysis of the data was done by us and it was found by us that prices rose.",
+      "right": "Analysis of the data revealed that prices rose.",
+      "explanation": "Формальный стиль ценит не пассив сам по себе, а безличность и краткость. Цепочки пассивов с by us неуклюжи; часто лучше неодушевленное подлежащее с активным глаголом (the data show, the analysis revealed)."
+    }
+  ],
+  "related": [
+    "passive_voice_advanced",
+    "discourse_markers",
+    "cleft_sentences",
+    "punctuation_and_syntax"
+  ]
+}

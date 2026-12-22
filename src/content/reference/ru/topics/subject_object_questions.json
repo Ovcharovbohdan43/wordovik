@@ -1,0 +1,271 @@
+{
+  "localName": "Вопросы к подлежащему и к дополнению",
+  "summary": "В английском есть два типа вопросов с who и what: вопрос о том, кто совершает действие (подлежащее), и вопрос о том, на кого или на что действие направлено (дополнение). От этого зависит, нужен ли вспомогательный глагол do/does/did. Who called you? (Кто тебе звонил?) и Who did you call? (Кому ты звонил?) означают совсем разное.",
+  "sections": [
+    {
+      "heading": "Два вопроса, два смысла",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Возьмём предложение: **Anna** called **Tom**. Анна (подлежащее) звонила, Том (дополнение) получил звонок. Можно спросить про Анну, а можно про Тома."
+        },
+        {
+          "type": "transform",
+          "title": "Один факт, два вопроса",
+          "items": [
+            {
+              "from": "Anna called Tom.",
+              "to": "Who called Tom?",
+              "note": "Спрашиваем про подлежащее (Anna). Ответ: Anna. Нет did, порядок слов как в утверждении."
+            },
+            {
+              "from": "Anna called Tom.",
+              "to": "Who did Anna call?",
+              "note": "Спрашиваем про дополнение (Tom). Ответ: Tom. Нужен did, глагол в базовой форме."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Простой тест: замените who на ответ. Если получилось нормальное предложение (Anna called Tom), значит, это вопрос к подлежащему и do/does/did не нужен."
+        }
+      ]
+    },
+    {
+      "heading": "Формулы",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Вопрос к подлежащему (Past)",
+              "formula": "Who/What + V2 + O?",
+              "exampleEn": "Who broke the window?",
+              "exampleTranslation": "Кто разбил окно?"
+            },
+            {
+              "label": "Вопрос к подлежащему (Present)",
+              "formula": "Who/What + V-s + O?",
+              "exampleEn": "Who lives next door?",
+              "exampleTranslation": "Кто живёт по соседству?"
+            },
+            {
+              "label": "Вопрос к дополнению (Past)",
+              "formula": "Who/What + did + S + V?",
+              "exampleEn": "What did you buy?",
+              "exampleTranslation": "Что ты купил?"
+            },
+            {
+              "label": "Вопрос к дополнению (Present)",
+              "formula": "Who/What + do/does + S + V?",
+              "exampleEn": "Who does she live with?",
+              "exampleTranslation": "С кем она живёт?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В вопросе к подлежащему в Present Simple глагол стоит в форме **третьего лица** (-s), даже если ответ во множественном числе: Who **knows** the answer? (а не Who know)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Если в предложении уже есть вспомогательный или модальный глагол (is, can, will, has), разница видна по порядку слов: Who **is** calling? (кто звонит?) и Who **are you** calling? (кому ты звонишь?)."
+        }
+      ]
+    },
+    {
+      "heading": "Как выбрать форму",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Нужен ли do/does/did?",
+          "steps": [
+            {
+              "condition": "Ответ на вопрос: тот, кто действует (кто? что? в роли подлежащего)",
+              "result": "Без do/does/did: Who/What + глагол",
+              "exampleEn": "Who made this cake?"
+            },
+            {
+              "condition": "Ответ: тот, кого или что затронуло действие (кого? кому? что?)",
+              "result": "С do/does/did: Who/What + do/does/did + S + V",
+              "exampleEn": "Who did you meet?"
+            },
+            {
+              "condition": "В вопросе есть be, can, will и т.п.",
+              "result": "К подлежащему: обычный порядок; к дополнению: инверсия",
+              "exampleEn": "Who can help me? / Who can you see?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What happened? и другие частые вопросы",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**What happened?** это вопрос к подлежащему: что-то случилось, и мы спрашиваем, что именно. Поэтому did здесь не нужен."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "What happened?",
+              "translation": "Что случилось?"
+            },
+            {
+              "en": "What's wrong?",
+              "translation": "Что не так?"
+            },
+            {
+              "en": "Who wants coffee?",
+              "translation": "Кто хочет кофе?"
+            },
+            {
+              "en": "What makes you happy?",
+              "translation": "Что делает тебя счастливым?"
+            },
+            {
+              "en": "Who told you that?",
+              "translation": "Кто тебе это сказал?"
+            },
+            {
+              "en": "What did he tell you?",
+              "translation": "Что он тебе сказал?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Запомните готовые фразы: What happened? Who knows? Who cares? Во всех нет do/does/did."
+        }
+      ]
+    },
+    {
+      "heading": "Which и Whose",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "То же правило работает с **which + существительное** и **whose + существительное**. Важно, что именно стоит после вопросительного слова: подлежащее или дополнение."
+        },
+        {
+          "type": "table",
+          "caption": "Which и Whose: подлежащее или дополнение",
+          "headers": [
+            "Тип",
+            "Вопрос",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "К подлежащему",
+              "Which bus goes to the centre?",
+              "Какой автобус идёт в центр?"
+            ],
+            [
+              "К дополнению",
+              "Which bus do you take?",
+              "На каком автобусе ты ездишь?"
+            ],
+            [
+              "К подлежащему",
+              "Whose dog bit you?",
+              "Чья собака тебя укусила?"
+            ],
+            [
+              "К дополнению",
+              "Whose car did you borrow?",
+              "Чью машину ты одолжил?"
+            ],
+            [
+              "К подлежащему",
+              "Which team won?",
+              "Какая команда выиграла?"
+            ],
+            [
+              "К дополнению",
+              "Which team do you support?",
+              "За какую команду ты болеешь?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Вопросы с предлогом",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В разговорном английском предлог обычно стоит **в конце** вопроса к дополнению. Это нормально и естественно."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Who are you talking to?",
+              "translation": "С кем ты разговариваешь?"
+            },
+            {
+              "en": "What are you looking at?",
+              "translation": "На что ты смотришь?"
+            },
+            {
+              "en": "Who did you go with?",
+              "translation": "С кем ты ходил?"
+            },
+            {
+              "en": "What is this book about?",
+              "translation": "О чём эта книга?"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Who did call you?",
+      "right": "Who called you?",
+      "explanation": "Вопрос к подлежащему (кто звонил), поэтому did не нужен. Who did call звучит как особое выделение и для обычного вопроса неверно."
+    },
+    {
+      "wrong": "What did happen?",
+      "right": "What happened?",
+      "explanation": "What здесь подлежащее (что-то случилось). Глагол сразу в прошедшей форме, без did."
+    },
+    {
+      "wrong": "Who you called?",
+      "right": "Who did you call?",
+      "explanation": "В русском порядок слов в вопросе свободный (Кому ты звонил?), а в английском вопрос к дополнению требует did и инверсии."
+    },
+    {
+      "wrong": "Who live in this house?",
+      "right": "Who lives in this house?",
+      "explanation": "После who в роли подлежащего глагол в Present Simple стоит в третьем лице единственного числа."
+    },
+    {
+      "wrong": "Which bus does go to the airport?",
+      "right": "Which bus goes to the airport?",
+      "explanation": "Which bus здесь подлежащее (автобус идёт), поэтому does не нужен."
+    },
+    {
+      "wrong": "With who did you go?",
+      "right": "Who did you go with?",
+      "explanation": "Калька с русского «С кем...». В разговорной речи предлог ставится в конец вопроса."
+    }
+  ],
+  "related": [
+    "question_words",
+    "past_simple",
+    "present_simple",
+    "word_order"
+  ]
+}

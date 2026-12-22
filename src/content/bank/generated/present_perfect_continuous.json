@@ -1,0 +1,327 @@
+[
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Я жду автобус уже двадцать минут.",
+    "uk": "Я чекаю на автобус уже двадцять хвилин.",
+    "accepted": [
+      "I've been waiting for the bus for twenty minutes.",
+      "I've been waiting for the bus for twenty minutes now."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Она учит испанский с прошлого лета.",
+    "uk": "Вона вивчає іспанську з минулого літа.",
+    "accepted": [
+      "She's been learning Spanish since last summer.",
+      "She has been learning Spanish since last summer.",
+      "She has been studying Spanish since last summer."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Мы живём в этой квартире с 2019 года.",
+    "uk": "Ми живемо в цій квартирі з 2019 року.",
+    "accepted": [
+      "We've been living in this flat since 2019.",
+      "We have been living in this apartment since 2019."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Почему у тебя мокрые волосы? Ты плавал?",
+    "uk": "Чому в тебе мокре волосся? Ти плавав?",
+    "accepted": [
+      "Why is your hair wet? Have you been swimming?",
+      "Why's your hair wet? Have you been swimming?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Том ремонтирует машину всё утро.",
+    "uk": "Том ремонтує машину весь ранок.",
+    "accepted": [
+      "Tom has been fixing the car all morning.",
+      "Tom's been fixing the car all morning.",
+      "Tom has been repairing the car all morning."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Они спорят уже целый час.",
+    "uk": "Вони сперечаються вже цілу годину.",
+    "accepted": [
+      "They've been arguing for a whole hour.",
+      "They've been arguing for an hour now."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Как долго ты работаешь в этой компании?",
+    "uk": "Як довго ти працюєш у цій компанії?",
+    "accepted": [
+      "How long have you been working for this company?",
+      "How long have you been working at this company?",
+      "How long have you been working for this firm?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "У меня болят глаза, потому что я весь день сижу за компьютером.",
+    "uk": "У мене болять очі, бо я цілий день сиджу за комп'ютером.",
+    "accepted": [
+      "My eyes hurt because I've been sitting at the computer all day.",
+      "My eyes are sore because I've been sitting at the computer all day."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Анна ищет новую работу с января.",
+    "uk": "Анна шукає нову роботу з січня.",
+    "accepted": [
+      "Anna has been looking for a new job since January.",
+      "Anna's been looking for a new job since January.",
+      "Anna has been searching for a new job since January."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Дождь идёт с самого утра.",
+    "uk": "Дощ іде від самого ранку.",
+    "accepted": [
+      "It has been raining since early morning.",
+      "It's been raining since early morning.",
+      "It's been raining since the morning."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Мы копим деньги на отпуск уже полгода.",
+    "uk": "Ми відкладаємо гроші на відпустку вже пів року.",
+    "accepted": [
+      "We've been saving money for our holiday for six months.",
+      "We have been saving money for our vacation for six months.",
+      "We've been saving up for a holiday for half a year."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Ты выглядишь уставшим. Ты в последнее время много работаешь?",
+    "uk": "Ти маєш втомлений вигляд. Ти останнім часом багато працюєш?",
+    "accepted": [
+      "You look tired. Have you been working a lot lately?",
+      "You look tired. Have you been working hard recently?",
+      "You look tired. Have you been working a lot recently?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Мой брат тренируется к марафону с осени.",
+    "uk": "Мій брат тренується до марафону з осені.",
+    "accepted": [
+      "My brother has been training for a marathon since the autumn.",
+      "My brother's been training for a marathon since autumn.",
+      "My brother has been training for a marathon since the fall."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Соседи шумят с восьми часов вечера.",
+    "uk": "Сусіди шумлять з восьмої години вечора.",
+    "accepted": [
+      "The neighbours have been making noise since eight in the evening.",
+      "The neighbors have been making noise since 8 p.m.",
+      "The neighbours have been being noisy since eight o'clock in the evening."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Кейт и Марк встречаются уже три года.",
+    "uk": "Кейт і Марк зустрічаються вже три роки.",
+    "accepted": [
+      "Kate and Mark have been dating for three years.",
+      "Kate and Mark have been going out for three years.",
+      "Kate and Mark have been seeing each other for three years."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Я жду тебя у кафе уже сорок минут, а ты даже не позвонил.",
+    "uk": "Я чекаю на тебе біля кафе вже сорок хвилин, а ти навіть не зателефонував.",
+    "accepted": [
+      "I've been waiting for you outside the café for forty minutes, and you haven't even called.",
+      "I have been waiting for you outside the café for forty minutes, and you haven't even phoned.",
+      "I've been waiting for you near the café for forty minutes and you haven't even called me."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Анна изучает японский с прошлого лета и уже неплохо на нём говорит.",
+    "uk": "Анна вивчає японську з минулого літа й уже непогано нею розмовляє.",
+    "accepted": [
+      "Anna has been learning Japanese since last summer and already speaks it quite well.",
+      "Anna has been studying Japanese since last summer and can already speak it pretty well.",
+      "Anna's been learning Japanese since last summer and already speaks it fairly well."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Почему у тебя такие красные глаза? Ты что, плакала?",
+    "uk": "Чому в тебе такі червоні очі? Ти що, плакала?",
+    "accepted": [
+      "Why are your eyes so red? Have you been crying?",
+      "Your eyes are so red. Have you been crying?",
+      "Why are your eyes so red? Have you been crying or something?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "В последнее время мой брат слишком много работает и почти не спит.",
+    "uk": "Останнім часом мій брат надто багато працює й майже не спить.",
+    "accepted": [
+      "My brother has been working too much lately and has hardly been sleeping.",
+      "Lately my brother has been working too hard and hasn't been sleeping much.",
+      "My brother's been working too much recently and has barely been sleeping."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Мы ремонтируем кухню с начала марта, и конца пока не видно.",
+    "uk": "Ми ремонтуємо кухню з початку березня, і кінця поки не видно.",
+    "accepted": [
+      "We've been renovating the kitchen since the beginning of March, and there's no end in sight.",
+      "We have been redoing the kitchen since early March, and there's still no end in sight.",
+      "We've been doing up the kitchen since the start of March, and the end is nowhere in sight."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Они спорят об этом уже целый час.",
+    "uk": "Вони сперечаються про це вже цілу годину.",
+    "accepted": [
+      "They've been arguing about it for a whole hour.",
+      "They have been arguing about this for an entire hour.",
+      "They've been arguing about it for a full hour now."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Сколько времени ты уже водишь машину?",
+    "uk": "Скільки часу ти вже водиш машину?",
+    "accepted": [
+      "How long have you been driving?",
+      "How long have you been driving a car?",
+      "How long have you been driving for?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Дождь идёт с самого утра, поэтому дороги затоплены.",
+    "uk": "Дощ іде від самого ранку, тому дороги затоплені.",
+    "accepted": [
+      "It's been raining since early morning, so the roads are flooded.",
+      "It has been raining since first thing this morning, so the roads are flooded.",
+      "It's been raining ever since the morning, which is why the roads are flooded."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Олег уже полгода готовится к марафону.",
+    "uk": "Олег уже пів року готується до марафону.",
+    "accepted": [
+      "Oleg has been training for the marathon for six months.",
+      "Oleg has been preparing for the marathon for half a year.",
+      "Oleg's been training for the marathon for six months now."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Ты весь в краске! Что ты делал?",
+    "uk": "Ти весь у фарбі! Що ти робив?",
+    "accepted": [
+      "You're covered in paint! What have you been doing?",
+      "You're all covered in paint! What have you been doing?",
+      "You have paint all over you! What have you been doing?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Соседи шумят с десяти вечера, и я не могу уснуть.",
+    "uk": "Сусіди шумлять із десятої вечора, і я не можу заснути.",
+    "accepted": [
+      "The neighbours have been making noise since ten p.m., and I can't fall asleep.",
+      "The neighbors have been making a racket since ten in the evening, and I can't get to sleep.",
+      "My neighbours have been being noisy since 10 p.m., and I can't sleep."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Мы с Катей встречаемся уже три года.",
+    "uk": "Ми з Катею зустрічаємося вже три роки.",
+    "accepted": [
+      "Katya and I have been dating for three years.",
+      "Katya and I have been going out for three years now.",
+      "Katya and I have been seeing each other for three years."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "В последнее время я часто думаю о смене профессии.",
+    "uk": "Останнім часом я часто думаю про зміну професії.",
+    "accepted": [
+      "I've been thinking a lot about changing careers lately.",
+      "Lately I have been thinking a lot about changing my profession.",
+      "I've been thinking about switching careers a lot recently."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Дети играют в саду с обеда, пора звать их домой.",
+    "uk": "Діти граються в саду з обіду, час кликати їх додому.",
+    "accepted": [
+      "The children have been playing in the garden since lunch, and it's time to call them in.",
+      "The kids have been playing in the garden since lunchtime, so it's time to call them home.",
+      "The children have been playing in the yard since lunch, and it's time to bring them inside."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B2",
+    "ru": "Этот кран протекает уже несколько недель, а хозяин квартиры так и не прислал мастера.",
+    "uk": "Цей кран протікає вже кілька тижнів, а господар квартири так і не надіслав майстра.",
+    "accepted": [
+      "This tap has been leaking for several weeks, and the landlord still hasn't sent a plumber.",
+      "This faucet has been leaking for a few weeks, but the landlord still hasn't sent anyone to fix it.",
+      "The tap's been dripping for several weeks, and the landlord has still not sent a repairman."
+    ]
+  }
+]

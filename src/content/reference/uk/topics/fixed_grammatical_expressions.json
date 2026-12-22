@@ -1,0 +1,314 @@
+{
+  "localName": "Сталі граматичні звороти",
+  "summary": "В англійській є застиглі конструкції, які виглядають граматично «неправильно»: Be that as it may, Come what may, Far be it from me to, Try as I might. Це залишки давнього умовного способу та інверсії, що збереглися у вигляді готових формул. Їх не можна перебудовувати за звичайними правилами, зате вони надають мовленню книжності, іронії чи урочистості.",
+  "sections": [
+    {
+      "heading": "Чому ці звороти виглядають «неправильно»",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Більшість таких зворотів побудовано за правилами, які в сучасній мові майже не діють. Тому їх треба запам'ятовувати **цілком**, як слова: змінювати форму дієслова, порядок слів чи прийменник не можна. Регістр у більшості книжний, але деякі (come what may, so be it, needless to say) звучать нейтрально."
+        },
+        {
+          "type": "table",
+          "caption": "Звідки береться дивна граматика",
+          "headers": [
+            "Механізм",
+            "Приклади",
+            "Що здається «неправильним»"
+          ],
+          "rows": [
+            [
+              "Давній умовний спосіб (базова форма дієслова)",
+              "Be that as it may; Come what may; So be it; Suffice it to say; if need be",
+              "дієслово без -s і без should, іноді стоїть на початку"
+            ],
+            [
+              "Умовне were",
+              "as it were",
+              "were без умови й без if"
+            ],
+            [
+              "Допустова інверсія з as",
+              "Try as I might; Much as I like him; Strange as it may seem",
+              "дієслово чи прикметник попереду, as замість although"
+            ],
+            [
+              "Інверсія-побажання",
+              "Far be it from me to judge; Long live the King",
+              "дієслово перед підметом у стверджувальній фразі"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Кліше умовного способу: be, come, suffice",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Визнати аргумент і продовжити свою думку",
+              "formula": "Be that as it may, + clause",
+              "exampleEn": "Be that as it may, we still have to meet the deadline.",
+              "exampleTranslation": "Хай там як, ми все одно маємо вкластися в строк."
+            },
+            {
+              "label": "Попри все в майбутньому",
+              "formula": "Come what may, + clause",
+              "exampleEn": "Come what may, I'll stand by you.",
+              "exampleTranslation": "Що б не сталося, я буду на твоєму боці."
+            },
+            {
+              "label": "Підбити підсумок без подробиць",
+              "formula": "Suffice it to say (that) + clause",
+              "exampleEn": "Suffice it to say that the meeting did not go well.",
+              "exampleTranslation": "Досить сказати, що зустріч пройшла невдало."
+            },
+            {
+              "label": "Змиритися з рішенням",
+              "formula": "So be it.",
+              "exampleEn": "If that's your final decision, so be it.",
+              "exampleTranslation": "Якщо це твоє остаточне рішення, хай буде так."
+            },
+            {
+              "label": "Якщо знадобиться",
+              "formula": "clause, if need be",
+              "exampleEn": "We can work over the weekend, if need be.",
+              "exampleTranslation": "За потреби ми можемо попрацювати у вихідні."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Форму дієслова змінювати не можна: не Be it as it may, не Comes what may, не if need is. Це застиглі форми умовного способу, а не звичайний теперішній час."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "За тією самою моделлю побудовані формули побажань: **Long live the King! God bless you. Heaven forbid! Perish the thought!** Дієслово в них теж стоїть у базовій формі без -s. Варіант Suffice to say (без it) дуже поширений і теж вважається нормою."
+        }
+      ]
+    },
+    {
+      "heading": "Допустова інверсія: Try as I might, Much as I like...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Конструкція **слово + as + підмет + дієслово** означає «хоча», «як не». Наперед виносять прикметник, прислівник, дієслово або much. Вона звучить книжно й виразніше, ніж although."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Прикметник попереду",
+              "formula": "Adj + as + S + V, ...",
+              "exampleEn": "Strange as it may seem, he never learned to drive.",
+              "exampleTranslation": "Хоч як дивно, він так і не навчився водити."
+            },
+            {
+              "label": "Much as (хоча дуже)",
+              "formula": "Much as + S + V, ...",
+              "exampleEn": "Much as I admire her work, I can't agree with her.",
+              "exampleTranslation": "Хоч як я захоплююся її роботою, погодитися з нею не можу."
+            },
+            {
+              "label": "Дієслово попереду",
+              "formula": "V + as + S + might / would, ...",
+              "exampleEn": "Try as I might, I couldn't open the jar.",
+              "exampleTranslation": "Хоч як я старався, відкрити банку не зміг."
+            },
+            {
+              "label": "Прислівник попереду",
+              "formula": "Adv + as + S + V, ...",
+              "exampleEn": "Hard as they tried, they could not save the company.",
+              "exampleTranslation": "Хоч як вони старалися, урятувати компанію не вдалося."
+            }
+          ]
+        },
+        {
+          "type": "transform",
+          "title": "although → інверсія з as",
+          "items": [
+            {
+              "from": "Although it was cold, we went swimming.",
+              "to": "Cold as it was, we went swimming.",
+              "note": "Прикметник виходить наперед, although зникає"
+            },
+            {
+              "from": "Although I like him, I wouldn't lend him money.",
+              "to": "Much as I like him, I wouldn't lend him money.",
+              "note": "much as підсилює: «хоча він мені дуже подобається»"
+            },
+            {
+              "from": "Although she tried hard, she failed the exam.",
+              "to": "Try as she might, she failed the exam.",
+              "note": "Після підмета might або would, дієслово в базовій формі"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Іменник у цій конструкції втрачає артикль: **Child as he was**, he understood everything (не A child as he was). В американській англійській трапляється варіант із двома as (As cold as it was, ...), але в офіційному тексті нормою вважають одне as."
+        }
+      ]
+    },
+    {
+      "heading": "Far be it from me, as it were та інші звороти",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Сталі звороти та їхнє значення",
+          "headers": [
+            "Зворот",
+            "Значення",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "Far be it from me to + V",
+              "я далекий від того, щоб (але все-таки скажу)",
+              "Far be it from me to criticise, but your report is two weeks late."
+            ],
+            [
+              "as it were",
+              "так би мовити, якщо можна так висловитися",
+              "He became, as it were, a stranger in his own home."
+            ],
+            [
+              "so to speak",
+              "так би мовити (менш книжно)",
+              "She's the heart of the team, so to speak."
+            ],
+            [
+              "needless to say",
+              "само собою зрозуміло",
+              "Needless to say, the plan failed."
+            ],
+            [
+              "be it ... or ...",
+              "чи то ... чи ...",
+              "Any change, be it large or small, must be approved by the board."
+            ],
+            [
+              "come rain or shine",
+              "за будь-якої погоди, за будь-яких обставин",
+              "The market opens every Sunday, come rain or shine."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**Far be it from me** майже завжди вводить саме те, від чого мовець нібито відмовляється. Це іронічна ввічливість перед критикою або порадою, якої ніхто не просив."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Far be it from me to tell you how to raise your children, but he needs more sleep.",
+              "translation": "Я зовсім не збираюся вчити тебе виховувати дітей, але йому треба більше спати."
+            },
+            {
+              "en": "The new manager is, as it were, still finding her feet.",
+              "translation": "Нова керівниця, так би мовити, ще освоюється."
+            },
+            {
+              "en": "Every employee, be it a director or an intern, must complete the training.",
+              "translation": "Кожен працівник, чи то директор, чи то стажист, має пройти навчання."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Регістр і вибір звороту",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Ці звороти надають мовленню ваги, але в надлишку звучать пишномовно. В есе доречні один чи два на текст (Be that as it may, Suffice it to say, Needless to say). У розмові природно звучать come what may, so be it, needless to say і so to speak; решту краще лишити для письма або для жартівливого ефекту."
+        },
+        {
+          "type": "steps",
+          "title": "Який зворот підійде?",
+          "steps": [
+            {
+              "condition": "Треба визнати аргумент співрозмовника й усе ж продовжити свою думку",
+              "result": "Be that as it may",
+              "exampleEn": "Be that as it may, the costs are too high."
+            },
+            {
+              "condition": "Хочете сказати «попри все» про майбутнє",
+              "result": "Come what may",
+              "exampleEn": "Come what may, we'll finish this."
+            },
+            {
+              "condition": "Підбиваєте підсумок, не вдаючись у неприємні подробиці",
+              "result": "Suffice it to say",
+              "exampleEn": "Suffice it to say, he wasn't pleased."
+            },
+            {
+              "condition": "Миритеся з чужим рішенням",
+              "result": "So be it",
+              "exampleEn": "If they want to leave, so be it."
+            },
+            {
+              "condition": "Ввічливо вводите критику",
+              "result": "Far be it from me to + V",
+              "exampleEn": "Far be it from me to interfere, but..."
+            },
+            {
+              "condition": "Підкреслюєте, що зусилля не допомогли",
+              "result": "Try as I might",
+              "exampleEn": "Try as I might, I couldn't remember her name."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Be it as it may, we must continue.",
+      "right": "Be that as it may, we must continue.",
+      "explanation": "Порядок слів у звороті застиглий: Be that as it may. Українське «хай там як» не підказує англійської структури, її треба запам'ятати."
+    },
+    {
+      "wrong": "Comes what may, I will support you.",
+      "right": "Come what may, I will support you.",
+      "explanation": "Come тут є формою умовного способу, тому -s не додають, хоча підмет what may граматично схожий на третю особу."
+    },
+    {
+      "wrong": "Try as I might, but I couldn't open it.",
+      "right": "Try as I might, I couldn't open it.",
+      "explanation": "Українське «хоч як я старався, але...» підштовхує додати but. Допустовість уже виражена інверсією, другий сполучник не потрібен."
+    },
+    {
+      "wrong": "A child as he was, he understood everything.",
+      "right": "Child as he was, he understood everything.",
+      "explanation": "У допустовій інверсії з as іменник уживають без артикля."
+    },
+    {
+      "wrong": "Far be it for me to judge.",
+      "right": "Far be it from me to judge.",
+      "explanation": "У звороті лише прийменник from: буквально «далеко від мене»."
+    },
+    {
+      "wrong": "If need is, I'll call you.",
+      "right": "If need be, I'll call you.",
+      "explanation": "Be тут є формою умовного способу, а need іменником без артикля. Зворот не змінюється."
+    }
+  ],
+  "related": [
+    "subjunctive",
+    "inversion",
+    "conditionals_without_if",
+    "registers"
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "localName": "Пасивний стан: основи",
+  "summary": "Пасивний стан (Passive voice) потрібен, коли важливіше не те, хто виконав дію, а те, що сталося з предметом чи людиною. Він будується за схемою be + V3, а час показує форма дієслова be. Пасив часто трапляється в новинах, інструкціях, описах процесів і офіційних текстах.",
+  "sections": [
+    {
+      "heading": "Навіщо потрібен пасив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В активному стані підмет **виконує** дію: *Someone stole my bike.* У пасиві підмет **зазнає** дії: *My bike was stolen.* Ми обираємо пасив, коли виконавець невідомий, неважливий чи очевидний, або коли хочемо поставити в центр уваги сам предмет."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My bike was stolen last night.",
+              "translation": "Учора ввечері в мене вкрали велосипед. (хто вкрав, невідомо)"
+            },
+            {
+              "en": "This bridge was built in 1890.",
+              "translation": "Цей міст збудували 1890 року. (будівельники неважливі)"
+            },
+            {
+              "en": "English is spoken all over the world.",
+              "translation": "Англійською розмовляють у всьому світі. (виконавець: люди загалом)"
+            },
+            {
+              "en": "The suspect has been arrested.",
+              "translation": "Підозрюваного заарештовано. (очевидно, що поліцією)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В українській мові ту саму думку часто передають неозначено-особовим реченням («міст збудували», «велосипед вкрали») або формою на -но, -то («міст збудовано»). В англійській так сказати без підмета не можна, тому вживається **пасив**."
+        }
+      ]
+    },
+    {
+      "heading": "Формула: be + V3",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Пасив завжди складається з двох частин: дієслово **be** у потрібному часі та **V3** (третя форма, past participle). Смислове дієслово у формі V3 не змінюється; змінюється лише be."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Present Simple",
+              "formula": "S + am/is/are + V3",
+              "exampleEn": "These cars are made in Germany.",
+              "exampleTranslation": "Ці автомобілі виробляють у Німеччині."
+            },
+            {
+              "label": "Past Simple",
+              "formula": "S + was/were + V3",
+              "exampleEn": "The letters were sent yesterday.",
+              "exampleTranslation": "Листи надіслали вчора."
+            },
+            {
+              "label": "Future Simple",
+              "formula": "S + will be + V3",
+              "exampleEn": "The results will be announced on Monday.",
+              "exampleTranslation": "Результати оголосять у понеділок."
+            },
+            {
+              "label": "Present Perfect",
+              "formula": "S + have/has been + V3",
+              "exampleEn": "The room has been cleaned.",
+              "exampleTranslation": "Кімнату вже прибрали."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Правильні дієслова утворюють V3 за допомогою -ed (cleaned, opened), неправильні треба пам'ятати за таблицею (write, wrote, **written**; build, built, **built**)."
+        }
+      ]
+    },
+    {
+      "heading": "Заперечення та запитання",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Заперечення і запитання будуються за правилами дієслова be (або will, have). Допоміжне do/did у пасиві **не потрібне**."
+        },
+        {
+          "type": "table",
+          "caption": "Пасив у чотирьох часах: ствердження, заперечення, запитання",
+          "headers": [
+            "Час",
+            "Ствердження",
+            "Заперечення",
+            "Запитання"
+          ],
+          "rows": [
+            [
+              "Present Simple",
+              "It is made here.",
+              "It isn't made here.",
+              "Is it made here?"
+            ],
+            [
+              "Past Simple",
+              "They were invited.",
+              "They weren't invited.",
+              "Were they invited?"
+            ],
+            [
+              "Future Simple",
+              "It will be fixed.",
+              "It won't be fixed.",
+              "Will it be fixed?"
+            ],
+            [
+              "Present Perfect",
+              "It has been sold.",
+              "It hasn't been sold.",
+              "Has it been sold?"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "When was this photo taken?",
+              "translation": "Коли зроблено цей знімок?"
+            },
+            {
+              "en": "Where are these phones produced?",
+              "translation": "Де виробляють ці телефони?"
+            },
+            {
+              "en": "The tickets haven't been booked yet.",
+              "translation": "Квитки ще не заброньовано."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "By + виконавець: коли потрібен, а коли ні",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Виконавця дії (agent) вводять прийменником **by**. Його додають, лише якщо це нова чи важлива інформація. У більшості пасивних речень by взагалі не вживається."
+        },
+        {
+          "type": "steps",
+          "title": "Чи додавати by + agent?",
+          "steps": [
+            {
+              "condition": "Виконавець невідомий",
+              "result": "Без by",
+              "exampleEn": "My wallet was stolen."
+            },
+            {
+              "condition": "Виконавець очевидний або це «люди загалом»",
+              "result": "Без by",
+              "exampleEn": "The thief was arrested."
+            },
+            {
+              "condition": "Виконавець важливий, це головна новина",
+              "result": "by + agent",
+              "exampleEn": "Hamlet was written by Shakespeare."
+            },
+            {
+              "condition": "Треба вказати інструмент або засіб",
+              "result": "with + предмет",
+              "exampleEn": "The door was opened with a key."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не додавайте порожніх виконавців: *by someone*, *by people*, *by them* звучать неприродно. Просто пропустіть їх."
+        }
+      ]
+    },
+    {
+      "heading": "Як перетворити актив на пасив",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Схема з трьох кроків: 1) додаток (O) активного речення стає підметом; 2) ставимо **be** у тому самому часі, що й активне дієслово, плюс V3; 3) колишній підмет або переходить у by-фразу, або опускається."
+        },
+        {
+          "type": "transform",
+          "title": "Active to passive",
+          "items": [
+            {
+              "from": "They clean the office every day.",
+              "to": "The office is cleaned every day.",
+              "note": "Present Simple: clean → is cleaned; they опущено"
+            },
+            {
+              "from": "Picasso painted this picture.",
+              "to": "This picture was painted by Picasso.",
+              "note": "Past Simple: painted → was painted; виконавець важливий, залишаємо by"
+            },
+            {
+              "from": "The company will open a new shop.",
+              "to": "A new shop will be opened.",
+              "note": "Future Simple: will open → will be opened"
+            },
+            {
+              "from": "Someone has broken the window.",
+              "to": "The window has been broken.",
+              "note": "Present Perfect: has broken → has been broken; someone опущено"
+            },
+            {
+              "from": "They invited us to the party.",
+              "to": "We were invited to the party.",
+              "note": "Займенник змінює форму: us → we; were узгоджується з we"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Пасив можливий лише з перехідними дієсловами, тобто з дієсловами, що мають додаток. Дієслова на кшталт happen, arrive, die, sleep у пасиві не вживаються: не можна сказати *It was happened*."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The house built in 1950.",
+      "right": "The house was built in 1950.",
+      "explanation": "Українське «будинок збудовано» обходиться без зв'язки, а в англійській be обов'язкове: без нього речення читається як «будинок збудував»."
+    },
+    {
+      "wrong": "In this shop sell fresh bread.",
+      "right": "Fresh bread is sold in this shop.",
+      "explanation": "Калька з українського «продають хліб» без підмета. В англійській потрібен підмет, тому вживається пасив (або They sell...)."
+    },
+    {
+      "wrong": "Did the letter sent yesterday?",
+      "right": "Was the letter sent yesterday?",
+      "explanation": "У пасиві запитання будується з be, а не з do/did."
+    },
+    {
+      "wrong": "The accident was happened at night.",
+      "right": "The accident happened at night.",
+      "explanation": "Happen не має додатка, тому пасив із ним неможливий."
+    },
+    {
+      "wrong": "This book was written from a famous writer.",
+      "right": "This book was written by a famous writer.",
+      "explanation": "Українське «ким-небудь» (орудний відмінок) передається прийменником by, а не from."
+    },
+    {
+      "wrong": "The cake was ate by the kids.",
+      "right": "The cake was eaten by the kids.",
+      "explanation": "Після be потрібна саме третя форма (V3), а не друга: eat, ate, eaten."
+    }
+  ],
+  "related": [
+    "passive_voice_advanced",
+    "to_be",
+    "present_perfect",
+    "causative"
+  ]
+}

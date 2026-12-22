@@ -1,0 +1,302 @@
+{
+  "localName": "Квантификаторы: some, any, much, many, a lot of, a few, a little",
+  "summary": "Эти слова говорят, сколько чего-то есть: немного, много, нисколько. Выбор зависит от двух вещей: можно ли предмет посчитать (apples или water) и какое предложение вы строите (утверждение, отрицание, вопрос).",
+  "sections": [
+    {
+      "heading": "Some и any: немного, какие-то",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Some** обычно ставим в утверждениях, **any** в отрицаниях и вопросах. Оба слова работают и с исчисляемыми существительными во множественном числе (apples), и с неисчисляемыми (milk). На русский часто вообще не переводятся."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "S + V + some + noun",
+              "exampleEn": "I have some apples.",
+              "exampleTranslation": "У меня есть яблоки."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + don't/doesn't + V + any + noun",
+              "exampleEn": "We don't have any milk.",
+              "exampleTranslation": "У нас нет молока."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "Do/Does + S + V + any + noun?",
+              "exampleEn": "Do you have any questions?",
+              "exampleTranslation": "У вас есть вопросы?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "С there is / there are то же правило: There are some chairs. There aren't any chairs. Are there any chairs?"
+        }
+      ]
+    },
+    {
+      "heading": "Some в вопросах: предложения и просьбы",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Если вы что-то **предлагаете** или **просите** и ждёте ответа «да», используйте some даже в вопросе."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Would you like some tea?",
+              "translation": "Хотите чаю?"
+            },
+            {
+              "en": "Can I have some water, please?",
+              "translation": "Можно мне воды, пожалуйста?"
+            },
+            {
+              "en": "Could you give me some help?",
+              "translation": "Не могли бы вы мне немного помочь?"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Some или any?",
+          "steps": [
+            {
+              "condition": "Утверждение",
+              "result": "some",
+              "exampleEn": "I need some eggs."
+            },
+            {
+              "condition": "Предложение или просьба",
+              "result": "some",
+              "exampleEn": "Would you like some cake?"
+            },
+            {
+              "condition": "Обычный вопрос",
+              "result": "any",
+              "exampleEn": "Is there any bread?"
+            },
+            {
+              "condition": "Отрицание с not",
+              "result": "any",
+              "exampleEn": "I don't have any money."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Much, many, a lot of: много",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Что с чем сочетается",
+          "headers": [
+            "Слово",
+            "С чем",
+            "Где обычно",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "many",
+              "исчисляемые (books, people)",
+              "вопросы, отрицания",
+              "I don't have many friends."
+            ],
+            [
+              "much",
+              "неисчисляемые (time, money)",
+              "вопросы, отрицания",
+              "We don't have much time."
+            ],
+            [
+              "a lot of / lots of",
+              "и те, и другие",
+              "везде, особенно в утверждениях",
+              "She has a lot of books. He drinks a lot of coffee."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Если сомневаетесь в утверждении, говорите **a lot of**: оно подходит ко всему. Фраза «I have much money» звучит неестественно, лучше I have a lot of money."
+        }
+      ]
+    },
+    {
+      "heading": "How much? How many?",
+      "blocks": [
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Исчисляемые",
+              "formula": "How many + plural noun + question?",
+              "exampleEn": "How many children do you have?",
+              "exampleTranslation": "Сколько у вас детей?"
+            },
+            {
+              "label": "Неисчисляемые",
+              "formula": "How much + uncountable noun + question?",
+              "exampleEn": "How much sugar do you take?",
+              "exampleTranslation": "Сколько сахара вы кладёте?"
+            },
+            {
+              "label": "Цена",
+              "formula": "How much + is/are + noun?",
+              "exampleEn": "How much is this jacket?",
+              "exampleTranslation": "Сколько стоит эта куртка?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "После **How many** существительное всегда во множественном числе: How many books, а не How many book."
+        }
+      ]
+    },
+    {
+      "heading": "A few, a little и few, little",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Немного: хорошо или плохо",
+          "headers": [
+            "",
+            "Исчисляемые",
+            "Неисчисляемые",
+            "Смысл"
+          ],
+          "rows": [
+            [
+              "С артиклем a",
+              "a few friends",
+              "a little money",
+              "немного, но достаточно (позитивно)"
+            ],
+            [
+              "Без артикля",
+              "few friends",
+              "little money",
+              "мало, почти нет (негативно)"
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "I have a few friends here, so I'm not lonely.",
+              "translation": "У меня здесь есть несколько друзей, так что мне не одиноко."
+            },
+            {
+              "en": "He has few friends, and he often feels lonely.",
+              "translation": "У него мало друзей, и ему часто одиноко."
+            },
+            {
+              "en": "There's a little coffee left. Do you want it?",
+              "translation": "Осталось немного кофе. Хочешь?"
+            },
+            {
+              "en": "We have very little time.",
+              "translation": "У нас очень мало времени."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Артикль **a** как маленький плюс: a few, a little значит «немного есть». Без a стакан скорее пустой. В разговоре вместо few/little часто говорят not many / not much."
+        }
+      ]
+    },
+    {
+      "heading": "No и none: совсем нет",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**No** стоит перед существительным и заменяет not any. Глагол при этом утвердительный. **None** употребляется без существительного (или с of) и значит «ни одного, нисколько»."
+        },
+        {
+          "type": "transform",
+          "title": "Not any и no",
+          "items": [
+            {
+              "from": "I don't have any money.",
+              "to": "I have no money.",
+              "note": "not any заменили на no, don't убрали"
+            },
+            {
+              "from": "There aren't any eggs.",
+              "to": "There are no eggs.",
+              "note": "отрицание переходит в no"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "How many tickets are left? None.",
+              "translation": "Сколько билетов осталось? Ни одного."
+            },
+            {
+              "en": "None of my friends can come.",
+              "translation": "Никто из моих друзей не может прийти."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "I don't have no time.",
+      "right": "I don't have any time. / I have no time.",
+      "explanation": "В русском двойное отрицание нормально («нет никакого»), в английском в предложении только одно отрицание."
+    },
+    {
+      "wrong": "How many money do you need?",
+      "right": "How much money do you need?",
+      "explanation": "Money в английском неисчисляемое, поэтому much, хотя по-русски деньги мы считаем."
+    },
+    {
+      "wrong": "I have much friends.",
+      "right": "I have a lot of friends.",
+      "explanation": "Friends исчисляемое (нужно many), а в утверждениях естественнее a lot of."
+    },
+    {
+      "wrong": "Can you give me an advice?",
+      "right": "Can you give me some advice?",
+      "explanation": "Advice, information, news неисчисляемые: без a/an и без -s, используем some."
+    },
+    {
+      "wrong": "Would you like any coffee?",
+      "right": "Would you like some coffee?",
+      "explanation": "В предложении-угощении нужно some, а не any."
+    },
+    {
+      "wrong": "There is few water.",
+      "right": "There is little water.",
+      "explanation": "Water неисчисляемое: little/a little, а few только с исчисляемыми."
+    }
+  ],
+  "related": [
+    "nouns_plural_countable",
+    "there_is_there_are",
+    "articles_basics",
+    "question_words"
+  ]
+}

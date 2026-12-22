@@ -1,0 +1,416 @@
+{
+  "localName": "Займенники: особові, об'єктні, присвійні, вказівні",
+  "summary": "Займенники замінюють імена та предмети, щоб їх не повторювати: не «Анна любить книжку Анни», а «Вона любить свою книжку». В англійській є окремі форми для підмета (I, he), для додатка (me, him), для належності (my, mine) і для вказування (this, that). Тут ми розберемо їх усі по черзі.",
+  "sections": [
+    {
+      "heading": "Особові займенники: хто виконує дію",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Ці займенники стоять **перед дієсловом** і відповідають на питання «хто?». В англійському реченні підмет потрібен майже завжди, його не можна просто пропустити, як в українській."
+        },
+        {
+          "type": "table",
+          "caption": "Особові займенники (subject pronouns)",
+          "headers": [
+            "English",
+            "Переклад",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "I",
+              "я",
+              "I am a teacher."
+            ],
+            [
+              "you",
+              "ти / ви",
+              "You are my friend."
+            ],
+            [
+              "he",
+              "він (про людину)",
+              "He is tall."
+            ],
+            [
+              "she",
+              "вона (про людину)",
+              "She is a doctor."
+            ],
+            [
+              "it",
+              "він, вона, воно (про предмет, тварину)",
+              "It is a nice car."
+            ],
+            [
+              "we",
+              "ми",
+              "We are at home."
+            ],
+            [
+              "they",
+              "вони (люди й предмети)",
+              "They are students."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "**I** завжди пишеться з великої літери, навіть посеред речення: Tom and I are friends."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "**You** означає і «ти», і «ви» (одній людині чи багатьом). Дієслово завжди однакове: you are."
+        }
+      ]
+    },
+    {
+      "heading": "It: предмети, тварини, погода",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В українській у стола й книжки є рід (він, вона). В англійській у речей роду немає: про будь-який предмет кажемо **it**. Про тварину, якщо ми не знаємо її статі, теж it. Про свого улюбленця можна сказати he або she."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Where is my phone? It is on the table.",
+              "translation": "Де мій телефон? Він на столі."
+            },
+            {
+              "en": "I like this lamp. It is very old.",
+              "translation": "Мені подобається ця лампа. Вона дуже стара."
+            },
+            {
+              "en": "Look at that dog! It is so big.",
+              "translation": "Подивися на того собаку! Він такий великий."
+            },
+            {
+              "en": "It is cold today.",
+              "translation": "Сьогодні холодно."
+            },
+            {
+              "en": "It is five o'clock.",
+              "translation": "Зараз п'ята година."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "В українській «Холодно», «П'ята година» обходяться без підмета. В англійській потрібно **It is**: It is cold. It is late."
+        }
+      ]
+    },
+    {
+      "heading": "Об'єктні займенники: кого? кому?",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Коли займенник стоїть **після дієслова** або **після прийменника**, він змінює форму: I перетворюється на me, he на him і так далі."
+        },
+        {
+          "type": "table",
+          "caption": "Підмет і додаток",
+          "headers": [
+            "Підмет",
+            "Додаток",
+            "Переклад",
+            "Приклад"
+          ],
+          "rows": [
+            [
+              "I",
+              "me",
+              "мене, мені",
+              "Call me."
+            ],
+            [
+              "you",
+              "you",
+              "тебе, вас",
+              "I love you."
+            ],
+            [
+              "he",
+              "him",
+              "його, йому",
+              "I know him."
+            ],
+            [
+              "she",
+              "her",
+              "її, їй",
+              "Ask her."
+            ],
+            [
+              "it",
+              "it",
+              "його, її (предмет)",
+              "I like it."
+            ],
+            [
+              "we",
+              "us",
+              "нас, нам",
+              "Help us!"
+            ],
+            [
+              "they",
+              "them",
+              "їх, їм",
+              "I see them."
+            ]
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Після дієслова",
+              "formula": "S + V + me/him/her/us/them",
+              "exampleEn": "She loves him.",
+              "exampleTranslation": "Вона кохає його."
+            },
+            {
+              "label": "Після прийменника",
+              "formula": "with / for / to + me/him/her/us/them",
+              "exampleEn": "This gift is for her.",
+              "exampleTranslation": "Цей подарунок для неї."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Проста перевірка: якщо займенник стоїть **до** дієслова, беріть I, he, she. Якщо **після**, беріть me, him, her."
+        }
+      ]
+    },
+    {
+      "heading": "Присвійні: my і mine",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Є дві форми. **My, your, his** стоять перед іменником: my book. **Mine, yours, his** стоять без іменника, зазвичай у кінці: The book is mine."
+        },
+        {
+          "type": "table",
+          "caption": "Присвійні форми",
+          "headers": [
+            "Перед словом",
+            "Без слова",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "my",
+              "mine",
+              "мій"
+            ],
+            [
+              "your",
+              "yours",
+              "твій, ваш"
+            ],
+            [
+              "his",
+              "his",
+              "його"
+            ],
+            [
+              "her",
+              "hers",
+              "її"
+            ],
+            [
+              "its",
+              "(майже не вживається)",
+              "його, її (предмета)"
+            ],
+            [
+              "our",
+              "ours",
+              "наш"
+            ],
+            [
+              "their",
+              "theirs",
+              "їхній"
+            ]
+          ]
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "З іменником",
+              "formula": "my / your / his... + noun",
+              "exampleEn": "This is my bag.",
+              "exampleTranslation": "Це моя сумка."
+            },
+            {
+              "label": "Без іменника",
+              "formula": "noun + is + mine / yours / hers...",
+              "exampleEn": "This bag is mine.",
+              "exampleTranslation": "Ця сумка моя."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**Its** (його, без апострофа) і **it's** (= it is) це різні слова. The cat is eating its food. It's hungry."
+        }
+      ]
+    },
+    {
+      "heading": "His чи her: дивимося на власника",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "В українській «його» та «її» теж залежать від власника, але слово «свій» це приховує. В англійській «свій» немає: завжди обираємо **his** (якщо власник чоловік) або **her** (якщо власниця жінка). Сам предмет не важливий."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Anna is with her brother.",
+              "translation": "Анна зі своїм братом."
+            },
+            {
+              "en": "Tom is with his sister.",
+              "translation": "Том зі своєю сестрою."
+            },
+            {
+              "en": "Maria loves her dog.",
+              "translation": "Марія любить свого собаку."
+            },
+            {
+              "en": "We visit our parents on Sunday.",
+              "translation": "Ми відвідуємо своїх батьків у неділю."
+            },
+            {
+              "en": "They wash their car every week.",
+              "translation": "Вони миють свою машину щотижня."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Замість «свій» запитайте: **чий** це? Якщо мій, то my. Якщо її, то her. Якщо їхній, то their."
+        }
+      ]
+    },
+    {
+      "heading": "This, that, these, those: близько чи далеко",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Вказівні слова залежать від двох речей: **відстань** (близько чи далеко) і **число** (один чи багато)."
+        },
+        {
+          "type": "table",
+          "caption": "Вказівні займенники",
+          "headers": [
+            "",
+            "Один предмет",
+            "Багато предметів"
+          ],
+          "rows": [
+            [
+              "Близько (тут)",
+              "this (цей, ця, це)",
+              "these (ці)"
+            ],
+            [
+              "Далеко (там)",
+              "that (той, та, те)",
+              "those (ті)"
+            ]
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Яке слово обрати?",
+          "steps": [
+            {
+              "condition": "Один предмет поруч із вами",
+              "result": "this",
+              "exampleEn": "This apple is sweet."
+            },
+            {
+              "condition": "Багато предметів поруч із вами",
+              "result": "these",
+              "exampleEn": "These shoes are new."
+            },
+            {
+              "condition": "Один предмет далеко",
+              "result": "that",
+              "exampleEn": "That house is big."
+            },
+            {
+              "condition": "Багато предметів далеко",
+              "result": "those",
+              "exampleEn": "Those birds are beautiful."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Українське «Це мої книжки» перекладається як **These are my books**, а не «This are». Дієслово теж змінюється: this is, these are."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Anna loves his mother.",
+      "right": "Anna loves her mother.",
+      "explanation": "Власниця Анна (жінка), тому her. Українське «свою» не підказує рід власника, треба дивитися на того, кому належить."
+    },
+    {
+      "wrong": "I have a new table. He is very big.",
+      "right": "I have a new table. It is very big.",
+      "explanation": "Для предметів завжди it, навіть якщо в українській слово чоловічого чи жіночого роду."
+    },
+    {
+      "wrong": "Is cold today.",
+      "right": "It is cold today.",
+      "explanation": "В англійській потрібен підмет. Для погоди, часу й відстані вживаємо it."
+    },
+    {
+      "wrong": "I know she. Call to me!",
+      "right": "I know her. Call me!",
+      "explanation": "Після дієслова потрібна об'єктна форма (her, me). Дієслово call не потребує прийменника to."
+    },
+    {
+      "wrong": "This book is my.",
+      "right": "This book is mine.",
+      "explanation": "Без іменника після займенника потрібна форма mine, yours, hers, ours, theirs."
+    },
+    {
+      "wrong": "This are my friends.",
+      "right": "These are my friends.",
+      "explanation": "Для кількох людей чи предметів уживаємо these або those, а не this чи that."
+    }
+  ],
+  "related": [
+    "to_be",
+    "nouns_plural_countable",
+    "word_order",
+    "articles_basics"
+  ]
+}

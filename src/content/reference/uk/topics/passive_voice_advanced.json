@@ -1,0 +1,467 @@
+{
+  "localName": "Пасивний стан: усі часи, модальні дієслова, безособові конструкції",
+  "summary": "Пасив потрібен, коли важливіша дія або її об'єкт, а не той, хто її виконав. На рівні B2 ви використовуєте пасив в усіх часах, з модальними дієсловами, в інфінітиві та герундії, а також у безособових конструкціях на кшталт It is said that... і He is believed to have..., типових для новин та офіційного стилю.",
+  "sections": [
+    {
+      "heading": "Пасив в усіх часах",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Принцип один: час показує дієслово **be**, а смислове дієслово завжди стоїть у формі **V3**. Щоб утворити пасив у будь-якому часі, поставте be в потрібний час і додайте дієприкметник."
+        },
+        {
+          "type": "table",
+          "caption": "Основні часи в пасиві",
+          "headers": [
+            "Час",
+            "Формула",
+            "Приклад",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "Present Simple",
+              "am/is/are + V3",
+              "The office is cleaned every day.",
+              "Офіс прибирають щодня."
+            ],
+            [
+              "Present Continuous",
+              "am/is/are being + V3",
+              "The office is being cleaned right now.",
+              "Офіс саме зараз прибирають."
+            ],
+            [
+              "Past Simple",
+              "was/were + V3",
+              "The office was cleaned yesterday.",
+              "Офіс прибрали вчора."
+            ],
+            [
+              "Past Continuous",
+              "was/were being + V3",
+              "The office was being cleaned when I arrived.",
+              "Коли я прийшов, в офісі якраз прибирали."
+            ],
+            [
+              "Present Perfect",
+              "have/has been + V3",
+              "The office has just been cleaned.",
+              "Офіс щойно прибрали."
+            ],
+            [
+              "Past Perfect",
+              "had been + V3",
+              "The office had been cleaned before the meeting.",
+              "Офіс прибрали ще до наради."
+            ],
+            [
+              "Future Simple",
+              "will be + V3",
+              "The office will be cleaned tomorrow.",
+              "Офіс приберуть завтра."
+            ],
+            [
+              "Future Perfect",
+              "will have been + V3",
+              "The office will have been cleaned by nine.",
+              "До дев'ятої офіс уже приберуть."
+            ],
+            [
+              "be going to",
+              "am/is/are going to be + V3",
+              "The office is going to be cleaned.",
+              "Офіс збираються прибрати."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "У Continuous пасиві обов'язкове слово **being**: The bridge is being repaired. Без нього виходить або помилка, або інший зміст: The bridge is repaired означає «міст відремонтовано» (стан)."
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Пасив у Perfect Continuous (has been being built) і Future Continuous (will be being built) формально можливий, але в живому мовленні майже не трапляється. Замість нього кажуть has been under construction або вживають актив."
+        }
+      ]
+    },
+    {
+      "heading": "Пасив із модальними дієсловами",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Після модального дієслова йде **be + V3** для теперішнього й майбутнього та **have been + V3** для минулого. Модальне дієслово не змінюється, змінюється лише інфінітив після нього."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Теперішнє / майбутнє",
+              "formula": "S + modal + be + V3",
+              "exampleEn": "All forms must be signed by Friday.",
+              "exampleTranslation": "Усі бланки треба підписати до п'ятниці."
+            },
+            {
+              "label": "Заперечення",
+              "formula": "S + modal + not + be + V3",
+              "exampleEn": "This medicine shouldn't be taken on an empty stomach.",
+              "exampleTranslation": "Ці ліки не варто приймати натщесерце."
+            },
+            {
+              "label": "Минуле: докір, жаль",
+              "formula": "S + should/could + have been + V3",
+              "exampleEn": "The problem should have been reported earlier.",
+              "exampleTranslation": "Про проблему слід було повідомити раніше."
+            },
+            {
+              "label": "Минуле: припущення",
+              "formula": "S + must/might/can't + have been + V3",
+              "exampleEn": "The door must have been left open.",
+              "exampleTranslation": "Двері, мабуть, залишили відчиненими."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The tickets can be booked online.",
+              "translation": "Квитки можна забронювати онлайн."
+            },
+            {
+              "en": "The results might be published next week.",
+              "translation": "Результати, можливо, опублікують наступного тижня."
+            },
+            {
+              "en": "He can't have been invited; he doesn't know anyone there.",
+              "translation": "Не може бути, щоб його запросили: він там нікого не знає."
+            },
+            {
+              "en": "The accident could have been avoided.",
+              "translation": "Аварії можна було уникнути."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Пасивний інфінітив і герундій",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Якщо після дієслова потрібен інфінітив або -ing, а зміст пасивний (дію виконують над підметом), використовуйте пасивні форми: **to be done** і **being done**."
+        },
+        {
+          "type": "table",
+          "caption": "Пасивні неособові форми",
+          "headers": [
+            "Форма",
+            "Коли",
+            "Приклад",
+            "Переклад"
+          ],
+          "rows": [
+            [
+              "to be + V3",
+              "одночасно або в майбутньому",
+              "I expect to be paid on time.",
+              "Я розраховую, що мені заплатять вчасно."
+            ],
+            [
+              "to have been + V3",
+              "раніше за іншу дію",
+              "She was lucky to have been chosen.",
+              "Їй пощастило, що її обрали."
+            ],
+            [
+              "being + V3",
+              "після дієслів і прийменників, що вимагають -ing",
+              "He hates being interrupted.",
+              "Він терпіти не може, коли його перебивають."
+            ],
+            [
+              "having been + V3",
+              "раніше за іншу дію (формально)",
+              "Having been warned, we took umbrellas.",
+              "Нас попередили, тож ми взяли парасольки."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "Nobody likes being told what to do.",
+              "translation": "Ніхто не любить, коли йому вказують, що робити."
+            },
+            {
+              "en": "The report needs to be finished by Monday.",
+              "translation": "Звіт треба закінчити до понеділка."
+            },
+            {
+              "en": "She left without being noticed.",
+              "translation": "Вона пішла непомітно."
+            },
+            {
+              "en": "The house is said to be haunted.",
+              "translation": "Кажуть, у будинку водяться привиди."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Перевірка: чи може підмет сам виконати дію? I hate interrupting people (я перебиваю) проти I hate **being interrupted** (мене перебивають)."
+        }
+      ]
+    },
+    {
+      "heading": "Дієслова з двома додатками",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Дієслова give, send, offer, show, tell, teach, lend, promise, pay мають два додатки: кому і що. У пасиві підметом зазвичай робять **людину**: так звучить природніше."
+        },
+        {
+          "type": "transform",
+          "title": "Актив у пасив із двома додатками",
+          "items": [
+            {
+              "from": "They offered her the job.",
+              "to": "She was offered the job.",
+              "note": "Підмет: людина (найчастіший варіант)"
+            },
+            {
+              "from": "They offered her the job.",
+              "to": "The job was offered to her.",
+              "note": "Підмет: предмет, перед людиною потрібне to"
+            },
+            {
+              "from": "Someone has sent me a strange email.",
+              "to": "I've been sent a strange email.",
+              "note": "Present Perfect: have been + V3"
+            },
+            {
+              "from": "They will show the visitors the new lab.",
+              "to": "The visitors will be shown the new lab.",
+              "note": "Future Simple: will be + V3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Дієслова **explain, describe, suggest, recommend, announce** не допускають людини в ролі підмета. Не можна: I was explained the rule. Правильно: **The rule was explained to me.**"
+        }
+      ]
+    },
+    {
+      "heading": "Get-passive",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "У розмовному мовленні замість be часто вживають **get + V3**. Get-passive підкреслює подію, зміну, часто несподівану або неприємну."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "My bike got stolen last night.",
+              "translation": "Учора вночі в мене вкрали велосипед."
+            },
+            {
+              "en": "He got fired for being late all the time.",
+              "translation": "Його звільнили за постійні запізнення."
+            },
+            {
+              "en": "Did anyone get hurt?",
+              "translation": "Хтось постраждав?"
+            },
+            {
+              "en": "They're getting married in June.",
+              "translation": "Вони одружуються в червні."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Питання й заперечення з get утворюються через do: **Did** he get promoted? She **didn't** get invited. Get-passive не вживають із дієсловами стану: The answer **is known** (не gets known), і він недоречний в офіційному листі."
+        }
+      ]
+    },
+    {
+      "heading": "Безособовий пасив: It is said that... / He is said to...",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "З дієсловами say, believe, think, know, report, expect, consider, claim, rumour пасив передає думку або чутки, не називаючи джерела. Це відповідник українських «кажуть, що», «вважається, що», «за повідомленнями». Є дві конструкції."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Безособова",
+              "formula": "It + is/was + V3 + that + clause",
+              "exampleEn": "It is believed that the company is in trouble.",
+              "exampleTranslation": "Вважається, що компанія має проблеми."
+            },
+            {
+              "label": "Особова, той самий час",
+              "formula": "S + is/was + V3 + to V",
+              "exampleEn": "The company is believed to be in trouble.",
+              "exampleTranslation": "Вважається, що компанія має проблеми."
+            },
+            {
+              "label": "Особова, дія в процесі",
+              "formula": "S + is/was + V3 + to be V-ing",
+              "exampleEn": "The minister is reported to be considering resignation.",
+              "exampleTranslation": "За повідомленнями, міністр обмірковує відставку."
+            },
+            {
+              "label": "Особова, дія раніше",
+              "formula": "S + is/was + V3 + to have V3",
+              "exampleEn": "He is thought to have left the country.",
+              "exampleTranslation": "Гадають, що він виїхав з країни."
+            },
+            {
+              "label": "Особова, пасив у минулому",
+              "formula": "S + is/was + V3 + to have been V3",
+              "exampleEn": "The painting is said to have been stolen in 1990.",
+              "exampleTranslation": "Кажуть, картину викрали 1990 року."
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "caption": "He is believed to have left: люди вважають зараз, а виїхав він раніше",
+          "events": [
+            {
+              "label": "he left (to have left)",
+              "start": -6,
+              "end": -6
+            },
+            {
+              "label": "people believe it (is believed)",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Який інфінітив після is said / is believed?",
+          "steps": [
+            {
+              "condition": "Дія або стан у той самий час, що й думка",
+              "result": "to V",
+              "exampleEn": "She is said to speak five languages."
+            },
+            {
+              "condition": "Дія триває саме в момент думки",
+              "result": "to be V-ing",
+              "exampleEn": "The police are thought to be questioning him."
+            },
+            {
+              "condition": "Дія відбулася раніше",
+              "result": "to have V3",
+              "exampleEn": "He is known to have worked for the CIA."
+            },
+            {
+              "condition": "Над підметом виконали дію раніше",
+              "result": "to have been V3",
+              "exampleEn": "Two men are reported to have been arrested."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Безособовий пасив на практиці",
+      "blocks": [
+        {
+          "type": "transform",
+          "title": "It is said that... у He is said to...",
+          "items": [
+            {
+              "from": "It is said that he lives in Paris.",
+              "to": "He is said to live in Paris.",
+              "note": "Одночасність: to V"
+            },
+            {
+              "from": "It is believed that the thief entered through the window.",
+              "to": "The thief is believed to have entered through the window.",
+              "note": "Дія раніше: to have V3"
+            },
+            {
+              "from": "It was reported that the talks were going well.",
+              "to": "The talks were reported to be going well.",
+              "note": "Процес: to be V-ing"
+            },
+            {
+              "from": "It is thought that the files were destroyed.",
+              "to": "The files are thought to have been destroyed.",
+              "note": "Пасив у минулому: to have been V3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "З there теж працює: **There is said to be** a secret tunnel under the castle (Кажуть, під замком є таємний хід). Конструкція типова для новин, звітів і академічних текстів."
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Не змішуйте дві конструкції. Або It is said **that** he is rich, або He is said **to be** rich. Варіант He is said that he is rich неможливий."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The new school is building now.",
+      "right": "The new school is being built now.",
+      "explanation": "Українське «будується» звучить активно, але в англійській потрібен пасив, а в Continuous обов'язкове being."
+    },
+    {
+      "wrong": "I was explained the new rules.",
+      "right": "The new rules were explained to me.",
+      "explanation": "За аналогією з «мені пояснили» хочеться зробити підметом людину, але explain так не працює: підметом стає те, що пояснили."
+    },
+    {
+      "wrong": "He is said that he is very rich.",
+      "right": "He is said to be very rich.",
+      "explanation": "Калька з «про нього кажуть, що...». Оберіть одну конструкцію: It is said that he is rich або He is said to be rich."
+    },
+    {
+      "wrong": "She is believed to leave the country last year.",
+      "right": "She is believed to have left the country last year.",
+      "explanation": "В українському «вважається, що вона виїхала» минуле видно з дієслова; в англійській минуле показує перфектний інфінітив to have V3."
+    },
+    {
+      "wrong": "The documents must be send today.",
+      "right": "The documents must be sent today.",
+      "explanation": "Після modal + be завжди потрібна форма V3, а не базове дієслово."
+    },
+    {
+      "wrong": "This question is discussed since the morning.",
+      "right": "This question has been discussed since the morning.",
+      "explanation": "Із since і for потрібен Present Perfect, у пасиві have/has been + V3, а не Present Simple, як в українському «обговорюється з ранку»."
+    }
+  ],
+  "related": [
+    "passive_voice_basics",
+    "causative",
+    "modal_perfect",
+    "verb_patterns_advanced"
+  ]
+}

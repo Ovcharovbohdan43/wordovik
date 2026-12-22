@@ -1,0 +1,357 @@
+{
+  "localName": "Модальные глаголы в прошедшем: must have, can't have, should have",
+  "summary": "Конструкция модальный глагол + have + V3 позволяет говорить о прошлом не как о факте, а с отношением к нему: делать выводы (наверное, он ушёл), критиковать и сожалеть (тебе следовало позвонить), обсуждать упущенные возможности (мы могли бы выиграть). Это одна из самых частых структур в живой речи, особенно в спорах, извинениях и рассуждениях.",
+  "sections": [
+    {
+      "heading": "Общая схема: модальный глагол + have + V3",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "После модального глагола нельзя поставить V2, поэтому, чтобы перенести смысл в прошлое, используют **have + V3** (perfect infinitive). Модальный глагол при этом не меняется: must, can't, might, could, should остаются в той же форме. Have тоже не меняется на has или had."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Утверждение",
+              "formula": "S + modal + have + V3",
+              "exampleEn": "She must have forgotten about the meeting.",
+              "exampleTranslation": "Она, должно быть, забыла о встрече."
+            },
+            {
+              "label": "Отрицание",
+              "formula": "S + modal + not + have + V3",
+              "exampleEn": "They can't have seen us.",
+              "exampleTranslation": "Не может быть, чтобы они нас видели."
+            },
+            {
+              "label": "Вопрос",
+              "formula": "Modal + S + have + V3?",
+              "exampleEn": "Could he have taken the wrong train?",
+              "exampleTranslation": "Может, он сел не на тот поезд?"
+            },
+            {
+              "label": "Длительное действие",
+              "formula": "S + modal + have been + V-ing",
+              "exampleEn": "You must have been waiting for ages.",
+              "exampleTranslation": "Ты, наверное, ждал целую вечность."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "В речи have сокращается: **must've, should've, could've, might've** (произносится примерно как \"шудэв\"). Носители иногда пишут по ошибке \"should of\", но правильно только **should have**."
+        }
+      ]
+    },
+    {
+      "heading": "Выводы о прошлом: насколько вы уверены",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Когда мы не знаем точно, что произошло, но рассуждаем по признакам, выбор модального глагола показывает степень уверенности. Сам вывод мы делаем сейчас, а событие относится к прошлому."
+        },
+        {
+          "type": "timeline",
+          "caption": "The grass is wet. It must have rained last night.",
+          "events": [
+            {
+              "label": "дождь (предположение)",
+              "start": -4,
+              "end": -3
+            },
+            {
+              "label": "видим мокрую траву, делаем вывод",
+              "start": 0,
+              "end": 0
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Шкала уверенности для выводов о прошлом",
+          "headers": [
+            "Форма",
+            "Уверенность",
+            "Русский эквивалент",
+            "Пример"
+          ],
+          "rows": [
+            [
+              "must have + V3",
+              "почти 100% \"да\"",
+              "должно быть, наверняка",
+              "He must have left already."
+            ],
+            [
+              "might / may / could have + V3",
+              "около 50%",
+              "возможно, может быть",
+              "She might have missed the bus."
+            ],
+            [
+              "might not / may not have + V3",
+              "около 50% \"нет\"",
+              "возможно, не",
+              "They may not have received the email."
+            ],
+            [
+              "can't / couldn't have + V3",
+              "почти 100% \"нет\"",
+              "не может быть, чтобы",
+              "He can't have finished so quickly."
+            ]
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "The lights are off. They must have gone to bed.",
+              "translation": "Свет выключен. Они, наверное, уже легли спать."
+            },
+            {
+              "en": "I can't find my keys. I might have left them at work.",
+              "translation": "Не могу найти ключи. Может, я оставил их на работе."
+            },
+            {
+              "en": "She couldn't have written this: she doesn't speak German.",
+              "translation": "Не могла она это написать: она не знает немецкого."
+            },
+            {
+              "en": "You must have been working all night, you look exhausted.",
+              "translation": "Ты, похоже, работал всю ночь, вид у тебя измотанный."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Отрицание к must have в значении вывода: **can't have**, а не mustn't have. Mustn't означает запрет, поэтому \"He mustn't have seen it\" звучит неестественно в значении \"он не мог это видеть\"."
+        }
+      ]
+    },
+    {
+      "heading": "Какой глагол выбрать для вывода",
+      "blocks": [
+        {
+          "type": "steps",
+          "title": "Что, по-вашему, произошло в прошлом?",
+          "steps": [
+            {
+              "condition": "Вы почти уверены, что это произошло (есть явные признаки)",
+              "result": "must have + V3",
+              "exampleEn": "Her eyes are red. She must have been crying."
+            },
+            {
+              "condition": "Вы допускаете, что это произошло, но не уверены",
+              "result": "might / may / could have + V3",
+              "exampleEn": "He may have called while we were out."
+            },
+            {
+              "condition": "Вы допускаете, что это НЕ произошло",
+              "result": "might not / may not have + V3",
+              "exampleEn": "She might not have heard the doorbell."
+            },
+            {
+              "condition": "Вы почти уверены, что это НЕ произошло (это невозможно)",
+              "result": "can't / couldn't have + V3",
+              "exampleEn": "You can't have met him in Rome: he was in London."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "**Couldn't have** означает \"невозможно\", а **might not have** означает \"возможно, нет\". Это противоположные степени уверенности, хотя по-русски оба иногда переводят как \"мог не...\"."
+        }
+      ]
+    },
+    {
+      "heading": "Should have и shouldn't have: критика и сожаление",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "**Should have + V3** говорит о том, что правильно было сделать, но не сделали. **Shouldn't have + V3** говорит о том, что сделали, хотя не стоило. Применяется и к другим (упрёк), и к себе (сожаление). Ought to have + V3 значит то же, но звучит формальнее."
+        },
+        {
+          "type": "formulas",
+          "items": [
+            {
+              "label": "Не сделали, а надо было",
+              "formula": "S + should have + V3",
+              "exampleEn": "You should have told me earlier.",
+              "exampleTranslation": "Надо было сказать мне раньше."
+            },
+            {
+              "label": "Сделали, а не надо было",
+              "formula": "S + shouldn't have + V3",
+              "exampleEn": "I shouldn't have eaten so much cake.",
+              "exampleTranslation": "Зря я съел столько торта."
+            },
+            {
+              "label": "Формальный вариант",
+              "formula": "S + ought to have + V3",
+              "exampleEn": "The company ought to have informed its customers.",
+              "exampleTranslation": "Компании следовало проинформировать клиентов."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "We should have booked a table, the place is packed.",
+              "translation": "Надо было забронировать столик, тут битком."
+            },
+            {
+              "en": "You shouldn't have shouted at him like that.",
+              "translation": "Не стоило так на него кричать."
+            },
+            {
+              "en": "Oh, you shouldn't have! These flowers are beautiful.",
+              "translation": "Ой, ну зачем ты! Какие красивые цветы."
+            },
+            {
+              "en": "The parcel should have arrived by now.",
+              "translation": "Посылка уже должна была прийти."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Should have может означать и ожидание, которое не сбылось: \"The train should have arrived at six\" (по расписанию он должен был прийти в шесть, но, видимо, опаздывает). А вежливое \"You shouldn't have!\" благодарит за подарок."
+        }
+      ]
+    },
+    {
+      "heading": "Could have: упущенная возможность",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Кроме предположения, **could have + V3** означает, что возможность была, но ею не воспользовались или событие чудом не случилось. Часто используется в упрёках и в связке с условием (это близко к третьему условному)."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "en": "You could have asked me for help.",
+              "translation": "Ты мог бы попросить меня о помощи (но не попросил)."
+            },
+            {
+              "en": "We could have won if Tom hadn't missed that penalty.",
+              "translation": "Мы могли выиграть, если бы Том не промахнулся с пенальти."
+            },
+            {
+              "en": "Be careful! You could have broken your neck.",
+              "translation": "Осторожнее! Ты мог свернуть себе шею."
+            },
+            {
+              "en": "I couldn't have done it without you.",
+              "translation": "Без тебя я бы не справился."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "warning",
+          "text": "Could have + V3 всегда говорит о том, чего **не было**. Если вы смогли сделать что-то в конкретной ситуации, используйте **was able to** или **managed to**: \"I managed to fix the car\" (смог и починил)."
+        },
+        {
+          "type": "text",
+          "tone": "tip",
+          "text": "Контекст подскажет значение could have: \"He could have taken the keys\" бывает и предположением (может, это он взял ключи), и упущенной возможностью (он мог взять ключи, но не взял). Обычно ситуация снимает двусмысленность."
+        }
+      ]
+    },
+    {
+      "heading": "Needn't have или didn't need to",
+      "blocks": [
+        {
+          "type": "text",
+          "tone": "plain",
+          "text": "Обе формы говорят, что действие не было необходимо, но различаются тем, было ли оно сделано. **Needn't have + V3**: сделали, а оказалось, что зря. **Didn't need to + V**: не было необходимости, и обычно не делали (или неважно, делали ли)."
+        },
+        {
+          "type": "table",
+          "caption": "Сравнение needn't have и didn't need to",
+          "headers": [
+            "Форма",
+            "Действие произошло?",
+            "Пример",
+            "Перевод"
+          ],
+          "rows": [
+            [
+              "needn't have + V3",
+              "да, но зря",
+              "I needn't have cooked: they'd already eaten.",
+              "Зря я готовил: они уже поели."
+            ],
+            [
+              "didn't need to + V",
+              "обычно нет",
+              "I didn't need to cook: they'd already eaten.",
+              "Готовить не пришлось: они уже поели."
+            ],
+            [
+              "didn't need to + V (с уточнением)",
+              "да, если это сказано прямо",
+              "I didn't need to cook, but I did anyway.",
+              "Готовить было не обязательно, но я всё равно приготовил."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "note",
+          "text": "Needn't have звучит немного по-британски и книжно. В американском английском и в разговорной речи часто говорят **didn't have to / didn't need to** с пояснением: \"I didn't have to hurry, but I did\"."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "He must went home early.",
+      "right": "He must have gone home early.",
+      "explanation": "После модального глагола нельзя ставить V2. Прошлое передаётся через have + V3."
+    },
+    {
+      "wrong": "She must be at home yesterday.",
+      "right": "She must have been at home yesterday.",
+      "explanation": "Русское \"должно быть\" не меняется по времени, а в английском для вывода о прошлом нужна форма have + V3."
+    },
+    {
+      "wrong": "He mustn't have seen the message, he didn't reply.",
+      "right": "He can't have seen the message, he didn't reply.",
+      "explanation": "Mustn't означает запрет. Уверенный отрицательный вывод о прошлом: can't have или couldn't have. Если уверенности нет: might not have."
+    },
+    {
+      "wrong": "You should to have called me.",
+      "right": "You should have called me.",
+      "explanation": "После should частица to не ставится (в отличие от ought to have)."
+    },
+    {
+      "wrong": "The exam was hard, but I could have passed it. I'm so happy!",
+      "right": "The exam was hard, but I managed to pass it. I'm so happy!",
+      "explanation": "Русское \"смог сдать\" означает реальный успех. Could have passed значит \"мог бы сдать, но не сдал\"."
+    },
+    {
+      "wrong": "I didn't need to buy milk, so I wasted my money.",
+      "right": "I needn't have bought milk, so I wasted my money.",
+      "explanation": "Если действие совершено и оказалось ненужным, лучше needn't have + V3 (или didn't need to с явным уточнением, что вы всё же это сделали)."
+    }
+  ],
+  "related": [
+    "modals_of_probability",
+    "must_have_to_should",
+    "third_mixed_conditionals",
+    "wish_if_only"
+  ]
+}

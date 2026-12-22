@@ -1,0 +1,312 @@
+[
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Я позвоню тебе завтра.",
+    "uk": "Я зателефоную тобі завтра.",
+    "accepted": [
+      "I will call you tomorrow.",
+      "I'll phone you tomorrow.",
+      "Tomorrow I will call you."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Завтра будет холодно.",
+    "uk": "Завтра буде холодно.",
+    "accepted": [
+      "It will be cold tomorrow.",
+      "Tomorrow it will be cold."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Анна будет дома в шесть часов.",
+    "uk": "Анна буде вдома о шостій годині.",
+    "accepted": [
+      "Anna will be at home at six o'clock.",
+      "Anna will be home at six.",
+      "Anna'll be home at six o'clock."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Я помогу тебе с сумкой.",
+    "uk": "Я допоможу тобі з сумкою.",
+    "accepted": [
+      "I'll help you with your bag.",
+      "I'll help you with the bag."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Мы увидим тебя в понедельник.",
+    "uk": "Ми побачимо тебе в понеділок.",
+    "accepted": [
+      "We will see you on Monday.",
+      "On Monday we will see you."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "В следующем году ему будет десять лет.",
+    "uk": "Наступного року йому буде десять років.",
+    "accepted": [
+      "He will be ten next year.",
+      "He'll be ten years old next year.",
+      "Next year he will be ten."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Они не придут на вечеринку завтра.",
+    "uk": "Вони не прийдуть на вечірку завтра.",
+    "accepted": [
+      "They won't come to the party tomorrow.",
+      "Tomorrow they won't come to the party."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Ты будешь там счастлив, я обещаю.",
+    "uk": "Ти будеш там щасливий, я обіцяю.",
+    "accepted": [
+      "You will be happy there, I promise.",
+      "I promise you will be happy there."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Том, наверное, купит новую машину.",
+    "uk": "Том, мабуть, купить нову машину.",
+    "accepted": [
+      "Tom will probably buy a new car.",
+      "Probably Tom will buy a new car."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Здесь жарко. Я открою окно.",
+    "uk": "Тут спекотно. Я відчиню вікно.",
+    "accepted": [
+      "It's hot here. I'll open the window.",
+      "It is hot in here. I will open the window.",
+      "It's hot in here. I'll open the window."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Мама приготовит ужин вечером.",
+    "uk": "Мама приготує вечерю ввечері.",
+    "accepted": [
+      "Mum will cook dinner in the evening.",
+      "Mom will make dinner in the evening."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Ты поедешь в Лондон летом?",
+    "uk": "Ти поїдеш до Лондона влітку?",
+    "accepted": [
+      "Will you go to London in the summer?",
+      "Will you go to London in summer?",
+      "Will you travel to London in the summer?"
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Я думаю, тебе понравится этот фильм.",
+    "uk": "Я думаю, тобі сподобається цей фільм.",
+    "accepted": [
+      "I think you will like this film.",
+      "I think you'll like this movie."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Не волнуйся, мы не опоздаем.",
+    "uk": "Не хвилюйся, ми не запізнимося.",
+    "accepted": [
+      "Don't worry, we won't be late.",
+      "We won't be late, don't worry."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Кот проснётся через час.",
+    "uk": "Кіт прокинеться за годину.",
+    "accepted": [
+      "The cat will wake up in an hour.",
+      "In an hour the cat will wake up."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Я думаю, завтра будет дождь.",
+    "uk": "Я думаю, завтра буде дощ.",
+    "accepted": [
+      "I think it will rain tomorrow.",
+      "I think it will be rainy tomorrow."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Не волнуйся, я позвоню тебе вечером. Обещаю.",
+    "uk": "Не хвилюйся, я подзвоню тобі ввечері. Обіцяю.",
+    "accepted": [
+      "Don't worry, I'll call you in the evening. I promise.",
+      "Don't worry, I'll phone you this evening. I promise.",
+      "Don't worry, I'll call you tonight. I promise."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Сумка тяжёлая? Я помогу тебе.",
+    "uk": "Сумка важка? Я допоможу тобі.",
+    "accepted": [
+      "Is the bag heavy? I'll help you.",
+      "Is your bag heavy? I'll help you."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Анна, наверное, опоздает на урок.",
+    "uk": "Анна, мабуть, запізниться на урок.",
+    "accepted": [
+      "Anna will probably be late for the lesson.",
+      "Anna will probably be late for class."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Я уверен, что тебе понравится этот фильм.",
+    "uk": "Я впевнений, що тобі сподобається цей фільм.",
+    "accepted": [
+      "I'm sure you'll like this film.",
+      "I'm sure you will like this movie.",
+      "I'm sure you'll enjoy this movie."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Мы никогда не забудем это лето.",
+    "uk": "Ми ніколи не забудемо це літо.",
+    "accepted": [
+      "We will never forget this summer."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Телефон звонит. Я отвечу.",
+    "uk": "Телефон дзвонить. Я відповім.",
+    "accepted": [
+      "The phone is ringing. I'll answer it.",
+      "The phone's ringing. I'll get it."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Возможно, Том приедет к нам в субботу.",
+    "uk": "Можливо, Том приїде до нас у суботу.",
+    "accepted": [
+      "Maybe Tom will come to see us on Saturday.",
+      "Perhaps Tom will visit us on Saturday.",
+      "Maybe Tom will come to us on Saturday."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Через сто лет люди будут летать на Марс.",
+    "uk": "Через сто років люди літатимуть на Марс.",
+    "accepted": [
+      "In a hundred years, people will fly to Mars.",
+      "In one hundred years, people will travel to Mars.",
+      "People will fly to Mars in a hundred years."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Я не скажу твоей маме. Обещаю.",
+    "uk": "Я не скажу твоїй мамі. Обіцяю.",
+    "accepted": [
+      "I won't tell your mom. I promise.",
+      "I will not tell your mother. I promise.",
+      "I won't tell your mum. I promise."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Думаю, они выиграют матч.",
+    "uk": "Думаю, вони виграють матч.",
+    "accepted": [
+      "I think they'll win the match.",
+      "I think they will win the game."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Мне холодно. Я закрою окно.",
+    "uk": "Мені холодно. Я зачиню вікно.",
+    "accepted": [
+      "I'm cold. I'll close the window.",
+      "I'm cold. I'll shut the window."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Надеюсь, экзамен будет лёгким.",
+    "uk": "Сподіваюся, іспит буде легким.",
+    "accepted": [
+      "I hope the exam will be easy.",
+      "I hope the test will be easy."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "В следующем году моей сестре будет двадцать лет.",
+    "uk": "Наступного року моїй сестрі буде двадцять років.",
+    "accepted": [
+      "My sister will be twenty next year.",
+      "Next year my sister will be twenty.",
+      "My sister will be twenty years old next year."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Кофе или чай? Я возьму чай, пожалуйста.",
+    "uk": "Кава чи чай? Я візьму чай, будь ласка.",
+    "accepted": [
+      "Coffee or tea? I'll have tea, please.",
+      "Coffee or tea? I'll take tea, please."
+    ]
+  }
+]

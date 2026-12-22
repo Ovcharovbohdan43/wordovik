@@ -1,0 +1,493 @@
+[
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Вчера вечером Анна забыла ключи в офисе и не смогла попасть домой.",
+    "uk": "Учора ввечері Анна забула ключі в офісі й не змогла потрапити додому.",
+    "accepted": [
+      "Yesterday evening Anna left her keys at the office and couldn't get home.",
+      "Anna left her keys at the office yesterday evening and could not get home.",
+      "Yesterday evening Anna forgot her keys at the office and couldn't get into her house."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "В прошлом году мы ездили в Грузию и попробовали много местных блюд.",
+    "uk": "Торік ми їздили до Грузії й скуштували багато місцевих страв.",
+    "accepted": [
+      "Last year we went to Georgia and tried a lot of local dishes.",
+      "We travelled to Georgia last year and tried many local dishes.",
+      "Last year we traveled to Georgia and tasted lots of local food."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Когда я был ребёнком, я боялся собак.",
+    "uk": "Коли я був дитиною, я боявся собак.",
+    "accepted": [
+      "When I was a child, I was afraid of dogs.",
+      "I was scared of dogs when I was a child.",
+      "As a child, I was afraid of dogs."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Мой брат окончил университет в 2019 году и сразу нашёл работу.",
+    "uk": "Мій брат закінчив університет у 2019 році й одразу знайшов роботу.",
+    "accepted": [
+      "My brother graduated from university in 2019 and found a job right away.",
+      "My brother finished university in 2019 and immediately found a job.",
+      "In 2019 my brother graduated from university and found a job at once."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Почему ты не позвонил мне в субботу?",
+    "uk": "Чому ти не зателефонував мені в суботу?",
+    "accepted": [
+      "Why didn't you call me on Saturday?",
+      "Why did you not call me on Saturday?",
+      "Why didn't you phone me on Saturday?"
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Два дня назад в нашем районе несколько часов не было света.",
+    "uk": "Два дні тому в нашому районі кілька годин не було світла.",
+    "accepted": [
+      "Two days ago there was no electricity in our area for several hours.",
+      "Two days ago our neighbourhood had no power for a few hours.",
+      "There was no electricity in our district for several hours two days ago."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Олег купил новый телефон на прошлой неделе, потому что старый упал в воду.",
+    "uk": "Олег купив новий телефон минулого тижня, бо старий упав у воду.",
+    "accepted": [
+      "Oleg bought a new phone last week because his old one fell into the water.",
+      "Last week Oleg bought a new phone because the old one fell in the water.",
+      "Oleg bought a new phone last week since his old one dropped into the water."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Вчера она не пришла на вечеринку, потому что плохо себя чувствовала.",
+    "uk": "Учора вона не прийшла на вечірку, бо погано почувалася.",
+    "accepted": [
+      "She didn't come to the party yesterday because she felt ill.",
+      "Yesterday she didn't come to the party because she felt unwell.",
+      "She did not come to the party yesterday because she felt sick."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Сколько ты заплатил за эти билеты в прошлый раз?",
+    "uk": "Скільки ти заплатив за ці квитки минулого разу?",
+    "accepted": [
+      "How much did you pay for these tickets last time?",
+      "How much did you pay for those tickets last time?",
+      "Last time, how much did you pay for these tickets?"
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "В детстве Марина каждое лето проводила у бабушки в деревне.",
+    "uk": "У дитинстві Марина щоліта проводила в бабусі в селі.",
+    "accepted": [
+      "As a child, Marina spent every summer at her grandmother's in the village.",
+      "When she was a child, Marina spent every summer with her grandmother in the village.",
+      "In her childhood Marina spent every summer at her grandma's in the countryside."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "В понедельник утром мы опоздали на поезд и решили взять такси.",
+    "uk": "У понеділок уранці ми запізнилися на потяг і вирішили взяти таксі.",
+    "accepted": [
+      "On Monday morning we missed the train and decided to take a taxi.",
+      "We missed the train on Monday morning and decided to get a taxi.",
+      "On Monday morning we missed our train, so we decided to take a cab."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "На вчерашнем уроке учитель ещё раз объяснил правило, но студенты так и не поняли его.",
+    "uk": "На вчорашньому уроці вчитель ще раз пояснив правило, але студенти так і не зрозуміли його.",
+    "accepted": [
+      "In yesterday's lesson the teacher explained the rule again, but the students still didn't understand it.",
+      "The teacher explained the rule once more in yesterday's lesson, but the students still did not understand it.",
+      "At yesterday's lesson the teacher explained the rule again, but the students still didn't get it."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Вы видели этот фильм, когда он вышел в 2010 году?",
+    "uk": "Ви бачили цей фільм, коли він вийшов у 2010 році?",
+    "accepted": [
+      "Did you see this film when it came out in 2010?",
+      "Did you watch this movie when it was released in 2010?",
+      "Did you see this movie when it came out in 2010?"
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Мои родители познакомились тридцать лет назад на концерте.",
+    "uk": "Мої батьки познайомилися тридцять років тому на концерті.",
+    "accepted": [
+      "My parents met thirty years ago at a concert.",
+      "My parents met at a concert thirty years ago.",
+      "Thirty years ago my parents met at a concert."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "B1",
+    "ru": "Позавчера Игорь сдал экзамен по вождению с первой попытки.",
+    "uk": "Позавчора Ігор склав іспит з водіння з першої спроби.",
+    "accepted": [
+      "The day before yesterday Igor passed his driving test on the first try.",
+      "Igor passed his driving test on his first attempt the day before yesterday.",
+      "The day before yesterday Igor passed the driving exam at the first attempt."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Вчера я купил новую куртку.",
+    "uk": "Вчора я купив нову куртку.",
+    "accepted": [
+      "I bought a new jacket yesterday.",
+      "Yesterday I bought a new jacket."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Мы ходили в кино в прошлую субботу.",
+    "uk": "Ми ходили в кіно минулої суботи.",
+    "accepted": [
+      "We went to the cinema last Saturday.",
+      "We went to the movies last Saturday.",
+      "Last Saturday we went to the cinema."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Анна позвонила маме два часа назад.",
+    "uk": "Анна зателефонувала мамі дві години тому.",
+    "accepted": [
+      "Anna called her mom two hours ago.",
+      "Anna phoned her mother two hours ago.",
+      "Anna called her mother two hours ago.",
+      "Anna rang her mum two hours ago."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "В понедельник Олег не пришёл на урок.",
+    "uk": "У понеділок Олег не прийшов на урок.",
+    "accepted": [
+      "Oleg didn't come to the lesson on Monday.",
+      "Oleg did not come to class on Monday.",
+      "On Monday Oleg didn't come to the lesson."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Ты видел Тома вчера вечером?",
+    "uk": "Ти бачив Тома вчора ввечері?",
+    "accepted": [
+      "Did you see Tom last night?",
+      "Did you see Tom yesterday evening?"
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "В 2019 году они жили в Киеве.",
+    "uk": "У 2019 році вони жили в Києві.",
+    "accepted": [
+      "They lived in Kyiv in 2019.",
+      "In 2019 they lived in Kyiv."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Мой брат потерял ключи на прошлой неделе.",
+    "uk": "Мій брат загубив ключі минулого тижня.",
+    "accepted": [
+      "My brother lost his keys last week.",
+      "Last week my brother lost his keys."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Позавчера мы завтракали в кафе.",
+    "uk": "Позавчора ми снідали в кафе.",
+    "accepted": [
+      "We had breakfast at a café the day before yesterday.",
+      "We had breakfast in a cafe the day before yesterday.",
+      "The day before yesterday we had breakfast at a café."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Когда вы приехали в Лондон?",
+    "uk": "Коли ви приїхали до Лондона?",
+    "accepted": [
+      "When did you arrive in London?",
+      "When did you come to London?",
+      "When did you get to London?"
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Мария не ела мясо в детстве.",
+    "uk": "Марія не їла м'яса в дитинстві.",
+    "accepted": [
+      "Maria didn't eat meat when she was a child.",
+      "Maria did not eat meat as a child.",
+      "Maria didn't eat meat in her childhood."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Вчера фильм закончился в десять вечера.",
+    "uk": "Вчора фільм закінчився о десятій вечора.",
+    "accepted": [
+      "Yesterday the film ended at ten p.m.",
+      "The film finished at 10 p.m. yesterday.",
+      "The movie ended at ten in the evening yesterday."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Три дня назад я опоздал на автобус.",
+    "uk": "Три дні тому я запізнився на автобус.",
+    "accepted": [
+      "I missed the bus three days ago.",
+      "Three days ago I missed the bus."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Вчера после школы дети играли в футбол в парке.",
+    "uk": "Вчора після школи діти грали у футбол у парку.",
+    "accepted": [
+      "The children played football in the park after school yesterday.",
+      "Yesterday after school the kids played football in the park.",
+      "Yesterday the children played soccer in the park after school."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Она написала мне письмо в прошлом месяце.",
+    "uk": "Вона написала мені листа минулого місяця.",
+    "accepted": [
+      "She wrote me a letter last month.",
+      "She wrote a letter to me last month.",
+      "Last month she wrote me a letter."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Прошлой зимой было очень холодно.",
+    "uk": "Минулої зими було дуже холодно.",
+    "accepted": [
+      "It was very cold last winter.",
+      "Last winter it was very cold.",
+      "Last winter was very cold."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Вчера я смотрел фильм.",
+    "uk": "Учора я дивився фільм.",
+    "accepted": [
+      "I watched a film yesterday.",
+      "I watched a movie yesterday.",
+      "Yesterday I watched a film.",
+      "Yesterday I watched a movie."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Анна позвонила маме вчера вечером.",
+    "uk": "Анна зателефонувала мамі вчора ввечері.",
+    "accepted": [
+      "Anna called her mom last night.",
+      "Anna phoned her mother yesterday evening.",
+      "Anna called her mum yesterday evening.",
+      "Anna called her mother last night."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Мы ездили в Лондон в прошлом году.",
+    "uk": "Ми їздили до Лондона торік.",
+    "accepted": [
+      "We went to London last year.",
+      "We travelled to London last year.",
+      "We traveled to London last year.",
+      "Last year we went to London."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Он купил новую машину два дня назад.",
+    "uk": "Він купив нову машину два дні тому.",
+    "accepted": [
+      "He bought a new car two days ago.",
+      "Two days ago he bought a new car."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Они играли в футбол в субботу.",
+    "uk": "Вони грали у футбол у суботу.",
+    "accepted": [
+      "They played football on Saturday.",
+      "They played soccer on Saturday.",
+      "On Saturday they played football."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Ты видел Тома вчера утром?",
+    "uk": "Ти бачив Тома вчора зранку?",
+    "accepted": [
+      "Did you see Tom yesterday morning?",
+      "Yesterday morning, did you see Tom?"
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Она не пила кофе вчера.",
+    "uk": "Вона не пила кави вчора.",
+    "accepted": [
+      "She didn't drink coffee yesterday.",
+      "She didn't have coffee yesterday.",
+      "She did not have any coffee yesterday."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "В 2020 году мы жили в Киеве.",
+    "uk": "У 2020 році ми жили в Києві.",
+    "accepted": [
+      "We lived in Kyiv in 2020.",
+      "In 2020 we lived in Kyiv.",
+      "We lived in Kiev in 2020."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Мой брат приготовил ужин вчера.",
+    "uk": "Мій брат приготував вечерю вчора.",
+    "accepted": [
+      "My brother cooked dinner yesterday.",
+      "My brother made dinner yesterday.",
+      "Yesterday my brother cooked dinner."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Дети пришли домой в пять часов.",
+    "uk": "Діти прийшли додому о п'ятій годині.",
+    "accepted": [
+      "The children came home at five o'clock.",
+      "The kids came home at five.",
+      "The children got home at five o'clock."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Я потерял ключи на прошлой неделе.",
+    "uk": "Я загубив ключі минулого тижня.",
+    "accepted": [
+      "I lost my keys last week.",
+      "Last week I lost my keys.",
+      "I lost the keys last week."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Вчера было холодно.",
+    "uk": "Учора було холодно.",
+    "accepted": [
+      "It was cold yesterday.",
+      "Yesterday it was cold.",
+      "Yesterday was cold."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Мария написала письмо подруге в понедельник.",
+    "uk": "Марія написала листа подрузі в понеділок.",
+    "accepted": [
+      "Maria wrote a letter to her friend on Monday.",
+      "Maria wrote her friend a letter on Monday.",
+      "On Monday Maria wrote a letter to her friend."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Урок начался в восемь утра.",
+    "uk": "Урок почався о восьмій ранку.",
+    "accepted": [
+      "The lesson started at eight in the morning.",
+      "The lesson began at 8 a.m.",
+      "The class started at eight in the morning."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Вы были в школе в пятницу?",
+    "uk": "Ви були в школі в п'ятницю?",
+    "accepted": [
+      "Were you at school on Friday?",
+      "Were you in school on Friday?"
+    ]
+  }
+]
