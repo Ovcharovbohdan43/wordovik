@@ -33,6 +33,8 @@ export interface CheckAttemptInput {
   locale: Locale;
   /** Mixed mode: the tense the learner named before translating. */
   guessedTense?: TenseId;
+  /** The learner opened the hint with the tense. */
+  hinted?: boolean;
 }
 
 export type CheckedBy = "exact" | "cache" | "ai";
@@ -111,7 +113,7 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
     normalizedAnswer: normalized,
     isCorrect: feedback.is_correct,
     errorTypes: feedback.errors.map((e) => e.type),
-    feedback: input.guessedTense ? { ...feedback, guessed_tense: input.guessedTense } : feedback,
+    feedback: { ...feedback, ...(input.guessedTense && { guessed_tense: input.guessedTense }), ...(input.hinted && { hinted: true }) },
     feedbackLocale: input.locale,
     checkedBy,
     tokensIn: usage.inputTokens + usage.cacheReadTokens + usage.cacheWriteTokens,

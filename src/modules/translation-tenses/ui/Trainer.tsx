@@ -17,7 +17,7 @@ import { Textarea } from "@/components/ui/textarea";
 import type { Locale } from "@/i18n/locales";
 import { cn } from "@/lib/utils";
 import { getTense, isTenseId, tensesByLearningOrder, type TenseGroup, type TenseId, type TenseMeta } from "@/modules/tenses/tenses";
-import type { Pattern } from "../learner";
+import type { Fixed, Pattern } from "../learner";
 import type { NextExercise } from "../selection";
 import type { CheckAttemptOutput } from "../service";
 import { ApiError, fetchNextExercise, submitAttempt } from "./api";
@@ -78,7 +78,7 @@ export function Trainer({
   const [options, setOptions] = useState<TenseMeta[] | null>(null);
   const [guess, setGuess] = useState<TenseId | null>(null);
   const [guesses, setGuesses] = useState({ right: 0, total: 0 });
-  const [focus, setFocus] = useState<Pattern[]>([]);
+  const [coach, setCoach] = useState<{ focus: Pattern[]; fixed: Fixed[] }>({ focus: [], fixed: [] });
   const shown = useRef<string[]>([]);
   const inputRef = useRef<HTMLTextAreaElement>(null);
   const guessing = options !== null && guess === null;
@@ -150,7 +150,7 @@ export function Trainer({
     const data = await run(() => fetchNextExercise(selected, locale, shown.current));
     if (!data) return;
     setExercise(data.exercise);
-    setFocus(data.focus);
+    setCoach({ focus: data.focus, fixed: data.fixed });
     if (data.exercise) shown.current = [...shown.current.filter((id) => id !== data.exercise!.id), data.exercise.id].slice(-REMEMBER_SHOWN);
     setEmpty(!data.exercise);
     setAnswer("");
@@ -163,7 +163,7 @@ export function Trainer({
   async function check(e: React.FormEvent) {
     e.preventDefault();
     if (!exercise || !answer.trim() || busy) return;
-    const data = await run(() => submitAttempt(exercise.id, answer, locale, guess ?? undefined));
+    const data = await run(() => submitAttempt(exercise.id, answer, locale, { guessedTense: guess ?? undefined, hinted: hintShown || undefined }));
     if (!data) return;
     setResult(data);
     setHistory((h) => [...h, data.feedback.is_correct]);
@@ -254,7 +254,7 @@ export function Trainer({
       <section className="min-w-0">
         <SessionBar answered={history.length} correct={correctCount} streak={streak} history={history} />
 
-        {exercise && <FocusPanel patterns={focus} />}
+        {exercise && <FocusPanel patterns={coach.focus} fixed={coach.fixed} />}
 
         {error && <ErrorNotice {...error} className="mb-4" />}
         {selected.length === 0 && (

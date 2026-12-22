@@ -27,7 +27,8 @@ it("shows nothing for an ordinary new sentence or without repeated mistakes", ()
 });
 
 it("names the repeated mistakes and links to both confused tenses", () => {
-  show(<FocusPanel patterns={[{ kind: "error", type: "article", strength: 2, count: 3 }, { kind: "confusion", tenses: ["past_simple", "present_perfect"], strength: 1, count: 2 }]} />);
-  expect(screen.getByTestId("focus-panel")).toHaveTextContent("артикль (ошибок: 3)путаете Past Simple и Present Perfect (ошибок: 2)");
+  show(<FocusPanel patterns={[{ kind: "error", type: "article", strength: 2, count: 3, cues: ["the"] }, { kind: "confusion", tenses: ["past_simple", "present_perfect"], strength: 1, count: 2 }]} fixed={[{ kind: "error", type: "preposition" }]} />);
+  expect(screen.getByTestId("focus-panel")).toHaveTextContent("артикль the (ошибок: 3)путаница Past Simple и Present Perfect (ошибок: 2)");
+  expect(screen.getByTestId("fixed-mistakes")).toHaveTextContent("Уже получается:предлог");
   expect(screen.getByRole("link", { name: "Present Perfect" })).toHaveAttribute("href", "/reference/present_perfect#comparison");
 });

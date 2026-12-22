@@ -205,8 +205,10 @@
       "easier": "Попроще, чтобы закрепить",
       "harder": "Сложнее: у вас получается",
       "focusTitle": "Сейчас работаем над",
-      "focusError": "{type} (ошибок: {count})",
-      "focusConfusion": "путаете <a></a> и <b></b> (ошибок: {count})"
+      "panel": "Ваши ошибки",
+      "times": "(ошибок: {count})",
+      "pair": "путаница <a></a> и <b></b>",
+      "fixedTitle": "Уже получается:"
     }
   },
   "progress": {

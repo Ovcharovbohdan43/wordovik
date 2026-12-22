@@ -1,9 +1,10 @@
-import { and, desc, eq } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, isNotNull } from "drizzle-orm";
 import type { Db } from "@/lib/db/client";
-import { attempt, exercise, user } from "@/lib/db/schema";
+import { attempt, exercise, topicTest, user } from "@/lib/db/schema";
 import type { Locale } from "@/i18n/locales";
-import { isTenseId, type TenseId } from "@/modules/tenses/tenses";
-import { buildLearner, type AnswerEvent, type Pattern, type Sentence } from "./learner";
+import { isTenseId, TENSE_IDS, type TenseId } from "@/modules/tenses/tenses";
+import type { AnswerEvent } from "./evidence";
+import { buildLearner, type Fixed, type Pattern, type Sentence } from "./learner";
 import { choose, focusOf, scoreSentences, type PickReason } from "./policy";
 import { eventColumns, HISTORY_LIMIT, replaySchedule } from "./review";
 import { TRAINER_TYPE } from "./service";
@@ -22,6 +23,8 @@ export interface NextStep {
   exercise: NextExercise | null;
   /** Recurring mistakes the trainer is working on now. */
   focus: Pattern[];
+  /** Mistakes that were recurring lately and are gone. */
+  fixed: Fixed[];
 }
 
 interface BankSentence extends Sentence {
@@ -57,11 +60,21 @@ async function loadBank(db: Db): Promise<Map<string, BankSentence>> {
 
 async function loadAnswers(db: Db, userId: string): Promise<AnswerEvent[]> {
   const rows = await db.select(eventColumns).from(attempt).where(eq(attempt.userId, userId)).orderBy(desc(attempt.createdAt)).limit(HISTORY_LIMIT);
-  return rows.reverse().map(({ usedTense, guessedTense, ...row }) => ({
+  return rows.reverse().map(({ errorTypes, errorWrong, errorRight, hinted, ...row }) => ({
     ...row,
-    // A wrong guess counts even if the translation after it was right: the answer was shown by then.
-    confusedWith: guessedTense && guessedTense !== row.tenseId ? guessedTense : row.isCorrect || usedTense === row.tenseId ? null : usedTense,
+    hinted: hinted ?? false,
+    errors: (errorTypes ?? []).map((type, i) => ({ type, wrong: errorWrong?.[i] ?? "", right: errorRight?.[i] ?? "" })),
   }));
+}
+
+/** Share of right answers in the latest finished test of every tense. */
+async function loadTestShares(db: Db, userId: string): Promise<Map<string, number>> {
+  const rows = await db
+    .select({ page: topicTest.pageId, results: topicTest.results })
+    .from(topicTest)
+    .where(and(eq(topicTest.userId, userId), isNotNull(topicTest.finishedAt), inArray(topicTest.pageId, [...TENSE_IDS])))
+    .orderBy(asc(topicTest.finishedAt));
+  return new Map(rows.filter((r) => r.results.length).map((r) => [r.page, r.results.filter(Boolean).length / r.results.length]));
 }
 
 /** The next sentence for this learner, chosen from everything known up to the last answer. */
@@ -78,14 +91,15 @@ export async function pickNextExercise(
   },
 ): Promise<NextStep> {
   const now = params.now ?? new Date();
-  if (params.tenseIds.length === 0) return { exercise: null, focus: [] };
+  if (params.tenseIds.length === 0) return { exercise: null, focus: [], fixed: [] };
 
-  const [bank, answers, [profile]] = await Promise.all([
+  const [bank, answers, tests, [profile]] = await Promise.all([
     loadBank(db),
     loadAnswers(db, params.userId),
+    loadTestShares(db, params.userId),
     db.select({ level: user.englishLevel }).from(user).where(eq(user.id, params.userId)).limit(1),
   ]);
-  const model = buildLearner(answers, bank, now, profile?.level);
+  const model = buildLearner(answers, bank, now, { startLevel: profile?.level, tests });
   const allowed = [...bank.values()].filter((s) => params.tenseIds.includes(s.tenseId));
   const shown = params.excludeIds ?? [];
   const without = (ids: readonly string[]) => allowed.filter((s) => !ids.includes(s.id));
@@ -95,10 +109,12 @@ export async function pickNextExercise(
     params.random ?? Math.random,
   );
   const focus = focusOf(model.patterns, params.tenseIds);
-  if (!picked) return { exercise: null, focus };
+  const fixed = focusOf(model.fixed, params.tenseIds);
+  if (!picked) return { exercise: null, focus, fixed };
   const row = bank.get(picked.sentence.id)!;
   return {
     exercise: { id: row.id, tenseId: row.tenseId, level: row.level, sourceText: params.locale === "uk" ? row.sourceUk : row.sourceRu, reason: picked.reason },
     focus,
+    fixed,
   };
 }

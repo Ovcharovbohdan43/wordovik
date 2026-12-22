@@ -20,7 +20,7 @@ describe("pickNextExercise", () => {
   });
 
   it("returns null when no tenses are selected", async () => {
-    expect(await pickNextExercise(db, { userId, tenseIds: [], locale: "ru" })).toEqual({ exercise: null, focus: [] });
+    expect(await pickNextExercise(db, { userId, tenseIds: [], locale: "ru" })).toEqual({ exercise: null, focus: [], fixed: [] });
   });
 
   it("returns the source text in the requested locale", async () => {
@@ -91,5 +91,27 @@ describe("pickNextExercise", () => {
     await answer(2, 1, "present_perfect");
     const { focus } = await pickNextExercise(db, { userId: id, tenseIds: ["past_simple"], locale: "ru" });
     expect(focus).toMatchObject([{ kind: "confusion", tenses: ["past_simple", "present_perfect"], count: 2 }]);
+  });
+
+  it("reads the exact missed word from stored feedback", async () => {
+    const id = await createTestUser(db, "articles");
+    await db.insert(attempt).values(
+      [0, 1].map((n) => ({
+        id: `art${n}`,
+        userId: id,
+        exerciseId: bankItemId(items[n]!),
+        tenseId: "past_simple",
+        answer: "x",
+        normalizedAnswer: "x",
+        isCorrect: false,
+        errorTypes: ["article"],
+        feedback: { used_tense: "past_simple", errors: [{ type: "article", fragment: "Children", correct_form: "The children", explanation: "..." }] },
+        feedbackLocale: "ru",
+        checkedBy: "ai",
+        createdAt: new Date(Date.now() - 60_000 + n * 1000),
+      })),
+    );
+    const { focus } = await pickNextExercise(db, { userId: id, tenseIds: ["past_simple"], locale: "ru" });
+    expect(focus).toMatchObject([{ kind: "error", type: "article", cues: ["the"] }]);
   });
 });

@@ -14,6 +14,7 @@ const BodySchema = z.object({
   answer: z.string().min(1).max(MAX_ANSWER_LENGTH),
   locale: z.enum(LOCALES),
   guessedTense: z.enum(TENSE_IDS).optional(),
+  hinted: z.boolean().optional(),
 });
 
 export const POST = withErrorHandling(async (request: Request) => {

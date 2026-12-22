@@ -13,9 +13,13 @@ export const eventColumns = {
   tenseId: attempt.tenseId,
   isCorrect: attempt.isCorrect,
   createdAt: attempt.createdAt,
-  errorTypes: attempt.errorTypes,
+  // Only the needed fields of every mistake: explanations are long.
+  errorTypes: sql<string[] | null>`jsonb_path_query_array(${attempt.feedback}, '$.errors[*].type')`,
+  errorWrong: sql<string[] | null>`jsonb_path_query_array(${attempt.feedback}, '$.errors[*].fragment')`,
+  errorRight: sql<string[] | null>`jsonb_path_query_array(${attempt.feedback}, '$.errors[*].correct_form')`,
   usedTense: sql<string | null>`${attempt.feedback}->>'used_tense'`,
   guessedTense: sql<string | null>`${attempt.feedback}->>'guessed_tense'`,
+  hinted: sql<boolean | null>`(${attempt.feedback}->>'hinted')::boolean`,
 };
 
 export interface AnswerRow {

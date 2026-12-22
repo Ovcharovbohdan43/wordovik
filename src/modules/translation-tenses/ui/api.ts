@@ -13,9 +13,9 @@ export function fetchNextExercise(tenses: readonly TenseId[], locale: Locale, ex
   return request<NextStep>(`/api/exercises/next?${qs}`);
 }
 
-export function submitAttempt(exerciseId: string, answer: string, locale: Locale, guessedTense?: TenseId) {
+export function submitAttempt(exerciseId: string, answer: string, locale: Locale, known: { guessedTense?: TenseId; hinted?: boolean } = {}) {
   return request<CheckAttemptOutput>("/api/attempts", {
     method: "POST",
-    body: JSON.stringify({ exerciseId, answer, locale, guessedTense }),
+    body: JSON.stringify({ exerciseId, answer, locale, ...known }),
   });
 }

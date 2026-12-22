@@ -1,23 +1,20 @@
 import { getCatalogEntry, GRAMMAR_LEVELS } from "@/modules/grammar/catalog";
 import { isTenseId, type TenseId } from "@/modules/tenses/tenses";
+import { readEvidence, type AnswerEvent, type Evidence } from "./evidence";
 import type { AnswerRow } from "./review";
-import type { ErrorType } from "./schema";
-import { TRAINABLE_ERRORS, type SentenceForm, type Traits } from "./traits";
+import { TRAINABLE_ERRORS, type SentenceForm, type SkillType, type Traits } from "./traits";
 
 /**
  * Learner model: who this learner is right now, replayed from the answer history on every request.
- * Nothing is stored, so each answer changes the very next choice. Three parts:
- *  1. skill estimates (Elo-style): overall, per tense and per sentence form;
- *  2. recurring mistakes: a leaky counter per mistake type and per pair of confused tenses. A mistake
- *     fills it, a correct answer where the mistake was possible drains it, time lets it fade;
- *  3. recent form: how the last answers went, to make the next sentence easier or harder.
+ * Nothing is stored, so each answer changes the very next choice.
+ *
+ * An answer is right only if everything in it is right, so the chance of success is a product of separate
+ * skills: the tense, each kind of detail the sentence contains (articles, prepositions...) and vocabulary.
+ * Each skill learns only from its own evidence (see evidence.ts).
+ *
+ * On top of that, recurring mistakes: a leaky counter per mistake type and per pair of confused tenses.
+ * A mistake fills it, doing the same thing right drains it, time lets it fade.
  */
-
-export interface AnswerEvent extends AnswerRow {
-  errorTypes: readonly string[];
-  /** The other tense the learner used or named instead of the right one. */
-  confusedWith: string | null;
-}
 
 export interface Sentence {
   id: string;
@@ -27,126 +24,208 @@ export interface Sentence {
 }
 
 export type Pattern =
-  | { kind: "error"; type: ErrorType; strength: number; count: number }
+  | { kind: "error"; type: SkillType; strength: number; count: number; /** Exact words that keep being missed. */ cues: string[] }
   | { kind: "confusion"; tenses: [TenseId, TenseId]; strength: number; count: number };
 
+/** A mistake that was recurring lately and is gone now. */
+export type Fixed = { kind: "error"; type: SkillType } | { kind: "confusion"; tenses: [TenseId, TenseId] };
+
 export interface LearnerModel {
-  /** Chance of a correct answer, 0..1. */
+  /** Chance that the whole answer is right, 0..1. */
   predict: (s: Sentence) => number;
+  /** How much there is to learn from this sentence, 0..1: the weakness of the skills it uses. */
+  need: (s: Sentence, detailWeight?: number) => number;
   /** Answers given in this tense. */
   answersIn: (tenseId: TenseId) => number;
   /** Recurring mistakes that are not fixed yet, strongest first. */
   patterns: Pattern[];
+  fixed: Fixed[];
   /** Success rate to aim for with the next sentence. */
   targetSuccess: number;
   /** Newest answers first. */
   recent: AnswerEvent[];
+  /** Which of `recent` were sentences answered before. */
+  repeats: boolean[];
+}
+
+export interface LearnerContext {
+  /** CEFR level the learner chose for words: a starting guess until there are answers. */
+  startLevel?: string | null;
+  /** Share of right answers in the latest reference test of a tense. */
+  tests?: ReadonlyMap<string, number>;
 }
 
 const DAY_MS = 86_400_000;
 /** A mistake loses half of its weight after this many answers, or after this many days. */
 const HALF_LIFE_ANSWERS = 20;
 const HALF_LIFE_DAYS = 14;
-/** How much of a mistake one correct answer in the same situation makes up for. */
-const RELIEF = 0.35;
+/** How much of a mistake one right use of the same thing makes up for. */
+const RELIEF = 0.4;
 /** One slip is not a habit. */
 const MIN_COUNT = 2;
 const MIN_STRENGTH = 0.8;
 /** The mistake count shown to the learner covers this many latest answers. */
 export const PATTERN_WINDOW = 30;
+/** What was learned or failed fades towards the average over months without practice. */
+const FORGET_DAYS = 60;
 
 const levelIndex = (level: string) => Math.max(0, (GRAMMAR_LEVELS as readonly string[]).indexOf(level));
-
-/** Harder: higher level, later tense, not a plain statement, longer. About 0 for A1 Present Simple, about 3.5 for the top. */
-export function difficulty(s: Sentence): number {
-  const form = { affirmative: 0, negative: 0.2, question: 0.35 }[s.traits.form];
-  return 0.4 * levelIndex(s.level) + 0.35 * levelIndex(getCatalogEntry(s.tenseId).level) + form + 0.05 * Math.max(0, s.traits.words - 5);
-}
-
 const sigmoid = (x: number) => 1 / (1 + Math.exp(-x));
 const pairKey = (a: string, b: string) => [a, b].sort().join("|");
-const isTrainable = (type: string): type is ErrorType => (TRAINABLE_ERRORS as readonly string[]).includes(type);
 
-/** `events` oldest first; `sentences` by id (an answer to a removed sentence still counts, without its form). */
-export function buildLearner(
-  events: readonly AnswerEvent[],
-  sentences: ReadonlyMap<string, Sentence>,
-  now: Date,
-  /** CEFR level the learner chose for words, a starting guess until there are answers. */
-  startLevel?: string | null,
-): LearnerModel {
-  let overall = 1.2 + (startLevel ? 0.6 * levelIndex(startLevel) : 0);
-  const byTense = new Map<TenseId, { skill: number; n: number }>();
-  const byForm = new Map<SentenceForm, number>();
+/** How hard it is to choose and build the tense: later tenses, questions and negatives are harder. */
+export function tenseDifficulty(s: Sentence): number {
+  return 0.5 * levelIndex(getCatalogEntry(s.tenseId).level) + { affirmative: 0, negative: 0.2, question: 0.35 }[s.traits.form];
+}
+
+/** How hard the words are: level and length. */
+export function wordDifficulty(s: Sentence): number {
+  return 0.4 * levelIndex(s.level) + 0.08 * Math.max(0, s.traits.length - 5);
+}
+
+/** One skill on a log-odds scale. Moves fast while little is known, slowly later, but never stops. */
+class Skill {
+  value = 0;
+  seen = 0;
+  constructor(private readonly first: number, private readonly last: number) {}
+  update(surprise: number, weight = 1) {
+    this.value += weight * (this.last + (this.first - this.last) / (1 + 0.2 * this.seen)) * surprise;
+    this.seen += weight;
+  }
+}
+
+const DETAIL_PRIOR = 2.3;
+
+/** `events` oldest first; `sentences` by id (an answer to a removed sentence still counts for its tense). */
+export function buildLearner(events: readonly AnswerEvent[], sentences: ReadonlyMap<string, Sentence>, now: Date, context: LearnerContext = {}): LearnerModel {
+  const start = context.startLevel ? 0.5 * levelIndex(context.startLevel) : 0;
+  const general = new Skill(0.5, 0.1);
+  const vocabulary = new Skill(0.5, 0.15);
+  const tenses = new Map<TenseId, Skill>();
+  const forms = new Map<SentenceForm, Skill>();
+  const details = new Map<SkillType, Skill>(TRAINABLE_ERRORS.map((t) => [t, new Skill(1, 0.35)]));
+  const tenseSkill = (t: TenseId) => {
+    if (!tenses.has(t)) tenses.set(t, new Skill(0.9, 0.3));
+    return tenses.get(t)!;
+  };
+  const formSkill = (f: SentenceForm) => {
+    if (!forms.has(f)) forms.set(f, new Skill(0.3, 0.1));
+    return forms.get(f)!;
+  };
+
+  const tenseChance = (s: Sentence) => {
+    const test = context.tests?.get(s.tenseId);
+    // A finished test says something about the tense, less and less as real answers come in.
+    const prior = test === undefined ? 0 : (2.5 * (test - 0.7)) / (1 + 0.15 * tenseSkill(s.tenseId).seen);
+    return sigmoid(1.8 + start + prior + general.value + tenseSkill(s.tenseId).value + formSkill(s.traits.form).value - tenseDifficulty(s));
+  };
+  const detailChance = (t: SkillType) => sigmoid(DETAIL_PRIOR + 0.3 * start + details.get(t)!.value);
+  const wordChance = (s: Sentence) => sigmoid(2.6 + start + vocabulary.value - wordDifficulty(s));
+
   const strength = new Map<string, number>();
   const count = new Map<string, number>();
+  const cues = new Map<string, Map<string, number>>();
+  const wasActive = new Set<string>();
+  const countAll = new Map<string, number>();
 
-  const chance = (s: Sentence) => sigmoid(overall + (byTense.get(s.tenseId)?.skill ?? 0) + (byForm.get(s.traits.form) ?? 0) - difficulty(s));
-
+  const known = new Set<string>();
+  const repeats: boolean[] = [];
   let prev: Date | null = null;
   events.forEach((e, i) => {
+    repeats.push(known.has(e.exerciseId));
+    known.add(e.exerciseId);
     if (!isTenseId(e.tenseId)) return;
     const days = prev ? Math.max(0, e.createdAt.getTime() - prev.getTime()) / DAY_MS : 0;
+    prev = e.createdAt;
     const fade = 0.5 ** (1 / HALF_LIFE_ANSWERS + days / HALF_LIFE_DAYS);
     for (const [k, v] of strength) strength.set(k, v * fade);
-    prev = e.createdAt;
+    if (days > 1) for (const skill of [...tenses.values(), ...details.values()]) skill.value *= 0.5 ** (days / FORGET_DAYS);
 
     const s = sentences.get(e.exerciseId);
-    const tense = byTense.get(e.tenseId) ?? { skill: 0, n: 0 };
-    if (s) {
-      const surprise = (e.isCorrect ? 1 : 0) - chance(s);
-      // Big steps while little is known about the learner, small ones later; never zero, people do change.
-      const step = 0.25 + 0.55 / (1 + 0.15 * tense.n);
-      overall += (0.1 + 0.4 / (1 + 0.1 * i)) * surprise;
-      tense.skill += step * surprise;
-      byForm.set(s.traits.form, (byForm.get(s.traits.form) ?? 0) + 0.2 * surprise);
-    }
-    byTense.set(e.tenseId, { skill: tense.skill, n: tense.n + 1 });
-
+    const ev: Evidence = readEvidence(e);
     const inWindow = i >= events.length - PATTERN_WINDOW;
-    const hit = (key: string) => {
+    const hit = (key: string, needed: readonly string[] = []) => {
       strength.set(key, (strength.get(key) ?? 0) + 1);
+      countAll.set(key, (countAll.get(key) ?? 0) + 1);
       if (inWindow) count.set(key, (count.get(key) ?? 0) + 1);
+      const seen = cues.get(key) ?? new Map<string, number>();
+      for (const w of new Set(needed)) seen.set(w, (seen.get(w) ?? 0) + 1);
+      cues.set(key, seen);
     };
-    const relieve = (key: string) => strength.set(key, Math.max(0, strength.get(key)! - RELIEF));
 
-    const confused = e.confusedWith && isTenseId(e.confusedWith) && e.confusedWith !== e.tenseId ? pairKey(e.tenseId, e.confusedWith) : null;
-    if (confused) hit(`tense:${confused}`);
-    if (!e.isCorrect) {
-      for (const type of new Set(e.errorTypes)) if (isTrainable(type)) hit(`error:${type}`);
+    if (ev.tense !== null && s) {
+      const surprise = (ev.tense ? 1 : 0) - tenseChance(s);
+      general.update(surprise, ev.tenseWeight);
+      tenseSkill(e.tenseId).update(surprise, ev.tenseWeight);
+      formSkill(s.traits.form).update(surprise, ev.tenseWeight);
     } else {
-      for (const key of strength.keys()) {
-        const [kind, value] = key.split(":") as [string, string];
-        if (kind === "tense" ? value !== confused && value.split("|").includes(e.tenseId) : s?.traits.trains.has(value as ErrorType)) relieve(key);
+      tenseSkill(e.tenseId).seen += 0.5;
+    }
+    if (s) vocabulary.update((ev.words ? 1 : 0) - wordChance(s));
+
+    for (const type of TRAINABLE_ERRORS) {
+      const failed = ev.failed.get(type);
+      if (failed) {
+        details.get(type)!.update(-detailChance(type));
+        hit(`error:${type}`, failed);
+      } else if (s?.traits.trains.has(type)) {
+        // Used right, even if something else in the answer was wrong.
+        details.get(type)!.update(1 - detailChance(type));
+        const key = `error:${type}`;
+        if (strength.has(key)) strength.set(key, Math.max(0, strength.get(key)! - RELIEF));
       }
     }
+
+    const confused = ev.confusedWith ? pairKey(e.tenseId, ev.confusedWith) : null;
+    if (confused) hit(`tense:${confused}`);
+    if (ev.tense) {
+      for (const key of strength.keys()) {
+        if (key.startsWith("tense:") && key.slice(6).split("|").includes(e.tenseId)) strength.set(key, Math.max(0, strength.get(key)! - RELIEF * ev.tenseWeight));
+      }
+    }
+    if (inWindow) for (const [k, v] of strength) if (v >= MIN_STRENGTH && countAll.get(k)! >= MIN_COUNT) wasActive.add(k);
   });
 
   const last = events.at(-1)?.createdAt ?? now;
-  const idle = Math.max(0, now.getTime() - last.getTime()) / DAY_MS;
-  const patterns = [...strength]
+  const idle = 0.5 ** (Math.max(0, now.getTime() - last.getTime()) / DAY_MS / HALF_LIFE_DAYS);
+  const active = [...strength].filter(([key, v]) => (count.get(key) ?? 0) >= MIN_COUNT && v * idle >= MIN_STRENGTH);
+  const patterns = active
     .map(([key, v]): Pattern => {
-      const [kind, value] = key.split(":") as [string, string];
-      const base = { strength: v * 0.5 ** (idle / HALF_LIFE_DAYS), count: count.get(key) ?? 0 };
-      return kind === "tense" ? { kind: "confusion", tenses: value.split("|") as [TenseId, TenseId], ...base } : { kind: "error", type: value as ErrorType, ...base };
+      const base = { strength: v * idle, count: count.get(key)! };
+      if (key.startsWith("tense:")) return { kind: "confusion", tenses: key.slice(6).split("|") as [TenseId, TenseId], ...base };
+      const words = [...cues.get(key)!].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1]);
+      return { kind: "error", type: key.slice(6) as SkillType, ...base, cues: words.slice(0, 2).map(([w]) => w) };
     })
-    .filter((p) => p.count >= MIN_COUNT && p.strength >= MIN_STRENGTH)
     .sort((a, b) => b.strength - a.strength);
+  const activeKeys = new Set(active.map(([k]) => k));
+  // Praise only for what was fixed by practice, not for what faded away.
+  const fixed = [...wasActive]
+    .filter((k) => !activeKeys.has(k) && idle > 0.9 && strength.get(k)! < 0.5)
+    .map((k): Fixed => (k.startsWith("tense:") ? { kind: "confusion", tenses: k.slice(6).split("|") as [TenseId, TenseId] } : { kind: "error", type: k.slice(6) as SkillType }));
 
   const recent = events.slice(-PATTERN_WINDOW).reverse();
-  return { predict: chance, answersIn: (t) => byTense.get(t)?.n ?? 0, patterns, targetSuccess: targetSuccess(recent, now), recent };
+  return {
+    predict: (s) => [...s.traits.trains].reduce((p, t) => p * detailChance(t), tenseChance(s) * wordChance(s)),
+    need: (s, detailWeight = 0.8) => Math.min(1, 1 - tenseChance(s) + [...s.traits.trains].reduce((sum, t) => sum + (1 - detailChance(t)), 0) * detailWeight),
+    answersIn: (t) => tenses.get(t)?.seen ?? 0,
+    patterns,
+    fixed,
+    targetSuccess: targetSuccess(recent, now),
+    recent,
+    repeats: repeats.slice(-PATTERN_WINDOW).reverse(),
+  };
 }
 
-const SESSION_GAP_MS = 45 * 60_000;
+export const SESSION_GAP_MS = 45 * 60_000;
 
 /**
  * Learning is fastest when most, but not all, answers are right. After failures in a row the next
  * sentence gets easier, on a winning streak it gets harder. Only the current session counts.
  */
 export function targetSuccess(recent: ReadonlyArray<Pick<AnswerRow, "isCorrect" | "createdAt">>, now: Date): number {
-  if (!recent.length || now.getTime() - recent[0]!.createdAt.getTime() > SESSION_GAP_MS) return 0.78;
+  if (!recent.length || now.getTime() - recent[0]!.createdAt.getTime() > SESSION_GAP_MS) return 0.75;
   let run = 1;
   while (run < recent.length && run < 6 && recent[run]!.isCorrect === recent[0]!.isCorrect) run++;
-  if (!recent[0]!.isCorrect) return run >= 3 ? 0.92 : run === 2 ? 0.86 : 0.78;
-  return run >= 6 ? 0.6 : run >= 4 ? 0.68 : 0.75;
+  if (!recent[0]!.isCorrect) return run >= 3 ? 0.92 : run === 2 ? 0.85 : 0.75;
+  return run >= 6 ? 0.55 : run >= 4 ? 0.63 : 0.72;
 }
