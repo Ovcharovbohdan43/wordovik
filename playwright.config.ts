@@ -8,6 +8,8 @@ export default defineConfig({
   // The dev server compiles pages on first visit, which can take longer than the default 5 s.
   expect: { timeout: 15_000 },
   retries: process.env.CI ? 1 : 0,
+  // In CI the reason of a failure is shown on the run page, the full report is kept as a file.
+  reporter: process.env.CI ? [["list"], ["github"], ["html", { open: "never" }]] : "list",
   use: { baseURL: `http://localhost:${PORT}`, trace: "retain-on-failure" },
   projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
   webServer: {

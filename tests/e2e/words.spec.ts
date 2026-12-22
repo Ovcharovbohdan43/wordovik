@@ -49,7 +49,7 @@ test("add an own word to the dictionary and find it there", async ({ page }) => 
 
   await page.getByRole("textbox", { name: "Добавить слово" }).fill("Lantern");
   await page.getByRole("button", { name: "Добавить", exact: true }).click();
-  await expect(page.getByRole("status")).toContainText("lantern");
+  await expect(page.getByRole("main").getByRole("status")).toContainText("lantern");
   const row = page.getByTestId("my-words").getByRole("listitem").first();
   await expect(row).toContainText("lantern");
   await expect(row).toContainText("ru:lantern");
