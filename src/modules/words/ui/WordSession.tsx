@@ -4,6 +4,8 @@ import { useEffect, useEffectEvent, useState, type FormEvent } from "react";
 import { ArrowRight, CircleCheck, CircleX, Flame, Keyboard, Loader2, Plus, RotateCcw, Sprout, TrendingUp } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
+import { ErrorNotice } from "@/components/ErrorNotice";
+import { Mascot } from "@/components/Mascot";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -47,7 +49,7 @@ export function WordSession({
   const [picked, setPicked] = useState<number | null>(null);
   const [verdict, setVerdict] = useState<TypedVerdict | null>(null);
   const [stats, setStats] = useState<Stats>({ firstTry: 0, quizzes: 0, combo: 0, best: 0 });
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<{ code: string; message: string } | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -60,7 +62,7 @@ export function WordSession({
       .catch((err: unknown) => {
         if (cancelled) return;
         const code = err instanceof ApiError ? err.code : "unknown";
-        setError(tErr.has(code) ? tErr(code) : tErr("unknown"));
+        setError(tErr.has(code) ? { code, message: tErr(code) } : { code: "unknown", message: tErr("unknown") });
       });
     return () => {
       cancelled = true;
@@ -141,9 +143,7 @@ export function WordSession({
   if (error) {
     return (
       <div className="mx-auto max-w-xl">
-        <Alert variant="destructive" role="alert">
-          <AlertDescription>{error}</AlertDescription>
-        </Alert>
+        <ErrorNotice {...error} />
         <Button variant="outline" className="mt-4 rounded-full" onClick={onFinish}>
           {t("backToWords")}
         </Button>
@@ -443,9 +443,8 @@ function Summary({ stats, newCount, onFinish, onMore }: { stats: Stats; newCount
             initial={{ rotate: -20, scale: 0 }}
             animate={{ rotate: 0, scale: 1 }}
             transition={{ type: "spring", stiffness: 260, damping: 14 }}
-            className="flex size-16 items-center justify-center rounded-full bg-success-soft"
           >
-            <CircleCheck className="size-9 text-success" aria-hidden="true" />
+            <Mascot state="success" className="h-44" />
           </motion.div>
           <h2 className="text-2xl font-extrabold">{t("summaryTitle")}</h2>
           <dl className="grid w-full grid-cols-3 gap-3">

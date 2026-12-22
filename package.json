@@ -7,8 +7,10 @@
     "node": ">=22"
   },
   "scripts": {
+    "predev": "tsx scripts/check-migrations.ts",
     "dev": "next dev",
     "build": "next build",
+    "vercel-build": "tsx scripts/migrate.ts --deploy && next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",

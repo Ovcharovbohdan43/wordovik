@@ -5,6 +5,8 @@ import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Check, Flame, Lightbulb, Loader2, SkipForward, Target } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
+import { ErrorNotice } from "@/components/ErrorNotice";
+import { Mascot } from "@/components/Mascot";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -59,7 +61,7 @@ export function Trainer({
   // Today's results from the server, so leaving and coming back does not reset the session bar.
   const [history, setHistory] = useState<boolean[]>(initialState.today);
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<{ code: string; message: string } | null>(null);
   const [empty, setEmpty] = useState(false);
   // The target tense is hidden until asked for: knowing it up front gives the answer away.
   const [hintShown, setHintShown] = useState(false);
@@ -98,7 +100,7 @@ export function Trainer({
       return await fn();
     } catch (err) {
       const code = err instanceof ApiError ? err.code : "unknown";
-      setError(tErr.has(code) ? tErr(code) : tErr("unknown"));
+      setError(tErr.has(code) ? { code, message: tErr(code) } : { code: "unknown", message: tErr("unknown") });
     } finally {
       setBusy(false);
     }
@@ -191,11 +193,7 @@ export function Trainer({
       <section className="min-w-0">
         <SessionBar answered={history.length} correct={correctCount} streak={streak} history={history} />
 
-        {error && (
-          <Alert variant="destructive" className="mb-4" role="alert">
-            <AlertDescription>{error}</AlertDescription>
-          </Alert>
-        )}
+        {error && <ErrorNotice {...error} className="mb-4" />}
         {selected.length === 0 && (
           <Alert className="mb-4">
             <AlertDescription>{t("noTenses")}</AlertDescription>
@@ -203,7 +201,10 @@ export function Trainer({
         )}
         {empty && (
           <Alert className="mb-4">
-            <AlertDescription>{t("noExercises")}</AlertDescription>
+            <AlertDescription className="flex items-center gap-4">
+              <Mascot state="searching" className="h-20" />
+              {t("noExercises")}
+            </AlertDescription>
           </Alert>
         )}
 

@@ -4,6 +4,7 @@ import { useMemo, useState, type FormEvent } from "react";
 import { Loader2, Plus, Search, Trash2, Volume2 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
+import { Mascot } from "@/components/Mascot";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -147,9 +148,10 @@ export function MyWords({ initial }: { initial: MyWord[] }) {
         </div>
 
         {visible.length === 0 ? (
-          <p className="rounded-3xl border border-dashed p-10 text-center text-muted-foreground">
-            {words.length === 0 ? t("empty") : t("nothingFound")}
-          </p>
+          <div className="flex flex-col items-center gap-4 rounded-3xl border border-dashed p-8 text-center text-muted-foreground">
+            <Mascot state="searching" />
+            <p>{words.length === 0 ? t("empty") : t("nothingFound")}</p>
+          </div>
         ) : (
           <ul className="flex flex-col gap-2" data-testid="my-words">
             <AnimatePresence initial={false}>

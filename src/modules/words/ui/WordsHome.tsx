@@ -4,6 +4,7 @@ import { useState } from "react";
 import { ArrowRight, BookCheck, BookOpen, CalendarCheck, Flame, Library, Plus, Repeat, Sprout, TrendingUp } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatedNumber, Stagger, StaggerItem } from "@/components/motion";
+import { Mascot } from "@/components/Mascot";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -133,6 +134,7 @@ export function WordsHome({ overview }: { overview: WordsOverview | null }) {
                 </div>
               </div>
             </div>
+            {!hasWork && <Mascot state="waiting" className="mx-auto h-52" />}
           </div>
         </section>
       </StaggerItem>
