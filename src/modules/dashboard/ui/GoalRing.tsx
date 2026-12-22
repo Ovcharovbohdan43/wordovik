@@ -3,20 +3,12 @@
 import { useEffect, useId } from "react";
 import { animate, motion, useMotionValue, useTransform } from "motion/react";
 import { AnimatedNumber } from "@/components/motion";
-import { Link } from "@/i18n/navigation";
 
 interface GoalRingProps {
   done: number;
   goal: number;
-  /** Shown under the ring and read out with the progress. */
-  label: string;
   /** Full accessible name of the progress bar, e.g. "Daily goal: Trainer". */
   ariaLabel: string;
-  /** Unit after the goal inside the ring, e.g. "answers". */
-  unit: string;
-  /** A small line under the label (e.g. reviews done today). */
-  caption?: string;
-  href: string;
   tone?: "primary" | "blue" | "green";
   testId?: string;
 }
@@ -28,11 +20,11 @@ const C = 54;
 const SHADOW_LEAD = 0.07;
 
 /**
- * Daily progress ring; the whole ring links to the section it counts.
+ * Daily progress ring of one step of the plan.
  * The ring is shaded like a tube. Past the goal it keeps going: the next lap
  * runs over the full one and its tip casts a shadow, like an activity ring.
  */
-export function GoalRing({ done, goal, label, ariaLabel, unit, caption, href, tone = "primary", testId }: GoalRingProps) {
+export function GoalRing({ done, goal, ariaLabel, tone = "primary", testId }: GoalRingProps) {
   const laps = goal > 0 ? done / goal : 0;
   const progress = Math.min(1, laps);
   // Share of the lap currently being drawn on top of the full ring(s).
@@ -40,13 +32,8 @@ export function GoalRing({ done, goal, label, ariaLabel, unit, caption, href, to
   const id = useId().replace(/:/g, "");
   const stroke = tone === "blue" ? "stroke-brand-blue" : tone === "green" ? "stroke-success" : "stroke-primary";
   return (
-    <Link
-      href={href}
-      className="group flex flex-col items-center gap-1.5 rounded-3xl p-1 outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
-      data-testid={testId}
-    >
       <div
-        className="relative size-28 transition-transform group-hover:scale-[1.03] sm:size-32"
+        className="relative size-18 shrink-0 transition-transform group-hover:scale-[1.03] md:size-24"
         role="progressbar"
         aria-label={ariaLabel}
         aria-valuemin={0}
@@ -86,17 +73,14 @@ export function GoalRing({ done, goal, label, ariaLabel, unit, caption, href, to
           <circle cx={C} cy={C} r={R} fill="none" strokeWidth="10" stroke={`url(#${id}-tube)`} />
         </svg>
         <div className="absolute inset-0 flex flex-col items-center justify-center">
-          <span className="text-3xl font-extrabold leading-none">
+          <span className="text-xl font-extrabold leading-none md:text-3xl">
             <AnimatedNumber value={done} />
           </span>
-          <span className="mt-1 text-xs font-medium text-muted-foreground">
-            / {goal} {unit}
+          <span className="text-xs font-medium text-muted-foreground md:mt-1">
+            / {goal}
           </span>
         </div>
       </div>
-      <span className="text-sm font-semibold">{label}</span>
-      {caption && <span className="text-xs text-muted-foreground">{caption}</span>}
-    </Link>
   );
 }
 

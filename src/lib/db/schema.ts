@@ -336,6 +336,25 @@ export const topicTest = pgTable(
   (t) => [index("topic_test_user_page_idx").on(t.userId, t.pageId, t.createdAt)],
 );
 
+/** Runs of the English level test. The learner's level is the one of the latest finished run. */
+export const levelTest = pgTable(
+  "level_test",
+  {
+    id: text("id").primaryKey(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    /** Questions asked so far, each with its result once answered. */
+    items: jsonb("items").$type<Array<{ id: string; options: string[]; correct?: boolean }>>().notNull(),
+    answered: integer("answered").notNull().default(0),
+    /** CEFR level (A1..C2), set when finished. */
+    level: text("level"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    finishedAt: timestamp("finished_at", { withTimezone: true }),
+  },
+  (t) => [index("level_test_user_idx").on(t.userId, t.createdAt)],
+);
+
 export const schema = {
   user,
   session,
@@ -353,4 +372,5 @@ export const schema = {
   wordReport,
   referenceRead,
   topicTest,
+  levelTest,
 };

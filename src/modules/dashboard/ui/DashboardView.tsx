@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "motion/react";
 import { ArrowRight, BookOpen, CircleCheck, CircleX, Flame, Target, Trophy, MessageSquareText } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 import { AnimatedNumber, Stagger, StaggerItem } from "@/components/motion";
@@ -9,10 +8,13 @@ import { Button } from "@/components/ui/button";
 import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
-import { TENSES, type TenseGroup, type TenseId } from "@/modules/tenses/tenses";
+import { TENSES, type TenseGroup } from "@/modules/tenses/tenses";
 import type { TheoryProgress } from "@/modules/grammar/reading";
 import type { DashboardData } from "../queries";
-import { GoalRing } from "./GoalRing";
+import type { CefrLevel } from "@/modules/level-test/levels";
+import { LevelChip, LevelInvite } from "@/modules/level-test/ui/LevelChip";
+import { DayPlan } from "./DayPlan";
+import { trainHref } from "./train-href";
 import { MasteryBadge } from "./MasteryBadge";
 import { MasteryBar, MasteryLegend } from "./MasteryBar";
 import { WeekChart } from "./WeekChart";
@@ -24,18 +26,17 @@ export type DashboardViewData = Omit<DashboardData, "recent"> & {
 interface Props {
   name: string;
   data: DashboardViewData;
-  /** Localized tense names from the reference, e.g. "Простое прошедшее время". */
-  localNames: Record<TenseId, string>;
+  /** From the level test; null until it is taken. */
+  level: CefrLevel | null;
   /** Reference pages read: today against the daily goal, and in total. */
   theory: TheoryProgress;
   now: string;
 }
 
 const GROUPS: TenseGroup[] = ["present", "past", "future"];
-const trainHref = (ids: readonly string[]) => `/train?tenses=${ids.join(",")}`;
 const tenseName = (id: string) => TENSES.find((t) => t.id === id)?.name ?? id;
 
-export function DashboardView({ name, data, localNames, theory, now }: Props) {
+export function DashboardView({ name, data, level, theory, now }: Props) {
   const t = useTranslations("dashboard");
   const tr = useTranslations("reference");
   const format = useFormatter();
@@ -50,78 +51,35 @@ export function DashboardView({ name, data, localNames, theory, now }: Props) {
       <StaggerItem>
         <section className="relative overflow-hidden rounded-3xl border bg-gradient-to-br from-accent/70 via-card to-card p-6 shadow-sm sm:p-8">
           <div className="pointer-events-none absolute -right-24 -top-24 size-72 rounded-full bg-brand/15 blur-3xl" />
-          <div className="relative grid items-center gap-8 md:grid-cols-[1fr_auto] [&>*]:min-w-0">
-            <div className="max-w-xl">
-              <h1 className="text-3xl font-extrabold sm:text-4xl">{t("greeting", { name })}</h1>
-              <p className="mt-2 text-base text-muted-foreground sm:text-lg">{subtitle}</p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Button asChild size="lg" className="group rounded-full px-6 shadow-md shadow-primary/20">
-                  <Link href={trainHref(data.recommended)}>
-                    {isNew ? t("startFirst") : t("continue")}
-                    <ArrowRight className="transition-transform group-hover:translate-x-0.5" />
-                  </Link>
-                </Button>
-                <Button asChild size="lg" variant="outline" className="rounded-full px-6">
-                  <Link href="/reference">
-                    <BookOpen /> {tr("title")}
-                  </Link>
-                </Button>
+          <div className="relative flex flex-col gap-7">
+            <div className="flex flex-wrap items-start justify-between gap-5">
+              <div className="max-w-xl">
+                <h1 className="text-3xl font-extrabold sm:text-4xl">{t("greeting", { name })}</h1>
+                <p className="mt-2 text-base text-muted-foreground sm:text-lg">{subtitle}</p>
+                <div className="mt-5 flex flex-wrap gap-3">
+                  <Button asChild size="lg" className="group rounded-full px-6 shadow-md shadow-primary/20">
+                    <Link href={trainHref(data.recommended)}>
+                      {isNew ? t("startFirst") : t("continue")}
+                      <ArrowRight className="transition-transform group-hover:translate-x-0.5" />
+                    </Link>
+                  </Button>
+                  <Button asChild size="lg" variant="outline" className="rounded-full px-6">
+                    <Link href="/reference">
+                      <BookOpen /> {tr("title")}
+                    </Link>
+                  </Button>
+                </div>
               </div>
+              {level && <LevelChip level={level} />}
             </div>
-            <div className="flex justify-center gap-1 sm:gap-4">
-              <GoalRing
-                done={data.today.attempts}
-                goal={data.today.goal}
-                label={t("ringTrainer")}
-                ariaLabel={`${t("dailyGoal")}: ${t("ringTrainer")}`}
-                unit={t("ringTrainerUnit")}
-                href={trainHref(data.recommended)}
-                testId="ring-trainer"
-              />
-              <GoalRing
-                done={data.wordsToday.introduced}
-                goal={data.wordsToday.goal}
-                label={t("ringWords")}
-                ariaLabel={`${t("dailyGoal")}: ${t("ringWords")}`}
-                unit={t("ringWordsUnit")}
-                caption={data.wordsToday.reviewed ? t("ringWordsReviewed", { count: data.wordsToday.reviewed }) : undefined}
-                href="/words"
-                tone="blue"
-                testId="ring-words"
-              />
-              <GoalRing
-                done={theory.readToday}
-                goal={theory.goal}
-                label={t("ringTheory")}
-                ariaLabel={`${t("dailyGoal")}: ${t("ringTheory")}`}
-                unit={t("ringTheoryUnit", { count: theory.goal })}
-                caption={t("ringTheoryTotal", { read: theory.readTotal, total: theory.total })}
-                href={theory.next ? `/reference/${theory.next}` : "/reference"}
-                tone="green"
-                testId="ring-theory"
-              />
-            </div>
+            <DayPlan data={data} theory={theory} />
           </div>
         </section>
       </StaggerItem>
 
-      {data.due.words + data.due.sentences > 0 && (
+      {!level && (
         <StaggerItem>
-          <section aria-labelledby="due-title" data-testid="due-today">
-            <h2 id="due-title" className="text-xl font-bold">{t("dueTitle")}</h2>
-            <p className="mb-3 text-sm text-muted-foreground">{t("dueText")}</p>
-            <div className="grid gap-4 sm:grid-cols-2">
-              {data.due.words > 0 && <DueLink href="/words" icon={BookOpen} label={t("dueWords", { count: data.due.words })} action={t("dueStart")} />}
-              {data.due.sentences > 0 && (
-                <DueLink
-                  href={trainHref(data.due.sentenceTenses)}
-                  icon={MessageSquareText}
-                  label={t("dueSentences", { count: data.due.sentences })}
-                  action={t("dueStart")}
-                />
-              )}
-            </div>
-          </section>
+          <LevelInvite />
         </StaggerItem>
       )}
 
@@ -215,40 +173,6 @@ export function DashboardView({ name, data, localNames, theory, now }: Props) {
         </>
       )}
 
-      {/* Recommended */}
-      <StaggerItem>
-        <section>
-          <div className="mb-3">
-            <h2 className="text-xl font-bold">{t("recommendedTitle")}</h2>
-            <p className="text-sm text-muted-foreground">{t("recommendedSubtitle")}</p>
-          </div>
-          <div className="grid gap-4 sm:grid-cols-3 [&>*]:min-w-0">
-            {data.recommended.map((id) => {
-              const tense = data.tenses.find((x) => x.tenseId === id)!;
-              return (
-                <motion.div key={id} whileHover={{ y: -3 }} transition={{ type: "spring", stiffness: 400, damping: 25 }}>
-                  <Card className="h-full rounded-2xl transition-shadow hover:shadow-md">
-                    <CardContent className="flex h-full flex-col gap-3">
-                      <div className="flex items-start justify-between gap-2">
-                        <div>
-                          <div className="font-bold">{tense.name}</div>
-                          <div className="text-sm text-muted-foreground">{localNames[id]}</div>
-                        </div>
-                        <MasteryBadge level={tense.level} />
-                      </div>
-                      <MasteryBar attempts={tense.attempts} correct={tense.correct} />
-                      <Button asChild variant="secondary" size="sm" className="mt-auto w-full rounded-full">
-                        <Link href={trainHref([id])}>{t("train")}</Link>
-                      </Button>
-                    </CardContent>
-                  </Card>
-                </motion.div>
-              );
-            })}
-          </div>
-        </section>
-      </StaggerItem>
-
       {/* Mastery grid */}
       <StaggerItem>
         <Card className="rounded-3xl">
@@ -294,20 +218,6 @@ export function DashboardView({ name, data, localNames, theory, now }: Props) {
         </Card>
       </StaggerItem>
     </Stagger>
-  );
-}
-
-function DueLink({ href, icon: Icon, label, action }: { href: string; icon: typeof Flame; label: string; action: string }) {
-  return (
-    <Link href={href} className="group flex items-center gap-3 rounded-2xl border bg-card p-4 shadow-sm transition-shadow hover:shadow-md">
-      <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-accent">
-        <Icon className="size-5 text-primary" aria-hidden="true" />
-      </span>
-      <span className="min-w-0 flex-1 text-lg font-extrabold">{label}</span>
-      <span className="flex items-center gap-1 text-sm font-semibold text-primary">
-        {action} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-      </span>
-    </Link>
   );
 }
 

@@ -3,6 +3,7 @@ import Image from "next/image";
 import { publicPage } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight, BookOpen, Languages, MessageSquareText } from "lucide-react";
+import { TryIt } from "@/modules/demo/TryIt";
 import { Stagger, StaggerItem } from "@/components/motion";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
@@ -48,6 +49,9 @@ export default async function LandingPage({ params }: PageProps<"/[locale]">) {
           <Image src="/mascot/fox.png" alt="" width={360} height={463} priority className="relative mx-auto drop-shadow-xl" />
         </StaggerItem>
       </section>
+      <StaggerItem>
+        <TryIt />
+      </StaggerItem>
       <section className="grid gap-4 sm:grid-cols-3">
         {FEATURES.map((f) => (
           <StaggerItem key={f.title}>

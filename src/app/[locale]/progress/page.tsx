@@ -3,6 +3,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { redirect } from "@/i18n/navigation";
 import { getSessionUser } from "@/lib/auth/server";
 import { getDb } from "@/lib/db";
+import { getTestedLevel } from "@/modules/level-test/service";
+import { LevelChip } from "@/modules/level-test/ui/LevelChip";
 import { getProgressData } from "@/modules/progress/queries";
 import { ProgressView } from "@/modules/progress/ui/ProgressView";
 import { listReports } from "@/modules/reports/service";
@@ -22,11 +24,14 @@ export default async function ProgressPage({ params }: PageProps<"/[locale]/prog
 
   const t = await getTranslations("progress");
   const db = await getDb();
-  const [data, reports] = await Promise.all([getProgressData(db, { userId: user.id }), listReports(db, user.id)]);
+  const [data, reports, level] = await Promise.all([getProgressData(db, { userId: user.id }), listReports(db, user.id), getTestedLevel(db, user.id)]);
 
   return (
     <>
-      <h1 className="text-3xl font-extrabold">{t("title")}</h1>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-3xl font-extrabold">{t("title")}</h1>
+        {level && <LevelChip level={level} />}
+      </div>
       <p className="mb-6 mt-1 max-w-2xl text-muted-foreground">{t("subtitle")}</p>
       <ProgressView data={data} />
       <ReportsList reports={reports} />

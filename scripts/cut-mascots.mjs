@@ -1,15 +1,23 @@
 /**
- * Cuts the mascot sheet (six foxes, transparent PNG) into public/mascot/states/*.webp.
- * Usage: node scripts/cut-mascots.mjs <sheet.png>
+ * Cuts a mascot sheet (six foxes, transparent PNG) into public/mascot/<set>/*.webp.
+ * Usage: node scripts/cut-mascots.mjs <states|test|levels> <sheet.png>
  */
 import { mkdir } from "node:fs/promises";
 import sharp from "sharp";
 
-const sheet = process.argv[2];
-if (!sheet) throw new Error("Usage: node scripts/cut-mascots.mjs <sheet.png>");
-const OUT = "public/mascot/states";
+const CEFR = ["a1", "a2", "b1", "b2", "c1", "c2"];
 /** Left to right, top to bottom. */
-const STATES = ["confused", "searching", "fixing", "success", "waiting", "offline"];
+const SETS = {
+  states: ["confused", "searching", "fixing", "success", "waiting", "offline"],
+  /** Foxes of the level test, by difficulty of the question. */
+  test: CEFR,
+  /** Badges of the learner's level. */
+  levels: CEFR,
+};
+const [set, sheet] = process.argv.slice(2);
+if (!SETS[set] || !sheet) throw new Error("Usage: node scripts/cut-mascots.mjs <states|test|levels> <sheet.png>");
+const OUT = `public/mascot/${set}`;
+const STATES = SETS[set];
 const COLS = 3;
 const ROWS = 2;
 const MIN_ALPHA = 16;

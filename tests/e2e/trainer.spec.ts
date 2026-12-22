@@ -18,10 +18,12 @@ test("sign up, train, get feedback with a rule link, open the rule", async ({ pa
 
   await page.goto("/ru/train");
 
-  await page.getByRole("button", { name: "Сбросить" }).click();
-  await page.getByLabel("Past Simple").check();
-  await page.getByRole("button", { name: "Начать" }).click();
+  // The first sentence is there at once; choosing another tense replaces it.
   await expect(page.getByTestId("source-text")).not.toBeEmpty();
+  await page.getByRole("button", { name: "Сбросить" }).click();
+  const next = page.waitForResponse((r) => r.url().includes("tenses=past_simple&"));
+  await page.getByLabel("Past Simple").check();
+  await next;
 
   await page.getByLabel("Ваш перевод").fill("I go there");
   await page.getByRole("button", { name: "Проверить" }).click();
@@ -31,6 +33,12 @@ test("sign up, train, get feedback with a rule link, open the rule", async ({ pa
 
   const ruleHref = await feedback.getByRole("link", { name: "Открыть правило" }).getAttribute("href");
   expect(ruleHref).toBe("/ru/reference/past_simple#formula");
+
+  // The mistake is corrected with the shown answer before moving on.
+  await page.getByRole("button", { name: "Показать ответ" }).click();
+  await page.getByLabel("Исправьте предложение").fill(await page.getByTestId("right-answer").innerText());
+  await page.getByRole("button", { name: "Проверить исправление" }).click();
+  await expect(page.getByTestId("fixed")).toBeVisible();
 
   await page.getByRole("button", { name: "Следующее предложение" }).click();
   await expect(page.getByLabel("Ваш перевод")).toHaveValue("");

@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 import { WORD_LEVELS, type WordLevel } from "../levels";
 import type { WordsOverview } from "../types";
 import { saveWordLevel } from "./api";
+import { LevelFox } from "@/modules/level-test/ui/LevelFox";
 import { LevelPicker } from "./LevelPicker";
 import { WordSession } from "./WordSession";
 
@@ -65,6 +66,9 @@ export function WordsHome({ overview }: { overview: WordsOverview | null }) {
             <AlertDescription>{t("saveError")}</AlertDescription>
           </Alert>
         )}
+        <Link href="/level" className="mb-5 inline-flex items-center gap-3 font-semibold underline underline-offset-4 hover:no-underline">
+          <LevelFox set="test" level="A2" className="h-14" /> {t("levelUnsure")}
+        </Link>
         <LevelPicker current={overview?.level ?? null} onPick={pickLevel} />
         {overview && (
           <Button variant="ghost" className="mt-4 rounded-full" onClick={() => setMode("home")}>
@@ -87,6 +91,7 @@ export function WordsHome({ overview }: { overview: WordsOverview | null }) {
           <div className="relative flex flex-col gap-6 md:flex-row md:items-center">
             <div className="flex-1">
               <div className="flex flex-wrap items-center gap-2">
+                <LevelFox level={o.level} className="h-12" />
                 <span className="rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">
                   {t("yourLevel", { level: o.level })}
                 </span>

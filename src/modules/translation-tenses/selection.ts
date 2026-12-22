@@ -4,6 +4,7 @@ import { attempt, exercise, topicTest, user } from "@/lib/db/schema";
 import type { Locale } from "@/i18n/locales";
 import { isTenseId, TENSE_IDS, type TenseId } from "@/modules/tenses/tenses";
 import type { AnswerEvent } from "./evidence";
+import { answerStart, findMarker, type Hints } from "./hints";
 import { buildLearner, type Fixed, type Pattern, type Sentence } from "./learner";
 import { choose, focusOf, scoreSentences, type PickReason } from "./policy";
 import { eventColumns, HISTORY_LIMIT, replaySchedule } from "./review";
@@ -17,6 +18,7 @@ export interface NextExercise {
   sourceText: string;
   /** Why the trainer chose this sentence. */
   reason: PickReason;
+  hints: Hints;
 }
 
 export interface NextStep {
@@ -30,6 +32,8 @@ export interface NextStep {
 interface BankSentence extends Sentence {
   sourceRu: string;
   sourceUk: string;
+  /** First words of the answer, for the last hint. */
+  start: string;
 }
 
 /** The bank changes only on import: one copy per process, refreshed now and then. */
@@ -52,7 +56,7 @@ async function loadBank(db: Db): Promise<Map<string, BankSentence>> {
     .where(and(eq(exercise.type, TRAINER_TYPE), eq(exercise.status, "approved")));
   const byId = new Map<string, BankSentence>();
   for (const { accepted, tenseId, ...row } of rows) {
-    if (isTenseId(tenseId)) byId.set(row.id, { ...row, tenseId, traits: traitsOf(tenseId, accepted[0] ?? "") });
+    if (isTenseId(tenseId)) byId.set(row.id, { ...row, tenseId, start: answerStart(accepted), traits: traitsOf(tenseId, accepted[0] ?? "") });
   }
   if (byId.size) banks.set(db, { at: Date.now(), byId });
   return byId;
@@ -112,8 +116,9 @@ export async function pickNextExercise(
   const fixed = focusOf(model.fixed, params.tenseIds);
   if (!picked) return { exercise: null, focus, fixed };
   const row = bank.get(picked.sentence.id)!;
+  const sourceText = params.locale === "uk" ? row.sourceUk : row.sourceRu;
   return {
-    exercise: { id: row.id, tenseId: row.tenseId, level: row.level, sourceText: params.locale === "uk" ? row.sourceUk : row.sourceRu, reason: picked.reason },
+    exercise: { id: row.id, tenseId: row.tenseId, level: row.level, sourceText, reason: picked.reason, hints: { marker: findMarker(sourceText, params.locale), start: row.start } },
     focus,
     fixed,
   };

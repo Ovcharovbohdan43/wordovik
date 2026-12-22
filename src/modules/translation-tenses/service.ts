@@ -44,6 +44,8 @@ export interface CheckAttemptOutput {
   isCorrect: boolean;
   checkedBy: CheckedBy;
   feedback: CheckResult;
+  /** Known right answers, so the learner can correct the sentence without another check. */
+  accepted: string[];
 }
 
 export { utcDay };
@@ -132,7 +134,7 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
       },
     });
 
-  return { attemptId, isCorrect: feedback.is_correct, checkedBy, feedback };
+  return { attemptId, isCorrect: feedback.is_correct, checkedBy, feedback, accepted: ex.acceptedAnswers };
 }
 
 async function enforceAiLimits(deps: CheckDeps, userId: string, now: Date): Promise<void> {

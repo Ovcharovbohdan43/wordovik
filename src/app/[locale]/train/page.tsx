@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { redirect } from "@/i18n/navigation";
 import { getSessionUser } from "@/lib/auth/server";
-import { isTenseId, tensesByLearningOrder } from "@/modules/tenses/tenses";
+import { tensesForLevel } from "@/modules/level-test/levels";
+import { getTestedLevel } from "@/modules/level-test/service";
+import { isTenseId } from "@/modules/tenses/tenses";
 import { Trainer } from "@/modules/translation-tenses/ui/Trainer";
 import { getTrainerState } from "@/modules/translation-tenses/trainer-state";
 import { getDb } from "@/lib/db";
@@ -21,17 +23,18 @@ export default async function TrainPage({ params, searchParams }: PageProps<"/[l
 
   const raw = (await searchParams).tenses;
   const fromQuery = (typeof raw === "string" ? raw.split(",") : []).filter(isTenseId);
-  const [state, t] = await Promise.all([getTrainerState(await getDb(), user.id), getTranslations("train")]);
-  // A link with ?tenses= wins; otherwise continue with the tenses practised last; a first visit gets the first four.
+  const db = await getDb();
+  const [state, level, t] = await Promise.all([getTrainerState(db, user.id), getTestedLevel(db, user.id), getTranslations("train")]);
+  // A link with ?tenses= wins; otherwise continue with the tenses practised last; a first visit gets those of the tested level.
   const initial = fromQuery.length
     ? fromQuery
     : state.recentTenses.length
       ? state.recentTenses
-      : tensesByLearningOrder().slice(0, 4).map((x) => x.id);
+      : tensesForLevel(level);
 
   return (
     <>
-      <h1 className="mb-6 text-3xl font-extrabold">{t("title")}</h1>
+      <h1 className="mb-4 text-3xl sm:mb-6 font-extrabold">{t("title")}</h1>
       <Trainer initialTenses={initial} initialState={state} fromLink={fromQuery.length > 0} />
     </>
   );

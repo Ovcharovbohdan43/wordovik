@@ -1,0 +1,43 @@
+import { expect, test } from "@playwright/test";
+
+test("try three sentences without an account", async ({ page }) => {
+  await page.goto("/ru");
+  for (const answer of ["I bought a new jacket yesterday", "She has never been to London", "We are watching a film now"]) {
+    for (const word of answer.split(" ")) await page.getByTestId("tiles").getByRole("button", { name: word, exact: true }).click();
+    await page.getByRole("button", { name: "Проверить" }).click();
+    await expect(page.getByTestId("try-verdict")).toContainText("Верно");
+    await page.getByRole("button", { name: /Дальше|Итог/ }).click();
+  }
+  await expect(page.getByTestId("try-done")).toContainText("3 из 3");
+  await page.getByTestId("try-done").getByRole("link").click();
+  await expect(page).toHaveURL(/\/ru\/sign-up/);
+});
+
+test("the level test ends with a level that is shown across the app", async ({ page, baseURL }) => {
+  const res = await page.request.post("/api/auth/sign-up/email", {
+    headers: { origin: baseURL! },
+    data: { email: `level-${Date.now()}@example.com`, password: "correct-horse-1", name: "Level" },
+  });
+  expect(res.ok()).toBe(true);
+
+  await page.goto("/ru/dashboard");
+  await page.getByTestId("level-invite").click();
+  await page.getByRole("button", { name: "Начать тест" }).click();
+  for (let i = 1; i <= 12; i++) {
+    await expect(page.getByText(`${i} из 12`)).toBeVisible();
+    await page.getByRole("button", { name: "Не знаю" }).click();
+  }
+  const result = page.getByTestId("level-result");
+  await expect(result).toContainText("Ваш уровень: A1");
+  await expect(result.locator('[data-fox="levels-A1"]')).toBeVisible();
+
+  await result.getByRole("link", { name: "На главную" }).click();
+  await expect(page.getByTestId("user-level")).toContainText("A1, начальный");
+  await expect(page.getByTestId("level-invite")).toHaveCount(0);
+  await page.getByRole("button", { name: /Аккаунт/ }).click();
+  await expect(page.getByTestId("menu-level")).toContainText("Ваш уровень: A1");
+
+  // The words follow the level without asking for it again.
+  await page.goto("/ru/words");
+  await expect(page.getByText("Уровень A1")).toBeVisible();
+});

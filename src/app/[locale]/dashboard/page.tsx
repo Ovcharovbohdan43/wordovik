@@ -6,11 +6,10 @@ import { getSessionUser } from "@/lib/auth/server";
 import { getDb } from "@/lib/db";
 import { canSendEmail } from "@/lib/email";
 import { VerifyEmailBanner } from "@/components/VerifyEmailBanner";
-import { loadTenseReference } from "@/content/reference";
+import { getTestedLevel } from "@/modules/level-test/service";
 import { getDashboardData } from "@/modules/dashboard/queries";
 import { getTheoryProgress } from "@/modules/grammar/reading";
 import { DashboardView } from "@/modules/dashboard/ui/DashboardView";
-import { TENSE_IDS, type TenseId } from "@/modules/tenses/tenses";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/dashboard">): Promise<Metadata> {
   const { locale } = await params;
@@ -26,10 +25,10 @@ export default async function DashboardPage({ params }: PageProps<"/[locale]/das
 
   const now = new Date();
   const db = await getDb();
-  const [data, theory, refs] = await Promise.all([
+  const [data, theory, level] = await Promise.all([
     getDashboardData(db, { userId: user.id, locale, now }),
     getTheoryProgress(db, user.id, now),
-    Promise.all(TENSE_IDS.map(async (id) => [id, (await loadTenseReference(locale, id)).localName] as const)),
+    getTestedLevel(db, user.id),
   ]);
 
   return (
@@ -38,7 +37,7 @@ export default async function DashboardPage({ params }: PageProps<"/[locale]/das
       <DashboardView
         name={user.name.split(" ")[0] || user.name}
         now={now.toISOString()}
-        localNames={Object.fromEntries(refs) as Record<TenseId, string>}
+        level={level}
         theory={theory}
         data={{ ...data, recent: data.recent.map((r) => ({ ...r, createdAt: r.createdAt.toISOString() })) }}
       />

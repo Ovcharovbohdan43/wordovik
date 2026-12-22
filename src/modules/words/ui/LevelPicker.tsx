@@ -5,6 +5,7 @@ import { motion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
+import { LevelFox } from "@/modules/level-test/ui/LevelFox";
 import { WORD_LEVELS, type WordLevel } from "../levels";
 
 export function LevelPicker({ current, onPick }: { current: WordLevel | null; onPick: (level: WordLevel) => Promise<void> }) {
@@ -46,6 +47,7 @@ export function LevelPicker({ current, onPick }: { current: WordLevel | null; on
                 selected && <Check className="size-4 text-primary" />
               )}
             </span>
+            <LevelFox level={level} className="h-16" />
             <span className="font-bold">{t(`levels.${level}.name`)}</span>
             <span className="text-sm text-muted-foreground">{t(`levels.${level}.text`)}</span>
           </motion.button>

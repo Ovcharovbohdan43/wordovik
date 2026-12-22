@@ -2,7 +2,7 @@
 import { render, screen, within } from "@testing-library/react";
 import { NextIntlClientProvider } from "next-intl";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { TENSE_IDS, TENSES, type TenseId } from "@/modules/tenses/tenses";
+import { TENSES } from "@/modules/tenses/tenses";
 import ru from "../../../../messages/ru.json";
 import type { TheoryProgress } from "@/modules/grammar/reading";
 import { DashboardView, type DashboardViewData } from "./DashboardView";
@@ -24,9 +24,6 @@ vi.mock("@/i18n/navigation", () => ({
 vi.mock("next/image", () => ({ default: () => null }));
 
 const NOW = "2026-12-20T12:00:00.000Z";
-const localNames = Object.fromEntries(
-  TENSE_IDS.map((id) => [id, `local ${id}`]),
-) as Record<TenseId, string>;
 
 function data(overrides: Partial<DashboardViewData> = {}): DashboardViewData {
   const tenses = TENSES.map((t) => ({
@@ -76,11 +73,11 @@ function data(overrides: Partial<DashboardViewData> = {}): DashboardViewData {
 
 const THEORY: TheoryProgress = { readToday: 0, goal: 1, readTotal: 5, total: 58, next: "pronouns" };
 
-function setup(d: DashboardViewData, theory: TheoryProgress = THEORY) {
+function setup(d: DashboardViewData, theory: TheoryProgress = THEORY, level: "B1" | null = null) {
   return render(
     <NextIntlClientProvider locale="ru" messages={ru} timeZone="UTC">
       <TooltipProvider>
-        <DashboardView name="Анна" data={d} localNames={localNames} theory={theory} now={NOW} />
+        <DashboardView name="Анна" data={d} level={level} theory={theory} now={NOW} />
       </TooltipProvider>
     </NextIntlClientProvider>,
   );
@@ -106,7 +103,7 @@ it("shows greeting, goal progress, recommended tenses and recent answers", () =>
   ).toBeInTheDocument();
   expect(screen.getByText(/осталось 15/)).toBeInTheDocument();
   expect(
-    screen.getByRole("progressbar", { name: "Цель дня: Тренажёр" }),
+    screen.getByRole("progressbar", { name: "Цель дня: Предложения" }),
   ).toHaveAttribute("aria-valuenow", "5");
 
   const cta = screen.getByRole("link", { name: /Продолжить тренировку/ });
@@ -117,7 +114,6 @@ it("shows greeting, goal progress, recommended tenses and recent answers", () =>
 
   expect(screen.getByText("I came.")).toBeInTheDocument();
   expect(screen.getByLabelText(ru.dashboard.incorrect)).toBeInTheDocument();
-  expect(screen.getAllByText("local present_simple").length).toBeGreaterThan(0);
 
   // The chart has an accessible table twin.
   const table = screen.getByRole("table");
@@ -142,11 +138,11 @@ it("shows the empty state for a new learner", () => {
 it("shows today's progress in the trainer and in words as two rings that link to their sections", () => {
   setup(data());
   const trainer = screen.getByRole("progressbar", {
-    name: `${ru.dashboard.dailyGoal}: ${ru.dashboard.ringTrainer}`,
+    name: `${ru.dashboard.dailyGoal}: ${ru.dashboard.planTrainer}`,
   });
   expect(trainer).toHaveAttribute("aria-valuenow", "5");
   const words = screen.getByRole("progressbar", {
-    name: `${ru.dashboard.dailyGoal}: ${ru.dashboard.ringWords}`,
+    name: `${ru.dashboard.dailyGoal}: ${ru.dashboard.planWords}`,
   });
   expect(words).toHaveAttribute("aria-valuenow", "4");
   expect(words).toHaveAttribute("aria-valuemax", "10");
@@ -185,14 +181,26 @@ it("sends the theory ring to the reference index when everything is read", () =>
   expect(screen.getByTestId("ring-theory")).toHaveAttribute("href", "/reference");
 });
 
-it("shows what to repeat today and links sentences to their tenses only", () => {
-  setup(data({ due: { words: 3, sentences: 2, sentenceTenses: ["past_simple", "present_perfect"] } }));
-  const due = screen.getByTestId("due-today");
-  expect(within(due).getByRole("link", { name: /3 слова/ })).toHaveAttribute("href", "/words");
-  expect(within(due).getByRole("link", { name: /2 предложения/ })).toHaveAttribute("href", "/train?tenses=past_simple,present_perfect");
+it("puts repetitions into the plan and links sentences to their tenses too", () => {
+  setup(data({ due: { words: 3, sentences: 2, sentenceTenses: ["past_perfect", "past_simple"] } }));
+  const plan = screen.getByTestId("day-plan");
+  expect(within(plan).getByTestId("ring-words")).toHaveTextContent("Повторить: 3, новых: 6");
+  const trainer = within(plan).getByTestId("ring-trainer");
+  expect(trainer).toHaveTextContent("Осталось: 15, на повторение: 2");
+  expect(trainer).toHaveAttribute("href", "/train?tenses=past_perfect,past_simple,present_simple,future_simple");
 });
 
-it("hides the block when nothing is due", () => {
-  setup(data());
-  expect(screen.queryByTestId("due-today")).not.toBeInTheDocument();
+it("marks a finished step, but not while repetitions wait", () => {
+  setup(data({ wordsToday: { introduced: 10, goal: 10, reviewed: 0 }, today: { attempts: 20, goal: 20 }, due: { words: 1, sentences: 0, sentenceTenses: [] } }));
+  expect(screen.getByTestId("ring-trainer")).toHaveTextContent(ru.dashboard.planDone);
+  expect(screen.getByTestId("ring-words")).toHaveTextContent("Повторить: 1, новых: 0");
+});
+
+it("invites to the level test until the level is known, then shows it with its fox", () => {
+  const { unmount } = setup(data());
+  expect(screen.getByTestId("level-invite")).toHaveAttribute("href", "/level");
+  unmount();
+  setup(data(), THEORY, "B1");
+  expect(screen.queryByTestId("level-invite")).not.toBeInTheDocument();
+  expect(screen.getByTestId("user-level")).toHaveTextContent("B1, средний");
 });
