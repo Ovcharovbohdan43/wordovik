@@ -31,7 +31,7 @@ export function UserMenu({ user }: { user: { name: string; email: string } | nul
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon" className="rounded-full" aria-label={t("account")}>
+        <Button variant="ghost" size="icon" className="rounded-full" aria-label={`${t("account")}: ${initials(user.name, user.email)}`}>
           <Avatar className="size-9 ring-2 ring-brand/40">
             <AvatarFallback className="bg-accent text-xs font-bold text-accent-foreground">
               {initials(user.name, user.email)}

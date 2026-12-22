@@ -196,7 +196,7 @@ export function Trainer({
                 aria-pressed={mode === m}
                 onClick={() => changeMode(m)}
                 className={cn(
-                  "rounded-full px-3 py-1.5 text-sm font-semibold transition-colors",
+                  "whitespace-nowrap rounded-full px-1 py-1.5 text-[13px] font-semibold transition-colors",
                   mode === m ? "bg-card text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground",
                 )}
               >

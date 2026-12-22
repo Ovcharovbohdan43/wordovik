@@ -20,8 +20,8 @@ const FILTERS = ["all", "new", "learning", "learned"] as const;
 type Filter = (typeof FILTERS)[number];
 
 const STATUS_TONE: Record<MyWordStatus, string> = {
-  new: "bg-warning/15 text-warning",
-  learning: "bg-brand-blue/15 text-brand-blue",
+  new: "bg-warning/20 text-foreground",
+  learning: "bg-brand-blue/15 text-[#084a7a] dark:text-sky-300",
   learned: "bg-success-soft text-success",
 };
 

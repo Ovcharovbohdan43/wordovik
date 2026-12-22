@@ -7,11 +7,15 @@ import { Link } from "@/i18n/navigation";
 import { LOCALES, type Locale } from "@/i18n/locales";
 import { findTopicReference, loadTenseReference } from "@/content/reference";
 import { CATALOG, getCatalogEntry, isGrammarPageId, isTopicId, type GrammarPageId } from "@/modules/grammar/catalog";
+import { publicPage } from "@/lib/seo";
 import { LevelBadge } from "@/modules/grammar/ui/LevelBadge";
 import { ReadTracker } from "@/modules/grammar/ui/ReadTracker";
 import { TopicArticle } from "@/modules/grammar/ui/TopicArticle";
 import { Contents, Pager } from "@/modules/grammar/ui/PageNav";
 import { getTense, isTenseId, REFERENCE_SECTIONS, type TenseId } from "@/modules/tenses/tenses";
+
+/** Article summaries carry inline markup; search results need plain text. */
+const plainText = (s: string) => s.replace(/[*_`]/g, "");
 
 type Props = PageProps<"/[locale]/reference/[topic]">;
 
@@ -23,11 +27,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, topic } = await params;
   if (isTopicId(topic)) {
     const ref = await findTopicReference(locale as Locale, topic);
-    return ref ? { title: ref.localName, description: ref.summary } : {};
+    return ref ? publicPage(locale, `/reference/${topic}`, { title: ref.localName, description: plainText(ref.summary) }) : {};
   }
   if (!isTenseId(topic)) return {};
   const ref = await loadTenseReference(locale as Locale, topic);
-  return { title: `${getTense(topic).name}: ${ref.localName}`, description: ref.summary };
+  return publicPage(locale, `/reference/${topic}`, { title: `${getTense(topic).name}: ${ref.localName}`, description: ref.summary });
 }
 
 export default async function ReferencePage({ params }: Props) {

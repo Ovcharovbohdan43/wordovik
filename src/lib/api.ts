@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { ZodError } from "zod";
 import { AppError } from "@/lib/errors";
+import { reportError } from "@/lib/report-error";
 
 export type ApiErrorBody = { error: string; details?: Record<string, unknown> };
 
@@ -21,6 +22,7 @@ export function withErrorHandling<A extends unknown[]>(handler: (...args: A) => 
     try {
       return await handler(...args);
     } catch (err) {
+      if (!(err instanceof AppError) && !(err instanceof ZodError)) await reportError(err);
       return toErrorResponse(err);
     }
   };

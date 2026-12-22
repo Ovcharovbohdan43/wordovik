@@ -29,6 +29,8 @@ export function Mascot({ state, className, priority }: { state: MascotState; cla
       width={width}
       height={height}
       priority={priority}
+      // The service worker keeps the original file: the optimizer needs a connection.
+      unoptimized={state === "offline"}
       data-mascot={state}
       className={cn("h-40 w-auto shrink-0", className)}
     />

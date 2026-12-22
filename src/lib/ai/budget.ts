@@ -3,6 +3,7 @@ import type { Db } from "@/lib/db/client";
 import { aiUsageDaily } from "@/lib/db/schema";
 import { AppError } from "@/lib/errors";
 import type { KeyValueStore } from "@/lib/kv/types";
+import { alertOnBudget } from "./budget-alert";
 import { estimateCostUsd, type TokenUsage } from "./pricing";
 
 const DAY_TTL_SECONDS = 2 * 24 * 3600;
@@ -26,7 +27,9 @@ export async function recordAiUsage(
 ): Promise<void> {
   const day = utcDay(now);
   const cost = model === "fake" ? 0 : estimateCostUsd(model, usage);
-  await store.incrBy(`budget:${day}`, Math.ceil(cost * 1_000_000), DAY_TTL_SECONDS);
+  const added = Math.ceil(cost * 1_000_000);
+  const total = await store.incrBy(`budget:${day}`, added, DAY_TTL_SECONDS);
+  await alertOnBudget((total - added) / 1_000_000, total / 1_000_000, day);
   await db
     .insert(aiUsageDaily)
     .values({

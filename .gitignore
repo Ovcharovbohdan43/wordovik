@@ -3,7 +3,7 @@
 !.env.example
 node_modules/
 .next/
-.next-e2e/
+.next-*/
 coverage/
 .data/
 playwright-report/

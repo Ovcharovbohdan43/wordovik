@@ -4,13 +4,15 @@ import { ChevronRight, Clock } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/locales";
 import { catalogByLevel, GRAMMAR_LEVELS } from "@/modules/grammar/catalog";
+import { publicPage } from "@/lib/seo";
+import { SaveOffline } from "@/modules/grammar/ui/SaveOffline";
 import { LevelBadge } from "@/modules/grammar/ui/LevelBadge";
 import { localTitle } from "@/modules/grammar/ui/PageNav";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/reference">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "reference" });
-  return { title: t("title"), description: t("intro") };
+  return publicPage(locale, "/reference", { title: t("title"), description: t("intro") });
 }
 
 export default async function ReferenceIndexPage({ params }: PageProps<"/[locale]/reference">) {
@@ -24,10 +26,13 @@ export default async function ReferenceIndexPage({ params }: PageProps<"/[locale
     })),
   );
 
+  const paths = [`/${locale}/reference`, ...levels.flatMap((l) => l.entries.filter((e) => e.title).map((e) => `/${locale}/reference/${e.entry.id}`))];
+
   return (
     <>
       <h1 className="text-3xl font-extrabold">{t("title")}</h1>
       <p className="mt-2 max-w-2xl text-muted-foreground">{t("intro")}</p>
+      <SaveOffline paths={paths} />
 
       <nav aria-label={t("levelsNav")} className="sticky top-16 z-10 -mx-4 mt-6 flex gap-2 overflow-x-auto bg-background/85 px-4 py-3 backdrop-blur sm:mx-0 sm:px-0">
         {levels.map(({ level, entries }) => (

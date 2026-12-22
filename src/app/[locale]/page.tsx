@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import { publicPage } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ArrowRight, BookOpen, Languages, MessageSquareText } from "lucide-react";
 import { Stagger, StaggerItem } from "@/components/motion";
@@ -10,6 +12,12 @@ const FEATURES = [
   { icon: MessageSquareText, title: "featureFeedbackTitle", text: "featureFeedbackText" },
   { icon: BookOpen, title: "featureReferenceTitle", text: "featureReferenceText" },
 ] as const;
+
+export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "home" });
+  return publicPage(locale, "", { title: t("title"), description: t("lead") });
+}
 
 export default async function LandingPage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;

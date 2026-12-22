@@ -39,6 +39,10 @@ const EnvSchema = z.object({
   EMAIL_FROM: z.string().optional(),
   /** Where to send operational alerts (AI budget). Optional. */
   ALERT_EMAIL: z.string().email().optional().or(z.literal("")),
+  /** Shown on the privacy page: learners write here to export or delete their data. */
+  CONTACT_EMAIL: z.string().email().optional().or(z.literal("")),
+  /** Error monitoring, off when empty. */
+  SENTRY_DSN: z.string().optional(),
   SEED_DEMO_BANK: z.string().optional(),
 });
 

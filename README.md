@@ -29,6 +29,7 @@ npm run dev                   # http://localhost:3000
 | `npm run content:reference` | Сгенерировать недостающие страницы справочника |
 | `npm run content:topics` | Сгенерировать недостающие статьи справочника по темам A1-C2 (сначала ru, затем uk из того же JSON) |
 | `npm run bank:generate` | Сгенерировать банк упражнений через Batch API |
+| `npm run bank:audit` | Бесплатная проверка банка: форма времени, дубли, мусор (без БД и ИИ) |
 | `npm run bank:import` | Импортировать банк в БД (с PGlite сначала остановите dev-сервер) |
 | `npm run words:build` | Собрать списки слов из бесплатных CEFR-словарей в `data/cefr/` (нужен `pip install wordfreq`) |
 | `npm run words:examples` | Дописать примеры предложений для новых слов (Opus, Batch API) |
@@ -87,3 +88,5 @@ tests/                    helpers, integration, e2e, eval-набор
 БД в облаке: Supabase Postgres, строка подключения transaction pooler (порт 6543) в `DATABASE_URL`. Таблицы закрыты от REST API Supabase (RLS без политик, миграция `0001`); каждая новая таблица обязана включать RLS, иначе упадёт тест `tests/integration/rls.test.ts`.
 
 `APP_ENV=production` включает строгие проверки: нужен настоящий Postgres в `DATABASE_URL`, `BETTER_AUTH_SECRET`, запрещены `AI_CHECKER=fake`, `DICTIONARY_PROVIDER=fake` и `TRANSLATOR_PROVIDER=fake`. Переводчику нужен `DEEPL_API_KEY`: без него он отвечает «временно недоступен». Без Upstash лимиты и кеш работают только внутри одного инстанса.
+
+На Vercel скрипт `vercel-build` сам применяет миграции перед production-сборкой (не в preview). Письма (сброс пароля) уходят через Resend: `EMAIL_PROVIDER=resend`, `RESEND_API_KEY`, `EMAIL_FROM`; локально `log` печатает письмо в консоль сервера. Перед запуском заполните `BETTER_AUTH_URL` (адрес сайта, нужен и при сборке), `CONTACT_EMAIL`, по желанию `SENTRY_DSN` и `ALERT_EMAIL`.
