@@ -1,8 +1,9 @@
-import { and, desc, eq, gte, sql } from "drizzle-orm";
+import { and, desc, eq, gte, lte, sql } from "drizzle-orm";
 import type { Db } from "@/lib/db/client";
 import { attempt, exercise, userTenseStats, userWord, wordReview } from "@/lib/db/schema";
 import type { Locale } from "@/i18n/locales";
 import { tensesByLearningOrder, type TenseGroup, type TenseId } from "@/modules/tenses/tenses";
+import { isDue, loadReviews } from "@/modules/translation-tenses/review";
 import { NEW_WORDS_PER_DAY } from "@/modules/words/srs";
 
 import { DAILY_GOAL, masteryLevel, type MasteryLevel } from "./mastery";
@@ -43,6 +44,8 @@ export interface DashboardData {
   today: { attempts: number; goal: number };
   /** Today's word work: new words against the daily norm (as on the words page) and reviews done. */
   wordsToday: { introduced: number; goal: number; reviewed: number };
+  /** Spaced repetition waiting now. */
+  due: { words: number; sentences: number; sentenceTenses: TenseId[] };
   streak: number;
   week: DayActivity[];
   tenses: TenseMastery[];
@@ -97,7 +100,7 @@ export async function getDashboardData(
   const dayExpr = sql<string>`to_char(${attempt.createdAt} at time zone 'UTC', 'YYYY-MM-DD')`;
 
   const dayStart = new Date(`${today}T00:00:00Z`);
-  const [stats, daily, recentRows, [introduced], [reviewed]] = await Promise.all([
+  const [stats, daily, recentRows, [introduced], [reviewed], [dueWords], reviews] = await Promise.all([
     db.select().from(userTenseStats).where(eq(userTenseStats.userId, params.userId)),
     db
       .select({
@@ -131,7 +134,13 @@ export async function getDashboardData(
       .select({ n: sql<number>`count(*)::int` })
       .from(wordReview)
       .where(and(eq(wordReview.userId, params.userId), gte(wordReview.createdAt, dayStart))),
+    db
+      .select({ n: sql<number>`count(*)::int` })
+      .from(userWord)
+      .where(and(eq(userWord.userId, params.userId), lte(userWord.dueAt, now))),
+    loadReviews(db, params.userId),
   ]);
+  const dueSentences = reviews.filter((r) => isDue(r, now));
 
   const byTense = new Map(stats.map((s) => [s.tenseId, s]));
   const tenses: TenseMastery[] = tensesByLearningOrder().map((t) => {
@@ -162,6 +171,11 @@ export async function getDashboardData(
     totals: { attempts: totalAttempts, correct: totalCorrect, accuracy: totalAttempts ? totalCorrect / totalAttempts : null },
     today: { attempts: dailyMap.get(today)?.attempts ?? 0, goal: DAILY_GOAL },
     wordsToday: { introduced: introduced?.n ?? 0, goal: NEW_WORDS_PER_DAY, reviewed: reviewed?.n ?? 0 },
+    due: {
+      words: dueWords?.n ?? 0,
+      sentences: dueSentences.length,
+      sentenceTenses: tensesByLearningOrder().map((t) => t.id).filter((id) => dueSentences.some((r) => r.tenseId === id)),
+    },
     streak: computeStreak(new Set(daily.filter((d) => d.attempts > 0).map((d) => d.day)), today),
     week,
     tenses,

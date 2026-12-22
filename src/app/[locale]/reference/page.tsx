@@ -5,7 +5,7 @@ import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/locales";
 import { catalogByLevel, GRAMMAR_LEVELS } from "@/modules/grammar/catalog";
 import { LevelBadge } from "@/modules/grammar/ui/LevelBadge";
-import { localTitle } from "@/modules/grammar/ui/TopicArticle";
+import { localTitle } from "@/modules/grammar/ui/PageNav";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/reference">): Promise<Metadata> {
   const { locale } = await params;

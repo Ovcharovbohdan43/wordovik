@@ -5,7 +5,14 @@ import { headers } from "next/headers";
 import { getDb, type Db } from "@/lib/db";
 import { schema } from "@/lib/db/schema";
 import { env } from "@/lib/env";
+import { canSendEmail, sendEmail } from "@/lib/email";
+import { resetPasswordLetter, verifyEmailLetter } from "@/lib/email/letters";
 import { isLocale, type Locale, DEFAULT_LOCALE } from "@/i18n/locales";
+
+function localeOf(user: object): Locale {
+  const value = (user as { uiLocale?: unknown }).uiLocale;
+  return isLocale(value) ? value : DEFAULT_LOCALE;
+}
 
 export function createAuth(db: Db) {
   const e = env();
@@ -13,7 +20,20 @@ export function createAuth(db: Db) {
     database: drizzleAdapter(db, { provider: "pg", schema }),
     secret: e.BETTER_AUTH_SECRET ?? "dev-only-secret-dev-only-secret-dev-only",
     baseURL: e.BETTER_AUTH_URL,
-    emailAndPassword: { enabled: true, minPasswordLength: 8 },
+    emailAndPassword: {
+      enabled: true,
+      minPasswordLength: 8,
+      resetPasswordTokenExpiresIn: 60 * 60,
+      // Whoever knew the old password loses access.
+      revokeSessionsOnPasswordReset: true,
+      sendResetPassword: async ({ user, url }) => sendEmail({ to: user.email, ...resetPasswordLetter(localeOf(user), url) }),
+    },
+    emailVerification: {
+      // Confirmation is optional: learning works without it.
+      sendOnSignUp: canSendEmail(),
+      autoSignInAfterVerification: true,
+      sendVerificationEmail: async ({ user, url }) => sendEmail({ to: user.email, ...verifyEmailLetter(localeOf(user), url) }),
+    },
     user: {
       additionalFields: {
         uiLocale: { type: "string", required: false, defaultValue: DEFAULT_LOCALE, input: true },
@@ -41,6 +61,7 @@ export interface SessionUser {
   email: string;
   name: string;
   uiLocale: Locale;
+  emailVerified: boolean;
 }
 
 export async function getSessionUser(): Promise<SessionUser | null> {
@@ -50,6 +71,6 @@ export async function getSessionUser(): Promise<SessionUser | null> {
   const auth = await getAuth();
   const session = await auth.api.getSession({ headers: requestHeaders });
   if (!session) return null;
-  const u = session.user as typeof session.user & { uiLocale?: string };
-  return { id: u.id, email: u.email, name: u.name, uiLocale: isLocale(u.uiLocale) ? u.uiLocale : DEFAULT_LOCALE };
+  const u = session.user;
+  return { id: u.id, email: u.email, name: u.name, uiLocale: localeOf(u), emailVerified: u.emailVerified };
 }

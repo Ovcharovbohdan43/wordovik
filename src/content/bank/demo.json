@@ -1,26 +1,238 @@
 [
-  {"tenseId":"present_simple","level":"A1","ru":"Я обычно пью кофе утром.","uk":"Я зазвичай п'ю каву вранці.","accepted":["I usually drink coffee in the morning."]},
-  {"tenseId":"present_simple","level":"A1","ru":"Она не работает по субботам.","uk":"Вона не працює по суботах.","accepted":["She does not work on Saturdays.","She doesn't work on Saturdays."]},
-  {"tenseId":"present_continuous","level":"A1","ru":"Сейчас я читаю книгу.","uk":"Зараз я читаю книжку.","accepted":["I am reading a book now.","I'm reading a book now.","Now I am reading a book."]},
-  {"tenseId":"present_continuous","level":"A2","ru":"Что ты делаешь сейчас?","uk":"Що ти робиш зараз?","accepted":["What are you doing now?"]},
-  {"tenseId":"present_perfect","level":"A2","ru":"Я уже прочитал эту книгу.","uk":"Я вже прочитав цю книжку.","accepted":["I have already read this book.","I've already read this book."]},
-  {"tenseId":"present_perfect","level":"A2","ru":"Ты когда-нибудь был в Лондоне?","uk":"Ти коли-небудь був у Лондоні?","accepted":["Have you ever been to London?"]},
-  {"tenseId":"present_perfect_continuous","level":"B1","ru":"Я живу здесь пять лет.","uk":"Я живу тут п'ять років.","accepted":["I have been living here for five years.","I have lived here for five years.","I've been living here for five years."]},
-  {"tenseId":"present_perfect_continuous","level":"B1","ru":"Мы ждём автобус уже полчаса.","uk":"Ми чекаємо автобус уже пів години.","accepted":["We have been waiting for the bus for half an hour.","We've been waiting for the bus for half an hour."]},
-  {"tenseId":"past_simple","level":"A1","ru":"Вчера я посмотрел фильм.","uk":"Учора я подивився фільм.","accepted":["I watched a film yesterday.","Yesterday I watched a film.","I watched a movie yesterday.","Yesterday I watched a movie."]},
-  {"tenseId":"past_simple","level":"A2","ru":"Он не пришёл на встречу.","uk":"Він не прийшов на зустріч.","accepted":["He did not come to the meeting.","He didn't come to the meeting."]},
-  {"tenseId":"past_continuous","level":"A2","ru":"В пять часов вчера я готовил ужин.","uk":"О п'ятій годині вчора я готував вечерю.","accepted":["I was cooking dinner at five o'clock yesterday.","At five o'clock yesterday I was cooking dinner.","I was making dinner at five o'clock yesterday."]},
-  {"tenseId":"past_continuous","level":"B1","ru":"Когда он позвонил, я принимал душ.","uk":"Коли він подзвонив, я приймав душ.","accepted":["When he called, I was taking a shower.","I was taking a shower when he called."]},
-  {"tenseId":"past_perfect","level":"B1","ru":"Когда я пришёл, фильм уже начался.","uk":"Коли я прийшов, фільм уже почався.","accepted":["When I came, the film had already started.","When I arrived, the film had already started.","When I came, the movie had already started."]},
-  {"tenseId":"past_perfect","level":"B1","ru":"Она сказала, что потеряла ключи.","uk":"Вона сказала, що загубила ключі.","accepted":["She said that she had lost her keys.","She said she had lost her keys."]},
-  {"tenseId":"past_perfect_continuous","level":"B2","ru":"Я ждал два часа, прежде чем он пришёл.","uk":"Я чекав дві години, перш ніж він прийшов.","accepted":["I had been waiting for two hours before he came.","I had been waiting for two hours before he arrived."]},
-  {"tenseId":"past_perfect_continuous","level":"B2","ru":"Они работали весь день, поэтому устали.","uk":"Вони працювали весь день, тому втомилися.","accepted":["They had been working all day, so they were tired."]},
-  {"tenseId":"future_simple","level":"A1","ru":"Я позвоню тебе завтра.","uk":"Я подзвоню тобі завтра.","accepted":["I will call you tomorrow.","I'll call you tomorrow."]},
-  {"tenseId":"future_simple","level":"A2","ru":"Думаю, завтра будет дождь.","uk":"Думаю, завтра буде дощ.","accepted":["I think it will rain tomorrow."]},
-  {"tenseId":"future_continuous","level":"B1","ru":"Завтра в это время я буду лететь в Париж.","uk":"Завтра в цей час я летітиму до Парижа.","accepted":["This time tomorrow I will be flying to Paris.","I will be flying to Paris at this time tomorrow.","At this time tomorrow I'll be flying to Paris."]},
-  {"tenseId":"future_continuous","level":"B1","ru":"В восемь вечера мы будем ужинать.","uk":"О восьмій вечора ми вечерятимемо.","accepted":["We will be having dinner at eight in the evening.","At eight in the evening we will be having dinner.","We'll be having dinner at 8 pm."]},
-  {"tenseId":"future_perfect","level":"B2","ru":"К пятнице я закончу проект.","uk":"До п'ятниці я закінчу проєкт.","accepted":["I will have finished the project by Friday.","By Friday I will have finished the project.","I'll have finished the project by Friday."]},
-  {"tenseId":"future_perfect","level":"B2","ru":"К тому времени, как ты приедешь, мы уже поедим.","uk":"До того часу, як ти приїдеш, ми вже поїмо.","accepted":["By the time you arrive, we will have already eaten.","By the time you arrive, we will already have eaten.","By the time you come, we will have eaten."]},
-  {"tenseId":"future_perfect_continuous","level":"C1","ru":"В следующем месяце будет год, как я учу английский.","uk":"Наступного місяця буде рік, як я вивчаю англійську.","accepted":["Next month I will have been learning English for a year.","By next month I will have been learning English for a year."]},
-  {"tenseId":"future_perfect_continuous","level":"C1","ru":"К шести часам она будет работать уже десять часов.","uk":"До шостої години вона працюватиме вже десять годин.","accepted":["By six o'clock she will have been working for ten hours.","By 6 o'clock she will have been working for ten hours."]}
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Я обычно пью кофе утром.",
+    "uk": "Я зазвичай п'ю каву вранці.",
+    "accepted": [
+      "I usually drink coffee in the morning."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Она не работает по субботам.",
+    "uk": "Вона не працює по суботах.",
+    "accepted": [
+      "She does not work on Saturdays."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A1",
+    "ru": "Сейчас я читаю книгу.",
+    "uk": "Зараз я читаю книжку.",
+    "accepted": [
+      "I am reading a book now.",
+      "Now I am reading a book."
+    ]
+  },
+  {
+    "tenseId": "present_continuous",
+    "level": "A2",
+    "ru": "Что ты делаешь сейчас?",
+    "uk": "Що ти робиш зараз?",
+    "accepted": [
+      "What are you doing now?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Я уже прочитал эту книгу.",
+    "uk": "Я вже прочитав цю книжку.",
+    "accepted": [
+      "I have already read this book."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Ты когда-нибудь был в Лондоне?",
+    "uk": "Ти коли-небудь був у Лондоні?",
+    "accepted": [
+      "Have you ever been to London?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Я живу здесь пять лет.",
+    "uk": "Я живу тут п'ять років.",
+    "accepted": [
+      "I have been living here for five years."
+    ]
+  },
+  {
+    "tenseId": "present_perfect_continuous",
+    "level": "B1",
+    "ru": "Мы ждём автобус уже полчаса.",
+    "uk": "Ми чекаємо автобус уже пів години.",
+    "accepted": [
+      "We have been waiting for the bus for half an hour."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A1",
+    "ru": "Вчера я посмотрел фильм.",
+    "uk": "Учора я подивився фільм.",
+    "accepted": [
+      "I watched a film yesterday.",
+      "Yesterday I watched a film.",
+      "I watched a movie yesterday.",
+      "Yesterday I watched a movie."
+    ]
+  },
+  {
+    "tenseId": "past_simple",
+    "level": "A2",
+    "ru": "Он не пришёл на встречу.",
+    "uk": "Він не прийшов на зустріч.",
+    "accepted": [
+      "He did not come to the meeting."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "A2",
+    "ru": "В пять часов вчера я готовил ужин.",
+    "uk": "О п'ятій годині вчора я готував вечерю.",
+    "accepted": [
+      "I was cooking dinner at five o'clock yesterday.",
+      "At five o'clock yesterday I was cooking dinner.",
+      "I was making dinner at five o'clock yesterday."
+    ]
+  },
+  {
+    "tenseId": "past_continuous",
+    "level": "B1",
+    "ru": "Когда он позвонил, я принимал душ.",
+    "uk": "Коли він подзвонив, я приймав душ.",
+    "accepted": [
+      "When he called, I was taking a shower.",
+      "I was taking a shower when he called."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда я пришёл, фильм уже начался.",
+    "uk": "Коли я прийшов, фільм уже почався.",
+    "accepted": [
+      "When I came, the film had already started.",
+      "When I arrived, the film had already started.",
+      "When I came, the movie had already started."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Она сказала, что потеряла ключи.",
+    "uk": "Вона сказала, що загубила ключі.",
+    "accepted": [
+      "She said that she had lost her keys.",
+      "She said she had lost her keys."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Я ждал два часа, прежде чем он пришёл.",
+    "uk": "Я чекав дві години, перш ніж він прийшов.",
+    "accepted": [
+      "I had been waiting for two hours before he came.",
+      "I had been waiting for two hours before he arrived."
+    ]
+  },
+  {
+    "tenseId": "past_perfect_continuous",
+    "level": "B2",
+    "ru": "Они работали весь день, поэтому устали.",
+    "uk": "Вони працювали весь день, тому втомилися.",
+    "accepted": [
+      "They had been working all day, so they were tired."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A1",
+    "ru": "Я позвоню тебе завтра.",
+    "uk": "Я подзвоню тобі завтра.",
+    "accepted": [
+      "I will call you tomorrow."
+    ]
+  },
+  {
+    "tenseId": "future_simple",
+    "level": "A2",
+    "ru": "Думаю, завтра будет дождь.",
+    "uk": "Думаю, завтра буде дощ.",
+    "accepted": [
+      "I think it will rain tomorrow."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра в это время я буду лететь в Париж.",
+    "uk": "Завтра в цей час я летітиму до Парижа.",
+    "accepted": [
+      "This time tomorrow I will be flying to Paris.",
+      "I will be flying to Paris at this time tomorrow.",
+      "At this time tomorrow I'll be flying to Paris."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В восемь вечера мы будем ужинать.",
+    "uk": "О восьмій вечора ми вечерятимемо.",
+    "accepted": [
+      "We will be having dinner at eight in the evening.",
+      "At eight in the evening we will be having dinner.",
+      "We'll be having dinner at 8 pm."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "К пятнице я закончу проект.",
+    "uk": "До п'ятниці я закінчу проєкт.",
+    "accepted": [
+      "I will have finished the project by Friday.",
+      "By Friday I will have finished the project."
+    ]
+  },
+  {
+    "tenseId": "future_perfect",
+    "level": "B2",
+    "ru": "К тому времени, как ты приедешь, мы уже поедим.",
+    "uk": "До того часу, як ти приїдеш, ми вже поїмо.",
+    "accepted": [
+      "By the time you arrive, we will have already eaten.",
+      "By the time you arrive, we will already have eaten.",
+      "By the time you come, we will have eaten."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "В следующем месяце будет год, как я учу английский.",
+    "uk": "Наступного місяця буде рік, як я вивчаю англійську.",
+    "accepted": [
+      "Next month I will have been learning English for a year.",
+      "By next month I will have been learning English for a year."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К шести часам она будет работать уже десять часов.",
+    "uk": "До шостої години вона працюватиме вже десять годин.",
+    "accepted": [
+      "By six o'clock she will have been working for ten hours.",
+      "By 6 o'clock she will have been working for ten hours."
+    ]
+  }
 ]

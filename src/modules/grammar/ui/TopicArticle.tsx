@@ -1,34 +1,18 @@
-import { ChevronLeft, ChevronRight, CircleCheck, CircleX } from "lucide-react";
+import { ChevronLeft, CircleCheck, CircleX } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/locales";
-import { findTopicReference, loadTenseReference } from "@/content/reference";
 import type { TopicReference } from "@/content/reference";
-import { CATALOG, getCatalogEntry, isTopicId, type GrammarPageId, type TopicId } from "../catalog";
+import { getCatalogEntry, type TopicId } from "../catalog";
 import { BlockView, RichText } from "./Blocks";
 import { LevelBadge } from "./LevelBadge";
+import { Contents, localTitle, Pager } from "./PageNav";
 import { ReadTracker } from "./ReadTracker";
-
-/** Local title of a reference page, or null for a topic whose article is not written yet. */
-export async function localTitle(locale: Locale, id: GrammarPageId): Promise<string | null> {
-  return isTopicId(id) ? ((await findTopicReference(locale, id))?.localName ?? null) : (await loadTenseReference(locale, id)).localName;
-}
-
-/** Nearest neighbour in reading order that has an article. */
-async function neighbour(locale: Locale, from: number, step: 1 | -1) {
-  for (let i = from + step; i >= 0 && i < CATALOG.length; i += step) {
-    const title = await localTitle(locale, CATALOG[i]!.id);
-    if (title) return { entry: CATALOG[i]!, title };
-  }
-  return null;
-}
 
 export async function TopicArticle({ locale, id, article }: { locale: Locale; id: TopicId; article: TopicReference }) {
   const t = await getTranslations("reference");
   const ref = article;
   const entry = getCatalogEntry(id);
-  const index = CATALOG.findIndex((e) => e.id === id);
-  const [prev, next] = await Promise.all([neighbour(locale, index, -1), neighbour(locale, index, 1)]);
   const related = (
     await Promise.all(ref.related.filter((r) => r !== id).map(async (r) => ({ entry: getCatalogEntry(r), title: await localTitle(locale, r) })))
   ).filter((r): r is { entry: typeof r.entry; title: string } => r.title !== null);
@@ -50,23 +34,9 @@ export async function TopicArticle({ locale, id, article }: { locale: Locale; id
         <RichText text={ref.summary} />
       </p>
 
-      <nav aria-label={t("contents")} className="mt-8 rounded-2xl border bg-card p-4">
-        <div className="mb-2 text-xs font-bold uppercase tracking-wider text-muted-foreground">{t("contents")}</div>
-        <ol className="grid gap-1 text-sm sm:grid-cols-2">
-          {ref.sections.map((s, i) => (
-            <li key={i}>
-              <a href={`#s${i + 1}`} className="hover:text-primary hover:underline">
-                {i + 1}. {s.heading}
-              </a>
-            </li>
-          ))}
-          <li>
-            <a href="#mistakes" className="hover:text-primary hover:underline">
-              {ref.sections.length + 1}. {t("sections.mistakes")}
-            </a>
-          </li>
-        </ol>
-      </nav>
+      <Contents
+        items={[...ref.sections.map((x, i) => ({ id: `s${i + 1}`, label: x.heading })), { id: "mistakes", label: t("sections.mistakes") }]}
+      />
 
       {ref.sections.map((s, i) => (
         <section key={i} id={`s${i + 1}`} className="mt-12 scroll-mt-24">
@@ -118,28 +88,7 @@ export async function TopicArticle({ locale, id, article }: { locale: Locale; id
         </section>
       )}
 
-      <nav aria-label={t("pager")} className="mt-12 grid gap-3 border-t pt-6 sm:grid-cols-2">
-        {prev ? (
-          <Link href={`/reference/${prev.entry.id}`} className="group flex items-center gap-2 rounded-2xl p-3 hover:bg-muted">
-            <ChevronLeft className="size-4 shrink-0 text-muted-foreground" />
-            <span>
-              <span className="block text-xs text-muted-foreground">{t("previous")}</span>
-              <span className="font-semibold">{prev.title}</span>
-            </span>
-          </Link>
-        ) : (
-          <span />
-        )}
-        {next && (
-          <Link href={`/reference/${next.entry.id}`} className="group flex items-center justify-end gap-2 rounded-2xl p-3 text-right hover:bg-muted">
-            <span>
-              <span className="block text-xs text-muted-foreground">{t("next")}</span>
-              <span className="font-semibold">{next.title}</span>
-            </span>
-            <ChevronRight className="size-4 shrink-0 text-muted-foreground" />
-          </Link>
-        )}
-      </nav>
+      <Pager locale={locale} id={id} />
     </article>
   );
 }

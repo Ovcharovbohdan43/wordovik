@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import { Check, Flame, Lightbulb, Loader2, SkipForward, Target } from "lucide-react";
+import { Check, Flame, Lightbulb, Loader2, Repeat, SkipForward, Target } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
 import { ErrorNotice } from "@/components/ErrorNotice";
@@ -16,17 +16,21 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import type { Locale } from "@/i18n/locales";
 import { cn } from "@/lib/utils";
-import { getTense, isTenseId, tensesByLearningOrder, type TenseGroup, type TenseId } from "@/modules/tenses/tenses";
+import { getTense, isTenseId, tensesByLearningOrder, type TenseGroup, type TenseId, type TenseMeta } from "@/modules/tenses/tenses";
 import type { NextExercise } from "../selection";
 import type { CheckAttemptOutput } from "../service";
 import { ApiError, fetchNextExercise, submitAttempt } from "./api";
 import { FeedbackCard } from "./FeedbackCard";
 import type { TrainerState } from "../trainer-state";
+import { tenseOptions } from "../tense-quiz";
+import { TenseQuiz } from "./TenseQuiz";
 
 const ALL = tensesByLearningOrder();
 const GROUPS: TenseGroup[] = ["present", "past", "future"];
 const HISTORY_DOTS = 12;
 const SELECTION_KEY = "wordovik:train-tenses";
+const MODE_KEY = "wordovik:train-mode";
+type Mode = "focus" | "mixed";
 const NO_STATE: TrainerState = { totalAnswers: 0, today: [], recentTenses: [] };
 
 function savedSelection(): TenseId[] | null {
@@ -65,7 +69,13 @@ export function Trainer({
   const [empty, setEmpty] = useState(false);
   // The target tense is hidden until asked for: knowing it up front gives the answer away.
   const [hintShown, setHintShown] = useState(false);
+  // Mixed mode: the learner names the tense before translating.
+  const [mode, setMode] = useState<Mode>("focus");
+  const [options, setOptions] = useState<TenseMeta[] | null>(null);
+  const [guess, setGuess] = useState<TenseId | null>(null);
+  const [guesses, setGuesses] = useState({ right: 0, total: 0 });
   const inputRef = useRef<HTMLTextAreaElement>(null);
+  const guessing = options !== null && guess === null;
 
   const correctCount = history.filter(Boolean).length;
   const streak = history.length - 1 - history.lastIndexOf(false);
@@ -81,6 +91,12 @@ export function Trainer({
       const saved = fromLink ? null : savedSelection();
       // eslint-disable-next-line react-hooks/set-state-in-effect -- localStorage is only readable after hydration
       if (saved) setSelected(saved);
+      // A link to certain tenses means focused practice.
+      try {
+        if (!fromLink && window.localStorage.getItem(MODE_KEY) === "mixed") setMode("mixed");
+      } catch {
+        // Private mode: start in the default mode.
+      }
       return;
     }
     try {
@@ -92,6 +108,24 @@ export function Trainer({
 
   const toggle = (id: TenseId) =>
     setSelected((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
+
+  function changeMode(next: Mode) {
+    setMode(next);
+    // Guessing among one or two tenses is not a choice.
+    if (next === "mixed" && selected.length < 3) setSelected(ALL.map((x) => x.id));
+    if (next === "focus") setOptions(null);
+    try {
+      window.localStorage.setItem(MODE_KEY, next);
+    } catch {
+      // Private mode: the mode simply is not remembered.
+    }
+  }
+
+  function pickTense(id: TenseId) {
+    if (!exercise || guess) return;
+    setGuess(id);
+    setGuesses((g) => ({ right: g.right + (id === exercise.tenseId ? 1 : 0), total: g.total + 1 }));
+  }
 
   async function run<T>(fn: () => Promise<T>): Promise<T | undefined> {
     setBusy(true);
@@ -107,13 +141,15 @@ export function Trainer({
   }
 
   async function loadNext() {
-    const data = await run(() => fetchNextExercise(selected, locale));
+    const data = await run(() => (exercise ? fetchNextExercise(selected, locale, exercise.id) : fetchNextExercise(selected, locale)));
     if (!data) return;
     setExercise(data.exercise);
     setEmpty(!data.exercise);
     setAnswer("");
     setResult(null);
     setHintShown(false);
+    setGuess(null);
+    setOptions(mode === "mixed" && data.exercise && isTenseId(data.exercise.tenseId) ? tenseOptions(data.exercise.tenseId) : null);
   }
 
   async function check(e: React.FormEvent) {
@@ -127,8 +163,8 @@ export function Trainer({
 
   // Focus the answer box for every new sentence, so the whole session runs from the keyboard.
   useEffect(() => {
-    if (exercise && !result) inputRef.current?.focus();
-  }, [exercise, result]);
+    if (exercise && !result && !guessing) inputRef.current?.focus();
+  }, [exercise, result, guessing]);
 
   // After feedback, Enter moves on to the next sentence.
   const onEnterAfterFeedback = useEffectEvent(() => {
@@ -152,7 +188,24 @@ export function Trainer({
     <div className="grid gap-6 lg:grid-cols-[260px_1fr]">
       <Card className="h-fit rounded-3xl lg:sticky lg:top-24">
         <CardContent>
-          <div className="flex items-baseline justify-between gap-2">
+          <div role="group" aria-label={t("modeLabel")} className="mb-2 grid grid-cols-2 gap-1 rounded-full bg-muted p-1">
+            {(["focus", "mixed"] as const).map((m) => (
+              <button
+                key={m}
+                type="button"
+                aria-pressed={mode === m}
+                onClick={() => changeMode(m)}
+                className={cn(
+                  "rounded-full px-3 py-1.5 text-sm font-semibold transition-colors",
+                  mode === m ? "bg-card text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground",
+                )}
+              >
+                {t(m === "focus" ? "modeFocus" : "modeMixed")}
+              </button>
+            ))}
+          </div>
+          {mode === "mixed" && <p className="mb-2 text-xs text-muted-foreground">{t("modeMixedHint")}</p>}
+          <div className="mt-4 flex items-baseline justify-between gap-2">
             <h2 className="text-sm font-bold">{t("chooseTenses")}</h2>
             <div className="flex gap-3 text-xs">
               <button type="button" className="font-semibold text-primary hover:underline" onClick={() => setSelected(ALL.map((x) => x.id))}>
@@ -263,8 +316,13 @@ export function Trainer({
                   <div className="flex items-center justify-between gap-2">
                     <p className="text-sm font-medium text-muted-foreground">{t("translate")}</p>
                     <div className="flex items-center gap-1.5">
+                      {exercise.review && (
+                        <Badge variant="outline" className="h-6">
+                          <Repeat aria-hidden="true" /> {t("review")}
+                        </Badge>
+                      )}
                       <AnimatePresence mode="popLayout" initial={false}>
-                        {hintShown || result ? (
+                        {guessing ? null : hintShown || result || guess ? (
                           <motion.span
                             key="tense"
                             initial={{ opacity: 0, scale: 0.8 }}
@@ -308,49 +366,54 @@ export function Trainer({
                       {exercise.sourceText}
                     </motion.p>
                   </AnimatePresence>
-                  <Label htmlFor="answer" className="mb-2">
-                    {t("answerLabel")}
-                  </Label>
-                  <Textarea
-                    ref={inputRef}
-                    id="answer"
-                    rows={2}
-                    lang="en"
-                    spellCheck={false}
-                    autoComplete="off"
-                    maxLength={500}
-                    value={answer}
-                    disabled={busy || !!result}
-                    className="rounded-2xl text-lg"
-                    onChange={(e) => setAnswer(e.target.value)}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" && !e.shiftKey) {
-                        e.preventDefault();
-                        e.currentTarget.form?.requestSubmit();
-                      }
-                    }}
-                  />
-                  <div className="mt-4 flex flex-wrap items-center gap-3">
-                    {!result ? (
-                      <>
-                        <Button type="submit" size="lg" className="rounded-full px-8" disabled={busy || !answer.trim()}>
-                          {busy && <Loader2 className="animate-spin" />}
-                          {t("check")}
-                        </Button>
-                        <Button type="button" variant="ghost" size="lg" className="rounded-full" disabled={!canLoad} onClick={loadNext}>
-                          <SkipForward /> {t("skip")}
-                        </Button>
-                        <KeyHints items={[["Enter", t("hintCheck")], ["Shift + Enter", t("hintNewline")]]} />
-                      </>
-                    ) : (
-                      <>
-                        <Button type="button" size="lg" className="rounded-full px-8" onClick={loadNext} disabled={!canLoad}>
-                          {busy && <Loader2 className="animate-spin" />}
-                          {t("next")}
-                        </Button>
-                        <KeyHints items={[["Enter", t("hintNext")]]} />
-                      </>
-                    )}
+                  {options && isTenseId(exercise.tenseId) && (
+                    <TenseQuiz options={options} target={exercise.tenseId} guess={guess} score={guesses} onPick={pickTense} />
+                  )}
+                  <div hidden={guessing}>
+                    <Label htmlFor="answer" className="mb-2">
+                      {t("answerLabel")}
+                    </Label>
+                    <Textarea
+                      ref={inputRef}
+                      id="answer"
+                      rows={2}
+                      lang="en"
+                      spellCheck={false}
+                      autoComplete="off"
+                      maxLength={500}
+                      value={answer}
+                      disabled={busy || !!result}
+                      className="rounded-2xl text-lg"
+                      onChange={(e) => setAnswer(e.target.value)}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" && !e.shiftKey) {
+                          e.preventDefault();
+                          e.currentTarget.form?.requestSubmit();
+                        }
+                      }}
+                    />
+                    <div className="mt-4 flex flex-wrap items-center gap-3">
+                      {!result ? (
+                        <>
+                          <Button type="submit" size="lg" className="rounded-full px-8" disabled={busy || !answer.trim()}>
+                            {busy && <Loader2 className="animate-spin" />}
+                            {t("check")}
+                          </Button>
+                          <Button type="button" variant="ghost" size="lg" className="rounded-full" disabled={!canLoad} onClick={loadNext}>
+                            <SkipForward /> {t("skip")}
+                          </Button>
+                          <KeyHints items={[["Enter", t("hintCheck")], ["Shift + Enter", t("hintNewline")]]} />
+                        </>
+                      ) : (
+                        <>
+                          <Button type="button" size="lg" className="rounded-full px-8" onClick={loadNext} disabled={!canLoad}>
+                            {busy && <Loader2 className="animate-spin" />}
+                            {t("next")}
+                          </Button>
+                          <KeyHints items={[["Enter", t("hintNext")]]} />
+                        </>
+                      )}
+                    </div>
                   </div>
                 </form>
               )}

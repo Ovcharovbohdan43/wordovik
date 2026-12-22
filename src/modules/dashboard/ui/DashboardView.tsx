@@ -105,6 +105,26 @@ export function DashboardView({ name, data, localNames, theory, now }: Props) {
         </section>
       </StaggerItem>
 
+      {data.due.words + data.due.sentences > 0 && (
+        <StaggerItem>
+          <section aria-labelledby="due-title" data-testid="due-today">
+            <h2 id="due-title" className="text-xl font-bold">{t("dueTitle")}</h2>
+            <p className="mb-3 text-sm text-muted-foreground">{t("dueText")}</p>
+            <div className="grid gap-4 sm:grid-cols-2">
+              {data.due.words > 0 && <DueLink href="/words" icon={BookOpen} label={t("dueWords", { count: data.due.words })} action={t("dueStart")} />}
+              {data.due.sentences > 0 && (
+                <DueLink
+                  href={trainHref(data.due.sentenceTenses)}
+                  icon={MessageSquareText}
+                  label={t("dueSentences", { count: data.due.sentences })}
+                  action={t("dueStart")}
+                />
+              )}
+            </div>
+          </section>
+        </StaggerItem>
+      )}
+
       {isNew ? (
         <StaggerItem>
           <Card className="rounded-3xl">
@@ -274,6 +294,20 @@ export function DashboardView({ name, data, localNames, theory, now }: Props) {
         </Card>
       </StaggerItem>
     </Stagger>
+  );
+}
+
+function DueLink({ href, icon: Icon, label, action }: { href: string; icon: typeof Flame; label: string; action: string }) {
+  return (
+    <Link href={href} className="group flex items-center gap-3 rounded-2xl border bg-card p-4 shadow-sm transition-shadow hover:shadow-md">
+      <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-accent">
+        <Icon className="size-5 text-primary" aria-hidden="true" />
+      </span>
+      <span className="min-w-0 flex-1 text-lg font-extrabold">{label}</span>
+      <span className="flex items-center gap-1 text-sm font-semibold text-primary">
+        {action} <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+      </span>
+    </Link>
   );
 }
 

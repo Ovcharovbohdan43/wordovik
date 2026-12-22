@@ -7,8 +7,9 @@ import { request } from "@/lib/api-client";
 
 export { ApiError } from "@/lib/api-client";
 
-export function fetchNextExercise(tenses: readonly TenseId[], locale: Locale) {
-  const qs = new URLSearchParams({ tenses: tenses.join(","), locale });
+/** `exclude` is the sentence on the screen, so skipping it brings a different one. */
+export function fetchNextExercise(tenses: readonly TenseId[], locale: Locale, exclude?: string) {
+  const qs = new URLSearchParams({ tenses: tenses.join(","), locale, ...(exclude && { exclude }) });
   return request<{ exercise: NextExercise | null }>(`/api/exercises/next?${qs}`);
 }
 

@@ -156,3 +156,20 @@ describe("coming back", () => {
     expect(screen.getByLabelText("Present Perfect")).not.toBeChecked();
   });
 });
+
+it("mixed mode asks for the tense first and explains a wrong guess", async () => {
+  api.fetchNextExercise.mockResolvedValue({ exercise });
+  setup();
+  fireEvent.click(screen.getByRole("button", { name: "Смешанный" }));
+  fireEvent.click(screen.getByRole("button", { name: "Начать" }));
+  const quiz = await screen.findByTestId("tense-quiz");
+  // One tense is not a choice, so the mode switches all of them on.
+  expect(api.fetchNextExercise.mock.calls[0]![0]).toHaveLength(12);
+  expect(screen.queryByRole("textbox")).not.toBeInTheDocument();
+
+  const wrong = [...quiz.querySelectorAll("button")].find((b) => b.textContent !== "Past Simple")!;
+  fireEvent.click(wrong);
+  expect(screen.getByTestId("tense-verdict")).toHaveTextContent(`Здесь нужно Past Simple, а не ${wrong.textContent}.`);
+  expect(screen.getByTestId("tense-verdict")).toHaveTextContent("Время угадано: 0 из 1");
+  expect(screen.getByRole("textbox")).toHaveFocus();
+});

@@ -4,6 +4,8 @@ import { redirect } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/locales";
 import { getSessionUser } from "@/lib/auth/server";
 import { getDb } from "@/lib/db";
+import { canSendEmail } from "@/lib/email";
+import { VerifyEmailBanner } from "@/components/VerifyEmailBanner";
 import { loadTenseReference } from "@/content/reference";
 import { getDashboardData } from "@/modules/dashboard/queries";
 import { getTheoryProgress } from "@/modules/grammar/reading";
@@ -31,12 +33,15 @@ export default async function DashboardPage({ params }: PageProps<"/[locale]/das
   ]);
 
   return (
-    <DashboardView
-      name={user.name.split(" ")[0] || user.name}
-      now={now.toISOString()}
-      localNames={Object.fromEntries(refs) as Record<TenseId, string>}
-      theory={theory}
-      data={{ ...data, recent: data.recent.map((r) => ({ ...r, createdAt: r.createdAt.toISOString() })) }}
-    />
+    <>
+      {!user.emailVerified && canSendEmail() && <VerifyEmailBanner email={user.email} />}
+      <DashboardView
+        name={user.name.split(" ")[0] || user.name}
+        now={now.toISOString()}
+        localNames={Object.fromEntries(refs) as Record<TenseId, string>}
+        theory={theory}
+        data={{ ...data, recent: data.recent.map((r) => ({ ...r, createdAt: r.createdAt.toISOString() })) }}
+      />
+    </>
   );
 }

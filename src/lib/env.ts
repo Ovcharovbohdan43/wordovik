@@ -32,6 +32,13 @@ const EnvSchema = z.object({
   RATE_LIMIT_CHECKS_PER_MINUTE: z.coerce.number().int().positive().default(10),
   DAILY_AI_CHECKS_PER_USER: z.coerce.number().int().positive().default(200),
   DAILY_AI_BUDGET_USD: z.coerce.number().positive().default(20),
+  /** Password reset and email confirmation. "log" prints letters to the dev console and sends nothing. */
+  EMAIL_PROVIDER: z.enum(["log", "resend"]).default("log"),
+  RESEND_API_KEY: z.string().optional(),
+  /** Sender, e.g. "Wordovik <hello@example.com>" on a domain verified in Resend. */
+  EMAIL_FROM: z.string().optional(),
+  /** Where to send operational alerts (AI budget). Optional. */
+  ALERT_EMAIL: z.string().email().optional().or(z.literal("")),
   SEED_DEMO_BANK: z.string().optional(),
 });
 
@@ -39,6 +46,9 @@ export type Env = z.infer<typeof EnvSchema>;
 
 export function parseEnv(source: Record<string, string | undefined>): Env {
   const env = EnvSchema.parse(source);
+  if (env.EMAIL_PROVIDER === "resend" && (!env.RESEND_API_KEY || !env.EMAIL_FROM)) {
+    throw new Error("EMAIL_PROVIDER=resend needs RESEND_API_KEY and EMAIL_FROM");
+  }
   if (env.APP_ENV === "production") {
     if (env.AI_CHECKER === "fake") throw new Error("AI_CHECKER=fake is not allowed in production");
     if (env.DICTIONARY_PROVIDER === "fake") throw new Error("DICTIONARY_PROVIDER=fake is not allowed in production");

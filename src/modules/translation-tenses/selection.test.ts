@@ -47,7 +47,7 @@ describe("pickNextExercise", () => {
     expect(ex).toMatchObject({ tenseId: "future_simple", sourceText: "Я прийду." });
   });
 
-  it("skips exercises solved correctly in the last week", async () => {
+  it("serves new sentences before one solved a moment ago", async () => {
     const solvedId = bankItemId(items[0]!);
     await db.insert(attempt).values({
       id: "a1",
@@ -64,6 +64,24 @@ describe("pickNextExercise", () => {
       const ex = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru" });
       expect(ex!.id).toBe(bankItemId(items[1]!));
     }
+  });
+
+  it("brings a solved sentence back when its interval is over, marked as a repetition", async () => {
+    const tomorrow = new Date(Date.now() + 25 * 3600 * 1000);
+    const ex = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru", now: tomorrow, random: () => 0 });
+    expect(ex).toMatchObject({ id: bankItemId(items[0]!), review: true });
+    const fresh = await pickNextExercise(db, { userId, tenseIds: ["past_simple"], locale: "ru", now: tomorrow, random: () => 0.9 });
+    expect(fresh).toMatchObject({ id: bankItemId(items[1]!), review: false });
+  });
+
+  it("does not repeat the sentence on the screen while there is another one", async () => {
+    for (let i = 0; i < 10; i++) {
+      const ex = await pickNextExercise(db, { userId: "nobody", tenseIds: ["past_simple"], locale: "ru", excludeId: bankItemId(items[1]!) });
+      expect(ex!.id).toBe(bankItemId(items[0]!));
+    }
+    // The only sentence of a tense is still better than nothing.
+    const only = bankItemId(items[2]!);
+    expect(await pickNextExercise(db, { userId: "nobody", tenseIds: ["future_simple"], locale: "ru", excludeId: only })).toMatchObject({ id: only });
   });
 
   it("falls back to solved exercises when nothing else is left", async () => {

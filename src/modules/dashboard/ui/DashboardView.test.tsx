@@ -42,6 +42,7 @@ function data(overrides: Partial<DashboardViewData> = {}): DashboardViewData {
     totals: { attempts: 12, correct: 6, accuracy: 0.5 },
     today: { attempts: 5, goal: 20 },
     wordsToday: { introduced: 4, goal: 10, reviewed: 7 },
+    due: { words: 0, sentences: 0, sentenceTenses: [] },
     streak: 2,
     week: Array.from({ length: 7 }, (_, i) => ({
       day: `2026-12-${14 + i}`,
@@ -182,4 +183,16 @@ it("shows the theory goal ring that leads to the next unread page", () => {
 it("sends the theory ring to the reference index when everything is read", () => {
   setup(data(), { readToday: 0, goal: 1, readTotal: 58, total: 58, next: null });
   expect(screen.getByTestId("ring-theory")).toHaveAttribute("href", "/reference");
+});
+
+it("shows what to repeat today and links sentences to their tenses only", () => {
+  setup(data({ due: { words: 3, sentences: 2, sentenceTenses: ["past_simple", "present_perfect"] } }));
+  const due = screen.getByTestId("due-today");
+  expect(within(due).getByRole("link", { name: /3 слова/ })).toHaveAttribute("href", "/words");
+  expect(within(due).getByRole("link", { name: /2 предложения/ })).toHaveAttribute("href", "/train?tenses=past_simple,present_perfect");
+});
+
+it("hides the block when nothing is due", () => {
+  setup(data());
+  expect(screen.queryByTestId("due-today")).not.toBeInTheDocument();
 });

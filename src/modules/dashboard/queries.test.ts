@@ -110,6 +110,8 @@ describe("getDashboardData", () => {
     expect(data.totals).toEqual({ attempts: 4, correct: 3, accuracy: 0.75 });
     expect(data.today).toEqual({ attempts: 2, goal: DAILY_GOAL });
     expect(data.wordsToday).toEqual({ introduced: 2, goal: 10, reviewed: 2 });
+    // The last answer to the only sentence was wrong two hours ago, so it is due again.
+    expect(data.due).toMatchObject({ sentences: 1, sentenceTenses: ["past_simple"] });
     expect(data.streak).toBe(2);
     expect(data.week.map((d) => d.day)).toEqual([
       "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20",

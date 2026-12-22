@@ -1,0 +1,49 @@
+import { and, desc, eq, inArray } from "drizzle-orm";
+import type { Db } from "@/lib/db/client";
+import { attempt } from "@/lib/db/schema";
+import { TENSE_IDS, type TenseId } from "@/modules/tenses/tenses";
+import { INITIAL_SRS, schedule, type SrsState } from "@/modules/words/srs";
+
+/** Newest answers used to rebuild the schedule: months of daily practice, still one cheap indexed read. */
+const HISTORY_LIMIT = 3000;
+
+export interface AnswerRow {
+  exerciseId: string;
+  tenseId: string;
+  isCorrect: boolean;
+  createdAt: Date;
+}
+
+export interface SentenceReview {
+  exerciseId: string;
+  tenseId: string;
+  dueAt: Date;
+}
+
+/**
+ * Spaced repetition for sentences, with the same intervals as for words. The schedule is not stored:
+ * it follows from the answer history, so old answers count too and there is nothing to keep in sync.
+ * `rows` must be oldest first.
+ */
+export function replaySchedule(rows: readonly AnswerRow[]): Map<string, SentenceReview> {
+  const states = new Map<string, SrsState>();
+  const reviews = new Map<string, SentenceReview>();
+  for (const row of rows) {
+    const { dueAt, ...state } = schedule(states.get(row.exerciseId) ?? INITIAL_SRS, row.isCorrect, row.createdAt);
+    states.set(row.exerciseId, state);
+    reviews.set(row.exerciseId, { exerciseId: row.exerciseId, tenseId: row.tenseId, dueAt });
+  }
+  return reviews;
+}
+
+export async function loadReviews(db: Db, userId: string, tenseIds: readonly TenseId[] = TENSE_IDS): Promise<SentenceReview[]> {
+  const rows = await db
+    .select({ exerciseId: attempt.exerciseId, tenseId: attempt.tenseId, isCorrect: attempt.isCorrect, createdAt: attempt.createdAt })
+    .from(attempt)
+    .where(and(eq(attempt.userId, userId), inArray(attempt.tenseId, [...tenseIds])))
+    .orderBy(desc(attempt.createdAt))
+    .limit(HISTORY_LIMIT);
+  return [...replaySchedule(rows.reverse()).values()];
+}
+
+export const isDue = (review: SentenceReview, now: Date) => review.dueAt <= now;

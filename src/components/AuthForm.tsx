@@ -28,7 +28,7 @@ export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
     setBusy(true);
     setError(false);
     const { error } = isSignUp
-      ? await authClient.signUp.email({ email, password, name: String(form.get("name")), uiLocale: locale })
+      ? await authClient.signUp.email({ email, password, name: String(form.get("name")), uiLocale: locale, callbackURL: `/${locale}/dashboard` })
       : await authClient.signIn.email({ email, password });
     setBusy(false);
     if (error) {
@@ -69,7 +69,14 @@ export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
               <Input id="email" name="email" type="email" required autoComplete="email" className="h-11 rounded-xl" />
             </div>
             <div className="grid gap-2">
-              <Label htmlFor="password">{t("password")}</Label>
+              <div className="flex items-baseline justify-between gap-2">
+                <Label htmlFor="password">{t("password")}</Label>
+                {!isSignUp && (
+                  <Link href="/forgot-password" className="text-sm font-medium text-primary hover:underline">
+                    {t("forgot")}
+                  </Link>
+                )}
+              </div>
               <Input
                 id="password"
                 name="password"

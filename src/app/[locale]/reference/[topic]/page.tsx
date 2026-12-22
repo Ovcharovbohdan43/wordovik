@@ -10,7 +10,8 @@ import { CATALOG, getCatalogEntry, isGrammarPageId, isTopicId, type GrammarPageI
 import { LevelBadge } from "@/modules/grammar/ui/LevelBadge";
 import { ReadTracker } from "@/modules/grammar/ui/ReadTracker";
 import { TopicArticle } from "@/modules/grammar/ui/TopicArticle";
-import { getTense, isTenseId, type TenseId } from "@/modules/tenses/tenses";
+import { Contents, Pager } from "@/modules/grammar/ui/PageNav";
+import { getTense, isTenseId, REFERENCE_SECTIONS, type TenseId } from "@/modules/tenses/tenses";
 
 type Props = PageProps<"/[locale]/reference/[topic]">;
 
@@ -57,6 +58,7 @@ async function TenseReferencePage({ locale, tense }: { locale: Locale; tense: Te
       </div>
       <h1 className="mt-2 text-4xl font-extrabold">{meta.name}</h1>
       <p className="mt-1 text-lg text-muted-foreground">{ref.localName}</p>
+      <Contents items={REFERENCE_SECTIONS.map((id) => ({ id, label: t(`sections.${id}`) }))} />
 
       <section id="summary" className="mt-8 scroll-mt-24">
         <h2 className={h2}>{t("sections.summary")}</h2>
@@ -151,6 +153,7 @@ async function TenseReferencePage({ locale, tense }: { locale: Locale; tense: Te
       <Button asChild size="lg" className="mt-10 rounded-full px-8">
         <Link href={`/train?tenses=${tense}`}>{t("trainThis")}</Link>
       </Button>
+      <Pager locale={locale} id={tense} />
     </article>
   );
 }
