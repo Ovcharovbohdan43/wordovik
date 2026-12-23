@@ -45,6 +45,10 @@ test("the landing page fits the narrowest phone and leads to the test", async ({
   await page.goto("/uk");
   await page.getByTestId("hero-question").getByRole("button", { name: "rains" }).click();
   await expect(page.getByTestId("hero-question").getByRole("status")).toContainText("Правильно!");
+  // The sign-in button comes after the session is read and takes the last free place in the header.
+  const signIn = await page.getByRole("banner").getByRole("link", { name: "Увійти" }).boundingBox();
+  // The page has 16 px of padding on each side.
+  expect(signIn!.x + signIn!.width).toBeLessThanOrEqual(320 - 16);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
   await expect(page.getByRole("main").getByRole("link", { name: "Пройти тест" })).toHaveCount(2);
 });
