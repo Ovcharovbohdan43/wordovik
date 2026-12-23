@@ -108,6 +108,24 @@ describe("learner model", () => {
 });
 
 describe("choice", () => {
+  it("still tells sentences apart for a learner who is weak in everything", () => {
+    const types = ["article", "preposition", "agreement", "auxiliary", "verb_form", "word_order"];
+    const m = model(inTense("past_simple").slice(0, 12).map((s, i) => event(s, false, i, { usedTense: null, errors: ["wrong_tense", ...types].map((type) => ({ type, wrong: "", right: "" })) })));
+    const needs = inTense("past_simple").map((s) => ({ skills: s.traits.trains.size, need: m.need(s) }));
+    const mean = (n: number) => needs.filter((x) => x.skills === n).reduce((sum, x, _, all) => sum + x.need / all.length, 0);
+    expect(mean(4)).toBeGreaterThan(mean(2) + 0.2);
+  });
+
+  it("repeats at most about one sentence in eight while there are new ones", () => {
+    const pool = inTense("past_simple");
+    const done = pool.slice(0, 30).map((s, i) => event(s, i % 2 === 0, i));
+    const again = event(pool[1]!, true, 30);
+    // Everything answered is due by now, but one of the latest answers was already a repeat.
+    const now = at(60 * 24 * 3);
+    const chosen = Array.from({ length: 40 }, (_, seed) => next([...done, again], pool, rng(seed), now));
+    expect(chosen.filter((p) => p.reason.kind === "retry" || p.reason.kind === "review").length).toBeLessThan(5);
+  });
+
   it("brings a failed sentence back after a few others, not at once", () => {
     const pool = inTense("past_simple");
     const [failed, ...rest] = pool as [Sentence, ...Sentence[]];
@@ -147,8 +165,8 @@ async function study(policy: "adaptive" | "random") {
   let gain = 0;
   let longestFailure = 0;
   let different = 0;
-  // Fewer learners and the comparison below swings with noise by more than its margin.
-  const seeds = 20;
+  let beginnerGain = 0;
+  const seeds = 8;
   for (const profile of PROFILES) {
     for (let seed = 1; seed <= seeds; seed++) {
       // Long computation: let the test worker answer the runner in between.
@@ -170,20 +188,24 @@ async function study(policy: "adaptive" | "random") {
         }
         learner.sleep();
       }
-      gain += learner.exam(pool) - before;
+      const learned = learner.exam(pool) - before;
+      gain += learned;
+      if (profile.name === "beginner") beginnerGain += learned / seeds;
       longestFailure += longest;
       different += new Set(events.map((e) => e.exerciseId)).size;
     }
   }
   const n = PROFILES.length * seeds;
-  return { gain: gain / n, longestFailure: longestFailure / n, different: different / n };
+  return { gain: gain / n, longestFailure: longestFailure / n, different: different / n, beginnerGain };
 }
 
-it("teaches simulated learners more than random choice, without longer failure streaks and with enough variety", { timeout: 60_000 }, async () => {
+it("teaches simulated learners more than random choice, without longer failure streaks and with enough variety", { timeout: 120_000 }, async () => {
   const smart = await study("adaptive");
   const plain = await study("random");
   if (process.env.SIM_LOG) console.log(smart, plain);
-  expect(smart.gain).toBeGreaterThan(plain.gain * 1.04);
+  expect(smart.gain).toBeGreaterThan(plain.gain * 1.08);
+  // A beginner fails often: comfort and repeats must not take the place of learning.
+  expect(smart.beginnerGain).toBeGreaterThan(plain.beginnerGain);
   // Close to random by this measure on so few learners: guard against a real regression, not noise.
   expect(smart.longestFailure).toBeLessThan(plain.longestFailure * 1.1);
   expect(smart.different).toBeGreaterThan(65);

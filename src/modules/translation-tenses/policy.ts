@@ -25,6 +25,8 @@ const RETRY_AFTER = 4;
 const DRILL_WINDOW = 4;
 const DRILL_MAX = 3;
 const REPEAT_WINDOW = 8;
+/** targetSuccess() asks for this much only after three failures in a row. */
+const RESCUE_TARGET = 0.9;
 const WARM_UP = 8;
 const WARM_UP_FIT = 1.5;
 
@@ -35,14 +37,19 @@ const WARM_UP_FIT = 1.5;
  * - need: weakness of the skills a sentence uses; detail: articles, prepositions etc. against the tense
  * - drill: recurring mistakes; retry, review: failed and due sentences; repeatQuota: their share
  */
-export const WEIGHTS = { fit: 0.3, rescue: 2.5, need: 3, detail: 0.8, drill: 1.5, sameWords: 0.8, retry: 1.9, review: 1.2, repeatQuota: 0.25 };
+export const WEIGHTS = { fit: 0.3, rescue: 2.5, need: 3, detail: 0.8, drill: 1.5, sameWords: 0.8, retry: 1.9, review: 1.2, repeatQuota: 0.125 };
 export type Weights = typeof WEIGHTS;
 
 /** Words that say nothing about the subject of a sentence. */
 const COMMON = new Set(
   "i you he she it we they me him her us them my your his its our their a an the this that these those is am are was were be been being do does did have has had will not to of in on at for from with by about and or but if when what where who why how".split(" "),
 );
-const topicWords = (s: Sentence) => [...s.traits.words].filter((w) => !COMMON.has(w));
+const topics = new WeakMap<Sentence, string[]>();
+const topicWords = (s: Sentence): string[] => {
+  let words = topics.get(s);
+  if (!words) topics.set(s, (words = [...s.traits.words].filter((w) => !COMMON.has(w))));
+  return words;
+};
 
 export function matches(p: Pattern, s: Sentence): boolean {
   return p.kind === "confusion" ? p.tenses.includes(s.tenseId) : s.traits.trains.has(p.type);
@@ -80,8 +87,9 @@ export function scoreSentences(params: {
   const repeated = model.repeats.slice(0, REPEAT_WINDOW).filter(Boolean).length;
   const repeats = repeated >= weights.repeatQuota * REPEAT_WINDOW ? 0.2 : 1;
 
-  // After failures in a row confidence comes first: something the learner can do.
-  const rescue = model.targetSuccess >= 0.85;
+  // After three failures in a row confidence comes first: something the learner can do. Two are common for a
+  // beginner, who would otherwise be kept on easy sentences and learn less than from random ones.
+  const rescue = model.targetSuccess >= RESCUE_TARGET;
   // A newcomer is not known yet: start with sentences of a fitting difficulty, turn to weak spots as they show.
   const known = Math.min(1, model.recent.length / WARM_UP);
   const fitWeight = weights.fit * known + WARM_UP_FIT * (1 - known);
@@ -91,7 +99,7 @@ export function scoreSentences(params: {
     const last = lastAt.get(s.id);
     const chance = model.predict(s);
     const fit = Math.exp(-((chance - model.targetSuccess) ** 2) / (2 * 0.16 ** 2));
-    let reason: PickReason = model.targetSuccess >= 0.86 ? { kind: "easier" } : model.targetSuccess <= 0.68 ? { kind: "harder" } : { kind: "new" };
+    let reason: PickReason = rescue ? { kind: "easier" } : model.targetSuccess <= 0.68 ? { kind: "harder" } : { kind: "new" };
     let memory: number;
 
     if (last && !last.correct && last.ago < RETRY_AFTER) {

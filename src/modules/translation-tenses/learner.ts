@@ -33,7 +33,10 @@ export type Fixed = { kind: "error"; type: SkillType } | { kind: "confusion"; te
 export interface LearnerModel {
   /** Chance that the whole answer is right, 0..1. */
   predict: (s: Sentence) => number;
-  /** How much there is to learn from this sentence, 0..1: the weakness of the skills it uses. */
+  /**
+   * How much there is to learn from this sentence: the weakness of the skills it uses, added up. Not limited
+   * to 1: for a weak learner most sentences would reach the limit and look the same.
+   */
   need: (s: Sentence, detailWeight?: number) => number;
   /** Answers given in this tense. */
   answersIn: (tenseId: TenseId) => number;
@@ -204,9 +207,19 @@ export function buildLearner(events: readonly AnswerEvent[], sentences: Readonly
     .map((k): Fixed => (k.startsWith("tense:") ? { kind: "confusion", tenses: k.slice(6).split("|") as [TenseId, TenseId] } : { kind: "error", type: k.slice(6) as SkillType }));
 
   const recent = events.slice(-PATTERN_WINDOW).reverse();
+  // Asked for every sentence of the bank: count each skill once.
+  const detail = Object.fromEntries(TRAINABLE_ERRORS.map((t) => [t, detailChance(t)])) as Record<SkillType, number>;
   return {
-    predict: (s) => [...s.traits.trains].reduce((p, t) => p * detailChance(t), tenseChance(s) * wordChance(s)),
-    need: (s, detailWeight = 0.8) => Math.min(1, 1 - tenseChance(s) + [...s.traits.trains].reduce((sum, t) => sum + (1 - detailChance(t)), 0) * detailWeight),
+    predict: (s) => {
+      let chance = tenseChance(s) * wordChance(s);
+      for (const t of s.traits.trains) chance *= detail[t];
+      return chance;
+    },
+    need: (s, detailWeight = 0.8) => {
+      let weakness = 0;
+      for (const t of s.traits.trains) weakness += 1 - detail[t];
+      return 1 - tenseChance(s) + weakness * detailWeight;
+    },
     answersIn: (t) => tenses.get(t)?.seen ?? 0,
     patterns,
     fixed,
