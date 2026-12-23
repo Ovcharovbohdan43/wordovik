@@ -185,16 +185,18 @@ export function ReportView({ report }: { report: WeeklyReportView }) {
                     );
                   })}
                 </div>
-                <table className="sr-only">
-                  <tbody>
-                    {s.days.map((d) => (
-                      <tr key={d.day}>
-                        <th scope="row">{date(d.day)}</th>
-                        <td>{t("dayValue", { answers: d.answers, reviews: d.reviews })}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+                <div className="sr-only">
+                  <table>
+                    <tbody>
+                      {s.days.map((d) => (
+                        <tr key={d.day}>
+                          <th scope="row">{date(d.day)}</th>
+                          <td>{t("dayValue", { answers: d.answers, reviews: d.reviews })}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </CardContent>
             </Card>
 

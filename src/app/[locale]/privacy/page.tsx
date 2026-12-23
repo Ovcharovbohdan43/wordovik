@@ -21,7 +21,7 @@ export default async function PrivacyPage({ params }: PageProps<"/[locale]/priva
   const email = env().CONTACT_EMAIL;
   return (
     <article className="mx-auto max-w-3xl">
-      <h1 className="text-3xl font-extrabold sm:text-4xl">{c.title}</h1>
+      <h1 className="text-2xl font-extrabold min-[360px]:text-3xl sm:text-4xl">{c.title}</h1>
       <p className="mt-2 text-sm text-muted-foreground">{c.updated}</p>
       {c.sections.map((s) => (
         <section key={s.heading} className="mt-8">

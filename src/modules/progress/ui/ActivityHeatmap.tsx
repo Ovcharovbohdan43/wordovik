@@ -79,25 +79,28 @@ export function ActivityHeatmap({ days, today }: { days: HeatmapDay[]; today: st
         ))}
         {t("more")}
       </div>
-      <table className="sr-only">
-        <caption>{t("tableCaption", { count: active.length })}</caption>
-        <thead>
-          <tr>
-            <th>{t("tableDay")}</th>
-            <th>{t("tableAnswers")}</th>
-            <th>{t("tableReviews")}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {active.map((d) => (
-            <tr key={d.day}>
-              <td>{format.dateTime(asDate(d.day), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</td>
-              <td>{d.answers}</td>
-              <td>{d.reviews}</td>
+      {/* The wrapper is hidden, not the table: a table never gets narrower than its text and would widen the page. */}
+      <div className="sr-only">
+        <table>
+          <caption>{t("tableCaption", { count: active.length })}</caption>
+          <thead>
+            <tr>
+              <th>{t("tableDay")}</th>
+              <th>{t("tableAnswers")}</th>
+              <th>{t("tableReviews")}</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {active.map((d) => (
+              <tr key={d.day}>
+                <td>{format.dateTime(asDate(d.day), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</td>
+                <td>{d.answers}</td>
+                <td>{d.reviews}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

@@ -61,7 +61,7 @@ export function ProgressView({ data }: { data: ProgressData }) {
         </Card>
       </StaggerItem>
 
-      <div className="grid gap-6 lg:grid-cols-5">
+      <div className="grid gap-6 lg:grid-cols-5 [&>*]:min-w-0">
         <StaggerItem className="lg:col-span-3">
           <Card className="h-full rounded-3xl">
             <CardHeader>

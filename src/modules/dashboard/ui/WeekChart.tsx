@@ -60,25 +60,27 @@ export function WeekChart({ week, today }: { week: DayActivity[]; today: string 
           </span>
         ))}
       </div>
-      <table className="sr-only">
-        <caption>{t("weekTitle")}</caption>
-        <thead>
-          <tr>
-            <th>{t("weekTableDay")}</th>
-            <th>{t("weekTableAnswers")}</th>
-            <th>{t("weekTableCorrect")}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {week.map((d) => (
-            <tr key={d.day}>
-              <td>{format.dateTime(asDate(d.day), { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" })}</td>
-              <td>{d.attempts}</td>
-              <td>{d.correct}</td>
+      <div className="sr-only">
+        <table>
+          <caption>{t("weekTitle")}</caption>
+          <thead>
+            <tr>
+              <th>{t("weekTableDay")}</th>
+              <th>{t("weekTableAnswers")}</th>
+              <th>{t("weekTableCorrect")}</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {week.map((d) => (
+              <tr key={d.day}>
+                <td>{format.dateTime(asDate(d.day), { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" })}</td>
+                <td>{d.attempts}</td>
+                <td>{d.correct}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

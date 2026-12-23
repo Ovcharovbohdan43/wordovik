@@ -7,7 +7,9 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
+import { LocaleSwitcher } from "./LocaleSwitcher";
 import { isActive, type NavItem } from "./nav-items";
+import { ThemeToggle } from "./ThemeToggle";
 
 export function MobileNav({ items }: { items: NavItem[] }) {
   const t = useTranslations("nav");
@@ -39,6 +41,10 @@ export function MobileNav({ items }: { items: NavItem[] }) {
             </Link>
           ))}
         </nav>
+        <div className="mt-auto flex items-center justify-between border-t p-4">
+          <LocaleSwitcher />
+          <ThemeToggle />
+        </div>
       </SheetContent>
     </Sheet>
   );

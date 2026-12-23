@@ -58,8 +58,11 @@ export function SiteHeader() {
 
         <div className="ml-auto flex items-center gap-1.5 max-[359px]:gap-1">
           {session && <TranslatorButton />}
-          <LocaleSwitcher />
-          {/* No room on the narrowest phones: they follow the system theme. */}
+          {/* With an account there are more buttons: on a phone the language is in the menu instead. */}
+          <div className={cn(session && "max-[479px]:hidden")}>
+            <LocaleSwitcher />
+          </div>
+          {/* No room on the narrowest phones: the theme is in the menu. */}
           <div className="max-[359px]:hidden">
             <ThemeToggle />
           </div>
