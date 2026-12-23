@@ -24,7 +24,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/75 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60">
-      <div className="mx-auto flex h-16 w-full max-w-6xl items-center gap-2 px-4 sm:px-6">
+      <div className="mx-auto flex h-16 w-full max-w-6xl items-center gap-2 px-4 max-[359px]:gap-1 sm:px-6">
         <MobileNav items={items} />
         <Link href={session ? "/dashboard" : "/"} className="flex items-center rounded-full md:mr-4">
           <span className="text-lg font-extrabold tracking-tight">Wordovik</span>
@@ -56,7 +56,7 @@ export function SiteHeader() {
           })}
         </nav>
 
-        <div className="ml-auto flex items-center gap-1.5">
+        <div className="ml-auto flex items-center gap-1.5 max-[359px]:gap-1">
           {session && <TranslatorButton />}
           <LocaleSwitcher />
           {/* No room on the narrowest phones: they follow the system theme. */}

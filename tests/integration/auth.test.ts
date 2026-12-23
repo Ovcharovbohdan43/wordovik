@@ -60,9 +60,25 @@ describe("auth", () => {
     const token = mail.sent[0]!.text.match(/reset-password\/([^?\s]+)/)![1]!;
 
     await auth.api.resetPassword({ body: { newPassword: "brand-new-password-2", token } });
+    // The owner learns about the change even if it was somebody else.
+    expect(mail.sent[1]).toMatchObject({ to: email, subject: "Пароль у Wordovik змінено" });
     await expect(auth.api.signInEmail({ body: { email, password: "long-password-1" } })).rejects.toThrow();
     await expect(auth.api.signInEmail({ body: { email, password: "brand-new-password-2" } })).resolves.toBeTruthy();
     await expect(auth.api.resetPassword({ body: { newPassword: "another-password-3", token } })).rejects.toThrow();
+  });
+
+  it("confirms an address by the link from a letter and then welcomes the learner, once", async () => {
+    const auth = await (globalThis as { __auth?: Promise<ReturnType<typeof createAuth>> }).__auth!;
+    const email = "new@example.com";
+    await auth.api.signUpEmail({ body: { email, password: "long-password-1", name: "Buy now at evil.example", uiLocale: "ru" } });
+    mail.sent.length = 0;
+    await auth.api.sendVerificationEmail({ body: { email, callbackURL: "/ru/dashboard" } });
+    expect(mail.sent[0]).toMatchObject({ to: email, subject: "Подтвердите email в Wordovik" });
+    // Anyone can type any name: it must not travel in our letters.
+    expect(JSON.stringify(mail.sent[0])).not.toContain("evil");
+    const token = new URL(mail.sent[0]!.text.match(/https?:\S+/)![0]).searchParams.get("token")!;
+    for (let i = 0; i < 2; i++) await auth.api.verifyEmail({ query: { token } });
+    expect(mail.sent.map((l) => l.subject)).toEqual(["Подтвердите email в Wordovik", "С чего начать в Wordovik"]);
   });
 
   it("answers the same for an unknown address and sends nothing", async () => {

@@ -5,13 +5,22 @@ import { headers } from "next/headers";
 import { getDb, type Db } from "@/lib/db";
 import { schema } from "@/lib/db/schema";
 import { authSecret, env } from "@/lib/env";
-import { canSendEmail, sendEmail } from "@/lib/email";
-import { resetPasswordLetter, verifyEmailLetter } from "@/lib/email/letters";
+import { canSendEmail, sendEmail, type Letter } from "@/lib/email";
+import { passwordChangedLetter, resetPasswordLetter, verifyEmailLetter, welcomeLetter } from "@/lib/email/letters";
 import { isLocale, type Locale, DEFAULT_LOCALE } from "@/i18n/locales";
 
 function localeOf(user: object): Locale {
   const value = (user as { uiLocale?: unknown }).uiLocale;
   return isLocale(value) ? value : DEFAULT_LOCALE;
+}
+
+/** For letters about something already done: if one is not sent, the action itself must still succeed. */
+async function notify(to: string, letter: Letter) {
+  try {
+    await sendEmail({ to, ...letter });
+  } catch (err) {
+    console.error("A letter was not sent:", err);
+  }
 }
 
 export function createAuth(db: Db) {
@@ -27,12 +36,14 @@ export function createAuth(db: Db) {
       // Whoever knew the old password loses access.
       revokeSessionsOnPasswordReset: true,
       sendResetPassword: async ({ user, url }) => sendEmail({ to: user.email, ...resetPasswordLetter(localeOf(user), url) }),
+      onPasswordReset: async ({ user }) => notify(user.email, passwordChangedLetter(localeOf(user))),
     },
     emailVerification: {
       // Confirmation is optional: learning works without it.
       sendOnSignUp: canSendEmail(),
       autoSignInAfterVerification: true,
       sendVerificationEmail: async ({ user, url }) => sendEmail({ to: user.email, ...verifyEmailLetter(localeOf(user), url) }),
+      afterEmailVerification: async (user) => notify(user.email, welcomeLetter(localeOf(user))),
     },
     user: {
       additionalFields: {

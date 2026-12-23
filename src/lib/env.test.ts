@@ -12,6 +12,7 @@ describe("parseEnv", () => {
     APP_ENV: "production",
     BETTER_AUTH_SECRET: "x".repeat(32),
     DATABASE_URL: "postgres://u:p@host/db",
+    BETTER_AUTH_URL: "https://example.com",
   };
 
   it("does not apply production checks to a local production build", () => {
@@ -26,6 +27,16 @@ describe("parseEnv", () => {
     expect(() => parseEnv({ ...prod, AI_CHECKER: "fake" })).toThrow(/fake/);
     expect(() => parseEnv({ ...prod, BETTER_AUTH_SECRET: undefined })).toThrow(/SECRET/);
     expect(() => parseEnv({ ...prod, DATABASE_URL: "pglite://memory" })).toThrow(/Postgres/);
+  });
+
+  it("refuses a local site address: links in letters and sign-in would not work", () => {
+    expect(() => parseEnv({ ...prod, BETTER_AUTH_URL: undefined })).toThrow(/BETTER_AUTH_URL/);
+  });
+
+  it("checks a production deploy on Vercel even without APP_ENV, but not a preview", () => {
+    expect(() => parseEnv({ VERCEL_ENV: "production" })).toThrow(/SECRET/);
+    expect(parseEnv({ ...prod, APP_ENV: undefined, VERCEL_ENV: "production" }).APP_ENV).toBe("production");
+    expect(() => parseEnv({ VERCEL_ENV: "preview" })).not.toThrow();
   });
 });
 

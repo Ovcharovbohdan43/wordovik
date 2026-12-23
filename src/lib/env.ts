@@ -49,7 +49,9 @@ const EnvSchema = z.object({
 export type Env = z.infer<typeof EnvSchema>;
 
 export function parseEnv(source: Record<string, string | undefined>): Env {
-  const env = EnvSchema.parse(source);
+  // A production deploy on Vercel is checked strictly even if APP_ENV was forgotten: a build that fails with a
+  // clear reason is better than a site where nobody can sign in.
+  const env = EnvSchema.parse({ ...source, APP_ENV: source.APP_ENV || (source.VERCEL_ENV === "production" ? "production" : undefined) });
   if (env.EMAIL_PROVIDER === "resend" && (!env.RESEND_API_KEY || !env.EMAIL_FROM)) {
     throw new Error("EMAIL_PROVIDER=resend needs RESEND_API_KEY and EMAIL_FROM");
   }
@@ -59,6 +61,7 @@ export function parseEnv(source: Record<string, string | undefined>): Env {
     if (env.TRANSLATOR_PROVIDER === "fake") throw new Error("TRANSLATOR_PROVIDER=fake is not allowed in production");
     if (!env.BETTER_AUTH_SECRET) throw new Error("BETTER_AUTH_SECRET is required in production");
     if (env.DATABASE_URL.startsWith("pglite://")) throw new Error("Use a real Postgres DATABASE_URL in production");
+    if (/\/\/(?:localhost|127\.0\.0\.1)\b/.test(env.BETTER_AUTH_URL)) throw new Error("BETTER_AUTH_URL must be the public address of the site in production");
   }
   return env;
 }
