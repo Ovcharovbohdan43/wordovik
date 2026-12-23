@@ -51,7 +51,13 @@ export type Env = z.infer<typeof EnvSchema>;
 export function parseEnv(source: Record<string, string | undefined>): Env {
   // A production deploy on Vercel is checked strictly even if APP_ENV was forgotten: a build that fails with a
   // clear reason is better than a site where nobody can sign in.
-  const env = EnvSchema.parse({ ...source, APP_ENV: source.APP_ENV || (source.VERCEL_ENV === "production" ? "production" : undefined) });
+  const env = EnvSchema.parse({
+    ...source,
+    APP_ENV: source.APP_ENV || (source.VERCEL_ENV === "production" ? "production" : undefined),
+    // Vercel names the variables of a connected Upstash database its own way.
+    UPSTASH_REDIS_REST_URL: source.UPSTASH_REDIS_REST_URL || source.KV_REST_API_URL,
+    UPSTASH_REDIS_REST_TOKEN: source.UPSTASH_REDIS_REST_TOKEN || source.KV_REST_API_TOKEN,
+  });
   if (env.EMAIL_PROVIDER === "resend" && (!env.RESEND_API_KEY || !env.EMAIL_FROM)) {
     throw new Error("EMAIL_PROVIDER=resend needs RESEND_API_KEY and EMAIL_FROM");
   }

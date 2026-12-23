@@ -33,6 +33,12 @@ describe("parseEnv", () => {
     expect(() => parseEnv({ ...prod, BETTER_AUTH_URL: undefined })).toThrow(/BETTER_AUTH_URL/);
   });
 
+  it("takes Redis from the variables Vercel creates, unless ours are set", () => {
+    const kv = { KV_REST_API_URL: "https://kv.example.com", KV_REST_API_TOKEN: "kv" };
+    expect(parseEnv(kv)).toMatchObject({ UPSTASH_REDIS_REST_URL: "https://kv.example.com", UPSTASH_REDIS_REST_TOKEN: "kv" });
+    expect(parseEnv({ ...kv, UPSTASH_REDIS_REST_URL: "https://own.example.com" }).UPSTASH_REDIS_REST_URL).toBe("https://own.example.com");
+  });
+
   it("checks a production deploy on Vercel even without APP_ENV, but not a preview", () => {
     expect(() => parseEnv({ VERCEL_ENV: "production" })).toThrow(/SECRET/);
     expect(parseEnv({ ...prod, APP_ENV: undefined, VERCEL_ENV: "production" }).APP_ENV).toBe("production");
