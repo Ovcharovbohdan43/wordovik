@@ -38,7 +38,7 @@ export function TenseMap({ tenses }: { tenses: TenseCell[] }) {
 
   return (
     <div className="-m-1.5 overflow-x-auto p-1.5">
-      <table className="w-full table-fixed border-separate border-spacing-1.5 max-sm:grid max-sm:grid-flow-col min-[360px]:max-sm:grid-cols-[4.75rem_repeat(3,minmax(0,1fr))] max-sm:grid-rows-[auto_repeat(4,auto)] max-sm:gap-1.5 max-[359px]:grid-cols-[3.75rem_repeat(3,minmax(0,1fr))] sm:min-w-[34rem]">
+      <table className="w-full table-fixed border-separate border-spacing-1.5 max-sm:grid max-sm:grid-flow-col min-[360px]:max-sm:grid-cols-[4.75rem_repeat(3,minmax(0,1fr))] max-sm:grid-rows-[auto_repeat(4,auto)] min-[360px]:max-sm:gap-1.5 max-[359px]:gap-1 max-[359px]:grid-cols-[3.6rem_repeat(3,minmax(0,1fr))] sm:min-w-[34rem]">
         <thead className="max-sm:contents">
           <tr className="max-sm:contents">
             <th className="w-24 max-sm:w-auto" />
@@ -52,7 +52,7 @@ export function TenseMap({ tenses }: { tenses: TenseCell[] }) {
         <tbody className="max-sm:contents">
           {GROUPS.map((g) => (
             <tr key={g} className="max-sm:contents">
-              <th scope="row" className="pr-2 text-left text-sm font-semibold max-sm:pr-0 min-[360px]:max-sm:text-xs max-[359px]:text-[10px]">
+              <th scope="row" className="pr-2 text-left text-sm font-semibold max-sm:pr-0 min-[360px]:max-sm:text-xs max-[359px]:text-[10px] max-[359px]:tracking-tighter">
                 {tGroups(g)}
               </th>
               {ASPECTS.map((a) => {
