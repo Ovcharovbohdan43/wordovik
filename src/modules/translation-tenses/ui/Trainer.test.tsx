@@ -101,7 +101,7 @@ it("lets the learner correct a mistake before moving on", async () => {
   expect(screen.queryByTestId("right-answer")).not.toBeInTheDocument();
   expect(screen.getByTestId("feedback")).not.toHaveTextContent("came");
   expect(screen.getByText("come", { selector: "mark" })).toBeInTheDocument();
-  expect(field).toHaveFocus();
+  await waitFor(() => expect(field).toHaveFocus());
   expect(screen.getByRole("button", { name: ru.train.fix.check })).toBeDisabled();
 
   fireEvent.change(field, { target: { value: "I comed" } });
@@ -112,7 +112,7 @@ it("lets the learner correct a mistake before moving on", async () => {
   fireEvent.change(field, { target: { value: "I arrived" } });
   fireEvent.keyDown(field, { key: "Enter" });
   expect(await screen.findByTestId("fixed")).toHaveTextContent("I arrived");
-  expect(screen.getByRole("button", { name: ru.train.next })).toHaveFocus();
+  await waitFor(() => expect(screen.getByRole("button", { name: ru.train.next })).toHaveFocus());
   expect(screen.getByRole("list", { name: ru.train.sessionHistory })).toHaveTextContent(ru.train.fixedAnswer);
   expect(api.submitAttempt).toHaveBeenCalledTimes(1);
 });
@@ -128,7 +128,7 @@ it("puts the shown answer in place of the learner's own, with the missing words 
   expect(shown).toHaveTextContent("I came");
   expect([...shown.querySelectorAll("mark")].map((m) => m.textContent)).toEqual([expect.stringMatching(/^came/)]);
   expect(screen.queryByLabelText(ru.train.fix.label)).not.toBeInTheDocument();
-  expect(screen.getByRole("button", { name: ru.train.next })).toHaveFocus();
+  await waitFor(() => expect(screen.getByRole("button", { name: ru.train.next })).toHaveFocus());
   // It was shown, not corrected.
   expect(screen.getByRole("list", { name: ru.train.sessionHistory })).not.toHaveTextContent(ru.train.fixedAnswer);
 });
@@ -193,7 +193,7 @@ it("opens hints step by step, reports only the telling ones, and resets them for
   fireEvent.click(screen.getByRole("button", { name: ru.train.hints.first }));
   expect(screen.getByTestId("marker")).toHaveTextContent("пришёл");
   expect(screen.queryByTestId("tense-hint")).not.toBeInTheDocument();
-  expect(screen.getByLabelText("Ваш перевод")).toHaveFocus();
+  await waitFor(() => expect(screen.getByLabelText("Ваш перевод")).toHaveFocus());
   fireEvent.click(screen.getByRole("button", { name: ru.train.hints.more }));
   expect(screen.getByTestId("tense-hint")).toHaveTextContent("Past Simple");
   fireEvent.click(screen.getByRole("button", { name: ru.train.hints.more }));
@@ -246,7 +246,7 @@ it("keeps the text and the focus when a check fails", async () => {
   fireEvent.click(screen.getByRole("button", { name: "Проверить" }));
   await screen.findByRole("alert");
   expect(input).toHaveValue("I came");
-  expect(input).toHaveFocus();
+  await waitFor(() => expect(input).toHaveFocus());
 });
 
 describe("coming back", () => {
@@ -321,5 +321,5 @@ it("mixed mode asks for the tense first and explains a wrong guess", async () =>
   fireEvent.click(wrong);
   expect(screen.getByTestId("tense-verdict")).toHaveTextContent(`Здесь нужно Past Simple, а не ${wrong.textContent}.`);
   expect(screen.getByTestId("tense-verdict")).toHaveTextContent("Время угадано: 0 из 1");
-  expect(screen.getByRole("textbox")).toHaveFocus();
+  await waitFor(() => expect(screen.getByRole("textbox")).toHaveFocus());
 });
