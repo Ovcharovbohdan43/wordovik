@@ -1,0 +1,308 @@
+/* Motion of the landing page. Transform and opacity move, so the browser animates without repainting;
+   the exceptions are short: the mask of a heading, the pencil line and the edges of the ink band.
+   [data-reveal] blocks get data-state="wait" and then "in" from Reveal.tsx. --i is the place in a row. */
+
+/* The colour runs to the edges of the window without making the page wider. */
+.ink-bleed {
+  box-shadow: 0 0 0 100vmax var(--ink);
+  clip-path: inset(0 -100vmax);
+}
+.stage {
+  background-image: radial-gradient(circle at 62% 22%, var(--ink-raised), transparent 62%);
+}
+
+/* Aurora: three soft lights. The softness is in the gradients themselves, not in a blur filter, so a frame costs
+   only a move of ready layers. Out of sight content-visibility stops the motion completely.
+   The colours stay close to the background: the text above keeps AA contrast wherever the lights go. */
+.aurora {
+  content-visibility: auto;
+  --light-a: oklch(0.83 0.085 32);
+  --light-b: oklch(0.9 0.07 82);
+  --light-c: oklch(0.82 0.05 255);
+}
+.dark .aurora {
+  --light-a: oklch(0.29 0.07 350);
+  --light-b: oklch(0.31 0.085 272);
+  --light-c: oklch(0.28 0.06 250);
+}
+.dark .aurora-ink {
+  --light-a: oklch(0.31 0.085 335);
+  --light-b: oklch(0.325 0.11 274);
+  --light-c: oklch(0.315 0.075 250);
+}
+.aurora-page {
+  mask-image: linear-gradient(#000 45%, transparent);
+}
+/* On a phone the lights overlap right under the text. */
+@media (max-width: 47.99rem) {
+  .aurora-ink {
+    opacity: 0.6;
+  }
+}
+/* On wide windows the ink band is wider than its light: the light fades out before its own edge. */
+@media (min-width: 72rem) {
+  .ink-bleed > .aurora {
+    mask-image: linear-gradient(90deg, transparent, rgb(0 0 0 / 0.5) 16%, #000 34% 66%, rgb(0 0 0 / 0.5) 84%, transparent);
+  }
+}
+.aurora > span {
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  /* Extra stops make the edge fall off smoothly, without a visible ring. */
+  background: radial-gradient(
+    closest-side,
+    var(--light),
+    color-mix(in oklab, var(--light) 74%, transparent) 30%,
+    color-mix(in oklab, var(--light) 34%, transparent) 60%,
+    color-mix(in oklab, var(--light) 9%, transparent) 84%,
+    transparent
+  );
+}
+.aurora > .aurora-a {
+  --light: var(--light-a);
+  width: max(68%, 38rem);
+  right: -12%;
+  top: -14%;
+}
+.aurora > .aurora-b {
+  --light: var(--light-b);
+  width: max(60%, 34rem);
+  left: -16%;
+  top: -22%;
+}
+.aurora > .aurora-c {
+  --light: var(--light-c);
+  width: max(54%, 32rem);
+  left: 22%;
+  top: 34%;
+}
+/* Fine grain hides the bands that dark, slow gradients show on 8-bit screens. */
+.aurora::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (forced-colors: active) {
+  .aurora {
+    display: none;
+  }
+}
+
+.stair {
+  height: calc(2.75rem + var(--i) * 0.9rem);
+}
+@media (min-width: 40rem) {
+  .stair {
+    height: calc(3.75rem + var(--i) * 1.9rem);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --spring: linear(0, 0.009, 0.035 2.1%, 0.141 4.4%, 0.723 12.9%, 0.938 16.7%, 1.017 19.4%, 1.067, 1.099 24.5%, 1.108 26%, 1.1 30.1%, 1.049 38.4%, 1.011 45.8%, 0.995 53%, 0.991 60%, 1);
+    --glide: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Different lengths: the picture never repeats in a noticeable way. */
+  .aurora-a {
+    animation: drift-a 19s ease-in-out infinite alternate;
+  }
+  .aurora-b {
+    animation: drift-b 23s ease-in-out infinite alternate;
+  }
+  .aurora-c {
+    animation: drift-c 29s ease-in-out infinite alternate;
+  }
+
+  /* First screen */
+  .rise-word {
+    display: inline-block;
+    animation: rise 0.7s var(--glide) calc(var(--i) * 45ms) backwards;
+  }
+  .rise {
+    animation: rise 0.7s var(--glide) calc(250ms + var(--i, 0) * 90ms) backwards;
+  }
+  .fox-drop {
+    animation: drop 1.1s var(--spring) backwards;
+  }
+  .fox-shade {
+    animation: shade 0.5s ease-out 0.12s backwards;
+  }
+  .fox-sway {
+    transform-origin: 50% 72%;
+    animation: sway 5s ease-in-out 1.2s infinite alternate;
+  }
+  .fox-leg-l {
+    transform-origin: 30.9% 75.8%;
+    animation: swing 1.7s ease-in-out 1s infinite alternate;
+  }
+  .fox-leg-r {
+    transform-origin: 52.4% 79.8%;
+    animation: swing 1.7s ease-in-out 1.75s infinite alternate;
+  }
+  /* The fox is glad about a right answer and shakes its head at a wrong one. */
+  .hero-card:has([data-verdict="right"]) .fox-mood {
+    animation: hop 0.9s var(--glide);
+  }
+  .hero-card:has([data-verdict="wrong"]) .fox-mood {
+    transform-origin: 50% 72%;
+    animation: nope 0.6s ease-in-out;
+  }
+  .answer-in {
+    animation: answer 0.55s var(--spring);
+  }
+  .shake {
+    animation: shake 0.4s ease-in-out;
+  }
+
+  /* Blocks on scroll */
+  [data-reveal][data-state="wait"] {
+    opacity: 0;
+  }
+  [data-reveal="up"][data-state="in"] {
+    animation: rise-far 0.8s var(--glide) calc(var(--i, 0) * 90ms) backwards;
+  }
+  [data-reveal="title"][data-state="in"] {
+    animation: title 0.9s var(--glide) backwards;
+  }
+  /* A stair grows out of the ground, then its fox lands on it. */
+  [data-reveal="stair"][data-state="in"] .stair {
+    animation: from-ground 0.7s var(--glide) calc(var(--i) * 90ms) backwards;
+  }
+  [data-reveal="stair"][data-state="in"] .stair-fox {
+    animation: land 0.9s var(--spring) calc(280ms + var(--i) * 90ms) backwards;
+  }
+  /* The line runs through the steps and every fox jumps onto its part. */
+  [data-reveal="step"][data-state="in"] .step-line {
+    transform-origin: left;
+    animation: grow 0.35s linear calc(var(--i) * 350ms) backwards;
+  }
+  [data-reveal="step"][data-state="in"] .step-fox {
+    animation: land 0.9s var(--spring) calc(150ms + var(--i) * 350ms) backwards;
+  }
+  [data-reveal="step"][data-state="in"] .step-text {
+    animation: rise 0.7s var(--glide) calc(250ms + var(--i) * 350ms) backwards;
+  }
+  [data-state="in"] .badge-in {
+    animation: badge 1s var(--spring) 0.2s backwards;
+  }
+  [data-state="in"] .word-row {
+    animation: rise 0.6s var(--glide) calc(250ms + var(--i) * 110ms) backwards;
+  }
+  [data-state="in"] .grow-up {
+    transform-origin: bottom;
+    animation: grow-up 0.8s var(--glide) calc(250ms + var(--i) * 60ms) backwards;
+  }
+  [data-reveal="right"][data-state="in"] {
+    animation: from-right 0.9s var(--glide) backwards;
+  }
+  [data-state="in"] .grow-bar {
+    transform-origin: left;
+    animation: grow 1.1s var(--glide) calc(300ms + var(--i, 0) * 120ms) backwards;
+  }
+  [data-state="in"] .slide-shot {
+    animation: slide-shot 1s var(--glide) 0.15s backwards;
+  }
+  /* A mistake is crossed out, then the right words appear, then the reason. */
+  [data-state="in"] .strike::after {
+    transform-origin: left;
+    animation: grow 0.45s ease-out 0.7s backwards;
+  }
+  [data-state="in"] .fixed-words {
+    animation: rise 0.6s var(--glide) 1.2s backwards;
+  }
+  [data-state="in"] .pencil {
+    animation: pencil 0.6s ease-in-out 1.6s backwards;
+  }
+  [data-state="in"] .reason {
+    animation: rise 0.6s var(--glide) 1.9s backwards;
+  }
+
+  .run {
+    animation: run 0.55s ease-in-out infinite alternate;
+  }
+  .run-shadow {
+    animation: run-shadow 0.55s ease-in-out infinite alternate;
+  }
+  .nod {
+    transform-origin: 50% 100%;
+    animation: nod 1s ease-in-out infinite alternate;
+  }
+  .sound-bar {
+    animation: sound 0.8s ease-in-out calc(var(--i) * -170ms) infinite alternate;
+  }
+
+  /* The ink band opens from a card to the whole width while it comes into view. */
+  @supports (animation-timeline: view()) {
+    .ink-bleed {
+      animation: open-band linear both;
+      animation-timeline: view();
+      animation-range: entry 10% entry 90%;
+    }
+  }
+
+  @media (hover: hover) {
+    .slide-shot {
+      transition: translate 0.5s var(--glide);
+    }
+    .panel:hover .slide-shot {
+      translate: 0 -8px;
+    }
+  }
+
+  /* Answers open smoothly where the browser can do it. */
+  .faq {
+    interpolate-size: allow-keywords;
+  }
+  .faq::details-content {
+    height: 0;
+    overflow: clip;
+    transition: height 0.35s var(--glide), content-visibility 0.35s allow-discrete;
+  }
+  .faq[open]::details-content {
+    height: auto;
+  }
+}
+
+.strike {
+  position: relative;
+}
+.strike::after {
+  content: "";
+  position: absolute;
+  inset-inline: -2px;
+  top: 55%;
+  height: max(2px, 0.08em);
+  background: currentColor;
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+@keyframes rise-far { from { opacity: 0; transform: translateY(44px); } }
+@keyframes from-right { from { opacity: 0; transform: translateX(70px); } }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes slide-shot { from { transform: translateY(35%); } }
+@keyframes drop { from { transform: translateY(-46px); } }
+@keyframes shade { from { opacity: 0; } }
+@keyframes sway { from { transform: rotate(-0.7deg); } to { transform: rotate(0.9deg); } }
+@keyframes swing { from { transform: rotate(-4deg); } to { transform: rotate(5deg); } }
+@keyframes hop { 0%, 100% { transform: none; } 30% { transform: translateY(-26px) rotate(2deg); } 60% { transform: translateY(0); } 78% { transform: translateY(-8px); } }
+@keyframes nope { 0%, 100% { transform: none; } 25%, 75% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+@keyframes answer { from { opacity: 0; transform: translateY(22px) scale(0.8); } }
+@keyframes shake { 0%, 100% { transform: none; } 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
+@keyframes run { from { transform: translateY(3px) rotate(-1.5deg); } to { transform: translateY(-9px) rotate(1.5deg); } }
+@keyframes nod { from { transform: rotate(-1.4deg); } to { transform: rotate(1.6deg); } }
+@keyframes sound { from { transform: scaleY(0.25); } to { transform: scaleY(1); } }
+@keyframes title { from { opacity: 0; transform: translateY(0.6em); clip-path: inset(0 0 100% 0); } to { clip-path: inset(-10% -5% -20% -5%); } }
+@keyframes from-ground { from { transform: translateY(100%); } }
+@keyframes land { from { opacity: 0; transform: translateY(-56px); } 35% { opacity: 1; } }
+@keyframes badge { from { opacity: 0; transform: scale(0.6) rotate(-12deg); } }
+@keyframes grow-up { from { transform: scaleY(0); } }
+@keyframes pencil { from { clip-path: inset(-100% 100% -100% -5%); } to { clip-path: inset(-100% -5%); } }
+@keyframes run-shadow { from { transform: scaleX(1); opacity: 1; } to { transform: scaleX(0.8); opacity: 0.55; } }
+@keyframes open-band { from { clip-path: inset(0 -0.75rem round 2rem); } to { clip-path: inset(0 -50vw round 0rem); } }
+@keyframes drift-a { from { transform: translate(6%, -6%) scale(1); } to { transform: translate(-34%, 22%) scale(1.18); } }
+@keyframes drift-b { from { transform: translate(-6%, 4%) scale(1.1); } to { transform: translate(38%, 26%) scale(0.92); } }
+@keyframes drift-c { from { transform: translate(-30%, 10%) scale(0.95); } to { transform: translate(36%, -26%) scale(1.2); } }

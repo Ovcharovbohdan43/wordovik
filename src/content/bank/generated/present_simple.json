@@ -324,5 +324,1283 @@
       "My brother takes the bus to work every day.",
       "Every day my brother goes to work by bus."
     ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Моя мама готовит ужин каждый вечер.",
+    "uk": "Моя мама готує вечерю щовечора.",
+    "accepted": [
+      "My mom cooks dinner every evening.",
+      "My mum cooks dinner every evening.",
+      "My mother cooks dinner every evening.",
+      "My mom makes dinner every evening."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Мы покупаем хлеб каждое утро.",
+    "uk": "Ми купуємо хліб щоранку.",
+    "accepted": [
+      "We buy bread every morning.",
+      "Every morning we buy bread."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Папа всегда чинит наши стулья.",
+    "uk": "Тато завжди лагодить наші стільці.",
+    "accepted": [
+      "Dad always fixes our chairs.",
+      "Dad always repairs our chairs.",
+      "My dad always fixes our chairs."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Я не люблю рыбу.",
+    "uk": "Я не люблю рибу.",
+    "accepted": [
+      "I don't like fish."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Сколько стоят эти яблоки?",
+    "uk": "Скільки коштують ці яблука?",
+    "accepted": [
+      "How much do these apples cost?",
+      "How much are these apples?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Мои друзья часто приходят к нам в гости.",
+    "uk": "Мої друзі часто приходять до нас у гості.",
+    "accepted": [
+      "My friends often visit us.",
+      "My friends often come to visit us.",
+      "My friends often come to see us."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Олег не пьёт молоко.",
+    "uk": "Олег не п'є молока.",
+    "accepted": [
+      "Oleg doesn't drink milk."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Наша бабушка печёт пирог каждое воскресенье.",
+    "uk": "Наша бабуся пече пиріг щонеділі.",
+    "accepted": [
+      "Our grandma bakes a pie every Sunday.",
+      "Our grandmother bakes a pie every Sunday.",
+      "Our granny bakes a pie every Sunday."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Я плачу за квартиру каждый месяц.",
+    "uk": "Я плачу за квартиру щомісяця.",
+    "accepted": [
+      "I pay for the apartment every month.",
+      "I pay for the flat every month.",
+      "I pay the rent every month."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Мы не ходим в магазин по воскресеньям.",
+    "uk": "Ми не ходимо до магазину в неділю.",
+    "accepted": [
+      "We don't go to the shop on Sundays.",
+      "We don't go to the store on Sundays.",
+      "We don't go shopping on Sundays."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Когда ваша семья ужинает?",
+    "uk": "Коли ваша родина вечеряє?",
+    "accepted": [
+      "When does your family have dinner?",
+      "When does your family eat dinner?",
+      "What time does your family have dinner?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Дети часто едят пиццу на вечеринках.",
+    "uk": "Діти часто їдять піцу на вечірках.",
+    "accepted": [
+      "Children often eat pizza at parties.",
+      "Kids often eat pizza at parties.",
+      "The children often eat pizza at parties."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Мой муж моет посуду после ужина.",
+    "uk": "Мій чоловік миє посуд після вечері.",
+    "accepted": [
+      "My husband washes the dishes after dinner.",
+      "My husband does the dishes after dinner.",
+      "My husband does the washing up after dinner."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Ирина не тратит много денег.",
+    "uk": "Ірина не витрачає багато грошей.",
+    "accepted": [
+      "Irina doesn't spend much money.",
+      "Irina doesn't spend a lot of money."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Моя собака каждую ночь спит на диване.",
+    "uk": "Мій пес щоночі спить на дивані.",
+    "accepted": [
+      "My dog sleeps on the sofa every night.",
+      "My dog sleeps on the couch every night.",
+      "Every night my dog sleeps on the sofa."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Летом здесь часто жарко.",
+    "uk": "Улітку тут часто спекотно.",
+    "accepted": [
+      "It is often hot here in summer.",
+      "It's often hot here in summer.",
+      "In summer it is often hot here.",
+      "It's often hot here in the summer."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Олег плавает в бассейне по средам.",
+    "uk": "Олег плаває в басейні щосереди.",
+    "accepted": [
+      "Oleg swims in the pool on Wednesdays.",
+      "Oleh swims in the pool on Wednesdays.",
+      "Oleg swims in the pool every Wednesday.",
+      "Oleh swims in the pool every Wednesday."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Твоя кошка ест рыбу?",
+    "uk": "Твоя кішка їсть рибу?",
+    "accepted": [
+      "Does your cat eat fish?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Я не люблю дождь.",
+    "uk": "Я не люблю дощ.",
+    "accepted": [
+      "I don't like rain.",
+      "I don't like the rain."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Врач работает с восьми до четырёх.",
+    "uk": "Лікар працює з восьмої до четвертої.",
+    "accepted": [
+      "The doctor works from eight to four.",
+      "The doctor works from 8 to 4.",
+      "The doctor works from eight till four.",
+      "The doctor works from eight until four."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Во сколько начинаются уроки?",
+    "uk": "О котрій починаються уроки?",
+    "accepted": [
+      "What time do lessons start?",
+      "When do lessons start?",
+      "What time do the lessons start?",
+      "What time do lessons begin?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Мой брат не делает зарядку по утрам.",
+    "uk": "Мій брат не робить зарядку вранці.",
+    "accepted": [
+      "My brother doesn't do exercises in the morning.",
+      "My brother doesn't exercise in the morning.",
+      "My brother doesn't do morning exercises."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Осенью птицы улетают на юг.",
+    "uk": "Восени птахи відлітають на південь.",
+    "accepted": [
+      "Birds fly south in autumn.",
+      "In autumn birds fly south.",
+      "Birds fly south in the fall.",
+      "Birds fly to the south in autumn."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Мы пишем тест каждую пятницу.",
+    "uk": "Ми пишемо тест щоп'ятниці.",
+    "accepted": [
+      "We write a test every Friday.",
+      "We take a test every Friday.",
+      "We have a test every Friday.",
+      "Every Friday we write a test."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Ты ходишь в спортзал каждый день?",
+    "uk": "Ти ходиш до спортзалу щодня?",
+    "accepted": [
+      "Do you go to the gym every day?",
+      "Do you go to the gym daily?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Моя бабушка редко болеет.",
+    "uk": "Моя бабуся рідко хворіє.",
+    "accepted": [
+      "My grandmother rarely gets sick.",
+      "My grandma rarely gets sick.",
+      "My grandmother is rarely ill.",
+      "My grandmother seldom gets ill."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Наш кот не любит воду.",
+    "uk": "Наш кіт не любить воду.",
+    "accepted": [
+      "Our cat doesn't like water.",
+      "Our cat doesn't like the water."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Солнце встаёт на востоке.",
+    "uk": "Сонце сходить на сході.",
+    "accepted": [
+      "The sun rises in the east.",
+      "The sun comes up in the east."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Ирина часто ходит к врачу?",
+    "uk": "Ірина часто ходить до лікаря?",
+    "accepted": [
+      "Does Irina often go to the doctor?",
+      "Does Iryna often go to the doctor?",
+      "Does Irina go to the doctor often?",
+      "Does Iryna go to the doctor often?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мой брат учится на втором курсе университета.",
+    "uk": "Мій брат навчається на другому курсі університету.",
+    "accepted": [
+      "My brother is in his second year at university.",
+      "My brother is a second-year university student.",
+      "My brother is in his second year of university."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Лекции по истории начинаются в половине девятого.",
+    "uk": "Лекції з історії починаються о пів на дев'яту.",
+    "accepted": [
+      "History lectures start at half past eight.",
+      "The history lectures begin at half past eight.",
+      "History lectures start at 8:30."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Ольга каждый день проверяет почту на работе.",
+    "uk": "Ольга щодня перевіряє пошту на роботі.",
+    "accepted": [
+      "Olga checks her email at work every day.",
+      "Every day Olga checks her email at work.",
+      "Olga checks her mail at work every day.",
+      "Olha checks her email at work every day."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Как часто ты заряжаешь телефон?",
+    "uk": "Як часто ти заряджаєш телефон?",
+    "accepted": [
+      "How often do you charge your phone?",
+      "How often do you charge your mobile phone?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Игорь каждое утро ищет работу в интернете.",
+    "uk": "Ігор щоранку шукає роботу в інтернеті.",
+    "accepted": [
+      "Igor looks for a job online every morning.",
+      "Every morning Igor looks for a job on the internet.",
+      "Igor searches for a job online every morning.",
+      "Ihor looks for a job online every morning."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мой начальник не отвечает на письма по вечерам.",
+    "uk": "Мій начальник не відповідає на листи ввечері.",
+    "accepted": [
+      "My boss doesn't answer emails in the evening.",
+      "My boss does not reply to emails in the evenings.",
+      "My boss doesn't reply to emails in the evening.",
+      "My manager doesn't answer emails in the evening."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Клиенты обычно платят картой.",
+    "uk": "Клієнти зазвичай платять карткою.",
+    "accepted": [
+      "Customers usually pay by card.",
+      "The customers usually pay by card.",
+      "Clients usually pay by card."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Твоя сестра работает в банке?",
+    "uk": "Твоя сестра працює в банку?",
+    "accepted": [
+      "Does your sister work at a bank?",
+      "Does your sister work in a bank?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Студенты сдают экзамены в январе и июне.",
+    "uk": "Студенти складають іспити в січні та червні.",
+    "accepted": [
+      "Students take exams in January and June.",
+      "The students take their exams in January and June.",
+      "Students sit their exams in January and June."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Наша компания продаёт компьютеры и ноутбуки.",
+    "uk": "Наша компанія продає комп'ютери та ноутбуки.",
+    "accepted": [
+      "Our company sells computers and laptops.",
+      "Our firm sells computers and laptops."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мы не знаем пароль от этого компьютера.",
+    "uk": "Ми не знаємо пароля до цього комп'ютера.",
+    "accepted": [
+      "We don't know the password for this computer.",
+      "We do not know the password to this computer.",
+      "We don't know this computer's password."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Марина всегда приходит в офис раньше всех.",
+    "uk": "Марина завжди приходить в офіс раніше за всіх.",
+    "accepted": [
+      "Marina always comes to the office before everyone else.",
+      "Marina always arrives at the office before everyone else.",
+      "Marina always gets to the office earlier than everyone else."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Перед собеседованием Николай всегда читает о компании.",
+    "uk": "Перед співбесідою Микола завжди читає про компанію.",
+    "accepted": [
+      "Nikolai always reads about the company before an interview.",
+      "Before a job interview, Nikolai always reads about the company.",
+      "Mykola always reads about the company before an interview."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Я проверяю почту каждое утро.",
+    "uk": "Я щоранку перевіряю пошту.",
+    "accepted": [
+      "I check my email every morning.",
+      "Every morning I check my email.",
+      "I check my e-mail every morning."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мой брат выкладывает фото в Инстаграм каждые выходные.",
+    "uk": "Мій брат викладає фото в Інстаграмі кожні вихідні.",
+    "accepted": [
+      "My brother posts photos on Instagram every weekend.",
+      "My brother posts pictures on Instagram every weekend.",
+      "Every weekend my brother posts photos on Instagram."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Автобус номер пять ходит каждые десять минут.",
+    "uk": "Автобус номер п'ять ходить кожні десять хвилин.",
+    "accepted": [
+      "The number five bus runs every ten minutes.",
+      "Bus number five runs every ten minutes.",
+      "The number 5 bus comes every ten minutes."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мы обычно ездим на работу на метро.",
+    "uk": "Ми зазвичай їздимо на роботу метро.",
+    "accepted": [
+      "We usually go to work by metro.",
+      "We usually take the subway to work.",
+      "We usually go to work by underground.",
+      "We usually take the metro to work."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Моя мама не водит машину.",
+    "uk": "Моя мама не водить машину.",
+    "accepted": [
+      "My mum doesn't drive.",
+      "My mother doesn't drive a car.",
+      "My mom does not drive.",
+      "My mum doesn't drive a car."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Ты всегда пристёгиваешь ремень безопасности?",
+    "uk": "Ти завжди пристібаєш пасок безпеки?",
+    "accepted": [
+      "Do you always fasten your seat belt?",
+      "Do you always wear a seatbelt?",
+      "Do you always put on your seatbelt?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Олег заправляет машину раз в неделю.",
+    "uk": "Олег заправляє машину раз на тиждень.",
+    "accepted": [
+      "Oleg fills up his car once a week.",
+      "Oleg fills up the car once a week.",
+      "Oleg puts petrol in his car once a week."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Самолёт в Киев вылетает каждый вторник в восемь утра.",
+    "uk": "Літак до Києва вилітає щовівторка о восьмій ранку.",
+    "accepted": [
+      "The plane to Kyiv leaves every Tuesday at eight in the morning.",
+      "The plane to Kyiv departs at 8 a.m. every Tuesday.",
+      "The flight to Kyiv leaves every Tuesday at eight a.m."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мой папа не любит летать на самолётах.",
+    "uk": "Мій тато не любить літати літаками.",
+    "accepted": [
+      "My dad doesn't like flying.",
+      "My father doesn't like to fly.",
+      "My dad does not like flying on planes."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Как часто вы летаете за границу?",
+    "uk": "Як часто ви літаєте за кордон?",
+    "accepted": [
+      "How often do you fly abroad?",
+      "How often do you travel abroad by plane?",
+      "How often do you fly to other countries?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "В отеле подают завтрак с семи до десяти.",
+    "uk": "У готелі подають сніданок із сьомої до десятої.",
+    "accepted": [
+      "The hotel serves breakfast from seven to ten.",
+      "Breakfast is served at the hotel from seven to ten.",
+      "The hotel serves breakfast from 7 to 10."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Каждое лето Марина и её муж отдыхают на море.",
+    "uk": "Щоліта Марина та її чоловік відпочивають на морі.",
+    "accepted": [
+      "Every summer Marina and her husband go on holiday to the sea.",
+      "Marina and her husband spend their holidays by the sea every summer.",
+      "Marina and her husband go to the seaside every summer."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "В этом отеле нет бесплатного вай-фая.",
+    "uk": "У цьому готелі немає безкоштовного вай-фаю.",
+    "accepted": [
+      "This hotel doesn't have free Wi-Fi.",
+      "There is no free Wi-Fi in this hotel."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Дети не ездят в школу на трамвае, они ходят пешком.",
+    "uk": "Діти не їздять до школи трамваєм, вони ходять пішки.",
+    "accepted": [
+      "The children don't go to school by tram, they walk.",
+      "The kids don't take the tram to school, they walk."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Лекции начинаются в восемь утра.",
+    "uk": "Лекції починаються о восьмій ранку.",
+    "accepted": [
+      "Lectures start at eight in the morning.",
+      "Lectures begin at eight in the morning.",
+      "The lectures start at eight in the morning.",
+      "Lectures start at 8 a.m."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Она проверяет почту каждое утро.",
+    "uk": "Вона перевіряє пошту щоранку.",
+    "accepted": [
+      "She checks her email every morning.",
+      "She checks her mail every morning.",
+      "Every morning she checks her email.",
+      "She checks her emails every morning."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Я не беру ноутбук в университет.",
+    "uk": "Я не беру ноутбук до університету.",
+    "accepted": [
+      "I don't take my laptop to university.",
+      "I don't take a laptop to university.",
+      "I don't take my laptop to the university."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Ты часто звонишь клиентам?",
+    "uk": "Ти часто телефонуєш клієнтам?",
+    "accepted": [
+      "Do you often call clients?",
+      "Do you often call customers?",
+      "Do you often phone clients?",
+      "Do you often call your clients?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Виктор каждую неделю ищет работу в интернете.",
+    "uk": "Віктор щотижня шукає роботу в інтернеті.",
+    "accepted": [
+      "Viktor looks for a job online every week.",
+      "Viktor looks for a job on the internet every week.",
+      "Every week Viktor looks for a job online.",
+      "Viktor searches for jobs online every week."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Наши клиенты всегда платят вовремя.",
+    "uk": "Наші клієнти завжди платять вчасно.",
+    "accepted": [
+      "Our clients always pay on time.",
+      "Our customers always pay on time."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Где работает твоя сестра?",
+    "uk": "Де працює твоя сестра?",
+    "accepted": [
+      "Where does your sister work?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Мария не отвечает на письма в выходные.",
+    "uk": "Марія не відповідає на листи у вихідні.",
+    "accepted": [
+      "Maria doesn't answer emails at the weekend.",
+      "Maria doesn't reply to emails on weekends.",
+      "Maria does not answer emails at weekends.",
+      "Maria doesn't answer letters at the weekend."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Профессор Петров преподаёт историю.",
+    "uk": "Професор Петров викладає історію.",
+    "accepted": [
+      "Professor Petrov teaches history."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Мой сосед каждый вечер играет в компьютерные игры.",
+    "uk": "Мій сусід щовечора грає в комп'ютерні ігри.",
+    "accepted": [
+      "My neighbour plays computer games every evening.",
+      "My neighbor plays computer games every evening.",
+      "Every evening my neighbour plays computer games.",
+      "My neighbour plays video games every evening."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Наша компания продаёт телефоны.",
+    "uk": "Наша компанія продає телефони.",
+    "accepted": [
+      "Our company sells phones.",
+      "Our company sells mobile phones.",
+      "Our firm sells phones.",
+      "Our company sells telephones."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Вы пользуетесь этим приложением каждый день?",
+    "uk": "Ви користуєтеся цим застосунком щодня?",
+    "accepted": [
+      "Do you use this app every day?",
+      "Do you use this application every day?",
+      "Do you use this app daily?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Каждую неделю я отправляю резюме в разные компании.",
+    "uk": "Щотижня я надсилаю резюме в різні компанії.",
+    "accepted": [
+      "Every week I send my CV to different companies.",
+      "I send my CV to different companies every week.",
+      "I send my résumé to different companies every week.",
+      "Every week I send my resume to different companies."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Наш секретарь Ольга отвечает на звонки.",
+    "uk": "Наша секретарка Ольга відповідає на дзвінки.",
+    "accepted": [
+      "Our secretary Olga answers the phone.",
+      "Our secretary Olga answers calls.",
+      "Our secretary, Olga, answers the phone calls."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A1",
+    "ru": "Они не обедают в офисе.",
+    "uk": "Вони не обідають в офісі.",
+    "accepted": [
+      "They don't have lunch at the office.",
+      "They don't eat lunch in the office.",
+      "They do not have lunch in the office."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мой брат играет на гитаре каждый вечер.",
+    "uk": "Мій брат грає на гітарі щовечора.",
+    "accepted": [
+      "My brother plays the guitar every evening.",
+      "My brother plays guitar every evening.",
+      "Every evening my brother plays the guitar."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Ты часто ходишь на концерты?",
+    "uk": "Ти часто ходиш на концерти?",
+    "accepted": [
+      "Do you often go to concerts?",
+      "Do you go to concerts often?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мария не слушает рок-музыку.",
+    "uk": "Марія не слухає рок-музику.",
+    "accepted": [
+      "Maria doesn't listen to rock music.",
+      "Maria doesn't listen to rock."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "По пятницам мы смотрим фильмы дома.",
+    "uk": "Щоп'ятниці ми дивимося фільми вдома.",
+    "accepted": [
+      "On Fridays we watch films at home.",
+      "We watch movies at home on Fridays.",
+      "Every Friday we watch films at home."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Каждое лето мой дедушка выращивает помидоры в деревне.",
+    "uk": "Щоліта мій дідусь вирощує помідори в селі.",
+    "accepted": [
+      "Every summer my grandfather grows tomatoes in the village.",
+      "My grandpa grows tomatoes in the village every summer.",
+      "My grandfather grows tomatoes in the village every summer."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Сколько книг ты читаешь в месяц?",
+    "uk": "Скільки книжок ти читаєш на місяць?",
+    "accepted": [
+      "How many books do you read a month?",
+      "How many books do you read per month?",
+      "How many books do you read each month?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Моя подруга пишет стихи по вечерам.",
+    "uk": "Моя подруга пише вірші вечорами.",
+    "accepted": [
+      "My friend writes poems in the evenings.",
+      "My friend writes poetry in the evening.",
+      "My friend writes poems in the evening."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мой папа никогда не фотографирует на телефон.",
+    "uk": "Мій тато ніколи не фотографує телефоном.",
+    "accepted": [
+      "My dad never takes photos with his phone.",
+      "My father never takes pictures with his phone.",
+      "My dad never takes photos on his phone."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Этот художник рисует только по утрам, когда светло.",
+    "uk": "Цей художник малює лише вранці, коли світло.",
+    "accepted": [
+      "This artist only paints in the morning when it's light.",
+      "This artist paints only in the morning when it is light.",
+      "This artist only paints in the mornings when it's light."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Каждый август в нашей деревне проходит джазовый фестиваль.",
+    "uk": "Щосерпня в нашому селі відбувається джазовий фестиваль.",
+    "accepted": [
+      "Every August there is a jazz festival in our village.",
+      "A jazz festival takes place in our village every August.",
+      "Every August our village hosts a jazz festival."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Твоя сестра поёт в хоре?",
+    "uk": "Твоя сестра співає в хорі?",
+    "accepted": [
+      "Does your sister sing in a choir?",
+      "Does your sister sing in the choir?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мы не поливаем огород, когда идёт дождь.",
+    "uk": "Ми не поливаємо город, коли йде дощ.",
+    "accepted": [
+      "We don't water the garden when it rains.",
+      "We do not water the vegetable garden when it rains."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Мои дети смотрят мультфильмы только по выходным.",
+    "uk": "Мої діти дивляться мультфільми лише на вихідних.",
+    "accepted": [
+      "My children only watch cartoons at the weekend.",
+      "My kids only watch cartoons on weekends.",
+      "My children watch cartoons only at weekends."
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Какую музыку любит твой отец?",
+    "uk": "Яку музику любить твій батько?",
+    "accepted": [
+      "What music does your father like?",
+      "What kind of music does your dad like?",
+      "What music does your dad like?"
+    ]
+  },
+  {
+    "tenseId": "present_simple",
+    "level": "A2",
+    "ru": "Новые серии этого сериала выходят каждую среду.",
+    "uk": "Нові серії цього серіалу виходять щосереди.",
+    "accepted": [
+      "New episodes of this series come out every Wednesday.",
+      "New episodes of this series are released every Wednesday.",
+      "New episodes of this show come out every Wednesday."
+    ]
+  },
+  {
+    "ru": "Я каждый день смотрю видео в интернете.",
+    "uk": "Я щодня дивлюся відео в інтернеті.",
+    "accepted": [
+      "I watch videos on the internet every day.",
+      "I watch videos online every day.",
+      "Every day I watch videos online."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Моя сестра не пользуется соцсетями.",
+    "uk": "Моя сестра не користується соцмережами.",
+    "accepted": [
+      "My sister doesn't use social media.",
+      "My sister doesn't use social networks."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Ты часто выкладываешь фото?",
+    "uk": "Ти часто викладаєш фото?",
+    "accepted": [
+      "Do you often post photos?",
+      "Do you post photos often?",
+      "Do you often share photos?"
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Трамвай приходит каждые десять минут.",
+    "uk": "Трамвай приходить кожні десять хвилин.",
+    "accepted": [
+      "The tram comes every ten minutes.",
+      "The tram arrives every ten minutes.",
+      "A tram comes every ten minutes."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Мы обычно ездим в центр на метро.",
+    "uk": "Ми зазвичай їздимо до центру на метро.",
+    "accepted": [
+      "We usually go to the city centre by metro.",
+      "We usually take the metro to the centre.",
+      "We usually go downtown by subway.",
+      "We usually go to the center by metro."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Мой папа водит машину очень осторожно.",
+    "uk": "Мій тато дуже обережно водить машину.",
+    "accepted": [
+      "My dad drives very carefully.",
+      "My father drives very carefully.",
+      "My dad drives his car very carefully."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Андрей не водит машину зимой.",
+    "uk": "Андрій не водить машину взимку.",
+    "accepted": [
+      "Andrei doesn't drive in winter.",
+      "Andriy doesn't drive in winter.",
+      "Andrei does not drive a car in the winter.",
+      "Andriy does not drive in the winter."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Сколько стоит литр бензина?",
+    "uk": "Скільки коштує літр бензину?",
+    "accepted": [
+      "How much does a litre of petrol cost?",
+      "How much is a litre of petrol?",
+      "How much does a liter of gas cost?"
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Наш самолёт вылетает в шесть утра.",
+    "uk": "Наш літак вилітає о шостій ранку.",
+    "accepted": [
+      "Our plane leaves at six in the morning.",
+      "Our plane departs at 6 a.m.",
+      "Our flight leaves at six in the morning."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Они каждое лето летают в Испанию.",
+    "uk": "Вони щоліта літають до Іспанії.",
+    "accepted": [
+      "They fly to Spain every summer.",
+      "Every summer they fly to Spain.",
+      "They fly to Spain each summer."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Ты боишься летать?",
+    "uk": "Ти боїшся літати?",
+    "accepted": [
+      "Are you afraid of flying?",
+      "Are you scared of flying?",
+      "Are you afraid to fly?"
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Завтрак в отеле начинается в семь часов.",
+    "uk": "Сніданок у готелі починається о сьомій годині.",
+    "accepted": [
+      "Breakfast at the hotel starts at seven o'clock.",
+      "Breakfast in the hotel begins at seven.",
+      "Hotel breakfast starts at seven o'clock."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Мы не бронируем отели заранее.",
+    "uk": "Ми не бронюємо готелі заздалегідь.",
+    "accepted": [
+      "We don't book hotels in advance.",
+      "We don't reserve hotels in advance."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Где Елена отдыхает летом?",
+    "uk": "Де Олена відпочиває влітку?",
+    "accepted": [
+      "Where does Elena go on holiday in summer?",
+      "Where does Olena spend her holidays in summer?",
+      "Where does Elena vacation in the summer?",
+      "Where does Olena go on holiday in the summer?"
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Мой дедушка никогда не ездит на такси.",
+    "uk": "Мій дідусь ніколи не їздить таксі.",
+    "accepted": [
+      "My grandfather never takes a taxi.",
+      "My grandpa never takes taxis.",
+      "My grandfather never goes by taxi."
+    ],
+    "tenseId": "present_simple",
+    "level": "A1"
+  },
+  {
+    "ru": "Наш сосед сверху каждое утро выгуливает собаку.",
+    "uk": "Наш сусід згори щоранку вигулює собаку.",
+    "accepted": [
+      "Our upstairs neighbour walks his dog every morning.",
+      "Our neighbour upstairs walks his dog every morning.",
+      "Every morning our upstairs neighbour walks his dog.",
+      "Our upstairs neighbor walks his dog every morning."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Мы живём на пятом этаже.",
+    "uk": "Ми живемо на п'ятому поверсі.",
+    "accepted": [
+      "We live on the fifth floor.",
+      "Our flat is on the fifth floor.",
+      "Our apartment is on the fifth floor."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Ваши соседи часто шумят по ночам?",
+    "uk": "Ваші сусіди часто шумлять уночі?",
+    "accepted": [
+      "Do your neighbours often make noise at night?",
+      "Are your neighbours often noisy at night?",
+      "Do your neighbors often make noise at night?"
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Хозяйка квартиры не разрешает держать животных.",
+    "uk": "Власниця квартири не дозволяє тримати тварин.",
+    "accepted": [
+      "The landlady doesn't allow pets.",
+      "The landlady doesn't allow tenants to keep pets.",
+      "The owner of the flat doesn't allow pets."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Зимой Лена всегда носит тёплую шапку.",
+    "uk": "Взимку Олена завжди носить теплу шапку.",
+    "accepted": [
+      "In winter Lena always wears a warm hat.",
+      "Lena always wears a warm hat in winter.",
+      "In winter, Olena always wears a warm hat.",
+      "Olena always wears a warm hat in winter."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Мой дедушка никогда не носит джинсы.",
+    "uk": "Мій дідусь ніколи не носить джинсів.",
+    "accepted": [
+      "My grandfather never wears jeans.",
+      "My grandpa never wears jeans.",
+      "My granddad never wears jeans."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Ты обычно гладишь рубашки в воскресенье?",
+    "uk": "Ти зазвичай прасуєш сорочки в неділю?",
+    "accepted": [
+      "Do you usually iron your shirts on Sunday?",
+      "Do you usually iron your shirts on Sundays?",
+      "Do you usually iron shirts on Sundays?"
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Мой папа читает новости каждое утро за завтраком.",
+    "uk": "Мій тато читає новини щоранку за сніданком.",
+    "accepted": [
+      "My dad reads the news every morning at breakfast.",
+      "Every morning my dad reads the news over breakfast.",
+      "My father reads the news every morning at breakfast.",
+      "My dad reads the news over breakfast every morning."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Вечерние новости начинаются в девять часов.",
+    "uk": "Вечірні новини починаються о дев'ятій годині.",
+    "accepted": [
+      "The evening news starts at nine o'clock.",
+      "The evening news begins at nine o'clock.",
+      "The evening news starts at nine."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Земля вращается вокруг Солнца.",
+    "uk": "Земля обертається навколо Сонця.",
+    "accepted": [
+      "The Earth goes around the Sun.",
+      "The Earth moves around the Sun.",
+      "The Earth orbits the Sun.",
+      "The Earth revolves around the Sun."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "На Луне нет воздуха.",
+    "uk": "На Місяці немає повітря.",
+    "accepted": [
+      "There is no air on the Moon.",
+      "There's no air on the Moon.",
+      "The Moon has no air.",
+      "There isn't any air on the Moon."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Сколько дней длится год на Марсе?",
+    "uk": "Скільки днів триває рік на Марсі?",
+    "accepted": [
+      "How many days does a year on Mars last?",
+      "How many days does a year last on Mars?",
+      "How many days are there in a year on Mars?",
+      "How many days is a year on Mars?"
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Этот музей не работает по понедельникам.",
+    "uk": "Цей музей не працює по понеділках.",
+    "accepted": [
+      "This museum is closed on Mondays.",
+      "This museum doesn't open on Mondays.",
+      "This museum isn't open on Mondays."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Мой брат любит историю и знает много дат.",
+    "uk": "Мій брат любить історію і знає багато дат.",
+    "accepted": [
+      "My brother loves history and knows a lot of dates.",
+      "My brother likes history and knows lots of dates.",
+      "My brother loves history and knows many dates."
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
+  },
+  {
+    "ru": "Во сколько закрывается исторический музей?",
+    "uk": "О котрій зачиняється історичний музей?",
+    "accepted": [
+      "What time does the history museum close?",
+      "When does the history museum close?",
+      "What time does the museum of history close?"
+    ],
+    "tenseId": "present_simple",
+    "level": "A2"
   }
 ]

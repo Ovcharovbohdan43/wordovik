@@ -16,7 +16,7 @@ test("try three sentences without an account", async ({ page }) => {
   }
   await expect(page.getByTestId("try-done")).toContainText("3 из 3");
   await page.getByTestId("try-done").getByRole("link").click();
-  await expect(page).toHaveURL(/\/ru\/sign-up/);
+  await expect(page).toHaveURL(/\/ru\/level/);
 });
 
 test("the level test ends with a level that is shown across the app", async ({ page, baseURL }) => {
@@ -85,4 +85,42 @@ test("the level test ends with a level that is shown across the app", async ({ p
   // The words follow the level without asking for it again.
   await page.goto("/ru/words");
   await expect(page.getByText("Уровень A1")).toBeVisible();
+});
+
+test("a visitor takes the test without an account, signs up and keeps the result", async ({ page }) => {
+  await page.goto("/uk");
+  await page.getByRole("main").getByRole("link", { name: "Пройти тест" }).first().click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Тест на рівень англійської");
+  await page.getByRole("button", { name: "Почати тест" }).click();
+  const result = page.getByTestId("level-result");
+  for (let i = 1; i <= 48; i++) {
+    await expect(page.getByText(new RegExp(`^${i} із \\d+$`)).or(result)).toBeVisible();
+    if (await result.isVisible()) break;
+    if (i === 3) {
+      // An accidental reload loses nothing.
+      await page.reload();
+      await page.getByRole("button", { name: "Почати тест" }).click();
+      await expect(page.getByText(/^3 із \d+$/)).toBeVisible();
+    }
+    await page.getByTestId("level-question").getByRole("button", { name: "Не знаю" }).click();
+  }
+  await expect(result).toContainText("Ваш рівень: A1");
+  const mistakes = await page.getByTestId("mistake").count();
+  await page.waitForTimeout(500);
+  await expectAccessible(page);
+  if (process.env.SHOT_DIR) await page.screenshot({ path: `${process.env.SHOT_DIR}/guest.png`, fullPage: false });
+  if (process.env.SHOT_DIR) await page.getByTestId("save-result").first().screenshot({ path: `${process.env.SHOT_DIR}/save.png` });
+  await page.reload();
+  await expect(result).toContainText("Ваш рівень: A1");
+
+  await result.getByRole("link", { name: "Зберегти результат безкоштовно" }).click();
+  await page.getByLabel("Ім'я").fill("Guest");
+  await page.getByLabel("Email").fill(`guest-${Date.now()}@example.com`);
+  await page.getByLabel("Пароль").fill("correct-horse-1");
+  await page.getByRole("button", { name: "Створити акаунт" }).click();
+  await expect(page).toHaveURL(/\/uk\/dashboard/);
+  await expect(page.getByTestId("user-level")).toContainText("A1");
+  await page.goto("/uk/level");
+  await expect(page.getByTestId("mistake")).toHaveCount(mistakes);
+  await expect(page.getByTestId("save-result")).toHaveCount(0);
 });

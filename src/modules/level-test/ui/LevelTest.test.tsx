@@ -3,20 +3,27 @@ import { fireEvent, render, screen, waitFor, within } from "@testing-library/rea
 import { NextIntlClientProvider } from "next-intl";
 import ru from "../../../../messages/ru.json";
 import type { LevelResult, LevelTask } from "../types";
+import { claimGuestRun } from "./guest-run";
 import { LevelTest } from "./LevelTest";
 
 const api = vi.hoisted(() => ({ startLevelTest: vi.fn(), answerLevelQuestion: vi.fn() }));
 const refresh = vi.hoisted(() => vi.fn());
+const net = vi.hoisted(() => ({ request: vi.fn() }));
 vi.mock("./api", () => api);
+vi.mock("@/lib/api-client", async (original) => ({ ...(await original<object>()), request: net.request }));
 vi.mock("@/i18n/navigation", () => ({
-  Link: ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href}>{children}</a>,
+  Link: ({ href, children, onClick }: { href: string; children: React.ReactNode; onClick?: () => void }) => (
+    <a href={href} onClick={onClick}>
+      {children}
+    </a>
+  ),
   useRouter: () => ({ refresh }),
 }));
 
-const setup = (last: LevelResult | null = null) =>
+const setup = (last: LevelResult | null = null, guest = false) =>
   render(
     <NextIntlClientProvider locale="ru" messages={ru}>
-      <LevelTest length={36} last={last} />
+      <LevelTest length={36} last={last} guest={guest} />
     </NextIntlClientProvider>,
   );
 
@@ -124,4 +131,64 @@ it("lets a recording be heard twice and the listening be skipped", async () => {
   expect(play).toHaveBeenCalledTimes(2);
   fireEvent.click(screen.getByRole("button", { name: ru.level.skipListening }));
   await waitFor(() => expect(api.answerLevelQuestion).toHaveBeenLastCalledWith("t", 0, null, true));
+});
+
+describe("without an account", () => {
+  const KEY = "wordovik:level-guest";
+  const state = (answered: number, task: LevelTask | null, end: LevelResult | null = null) => ({ id: "g", answered, total: 2, task, result: end, token: `token-${answered}` });
+  const bodies = () => net.request.mock.calls.map(([url, init]) => [url, JSON.parse(init.body)]);
+  beforeEach(() => {
+    localStorage.clear();
+    net.request.mockReset();
+    refresh.mockReset();
+  });
+
+  it("keeps the run in the browser and ends with an invitation to sign up", async () => {
+    net.request.mockResolvedValueOnce(state(0, choice)).mockResolvedValueOnce(state(1, null, result));
+    setup(null, true);
+    fireEvent.click(screen.getByRole("button", { name: ru.level.begin }));
+    fireEvent.click(await screen.findByRole("button", { name: "is" }));
+    const [invitation] = await screen.findAllByTestId("save-result");
+    expect(invitation).toHaveTextContent("разбор 4 ошибок");
+    expect(invitation).toHaveTextContent("подберутся под C1");
+    expect(bodies()).toEqual([["/api/level/guest", {}], ["/api/level/guest", { token: "token-0", index: 0, answer: "is" }]]);
+    expect(refresh).not.toHaveBeenCalled();
+    // Training needs an account.
+    expect(screen.queryByRole("link", { name: ru.level.train })).not.toBeInTheDocument();
+    expect(screen.queryByText(/подбираются от уровня/)).not.toBeInTheDocument();
+    expect(within(invitation!).getByRole("link", { name: ru.level.guest.signUp })).toHaveAttribute("href", "/sign-up");
+  });
+
+  it("shows the result again on the next visit, and a new test starts from zero", async () => {
+    localStorage.setItem(KEY, JSON.stringify({ token: "old", done: true }));
+    net.request.mockResolvedValueOnce(state(2, null, result)).mockResolvedValueOnce(state(0, choice));
+    setup(null, true);
+    expect(await screen.findByTestId("level-result")).toHaveTextContent("Ваш уровень: C2");
+    fireEvent.click(screen.getByRole("button", { name: ru.level.again }));
+    expect(await screen.findByRole("button", { name: "is" })).toBeInTheDocument();
+    expect(bodies().map(([, body]) => body)).toEqual([{ token: "old" }, {}]);
+  });
+
+  it("gives the run to a new account, and to an existing one only when asked", async () => {
+    const save = (more = {}) => localStorage.setItem(KEY, JSON.stringify({ token: "t", done: true, ...more }));
+    net.request.mockResolvedValue({ level: "C2" });
+    await claimGuestRun({ isNew: true });
+    expect(net.request).not.toHaveBeenCalled();
+
+    save();
+    await claimGuestRun({ isNew: false });
+    expect(net.request).not.toHaveBeenCalled();
+    save({ wanted: true });
+    await claimGuestRun({ isNew: false });
+    save();
+    await claimGuestRun({ isNew: true });
+    expect(bodies()).toEqual(Array(2).fill(["/api/level/claim", { token: "t" }]));
+    expect(localStorage.getItem(KEY)).toBeNull();
+
+    // A failure does not get in the way and loses nothing.
+    save();
+    net.request.mockRejectedValue(new Error("x"));
+    await claimGuestRun({ isNew: true });
+    expect(localStorage.getItem(KEY)).not.toBeNull();
+  });
 });

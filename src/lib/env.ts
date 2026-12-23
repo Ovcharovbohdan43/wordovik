@@ -70,3 +70,6 @@ export function env(): Env {
   cached ??= parseEnv(process.env);
   return cached;
 }
+
+/** Signs sessions and the runs of guests. The fallback is for development: production refuses to start without a secret. */
+export const authSecret = () => env().BETTER_AUTH_SECRET ?? "dev-only-secret-dev-only-secret-dev-only";

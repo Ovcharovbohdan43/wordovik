@@ -147,7 +147,8 @@ async function study(policy: "adaptive" | "random") {
   let gain = 0;
   let longestFailure = 0;
   let different = 0;
-  const seeds = 6;
+  // Fewer learners and the comparison below swings with noise by more than its margin.
+  const seeds = 20;
   for (const profile of PROFILES) {
     for (let seed = 1; seed <= seeds; seed++) {
       // Long computation: let the test worker answer the runner in between.

@@ -19,6 +19,8 @@ export interface AnswerEvent extends AnswerRow {
   guessedTense?: string | null;
   /** The tense was shown before the answer. */
   hinted?: boolean;
+  /** The learner asked for the answer instead of writing one. */
+  gaveUp?: boolean;
 }
 
 /** What one answer says about each skill separately. */
@@ -32,6 +34,8 @@ export interface Evidence {
   failed: ReadonlyMap<SkillType, readonly string[]>;
   /** Vocabulary and spelling were fine. */
   words: boolean;
+  /** Nothing was written: vocabulary and details were neither right nor wrong. */
+  blank: boolean;
 }
 
 const HELPERS = new Set(["am", "is", "are", "was", "were", "be", "been", "being", "do", "does", "did", "have", "has", "had", "will", "not"]);
@@ -58,6 +62,8 @@ const TENSE_ERRORS: ReadonlySet<ErrorType> = new Set<ErrorType>(["wrong_tense", 
  * tense and disproves the article; without this split every slip would look like not knowing the tense.
  */
 export function readEvidence(e: AnswerEvent): Evidence {
+  // Giving up most often means not knowing how to build the tense, but it may be a word as well.
+  if (e.gaveUp) return { tense: false, tenseWeight: 0.6, confusedWith: null, failed: new Map(), words: false, blank: true };
   const failed = new Map<SkillType, string[]>();
   let tenseError = false;
   let words = true;
@@ -90,5 +96,5 @@ export function readEvidence(e: AnswerEvent): Evidence {
   // A wrong guess counts even if the translation after it was right: the answer was shown by then.
   const confusedWith = other(e.guessedTense) ?? (e.isCorrect ? null : other(e.usedTense));
   const tense = confusedWith || tenseError ? false : e.isCorrect || e.usedTense === e.tenseId ? true : null;
-  return { tense, tenseWeight: tense && (e.hinted || e.guessedTense) ? 0.6 : 1, confusedWith, failed, words };
+  return { tense, tenseWeight: tense && (e.hinted || e.guessedTense) ? 0.6 : 1, confusedWith, failed, words, blank: false };
 }

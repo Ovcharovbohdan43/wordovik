@@ -296,6 +296,20 @@ export const wordReport = pgTable(
   (t) => [uniqueIndex("word_report_user_word_locale_uq").on(t.userId, t.wordId, t.locale), index("word_report_status_idx").on(t.status)],
 );
 
+/** A learner disagrees with a verdict of the checker. One per answer; reviewed by hand (npm run trainer:reports). */
+export const attemptReport = pgTable(
+  "attempt_report",
+  {
+    attemptId: text("attempt_id")
+      .primaryKey()
+      .references(() => attempt.id, { onDelete: "cascade" }),
+    /** open | fixed | dismissed */
+    status: text("status").notNull().default("open"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("attempt_report_status_idx").on(t.status)],
+);
+
 /** A reference page a learner read to the end, at most once per page and UTC day (daily theory goal, total read). */
 export const referenceRead = pgTable(
   "reference_read",
@@ -370,6 +384,7 @@ export const schema = {
   wordReview,
   weeklyReport,
   wordReport,
+  attemptReport,
   referenceRead,
   topicTest,
   levelTest,

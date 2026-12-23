@@ -13,9 +13,13 @@ export function fetchNextExercise(tenses: readonly TenseId[], locale: Locale, ex
   return request<NextStep>(`/api/exercises/next?${qs}`);
 }
 
-export function submitAttempt(exerciseId: string, answer: string, locale: Locale, known: { guessedTense?: TenseId; hinted?: boolean } = {}) {
+export function submitAttempt(exerciseId: string, answer: string, locale: Locale, known: { guessedTense?: TenseId; hinted?: boolean; gaveUp?: boolean } = {}) {
   return request<CheckAttemptOutput>("/api/attempts", {
     method: "POST",
     body: JSON.stringify({ exerciseId, answer, locale, ...known }),
   });
+}
+
+export function reportVerdict(attemptId: string) {
+  return request<{ ok: true }>(`/api/attempts/${encodeURIComponent(attemptId)}/report`, { method: "POST" });
 }

@@ -18,7 +18,11 @@ it.each<[string, Partial<BankItem>]>([
   ["leftover_text", { accepted: ["Are you... no; Will you be sleeping?"] }],
   ["foreign_letters", { accepted: ["I'll be sleeping, сон."] }],
   ["duplicate_answer", { accepted: ["I'll be sleeping.", "I will be sleeping"] }],
+  ["mixed_language", { uk: "Я буду спати, как завжди." }],
+  ["mixed_language", { ru: "Я буду спать, але не сейчас." }],
+  ["mixed_language", { ru: "Мама дома.", uk: "Мама дома." }],
   ["untranslated", { uk: "Я буду спать, это." }],
+  ["partial_answer", { ru: "Мой поезд ночной. Я буду спать.", uk: "Мій потяг нічний. Я спатиму." }],
 ])("finds %s", (problem, over) => {
   expect(problems(item(over))).toContain(problem);
 });

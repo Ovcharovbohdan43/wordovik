@@ -17,7 +17,7 @@ it("uses sentences of the checked bank that can be built from the tiles", () => 
   }
 });
 
-it("goes through three sentences, explains each and invites to sign up", () => {
+it("goes through three sentences, explains each and invites to the level test", () => {
   render(
     <NextIntlClientProvider locale="ru" messages={ru}>
       <TryIt />
@@ -36,5 +36,5 @@ it("goes through three sentences, explains each and invites to sign up", () => {
   build("We are watching a film now");
   fireEvent.click(screen.getByRole("button", { name: ru.landing.try.finish }));
   expect(screen.getByTestId("try-done")).toHaveTextContent("2 из 3");
-  expect(screen.getByRole("link")).toHaveAttribute("href", "/sign-up");
+  expect(screen.getByRole("link")).toHaveAttribute("href", "/level");
 });

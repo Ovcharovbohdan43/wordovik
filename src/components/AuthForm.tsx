@@ -11,6 +11,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Link, useRouter } from "@/i18n/navigation";
 import { authClient } from "@/lib/auth/client";
+import { claimGuestRun } from "@/modules/level-test/ui/guest-run";
 
 export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
   const t = useTranslations("auth");
@@ -30,11 +31,13 @@ export function AuthForm({ mode }: { mode: "sign-in" | "sign-up" }) {
     const { error } = isSignUp
       ? await authClient.signUp.email({ email, password, name: String(form.get("name")), uiLocale: locale, callbackURL: `/${locale}/dashboard` })
       : await authClient.signIn.email({ email, password });
-    setBusy(false);
     if (error) {
+      setBusy(false);
       setError(true);
       return;
     }
+    await claimGuestRun({ isNew: isSignUp });
+    setBusy(false);
     router.push("/dashboard");
     router.refresh();
   }

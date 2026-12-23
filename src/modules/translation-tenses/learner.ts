@@ -161,14 +161,14 @@ export function buildLearner(events: readonly AnswerEvent[], sentences: Readonly
     } else {
       tenseSkill(e.tenseId).seen += 0.5;
     }
-    if (s) vocabulary.update((ev.words ? 1 : 0) - wordChance(s));
+    if (s && !ev.blank) vocabulary.update((ev.words ? 1 : 0) - wordChance(s));
 
     for (const type of TRAINABLE_ERRORS) {
       const failed = ev.failed.get(type);
       if (failed) {
         details.get(type)!.update(-detailChance(type));
         hit(`error:${type}`, failed);
-      } else if (s?.traits.trains.has(type)) {
+      } else if (!ev.blank && s?.traits.trains.has(type)) {
         // Used right, even if something else in the answer was wrong.
         details.get(type)!.update(1 - detailChance(type));
         const key = `error:${type}`;

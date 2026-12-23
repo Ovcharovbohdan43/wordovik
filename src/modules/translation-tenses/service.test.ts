@@ -4,7 +4,9 @@ import { aiUsageDaily, attempt, userTenseStats } from "@/lib/db/schema";
 import { MemoryKeyValueStore, WindowRateLimiter } from "@/lib/kv/memory";
 import { createTestDb, createTestUser } from "../../../tests/helpers/db";
 import { bankItemId, importBank, type BankItem } from "./bank";
+import { AppError } from "@/lib/errors";
 import { FakeAnswerChecker } from "./checker";
+import { closeAttemptReports, listOpenAttemptReports, reportAttempt } from "./reports";
 import type { CheckResult } from "./schema";
 import { checkAttempt, checkCacheKey, type CheckDeps } from "./service";
 
@@ -130,6 +132,33 @@ describe("checkAttempt", () => {
     await expect(checkAttempt(deps, { userId, exerciseId, answer: "wrong b", locale: "ru" })).rejects.toMatchObject({
       code: "quota_exceeded",
     });
+  });
+
+  it("gives the check back when the AI is not available", async () => {
+    const deps = makeDeps({ limits: { dailyChecksPerUser: 1, dailyBudgetUsd: 10 } });
+    vi.spyOn(deps.checker, "check").mockRejectedValueOnce(new AppError("ai_unavailable"));
+    const input = { userId, exerciseId, answer: "wrong d", locale: "ru" as const };
+    await expect(checkAttempt(deps, input)).rejects.toMatchObject({ code: "ai_unavailable" });
+    expect(await checkAttempt(deps, input)).toMatchObject({ checkedBy: "ai" });
+  });
+
+  it("shows the answer to a learner who does not know it, for free, and counts it as not right", async () => {
+    const deps = makeDeps();
+    const out = await checkAttempt(deps, { userId, exerciseId, answer: "", locale: "ru", gaveUp: true });
+    expect(out).toMatchObject({ isCorrect: false, checkedBy: "none", feedback: { corrected_answer: item.accepted[0], errors: [] } });
+    expect(deps.checker.calls).toHaveLength(0);
+    const [row] = await db.select().from(attempt).where(eq(attempt.id, out.attemptId));
+    expect(row).toMatchObject({ answer: "", isCorrect: false, feedback: { gave_up: true } });
+  });
+
+  it("queues a verdict the learner disagrees with, once and only their own", async () => {
+    const { attemptId } = await checkAttempt(makeDeps(), { userId, exerciseId, answer: "wrong e", locale: "uk" });
+    await reportAttempt(db, { userId, attemptId });
+    await reportAttempt(db, { userId, attemptId });
+    await expect(reportAttempt(db, { userId: "someone-else", attemptId })).rejects.toMatchObject({ code: "not_found" });
+    expect(await listOpenAttemptReports(db)).toMatchObject([{ attemptId, source: item.uk, answer: "wrong e", accepted: item.accepted }]);
+    expect(await closeAttemptReports(db, [attemptId], "fixed")).toBe(1);
+    expect(await listOpenAttemptReports(db)).toEqual([]);
   });
 
   it("stops AI calls when the global daily budget is spent, but exact matches still work", async () => {

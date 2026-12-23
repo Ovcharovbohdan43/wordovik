@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { ErrorNotice } from "@/components/ErrorNotice";
@@ -12,12 +12,13 @@ import { cn } from "@/lib/utils";
 import { SKILLS } from "../skills";
 import type { LevelResult, LevelTestState } from "../types";
 import { answerLevelQuestion, startLevelTest } from "./api";
+import { answerGuestQuestion, lastGuestResult, startGuestTest } from "./guest-run";
 import { LevelFox } from "./LevelFox";
 import { ResultView } from "./ResultView";
 import { TaskCard } from "./TaskCard";
 
-/** `length`: planned number of tasks. `last`: result of the latest finished test, shown with its mistakes until a new one is started. */
-export function LevelTest({ length, last }: { length: number; last: LevelResult | null }) {
+/** `length`: planned number of tasks. `last`: result of the latest finished test, shown with its mistakes until a new one is started. `guest`: no account, the run is kept in the browser. */
+export function LevelTest({ length, last, guest = false }: { length: number; last: LevelResult | null; guest?: boolean }) {
   const t = useTranslations("level");
   const tErr = useTranslations("errors");
   const router = useRouter();
@@ -25,6 +26,12 @@ export function LevelTest({ length, last }: { length: number; last: LevelResult 
   const [plays, setPlays] = useState<Record<string, number>>({});
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<{ code: string; message: string } | null>(null);
+
+  /** What a guest got on an earlier visit; only the browser knows it. */
+  const [earlier, setEarlier] = useState<LevelResult | null>(null);
+  useEffect(() => {
+    if (guest) lastGuestResult().then(setEarlier, () => {});
+  }, [guest]);
 
   async function run(fn: () => Promise<LevelTestState>) {
     if (busy) return;
@@ -34,7 +41,7 @@ export function LevelTest({ length, last }: { length: number; last: LevelResult 
       const next = await fn();
       setTest(next);
       // Pages kept by the router still show the old level.
-      if (next.result) router.refresh();
+      if (next.result && !guest) router.refresh();
     } catch (err) {
       const code = err instanceof ApiError && tErr.has(err.code) ? err.code : "unknown";
       setError({ code, message: tErr(code) });
@@ -44,16 +51,16 @@ export function LevelTest({ length, last }: { length: number; last: LevelResult 
   }
   const start = () => {
     setPlays({});
-    return run(startLevelTest);
+    return run(guest ? startGuestTest : startLevelTest);
   };
   const notice = error && <ErrorNotice {...error} className="mb-4" />;
 
-  const result = test ? test.result : last;
+  const result = test ? test.result : (last ?? earlier);
   if (result)
     return (
       <>
         {notice}
-        <ResultView result={result} fresh={!!test} busy={busy} onAgain={start} />
+        <ResultView result={result} fresh={!!test} guest={guest} busy={busy} onAgain={start} />
       </>
     );
 
@@ -81,7 +88,7 @@ export function LevelTest({ length, last }: { length: number; last: LevelResult 
   }
 
   const { task } = test;
-  const send = (answer: string | null, skip?: boolean) => run(() => answerLevelQuestion(test.id, test.answered, answer, skip));
+  const send = (answer: string | null, skip?: boolean) => run(() => (guest ? answerGuestQuestion(test.answered, answer, skip) : answerLevelQuestion(test.id, test.answered, answer, skip)));
   return (
     <div>
       <ol className="mb-3 flex flex-wrap gap-x-4 gap-y-1 text-sm" aria-label={t("sections")}>

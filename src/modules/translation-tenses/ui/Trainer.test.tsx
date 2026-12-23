@@ -4,7 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import ru from "../../../../messages/ru.json";
 import { Trainer } from "./Trainer";
 
-const api = vi.hoisted(() => ({ fetchNextExercise: vi.fn(), submitAttempt: vi.fn() }));
+const api = vi.hoisted(() => ({ fetchNextExercise: vi.fn(), submitAttempt: vi.fn(), reportVerdict: vi.fn() }));
 vi.mock("./api", async (orig) => ({ ...(await orig<typeof import("./api")>()), ...api }));
 vi.mock("@/i18n/navigation", () => ({
   Link: ({ href, children }: { href: string; children: React.ReactNode }) => <a href={href}>{children}</a>,
@@ -31,6 +31,7 @@ const feedback = (ok: boolean) => ({
 
 beforeEach(() => {
   window.localStorage.clear();
+  window.sessionStorage.clear();
   api.fetchNextExercise.mockReset();
   api.submitAttempt.mockReset();
 });
@@ -98,13 +99,14 @@ it("lets the learner correct a mistake before moving on", async () => {
   expect(field).toHaveValue("I come");
   // The answer stays hidden until asked for, and the same text is not a correction.
   expect(screen.queryByTestId("right-answer")).not.toBeInTheDocument();
+  expect(screen.getByTestId("feedback")).not.toHaveTextContent("came");
+  expect(screen.getByText("come", { selector: "mark" })).toBeInTheDocument();
+  expect(field).toHaveFocus();
   expect(screen.getByRole("button", { name: ru.train.fix.check })).toBeDisabled();
 
   fireEvent.change(field, { target: { value: "I comed" } });
   fireEvent.keyDown(field, { key: "Enter" });
   expect(await screen.findByText(ru.train.fix.notYet)).toBeInTheDocument();
-  fireEvent.click(screen.getByRole("button", { name: ru.train.fix.reveal }));
-  expect(screen.getByTestId("right-answer")).toHaveTextContent("I came");
 
   // Another known right answer counts too.
   fireEvent.change(field, { target: { value: "I arrived" } });
@@ -113,6 +115,22 @@ it("lets the learner correct a mistake before moving on", async () => {
   expect(screen.getByRole("button", { name: ru.train.next })).toHaveFocus();
   expect(screen.getByRole("list", { name: ru.train.sessionHistory })).toHaveTextContent(ru.train.fixedAnswer);
   expect(api.submitAttempt).toHaveBeenCalledTimes(1);
+});
+
+it("puts the shown answer in place of the learner's own, with the missing words marked", async () => {
+  api.fetchNextExercise.mockResolvedValue({ exercise, focus: [], fixed: [] });
+  api.submitAttempt.mockResolvedValue(feedback(false));
+  setup();
+  fireEvent.change(await screen.findByLabelText("Ваш перевод"), { target: { value: "I come" } });
+  fireEvent.click(screen.getByRole("button", { name: "Проверить" }));
+  fireEvent.click(await screen.findByRole("button", { name: ru.train.fix.reveal }));
+  const shown = screen.getByTestId("right-answer");
+  expect(shown).toHaveTextContent("I came");
+  expect([...shown.querySelectorAll("mark")].map((m) => m.textContent)).toEqual([expect.stringMatching(/^came/)]);
+  expect(screen.queryByLabelText(ru.train.fix.label)).not.toBeInTheDocument();
+  expect(screen.getByRole("button", { name: ru.train.next })).toHaveFocus();
+  // It was shown, not corrected.
+  expect(screen.getByRole("list", { name: ru.train.sessionHistory })).not.toHaveTextContent(ru.train.fixedAnswer);
 });
 
 it("ends a set of ten with a summary and starts the next one", async () => {
@@ -151,6 +169,12 @@ it("tracks the session, moves on with Enter after feedback and can skip", async 
   expect(history).toHaveTextContent(ru.train.incorrect);
   expect(screen.getByText(ru.train.sessionAnswers).nextSibling).toHaveTextContent("1");
 
+  // A second Enter does not skip the correction.
+  fireEvent.keyDown(window, { key: "Enter" });
+  expect(api.fetchNextExercise).toHaveBeenCalledTimes(1);
+  fireEvent.change(screen.getByLabelText(ru.train.fix.label), { target: { value: "I came" } });
+  fireEvent.click(screen.getByRole("button", { name: ru.train.fix.check }));
+  await screen.findByTestId("fixed");
   fireEvent.keyDown(window, { key: "Enter" });
   expect(await screen.findByText("Я ушёл.")).toBeInTheDocument();
 
@@ -186,6 +210,45 @@ it("opens hints step by step, reports only the telling ones, and resets them for
   await waitFor(() => expect(api.submitAttempt).toHaveBeenCalledWith("e1", "I came", "ru", { guessedTense: undefined, hinted: undefined }));
 });
 
+it("shows the answer and the reason to a learner who does not know, and asks to copy it", async () => {
+  api.fetchNextExercise.mockResolvedValue({ exercise, focus: [], fixed: [] });
+  api.submitAttempt.mockResolvedValue({ ...feedback(false), checkedBy: "none", feedback: { is_correct: false, used_tense: null, corrected_answer: "I came.", errors: [], summary: "" } });
+  setup();
+  await screen.findByTestId("source-text");
+  fireEvent.click(screen.getByRole("button", { name: ru.train.dontKnow }));
+  expect(await screen.findByTestId("right-answer")).toHaveTextContent("I came.");
+  expect(api.submitAttempt).toHaveBeenCalledWith("e1", "", "ru", { guessedTense: undefined, hinted: undefined, gaveUp: true });
+  expect(screen.getByTestId("feedback")).not.toHaveTextContent(ru.train.incorrect);
+  expect(screen.getByTestId("about-answer")).toHaveTextContent(ru.train.about.why.past_simple);
+  expect(screen.getByTestId("about-answer")).toHaveTextContent("I arrived.");
+  expect(screen.getByLabelText(ru.train.fix.copyLabel)).toHaveValue("");
+  expect(screen.queryByTestId("disagree")).not.toBeInTheDocument();
+});
+
+it("lets the learner disagree with the verdict", async () => {
+  api.fetchNextExercise.mockResolvedValue({ exercise, focus: [], fixed: [] });
+  api.submitAttempt.mockResolvedValue(feedback(false));
+  api.reportVerdict.mockResolvedValue({ ok: true });
+  setup();
+  fireEvent.change(await screen.findByLabelText("Ваш перевод"), { target: { value: "I come" } });
+  fireEvent.click(screen.getByRole("button", { name: "Проверить" }));
+  fireEvent.click(await screen.findByRole("button", { name: ru.train.disagree.send }));
+  expect(await screen.findByText(ru.train.disagree.thanks)).toBeInTheDocument();
+  expect(api.reportVerdict).toHaveBeenCalledWith("a1");
+});
+
+it("keeps the text and the focus when a check fails", async () => {
+  api.fetchNextExercise.mockResolvedValue({ exercise, focus: [], fixed: [] });
+  api.submitAttempt.mockRejectedValue(new ApiError("ai_unavailable"));
+  setup();
+  const input = await screen.findByLabelText("Ваш перевод");
+  fireEvent.change(input, { target: { value: "I came" } });
+  fireEvent.click(screen.getByRole("button", { name: "Проверить" }));
+  await screen.findByRole("alert");
+  expect(input).toHaveValue("I came");
+  expect(input).toHaveFocus();
+});
+
 describe("coming back", () => {
   const renderWith = (props: Partial<React.ComponentProps<typeof Trainer>>) =>
     render(
@@ -201,6 +264,28 @@ describe("coming back", () => {
     expect(screen.queryByTestId("trainer-intro")).not.toBeInTheDocument();
     expect(screen.getByText(ru.train.sessionAnswers).nextSibling).toHaveTextContent("4");
     expect(screen.getByText(ru.train.sessionCorrect).nextSibling).toHaveTextContent("3");
+  });
+
+  it("goes on with the same set, sentence and text after a reload, for the same learner only", async () => {
+    api.fetchNextExercise.mockResolvedValue({ exercise, focus: [], fixed: [] });
+    api.submitAttempt.mockResolvedValue(feedback(true));
+    const first = renderWith({ userId: "u1" });
+    fireEvent.change(await screen.findByLabelText("Ваш перевод"), { target: { value: "I came" } });
+    fireEvent.click(screen.getByRole("button", { name: "Проверить" }));
+    fireEvent.click(await screen.findByRole("button", { name: ru.train.next }));
+    await waitFor(() => expect(screen.getByLabelText("Ваш перевод")).toHaveValue(""));
+    fireEvent.change(screen.getByLabelText("Ваш перевод"), { target: { value: "I ca" } });
+    first.unmount();
+
+    const again = renderWith({ userId: "u1" });
+    expect(await screen.findByLabelText("Ваш перевод")).toHaveValue("I ca");
+    expect(screen.getByText("1 из 10")).toBeInTheDocument();
+    expect(api.fetchNextExercise).toHaveBeenCalledTimes(2);
+    again.unmount();
+
+    renderWith({ userId: "u2" });
+    expect(await screen.findByLabelText("Ваш перевод")).toHaveValue("");
+    expect(screen.getByText("0 из 10")).toBeInTheDocument();
   });
 
   it("remembers the chosen tenses on this device, unless a link chose them", async () => {

@@ -20,6 +20,7 @@ export const eventColumns = {
   usedTense: sql<string | null>`${attempt.feedback}->>'used_tense'`,
   guessedTense: sql<string | null>`${attempt.feedback}->>'guessed_tense'`,
   hinted: sql<boolean | null>`(${attempt.feedback}->>'hinted')::boolean`,
+  gaveUp: sql<boolean | null>`(${attempt.feedback}->>'gave_up')::boolean`,
 };
 
 export interface AnswerRow {

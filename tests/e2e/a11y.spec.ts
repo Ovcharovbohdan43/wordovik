@@ -5,7 +5,7 @@ import { expect, test, type Page } from "@playwright/test";
 test.describe.configure({ mode: "parallel" });
 
 const GROUPS = [
-  { name: "public pages", signedIn: false, paths: ["", "/sign-in", "/forgot-password", "/privacy", "/offline", "/nope"] },
+  { name: "public pages", signedIn: false, paths: ["", "/level", "/sign-in", "/forgot-password", "/privacy", "/offline", "/nope"] },
   { name: "reference", signedIn: false, paths: ["/reference", "/reference/present_perfect", "/reference/to_be"] },
   { name: "learner's pages", signedIn: true, paths: ["/dashboard", "/level", "/train", "/reference/to_be/test", "/words", "/words/my", "/progress"] },
 ];
@@ -39,3 +39,12 @@ for (const colorScheme of ["light", "dark"] as const) {
     }
   });
 }
+
+test("the landing page fits the narrowest phone and leads to the test", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.goto("/uk");
+  await page.getByTestId("hero-question").getByRole("button", { name: "rains" }).click();
+  await expect(page.getByTestId("hero-question").getByRole("status")).toContainText("Правильно!");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+  await expect(page.getByRole("main").getByRole("link", { name: "Пройти тест" })).toHaveCount(2);
+});

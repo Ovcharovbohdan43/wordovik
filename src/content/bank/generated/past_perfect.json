@@ -324,5 +324,1028 @@
       "Had you finished the report by the time your boss returned?",
       "Had you already completed the report by the time the boss got back?"
     ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда я наконец дозвонился до отдела кадров, они уже нашли другого кандидата.",
+    "uk": "Коли я нарешті додзвонився до відділу кадрів, вони вже знайшли іншого кандидата.",
+    "accepted": [
+      "When I finally got through to the HR department, they had already found another candidate.",
+      "When I finally got through to HR, they'd already found another candidate.",
+      "By the time I finally reached the HR department, they had already found another candidate."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Вы уже работали с клиентами до того, как пришли в нашу фирму?",
+    "uk": "Ви вже працювали з клієнтами до того, як прийшли до нашої фірми?",
+    "accepted": [
+      "Had you already worked with customers before you joined our company?",
+      "Had you worked with clients before you came to our firm?",
+      "Had you already worked with clients before you joined our firm?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда я сел в трамвай, я понял, что не купил билет.",
+    "uk": "Коли я сів у трамвай, то зрозумів, що не купив квитка.",
+    "accepted": [
+      "When I got on the tram, I realised that I hadn't bought a ticket.",
+      "When I got on the tram, I realized I had not bought a ticket.",
+      "When I boarded the tram, I realised I hadn't bought a ticket."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Клиент пожаловался, что так и не получил свой заказ.",
+    "uk": "Клієнт поскаржився, що так і не отримав свого замовлення.",
+    "accepted": [
+      "The customer complained that he had never received his order.",
+      "The customer complained that he'd never received his order.",
+      "The client complained that he had never got his order."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Ты уже удалил те фотографии к тому моменту, как Ира их увидела?",
+    "uk": "Ти вже видалив ті фотографії до того моменту, як Іра їх побачила?",
+    "accepted": [
+      "Had you already deleted those photos by the time Ira saw them?",
+      "Had you deleted those photos before Ira saw them?",
+      "Had you already deleted those pictures by the time Ira saw them?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Начальник спросил, почему я не ответил на письмо клиента.",
+    "uk": "Начальник запитав, чому я не відповів на лист клієнта.",
+    "accepted": [
+      "My boss asked why I hadn't answered the client's email.",
+      "The boss asked why I had not replied to the customer's email.",
+      "My boss asked me why I hadn't responded to the client's email."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "К концу года компания потеряла почти половину своих клиентов.",
+    "uk": "До кінця року компанія втратила майже половину своїх клієнтів.",
+    "accepted": [
+      "By the end of the year, the company had lost almost half of its customers.",
+      "By the end of the year, the company had lost nearly half its clients.",
+      "By the end of the year the company had lost almost half of its clients."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Они уже запустили новый сайт, когда начались проблемы с сервером?",
+    "uk": "Вони вже запустили новий сайт, коли почалися проблеми із сервером?",
+    "accepted": [
+      "Had they already launched the new website when the server problems started?",
+      "Had they already launched the new site when the problems with the server began?",
+      "Had they launched the new website by the time the server problems started?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Денис никогда раньше не ездил на метро, пока не переехал в Киев.",
+    "uk": "Денис ніколи раніше не їздив у метро, поки не переїхав до Києва.",
+    "accepted": [
+      "Denys had never taken the metro before he moved to Kyiv.",
+      "Denis had never ridden the metro until he moved to Kyiv.",
+      "Denys had never travelled by metro before he moved to Kyiv."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Елена узнала, что её аккаунт в соцсети кто-то взломал.",
+    "uk": "Олена дізналася, що її акаунт у соцмережі хтось зламав.",
+    "accepted": [
+      "Olena found out that someone had hacked her social media account.",
+      "Elena found out that someone had hacked her social media account.",
+      "Olena discovered that somebody had hacked her social media account."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Она уже подписала контракт, когда ей позвонили из другой компании?",
+    "uk": "Вона вже підписала контракт, коли їй зателефонували з іншої компанії?",
+    "accepted": [
+      "Had she already signed the contract when another company called her?",
+      "Had she already signed the contract when she got a call from another company?",
+      "Had she signed the contract by the time another company phoned her?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда мы добрались до аэропорта, посадка на наш рейс уже закончилась.",
+    "uk": "Коли ми дісталися до аеропорту, посадка на наш рейс уже закінчилася.",
+    "accepted": [
+      "When we got to the airport, boarding for our flight had already finished.",
+      "When we reached the airport, boarding for our flight had already ended.",
+      "By the time we got to the airport, boarding for our flight had already closed."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "До той поездки Олег ни разу не водил машину по горной дороге.",
+    "uk": "До тієї поїздки Олег жодного разу не водив машину гірською дорогою.",
+    "accepted": [
+      "Before that trip, Oleg had never driven on a mountain road.",
+      "Oleg had never driven on a mountain road before that trip.",
+      "Before that trip Oleg had never driven a car on a mountain road."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Вы уже забронировали гостиницу, когда узнали об отмене рейса?",
+    "uk": "Ви вже забронювали готель, коли дізналися про скасування рейсу?",
+    "accepted": [
+      "Had you already booked the hotel when you found out about the flight cancellation?",
+      "Had you already booked the hotel when you learned that the flight was cancelled?",
+      "Had you already booked the hotel when you heard about the flight cancellation?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Мы опоздали на концерт, и группа уже сыграла свою самую известную песню.",
+    "uk": "Ми запізнилися на концерт, і гурт уже зіграв свою найвідомішу пісню.",
+    "accepted": [
+      "We were late for the concert, and the band had already played its most famous song.",
+      "We arrived late at the concert, and the band had already played their most famous song.",
+      "We were late for the concert and the band had already performed its best-known song."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Игоря не удивила концовка сериала, потому что он уже читал книгу.",
+    "uk": "Ігоря не здивувала кінцівка серіалу, бо він уже читав книжку.",
+    "accepted": [
+      "Igor wasn't surprised by the ending of the series because he had already read the book.",
+      "Igor was not surprised by the series ending because he'd already read the book.",
+      "The ending of the series didn't surprise Igor because he had already read the book."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда мы вернулись в номер, горничная уже убрала его.",
+    "uk": "Коли ми повернулися до номера, покоївка вже прибрала його.",
+    "accepted": [
+      "When we came back to the room, the maid had already cleaned it.",
+      "When we returned to our room, the maid had already cleaned it.",
+      "When we got back to the room, the housekeeper had already tidied it."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "До поездки в Канаду она когда-нибудь летала одна?",
+    "uk": "Чи літала вона коли-небудь сама до поїздки в Канаду?",
+    "accepted": [
+      "Had she ever flown alone before her trip to Canada?",
+      "Before her trip to Canada, had she ever flown alone?",
+      "Had she ever travelled by plane alone before her trip to Canada?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Утром Наталья заметила, что кто-то поцарапал её машину ночью.",
+    "uk": "Уранці Наталія помітила, що хтось подряпав її машину вночі.",
+    "accepted": [
+      "In the morning Natalia noticed that someone had scratched her car during the night.",
+      "In the morning, Natalia discovered someone had scratched her car overnight.",
+      "In the morning Natalia found that somebody had scratched her car in the night."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Мы не узнали актёра, потому что раньше не видели ни одного его фильма.",
+    "uk": "Ми не впізнали актора, бо раніше не бачили жодного його фільму.",
+    "accepted": [
+      "We didn't recognise the actor because we hadn't seen any of his films before.",
+      "We did not recognize the actor because we had never seen any of his movies.",
+      "We didn't recognize the actor as we hadn't seen any of his films before."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "На паспортном контроле выяснилось, что паспорт моего брата истёк месяц назад.",
+    "uk": "На паспортному контролі з'ясувалося, що термін дії паспорта мого брата закінчився місяць тому.",
+    "accepted": [
+      "At passport control it turned out that my brother's passport had expired a month before.",
+      "At passport control, it turned out my brother's passport had expired a month earlier.",
+      "At passport control it became clear that my brother's passport had expired a month before."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Сколько стран вы посетили к тому времени, как вам исполнилось тридцать?",
+    "uk": "Скільки країн ви відвідали на той час, коли вам виповнилося тридцять?",
+    "accepted": [
+      "How many countries had you visited by the time you turned thirty?",
+      "How many countries had you been to by the time you were thirty?",
+      "By the time you turned thirty, how many countries had you visited?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда мы приехали в отель, наш номер был не готов, потому что предыдущие гости ещё не выехали.",
+    "uk": "Коли ми приїхали до готелю, наш номер був не готовий, бо попередні гості ще не виїхали.",
+    "accepted": [
+      "When we arrived at the hotel, our room wasn't ready because the previous guests hadn't checked out yet.",
+      "When we arrived at the hotel, our room was not ready because the previous guests had not left yet.",
+      "When we got to the hotel, our room wasn't ready because the previous guests hadn't checked out."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Когда роман наконец опубликовали, писатель уже трижды переписал финал.",
+    "uk": "Коли роман нарешті опублікували, письменник уже тричі переписав фінал.",
+    "accepted": [
+      "When the novel was finally published, the writer had already rewritten the ending three times.",
+      "When the novel was finally published, the author had already rewritten the ending three times.",
+      "By the time the novel was finally published, the writer had rewritten the ending three times."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Новые соседи не знали, что прежние хозяева квартиры уже дважды затапливали нас.",
+    "uk": "Нові сусіди не знали, що попередні власники квартири вже двічі заливали нас.",
+    "accepted": [
+      "The new neighbours didn't know that the previous owners of the flat had already flooded us twice.",
+      "The new neighbors did not know that the previous owners of the apartment had already flooded us twice.",
+      "The new neighbours didn't know the flat's previous owners had already flooded us twice."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Выставляла ли она когда-нибудь свои фотографии до той выставки в Киеве?",
+    "uk": "Чи виставляла вона коли-небудь свої фотографії до тієї виставки в Києві?",
+    "accepted": [
+      "Had she ever exhibited her photographs before that exhibition in Kyiv?",
+      "Had she ever shown her photos before that exhibition in Kyiv?",
+      "Had she ever displayed her photographs before that exhibition in Kyiv?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Когда мы приехали в деревню, бабушка уже собрала всю клубнику.",
+    "uk": "Коли ми приїхали в село, бабуся вже зібрала всю полуницю.",
+    "accepted": [
+      "When we arrived in the village, Grandma had already picked all the strawberries.",
+      "When we got to the village, Grandmother had already picked all the strawberries.",
+      "When we arrived in the village, our grandmother had already gathered all the strawberries."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Студент не смог ответить на вопрос, потому что не прочитал заданную главу.",
+    "uk": "Студент не зміг відповісти на запитання, бо не прочитав заданого розділу.",
+    "accepted": [
+      "The student couldn't answer the question because he hadn't read the assigned chapter.",
+      "The student wasn't able to answer the question because he hadn't read the chapter he'd been assigned."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Выяснилось, что картина, которую Максим купил на блошином рынке, когда-то принадлежала известному коллекционеру.",
+    "uk": "З'ясувалося, що картина, яку Максим купив на блошиному ринку, колись належала відомому колекціонерові.",
+    "accepted": [
+      "It turned out that the painting Maxim had bought at the flea market had once belonged to a famous collector.",
+      "It turned out that the painting which Maksym had bought at the flea market had once belonged to a well-known collector.",
+      "It emerged that the painting Maxim had bought at the flea market had once belonged to a famous collector."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Фотограф расстроился: кто-то случайно открыл камеру и засветил всю плёнку.",
+    "uk": "Фотограф засмутився: хтось випадково відкрив фотоапарат і засвітив усю плівку.",
+    "accepted": [
+      "The photographer was upset because someone had accidentally opened the camera and exposed the whole film.",
+      "The photographer was upset: someone had accidentally opened the camera and exposed all the film.",
+      "The photographer got upset because somebody had accidentally opened the camera and ruined the whole film."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Тюльпаны так и не взошли, потому что осенью Николай посадил их слишком глубоко.",
+    "uk": "Тюльпани так і не зійшли, бо восени Микола посадив їх надто глибоко.",
+    "accepted": [
+      "The tulips never came up because Nikolai had planted them too deep in the autumn.",
+      "The tulips never came up because Mykola had planted them too deeply in the autumn.",
+      "The tulips never sprouted because in the fall Nikolai had planted them too deep."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Летом я вернулся в деревню и увидел, что соседи построили новый мост через речку.",
+    "uk": "Улітку я повернувся в село й побачив, що сусіди збудували новий міст через річку.",
+    "accepted": [
+      "In the summer I returned to the village and saw that the neighbours had built a new bridge over the river.",
+      "In the summer I went back to the village and saw that the neighbors had built a new bridge across the river.",
+      "In summer I came back to the village and saw the neighbours had built a new bridge over the stream."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Хозяин спросил, почему мы не платили за квартиру три месяца.",
+    "uk": "Господар запитав, чому ми не платили за квартиру три місяці.",
+    "accepted": [
+      "The landlord asked why we hadn't paid the rent for three months.",
+      "The landlord asked why we had not paid rent for three months.",
+      "The landlord asked us why we hadn't paid for the flat for three months."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Художник уже продал эту картину, когда вы предложили свою цену?",
+    "uk": "Художник уже продав цю картину, коли ви запропонували свою ціну?",
+    "accepted": [
+      "Had the artist already sold the painting when you made your offer?",
+      "Had the artist already sold that painting when you offered your price?",
+      "Had the painter already sold the picture when you made your offer?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Когда журналисты прибыли на место, полиция уже оцепила район.",
+    "uk": "Коли журналісти прибули на місце, поліція вже оточила район.",
+    "accepted": [
+      "When the journalists arrived at the scene, the police had already cordoned off the area.",
+      "By the time the journalists arrived at the scene, the police had already sealed off the area.",
+      "When the journalists got to the scene, the police had already cordoned off the area."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Учёные объявили, что накануне зонд успешно приземлился на поверхность кометы.",
+    "uk": "Науковці оголосили, що напередодні зонд успішно сів на поверхню комети.",
+    "accepted": [
+      "The scientists announced that the probe had successfully landed on the comet's surface the day before.",
+      "Scientists announced that the probe had landed successfully on the surface of the comet the previous day.",
+      "The scientists announced that the day before the probe had successfully landed on the comet's surface."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Ты уже прочитал статью о раскопках до того, как пошёл на выставку?",
+    "uk": "Ти вже прочитав статтю про розкопки до того, як пішов на виставку?",
+    "accepted": [
+      "Had you already read the article about the excavations before you went to the exhibition?",
+      "Had you read the article about the excavation before you went to the exhibition?",
+      "Had you already read the article on the excavations before going to the exhibition?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Музей ещё не открылся, когда мы подошли к входу.",
+    "uk": "Музей ще не відчинився, коли ми підійшли до входу.",
+    "accepted": [
+      "The museum hadn't opened yet when we got to the entrance.",
+      "The museum had not opened yet when we reached the entrance.",
+      "The museum hadn't yet opened when we came up to the entrance."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "К началу зимы Марина уже связала три свитера.",
+    "uk": "На початок зими Марина вже зв'язала три светри.",
+    "accepted": [
+      "By the beginning of winter, Marina had already knitted three sweaters.",
+      "By the start of winter, Marina had already knitted three sweaters.",
+      "Marina had already knitted three sweaters by the beginning of winter."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Когда мы пришли в кафе, все столики у окна уже заняли.",
+    "uk": "Коли ми прийшли до кав'ярні, усі столики біля вікна вже зайняли.",
+    "accepted": [
+      "When we came to the café, all the tables by the window had already been taken.",
+      "When we arrived at the cafe, all the window tables had already been taken.",
+      "By the time we got to the café, someone had already taken all the tables by the window."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Археологи выяснили, что город был разрушен землетрясением задолго до прихода римлян.",
+    "uk": "Археологи з'ясували, що місто зруйнував землетрус задовго до приходу римлян.",
+    "accepted": [
+      "The archaeologists found out that the city had been destroyed by an earthquake long before the Romans arrived.",
+      "Archaeologists discovered that an earthquake had destroyed the city long before the arrival of the Romans.",
+      "The archaeologists established that the city had been destroyed by an earthquake long before the Romans came."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "До запуска телескопа астрономы никогда не видели такие далёкие галактики.",
+    "uk": "До запуску телескопа астрономи ніколи не бачили таких далеких галактик.",
+    "accepted": [
+      "Before the telescope was launched, astronomers had never seen such distant galaxies.",
+      "Until the launch of the telescope, astronomers had never seen such distant galaxies.",
+      "Astronomers had never seen such distant galaxies before the telescope was launched."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Игорь никогда не держал в руках паяльник, пока не записался на курсы радиотехники.",
+    "uk": "Ігор ніколи не тримав у руках паяльника, доки не записався на курси радіотехніки.",
+    "accepted": [
+      "Igor had never held a soldering iron until he signed up for an electronics course.",
+      "Igor had never held a soldering iron before he enrolled in a radio engineering course.",
+      "Igor hadn't ever held a soldering iron until he signed up for electronics classes."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Вы уже заказали десерт, когда пришёл Максим?",
+    "uk": "Ви вже замовили десерт, коли прийшов Максим?",
+    "accepted": [
+      "Had you already ordered dessert when Maxim arrived?",
+      "Had you already ordered dessert by the time Maxim came?",
+      "Had you ordered dessert yet when Maxim arrived?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Посетители не заметили, что одну из картин подменили копией.",
+    "uk": "Відвідувачі не помітили, що одну з картин підмінили копією.",
+    "accepted": [
+      "The visitors didn't notice that one of the paintings had been replaced with a copy.",
+      "The visitors did not notice that one of the paintings had been swapped for a copy.",
+      "Visitors didn't notice that someone had replaced one of the paintings with a copy."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "К моменту возвращения на Землю космонавт провёл на орбите почти год.",
+    "uk": "На момент повернення на Землю космонавт провів на орбіті майже рік.",
+    "accepted": [
+      "By the time he returned to Earth, the cosmonaut had spent almost a year in orbit.",
+      "By the time of his return to Earth, the cosmonaut had spent nearly a year in orbit.",
+      "The cosmonaut had spent almost a year in orbit by the time he came back to Earth."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда я вернулся из отпуска, соседи уже закончили ремонт в своей квартире.",
+    "uk": "Коли я повернувся з відпустки, сусіди вже закінчили ремонт у своїй квартирі.",
+    "accepted": [
+      "When I came back from holiday, my neighbours had already finished the renovation of their flat.",
+      "When I returned from my holiday, the neighbours had already finished renovating their flat.",
+      "When I got back from vacation, my neighbors had already finished renovating their apartment."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Бабушка рассказала, что посадила эти яблони ещё в молодости.",
+    "uk": "Бабуся розповіла, що посадила ці яблуні ще замолоду.",
+    "accepted": [
+      "Grandma said that she had planted these apple trees when she was young.",
+      "My grandmother told us she had planted those apple trees in her youth.",
+      "Grandma said she'd planted these apple trees when she was young."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Мария не узнала родное село, потому что не была там двадцать лет.",
+    "uk": "Марія не впізнала рідне село, бо не була там двадцять років.",
+    "accepted": [
+      "Maria didn't recognise her home village because she hadn't been there for twenty years.",
+      "Maria did not recognise her native village because she had not been there for twenty years.",
+      "Maria didn't recognize her home village because she hadn't been there in twenty years."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Ты уже купила платье на свадьбу, когда узнала о скидках?",
+    "uk": "Ти вже купила сукню на весілля, коли дізналася про знижки?",
+    "accepted": [
+      "Had you already bought a dress for the wedding when you found out about the discounts?",
+      "Had you already bought a dress for the wedding when you learned about the sale?",
+      "Had you bought a dress for the wedding already when you heard about the discounts?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Посреди съёмки фотограф понял, что оставил запасной аккумулятор дома.",
+    "uk": "Посеред зйомки фотограф зрозумів, що залишив запасний акумулятор удома.",
+    "accepted": [
+      "In the middle of the shoot, the photographer realised he had left his spare battery at home.",
+      "Halfway through the shoot, the photographer realised that he'd left the spare battery at home.",
+      "In the middle of the photo shoot, the photographer realized he had left his spare battery at home."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Я ни разу не была в художественном музее, пока подруга не пригласила меня на выставку импрессионистов.",
+    "uk": "Я жодного разу не була в художньому музеї, поки подруга не запросила мене на виставку імпресіоністів.",
+    "accepted": [
+      "I had never been to an art museum until my friend invited me to an Impressionist exhibition.",
+      "I'd never been to an art museum until a friend invited me to an exhibition of the Impressionists.",
+      "I had never visited an art museum until my friend invited me to an Impressionist exhibition."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда мы приехали в деревню, соседские дети уже собрали всю клубнику на нашем огороде.",
+    "uk": "Коли ми приїхали в село, сусідські діти вже зібрали всю полуницю на нашому городі.",
+    "accepted": [
+      "When we arrived in the village, the neighbours' children had already picked all the strawberries in our garden.",
+      "When we got to the village, the neighbours' kids had already picked all the strawberries from our vegetable garden.",
+      "When we arrived in the village, the neighbors' children had already picked all the strawberries in our vegetable patch."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Вы уже прочитали книгу, когда вышла экранизация?",
+    "uk": "Ви вже прочитали книжку, коли вийшла екранізація?",
+    "accepted": [
+      "Had you already read the book when the film adaptation came out?",
+      "Had you read the book already when the film came out?",
+      "Had you already read the book when the screen adaptation was released?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда я пришла домой, оказалось, что сосед сверху затопил мою ванную.",
+    "uk": "Коли я прийшла додому, виявилося, що сусід згори затопив мою ванну кімнату.",
+    "accepted": [
+      "When I came home, it turned out that my upstairs neighbour had flooded my bathroom.",
+      "When I got home, I found out that the neighbour upstairs had flooded my bathroom.",
+      "When I came home, it turned out the upstairs neighbor had flooded my bathroom."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Он не смог надеть костюм на собеседование, потому что не забрал его из химчистки.",
+    "uk": "Він не зміг вдягнути костюм на співбесіду, бо не забрав його з хімчистки.",
+    "accepted": [
+      "He couldn't wear his suit to the interview because he hadn't picked it up from the dry cleaner's.",
+      "He wasn't able to wear his suit to the interview because he hadn't collected it from the dry cleaner's."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Художник уже продал эту картину, когда о ней написали в газете.",
+    "uk": "Художник уже продав цю картину, коли про неї написали в газеті.",
+    "accepted": [
+      "The artist had already sold the painting when the newspaper wrote about it.",
+      "The artist had already sold this painting when it was written about in the newspaper.",
+      "The painter had already sold the picture when the newspaper wrote about it."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Вы уже посадили помидоры, когда начались заморозки?",
+    "uk": "Ви вже посадили помідори, коли почалися заморозки?",
+    "accepted": [
+      "Had you already planted the tomatoes when the frosts started?",
+      "Had you planted the tomatoes already when the frost came?",
+      "Had you already planted the tomatoes when the frosts began?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Кира не смогла показать фотографии с поездки, потому что не скачала их с фотоаппарата.",
+    "uk": "Кіра не змогла показати фотографії з поїздки, бо не завантажила їх з фотоапарата.",
+    "accepted": [
+      "Kira couldn't show the photos from the trip because she hadn't downloaded them from the camera.",
+      "Kira could not show the trip photos because she had not transferred them from her camera.",
+      "Kira wasn't able to show the photos from the trip because she hadn't downloaded them from her camera."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B1",
+    "ru": "Когда редактор прочитал рукопись, он понял, что автор полностью изменил финал.",
+    "uk": "Коли редактор прочитав рукопис, він зрозумів, що автор повністю змінив фінал.",
+    "accepted": [
+      "When the editor read the manuscript, he realised that the author had completely changed the ending.",
+      "When the editor read the manuscript, he realised the writer had changed the ending completely.",
+      "After reading the manuscript, the editor realized that the author had completely changed the ending."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Когда мы вернулись домой, сантехник уже починил протекающий кран.",
+    "uk": "Коли ми повернулися додому, сантехнік уже полагодив кран, що протікав.",
+    "accepted": [
+      "When we got home, the plumber had already fixed the leaking tap.",
+      "When we came home, the plumber had already fixed the leaking tap.",
+      "When we got home, the plumber had already repaired the leaking tap.",
+      "When we got home, the plumber had already fixed the leaky faucet."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Алла поняла, что не посолила суп, только когда гости начали есть.",
+    "uk": "Алла зрозуміла, що не посолила суп, лише коли гості почали їсти.",
+    "accepted": [
+      "Alla realised she hadn't salted the soup only when the guests started eating.",
+      "Alla only realised that she had not salted the soup when the guests began eating.",
+      "Alla realized she hadn't put salt in the soup only when the guests started eating."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Ты уже потратил всю зарплату, когда увидел ту распродажу?",
+    "uk": "Ти вже витратив усю зарплату, коли побачив той розпродаж?",
+    "accepted": [
+      "Had you already spent your whole salary when you saw that sale?",
+      "Had you already spent all your salary when you saw that sale?",
+      "Had you already spent all your wages when you saw that sale?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Мы не смогли покрасить стены, потому что ещё не купили кисти.",
+    "uk": "Ми не змогли пофарбувати стіни, бо ще не купили пензлів.",
+    "accepted": [
+      "We couldn't paint the walls because we hadn't bought brushes yet.",
+      "We could not paint the walls because we had not bought the brushes yet.",
+      "We couldn't paint the walls because we hadn't bought any brushes yet."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Оля когда-нибудь готовила на такую большую компанию до той вечеринки?",
+    "uk": "Оля коли-небудь готувала на таку велику компанію до тієї вечірки?",
+    "accepted": [
+      "Had Olya ever cooked for such a big group before that party?",
+      "Had Olya ever cooked for so many people before that party?",
+      "Had Olya ever cooked for such a large group before that party?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Мы переехали в новую квартиру только после того, как рабочие полностью заменили проводку.",
+    "uk": "Ми переїхали в нову квартиру лише після того, як робітники повністю замінили проводку.",
+    "accepted": [
+      "We moved into the new flat only after the workers had completely replaced the wiring.",
+      "We only moved into the new apartment after the workers had completely replaced the wiring.",
+      "We moved into the new flat only after the workers had replaced all the wiring."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Мама расстроилась, потому что никто из нас не помыл посуду после ужина.",
+    "uk": "Мама засмутилася, бо ніхто з нас не помив посуду після вечері.",
+    "accepted": [
+      "Mum was upset because none of us had washed the dishes after dinner.",
+      "Mom got upset because none of us had done the dishes after dinner.",
+      "Mum was upset because nobody had washed up after dinner."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "Они уже разослали приглашения, когда ресторан отменил бронь?",
+    "uk": "Вони вже розіслали запрошення, коли ресторан скасував бронювання?",
+    "accepted": [
+      "Had they already sent out the invitations when the restaurant cancelled the booking?",
+      "Had they already sent the invitations when the restaurant cancelled their reservation?",
+      "Had they already sent out the invitations when the restaurant canceled the reservation?"
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "До рождения внучки я никогда не видел отца таким счастливым.",
+    "uk": "До народження онучки я ніколи не бачив батька таким щасливим.",
+    "accepted": [
+      "Before his granddaughter was born, I had never seen my father so happy.",
+      "I had never seen my father so happy before his granddaughter was born.",
+      "I'd never seen my dad so happy before his granddaughter was born."
+    ]
+  },
+  {
+    "tenseId": "past_perfect",
+    "level": "B2",
+    "ru": "После бури мы обнаружили, что ветер сорвал часть крыши с нашего гаража.",
+    "uk": "Після бурі ми виявили, що вітер зірвав частину даху з нашого гаража.",
+    "accepted": [
+      "After the storm we found that the wind had torn off part of our garage roof.",
+      "After the storm we discovered that the wind had blown off part of the roof of our garage.",
+      "After the storm, we found out the wind had ripped off part of our garage roof."
+    ]
+  },
+  {
+    "ru": "Когда мы пришли в ресторан, кухня уже закрылась.",
+    "uk": "Коли ми прийшли до ресторану, кухня вже зачинилася.",
+    "accepted": [
+      "When we arrived at the restaurant, the kitchen had already closed.",
+      "When we got to the restaurant, the kitchen had already closed.",
+      "The kitchen had already closed when we arrived at the restaurant.",
+      "When we came to the restaurant, the kitchen had already closed."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Экскурсовод рассказал, что эту вазу нашли рыбаки на дне моря.",
+    "uk": "Екскурсовод розповів, що цю вазу знайшли рибалки на дні моря.",
+    "accepted": [
+      "The guide told us that fishermen had found this vase at the bottom of the sea.",
+      "The guide said that fishermen had found this vase on the seabed.",
+      "The tour guide said fishermen had found this vase at the bottom of the sea."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Учёные объявили, что телескоп обнаружил новую планету.",
+    "uk": "Науковці оголосили, що телескоп виявив нову планету.",
+    "accepted": [
+      "Scientists announced that the telescope had discovered a new planet.",
+      "The scientists announced that the telescope had found a new planet.",
+      "Scientists announced the telescope had discovered a new planet."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Официант извинился, потому что повар ещё не приготовил наш заказ.",
+    "uk": "Офіціант вибачився, бо кухар ще не приготував наше замовлення.",
+    "accepted": [
+      "The waiter apologized because the cook hadn't prepared our order yet.",
+      "The waiter apologised because the chef had not prepared our order yet.",
+      "The waiter apologized because the cook still hadn't made our order."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Когда Олег наконец закончил свитер, зима уже прошла.",
+    "uk": "Коли Олег нарешті закінчив светр, зима вже минула.",
+    "accepted": [
+      "When Oleg finally finished the sweater, winter had already ended.",
+      "When Oleh finally finished the sweater, winter had already passed.",
+      "By the time Oleg finally finished the sweater, winter had already ended."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Астронавты уже вернулись на Землю, когда начался шторм?",
+    "uk": "Астронавти вже повернулися на Землю, коли почалася буря?",
+    "accepted": [
+      "Had the astronauts already returned to Earth when the storm began?",
+      "Had the astronauts already come back to Earth when the storm started?",
+      "Had the astronauts returned to Earth by the time the storm began?"
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Мы не смогли увидеть древние монеты, потому что музей отправил их на выставку в другую страну.",
+    "uk": "Ми не змогли побачити старовинні монети, бо музей відправив їх на виставку в іншу країну.",
+    "accepted": [
+      "We couldn't see the ancient coins because the museum had sent them to an exhibition in another country.",
+      "We could not see the ancient coins because the museum had sent them to an exhibition abroad.",
+      "We weren't able to see the old coins because the museum had sent them to an exhibition in another country."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Повар понял, что забыл посолить суп, только когда гость попробовал его.",
+    "uk": "Кухар зрозумів, що забув посолити суп, лише коли гість його скуштував.",
+    "accepted": [
+      "The cook realized that he had forgotten to salt the soup only when the guest tasted it.",
+      "The chef only realized he had forgotten to salt the soup when the guest tasted it.",
+      "The cook realised he'd forgotten to salt the soup only when the guest tried it."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "До запуска этого телескопа никто не видел таких далёких галактик.",
+    "uk": "До запуску цього телескопа ніхто не бачив таких далеких галактик.",
+    "accepted": [
+      "Before the launch of this telescope, nobody had seen such distant galaxies.",
+      "Before this telescope was launched, no one had seen such distant galaxies.",
+      "Until this telescope was launched, nobody had ever seen such distant galaxies."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Археологи были поражены, потому что никто не трогал эту гробницу три тысячи лет.",
+    "uk": "Археологи були вражені, бо ніхто не торкався цієї гробниці три тисячі років.",
+    "accepted": [
+      "The archaeologists were amazed because no one had touched this tomb for three thousand years.",
+      "The archaeologists were astonished because nobody had touched the tomb for three thousand years.",
+      "The archaeologists were amazed because the tomb hadn't been touched for three thousand years."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Президент уже покинул здание, когда приехали журналисты?",
+    "uk": "Президент уже залишив будівлю, коли приїхали журналісти?",
+    "accepted": [
+      "Had the president already left the building when the journalists arrived?",
+      "Had the president already left the building by the time the journalists arrived?",
+      "Had the president left the building when the reporters arrived?"
+    ],
+    "tenseId": "past_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Когда мы вернулись с прогулки, щенок уже изгрыз мои новые кроссовки.",
+    "uk": "Коли ми повернулися з прогулянки, цуценя вже згризло мої нові кросівки.",
+    "accepted": [
+      "When we got back from the walk, the puppy had already chewed up my new sneakers.",
+      "When we returned from our walk, the puppy had already chewed my new trainers.",
+      "By the time we got back from the walk, the puppy had already chewed up my new sneakers."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Врач спросил, не принимал ли я антибиотики до того, как приехал в больницу.",
+    "uk": "Лікар запитав, чи не приймав я антибіотиків до того, як приїхав до лікарні.",
+    "accepted": [
+      "The doctor asked whether I had taken any antibiotics before I came to the hospital.",
+      "The doctor asked if I had taken antibiotics before coming to the hospital.",
+      "The doctor asked me whether I'd taken any antibiotics before I came to the hospital."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "К утру снег уже засыпал всю дорогу к деревне.",
+    "uk": "На ранок сніг уже засипав усю дорогу до села.",
+    "accepted": [
+      "By morning the snow had already covered the whole road to the village.",
+      "By the morning, snow had covered the entire road to the village.",
+      "By morning the road to the village had already been completely covered with snow."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Сколько километров ты уже пробежал, когда у тебя свело ногу?",
+    "uk": "Скільки кілометрів ти вже пробіг, коли тобі звело ногу?",
+    "accepted": [
+      "How many kilometers had you already run when you got a cramp in your leg?",
+      "How many kilometres had you run when your leg cramped?",
+      "How far had you already run when you got a leg cramp?"
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Мы не знали, что предыдущие хозяева научили попугая ругаться.",
+    "uk": "Ми не знали, що попередні власники навчили папугу лаятися.",
+    "accepted": [
+      "We didn't know that the previous owners had taught the parrot to swear.",
+      "We did not know the previous owners had taught the parrot to swear.",
+      "We had no idea that the parrot's previous owners had taught it to swear."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Анализы показали, что Ирина переболела гриппом, сама того не заметив.",
+    "uk": "Аналізи показали, що Ірина перехворіла на грип, навіть не помітивши цього.",
+    "accepted": [
+      "The tests showed that Irina had had the flu without even noticing it.",
+      "The tests showed Iryna had had flu without even realizing it.",
+      "The test results showed that Irina had had the flu without noticing."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда мы добрались до вершины, туман уже рассеялся.",
+    "uk": "Коли ми дісталися вершини, туман уже розвіявся.",
+    "accepted": [
+      "When we reached the summit, the fog had already lifted.",
+      "When we got to the top, the fog had already cleared.",
+      "By the time we reached the summit, the fog had already cleared."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Перед выпускным экзаменом Аня сказала, что ни разу не пропустила урок за весь год.",
+    "uk": "Перед випускним іспитом Аня сказала, що жодного разу не пропустила уроку за весь рік.",
+    "accepted": [
+      "Before the final exam, Anya said she hadn't missed a single lesson all year.",
+      "Before the final exam, Anya said that she had not missed a single class the whole year.",
+      "Before her final exam, Anya said she hadn't skipped a single lesson all year."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Волонтёры нашли щенков, которых кто-то накануне бросил в лесу.",
+    "uk": "Волонтери знайшли цуценят, яких хтось напередодні покинув у лісі.",
+    "accepted": [
+      "The volunteers found puppies that someone had abandoned in the forest the day before.",
+      "The volunteers found the puppies someone had left in the woods the day before.",
+      "Volunteers found puppies which somebody had dumped in the forest the previous day."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Ночью ударил мороз, а мы ещё не укрыли розы.",
+    "uk": "Уночі вдарив мороз, а ми ще не вкрили троянди.",
+    "accepted": [
+      "A frost hit in the night, and we hadn't covered the roses yet.",
+      "There was a frost in the night, and we had not yet covered the roses.",
+      "The frost came overnight, and we still hadn't covered the roses."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Через три месяца тренировок Тарас понял, что похудел на восемь килограммов.",
+    "uk": "Через три місяці тренувань Тарас зрозумів, що схуд на вісім кілограмів.",
+    "accepted": [
+      "After three months of training, Taras realized he had lost eight kilograms.",
+      "After three months of workouts, Taras realised that he'd lost eight kilos.",
+      "After training for three months, Taras realized that he had lost eight kilograms."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда прозвенел звонок, Елена ещё не ответила на последний вопрос теста.",
+    "uk": "Коли пролунав дзвоник, Олена ще не відповіла на останнє запитання тесту.",
+    "accepted": [
+      "When the bell rang, Elena hadn't answered the last question of the test yet.",
+      "When the bell rang, Olena still hadn't answered the last test question.",
+      "When the bell rang, Elena had not yet answered the final question on the test."
+    ],
+    "tenseId": "past_perfect",
+    "level": "B2"
   }
 ]

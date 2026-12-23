@@ -79,3 +79,15 @@ export function cleanBankItems(items: readonly BankItem[]): BankItem[] {
   }
   return out;
 }
+
+/** Adds new sentences to a bank file. What is already there stays as it is: learners have history with it. */
+export function mergeBankItems(existing: readonly BankItem[], added: readonly BankItem[]): BankItem[] {
+  const text = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const seen = new Set(existing.flatMap((i) => [text(i.ru), text(i.uk)]));
+  const fresh = cleanBankItems(added).filter((i) => {
+    if (seen.has(text(i.ru)) || seen.has(text(i.uk))) return false;
+    seen.add(text(i.ru)).add(text(i.uk));
+    return true;
+  });
+  return [...existing, ...fresh];
+}

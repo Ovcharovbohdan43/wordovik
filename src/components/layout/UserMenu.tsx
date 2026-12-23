@@ -33,7 +33,7 @@ export function UserMenu({ user }: { user: { name: string; email: string } | nul
 
   if (!user) {
     return (
-      <Button asChild size="sm" className="rounded-full px-4">
+      <Button asChild size="sm" variant="outline" className="rounded-full px-4">
         <Link href="/sign-in">{t("signIn")}</Link>
       </Button>
     );

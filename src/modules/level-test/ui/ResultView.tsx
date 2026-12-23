@@ -8,8 +8,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
 import { CEFR_LEVELS, studyLevel, tensesForLevel } from "../levels";
 import type { LevelResult } from "../types";
+import { wantGuestResult } from "./guest-run";
 import { LevelFox } from "./LevelFox";
 import { Review } from "./Review";
+import { SaveResult } from "./SaveResult";
 
 const TOP = CEFR_LEVELS.length;
 /** Part of the level after which the next one is close. */
@@ -17,8 +19,8 @@ const NEARLY = 0.65;
 /** No test is ever completely sure. */
 const MOST_SURE = 0.99;
 
-/** `fresh`: the test has just ended, so the heading takes the focus. */
-export function ResultView({ result, fresh, busy, onAgain }: { result: LevelResult; fresh: boolean; busy: boolean; onAgain: () => void }) {
+/** `fresh`: the test has just ended, so the heading takes the focus. `guest`: invited to sign up instead of training. */
+export function ResultView({ result, fresh, guest, busy, onAgain }: { result: LevelResult; fresh: boolean; guest: boolean; busy: boolean; onAgain: () => void }) {
   const t = useTranslations("level");
   const format = useFormatter();
   const titleRef = useRef<HTMLHeadingElement>(null);
@@ -43,18 +45,28 @@ export function ResultView({ result, fresh, busy, onAgain }: { result: LevelResu
           </p>
           <p className="max-w-md text-muted-foreground">{t(`texts.${level}`)}</p>
           <p className="max-w-md text-sm text-muted-foreground">
-            {t("confidence", { percent: format.number(Math.min(MOST_SURE, result.confidence), { style: "percent", maximumFractionDigits: 0 }) })} {t("applied", { level: studyLevel(level) })}
+            {t("confidence", { percent: format.number(Math.min(MOST_SURE, result.confidence), { style: "percent", maximumFractionDigits: 0 }) })} {!guest && t("applied", { level: studyLevel(level) })}
           </p>
           {tested.length === 1 && <p className="max-w-md text-sm font-medium">{t("shortRun")}</p>}
           <div className="mt-2 flex flex-wrap justify-center gap-3">
-            <Button asChild size="lg" className="rounded-full px-6">
-              <Link href={`/train?tenses=${tensesForLevel(level).join(",")}`}>
-                {t("train")} <ArrowRight aria-hidden="true" />
-              </Link>
-            </Button>
-            <Button asChild size="lg" variant="outline" className="rounded-full px-6">
-              <Link href="/dashboard">{t("home")}</Link>
-            </Button>
+            {guest ? (
+              <Button asChild size="lg" className="rounded-full px-6">
+                <Link href="/sign-up" onClick={wantGuestResult}>
+                  {t("guest.save")} <ArrowRight aria-hidden="true" />
+                </Link>
+              </Button>
+            ) : (
+              <>
+                <Button asChild size="lg" className="rounded-full px-6">
+                  <Link href={`/train?tenses=${tensesForLevel(level).join(",")}`}>
+                    {t("train")} <ArrowRight aria-hidden="true" />
+                  </Link>
+                </Button>
+                <Button asChild size="lg" variant="outline" className="rounded-full px-6">
+                  <Link href="/dashboard">{t("home")}</Link>
+                </Button>
+              </>
+            )}
             <Button size="lg" variant="ghost" className="rounded-full" disabled={busy} onClick={onAgain}>
               {t("again")}
             </Button>
@@ -87,6 +99,7 @@ export function ResultView({ result, fresh, busy, onAgain }: { result: LevelResu
       </section>
 
       <Review result={result} />
+      {guest && <SaveResult result={result} />}
     </div>
   );
 }

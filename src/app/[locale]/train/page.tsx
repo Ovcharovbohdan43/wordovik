@@ -34,8 +34,8 @@ export default async function TrainPage({ params, searchParams }: PageProps<"/[l
 
   return (
     <>
-      <h1 className="mb-4 text-3xl sm:mb-6 font-extrabold">{t("title")}</h1>
-      <Trainer initialTenses={initial} initialState={state} fromLink={fromQuery.length > 0} />
+      <h1 className="mb-4 text-3xl font-extrabold tracking-[-0.03em] sm:mb-6 sm:text-4xl">{t("title")}</h1>
+      <Trainer initialTenses={initial} initialState={state} fromLink={fromQuery.length > 0} userId={user.id} />
     </>
   );
 }

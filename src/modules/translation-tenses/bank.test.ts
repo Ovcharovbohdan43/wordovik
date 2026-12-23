@@ -3,7 +3,7 @@ import { exercise } from "@/lib/db/schema";
 import demo from "@/content/bank/demo.json";
 import { TENSE_IDS } from "@/modules/tenses/tenses";
 import { createTestDb } from "../../../tests/helpers/db";
-import { BankFileSchema, bankItemId, cleanBankItems, importBank, seedDemoBankIfEmpty } from "./bank";
+import { BankFileSchema, bankItemId, cleanBankItems, importBank, mergeBankItems, seedDemoBankIfEmpty } from "./bank";
 import { matchesAccepted } from "./normalize";
 
 describe("exercise bank", () => {
@@ -56,4 +56,11 @@ describe("generated bank files", () => {
     expect(items.length).toBeGreaterThan(0);
     expect(cleanBankItems(items)).toHaveLength(items.length);
   });
+});
+
+it("adds only new sentences and leaves the old ones as they are", () => {
+  const old = { tenseId: "past_simple" as const, level: "A1" as const, ru: "Я спал.", uk: "Я спав.", accepted: ["I slept."] };
+  const fresh = { ...old, ru: "Я ел.", uk: "Я їв.", accepted: ["I ate."] };
+  const merged = mergeBankItems([old], [{ ...old, ru: "я спал", accepted: ["I was sleeping."] }, { ...old, ru: "Я поспал.", uk: "Я спав!" }, fresh, fresh]);
+  expect(merged).toEqual([old, fresh]);
 });

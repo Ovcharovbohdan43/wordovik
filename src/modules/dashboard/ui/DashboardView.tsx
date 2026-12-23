@@ -149,8 +149,8 @@ export function DashboardView({ name, data, level, theory, now }: Props) {
                           <X className="mt-0.5 size-5 shrink-0 text-destructive" aria-label={t("incorrect")} />
                         )}
                         <div className="min-w-0 flex-1">
-                          <p className="truncate text-sm font-medium" lang="en">
-                            {r.answer}
+                          <p className="truncate text-sm font-medium" lang={r.answer ? "en" : undefined}>
+                            {r.answer || t("gaveUp")}
                           </p>
                           <p className="truncate text-xs text-muted-foreground">{r.sourceText}</p>
                         </div>

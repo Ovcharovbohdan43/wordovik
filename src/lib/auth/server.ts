@@ -4,7 +4,7 @@ import { nextCookies } from "better-auth/next-js";
 import { headers } from "next/headers";
 import { getDb, type Db } from "@/lib/db";
 import { schema } from "@/lib/db/schema";
-import { env } from "@/lib/env";
+import { authSecret, env } from "@/lib/env";
 import { canSendEmail, sendEmail } from "@/lib/email";
 import { resetPasswordLetter, verifyEmailLetter } from "@/lib/email/letters";
 import { isLocale, type Locale, DEFAULT_LOCALE } from "@/i18n/locales";
@@ -18,7 +18,7 @@ export function createAuth(db: Db) {
   const e = env();
   return betterAuth({
     database: drizzleAdapter(db, { provider: "pg", schema }),
-    secret: e.BETTER_AUTH_SECRET ?? "dev-only-secret-dev-only-secret-dev-only",
+    secret: authSecret(),
     baseURL: e.BETTER_AUTH_URL,
     emailAndPassword: {
       enabled: true,

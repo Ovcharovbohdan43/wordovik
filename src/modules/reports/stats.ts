@@ -1,4 +1,4 @@
-import { and, desc, eq, gte, lt, sql } from "drizzle-orm";
+import { and, desc, eq, gte, lt, ne, sql } from "drizzle-orm";
 import type { Db } from "@/lib/db/client";
 import { timestamptz } from "@/lib/db/sql";
 import { attempt, exercise, user, userWord, wordReview } from "@/lib/db/schema";
@@ -67,7 +67,7 @@ export async function collectWeekStats(db: Db, userId: string, week: ReportWeek,
       })
       .from(attempt)
       .innerJoin(exercise, eq(exercise.id, attempt.exerciseId))
-      .where(and(inWeek, eq(attempt.isCorrect, false)))
+      .where(and(inWeek, eq(attempt.isCorrect, false), ne(attempt.answer, "")))
       .orderBy(desc(attempt.createdAt))
       .limit(200),
     db

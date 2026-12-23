@@ -12,7 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       return !isTopicId(id) || (await Promise.all(LOCALES.map((l) => findTopicReference(l, id)))).every(Boolean) ? [`/reference/${id}`] : [];
     }),
   );
-  return ["", "/reference", ...written.flat(), "/privacy"].flatMap((path) =>
+  return ["", "/level", "/reference", ...written.flat(), "/privacy"].flatMap((path) =>
     LOCALES.map((l) => ({ url: `${siteUrl()}/${l}${path}`, alternates: { languages: languageUrls(path) } })),
   );
 }

@@ -31,14 +31,25 @@ export function TryIt() {
   }, [answered]);
 
   return (
-    <section id="try" aria-labelledby="try-title" className="scroll-mt-20">
-      <h2 id="try-title" className="text-2xl font-extrabold sm:text-3xl">{t("title")}</h2>
-      <p className="mb-5 mt-1 text-muted-foreground">{t("text")}</p>
-      <Card className="max-w-2xl rounded-3xl" data-testid="try-it">
+    <section id="try" aria-labelledby="try-title" className="grid scroll-mt-20 items-center gap-8 lg:grid-cols-[1fr_1.5fr] lg:gap-16">
+      <div>
+        <h2 id="try-title" data-reveal="title" className="text-balance text-[2rem] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-[2.875rem]">{t("title")}</h2>
+        <p className="mt-4 text-pretty text-lg text-muted-foreground">{t("text")}</p>
+      </div>
+      <Card className="panel rounded-3xl sm:p-4" data-testid="try-it">
         <CardContent>
           {s ? (
             <>
-              <p className="mb-3 text-sm font-semibold tabular-nums">{t("progress", { n: index + 1, total: DEMO_SENTENCES.length })}</p>
+              <div className="mb-5 flex items-center gap-4">
+                <p className="shrink-0 text-sm font-semibold tabular-nums">{t("progress", { n: index + 1, total: DEMO_SENTENCES.length })}</p>
+                <div aria-hidden="true" className="flex flex-1 gap-1.5">
+                  {DEMO_SENTENCES.map((x, i) => (
+                    <span key={x.id} className="h-1.5 flex-1 overflow-hidden rounded-full bg-muted">
+                      <span className={cn("block h-full origin-left rounded-full transition-transform duration-500 motion-reduce:transition-none", results[i] ? "bg-success" : "bg-primary", i < results.length ? "scale-x-100" : "scale-x-0")} />
+                    </span>
+                  ))}
+                </div>
+              </div>
               <BuildSentence
                 key={s.id}
                 question={{ prompt: s[locale], tiles: s.tiles }}
@@ -77,8 +88,8 @@ export function TryIt() {
                 <h3 className="text-xl font-extrabold">{t("doneTitle", { right: results.filter(Boolean).length, total: DEMO_SENTENCES.length })}</h3>
                 <p className="mt-1 text-muted-foreground">{t("doneText")}</p>
                 <Button asChild size="lg" className="mt-4 rounded-full px-7">
-                  <Link href="/sign-up">
-                    {t("signUp")} <ArrowRight />
+                  <Link href="/level">
+                    {t("cta")} <ArrowRight />
                   </Link>
                 </Button>
               </div>

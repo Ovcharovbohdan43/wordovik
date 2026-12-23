@@ -66,3 +66,8 @@ export interface LevelTestState {
   task: LevelTask | null;
   result: LevelResult | null;
 }
+
+/** The browser keeps the token and sends it back with every answer. */
+export interface GuestTestState extends LevelTestState {
+  token: string;
+}

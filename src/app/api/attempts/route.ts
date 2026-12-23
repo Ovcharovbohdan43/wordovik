@@ -11,10 +11,12 @@ import { checkAttempt } from "@/modules/translation-tenses/service";
 
 const BodySchema = z.object({
   exerciseId: z.string().min(1).max(100),
-  answer: z.string().min(1).max(MAX_ANSWER_LENGTH),
+  /** Empty only together with gaveUp: the service checks it. */
+  answer: z.string().max(MAX_ANSWER_LENGTH),
   locale: z.enum(LOCALES),
   guessedTense: z.enum(TENSE_IDS).optional(),
   hinted: z.boolean().optional(),
+  gaveUp: z.boolean().optional(),
 });
 
 export const POST = withErrorHandling(async (request: Request) => {

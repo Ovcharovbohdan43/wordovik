@@ -36,9 +36,12 @@ export interface CheckAttemptInput {
   guessedTense?: TenseId;
   /** The learner opened the hint with the tense. */
   hinted?: boolean;
+  /** "I don't know": no answer to check, the right one is shown and the sentence comes back later. */
+  gaveUp?: boolean;
 }
 
-export type CheckedBy = "exact" | "cache" | "ai";
+/** `none`: the learner gave up, nothing was checked. */
+export type CheckedBy = "exact" | "cache" | "ai" | "none";
 
 export interface CheckAttemptOutput {
   attemptId: string;
@@ -62,8 +65,8 @@ export function checkCacheKey(exerciseId: string, locale: Locale, normalized: st
  */
 export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): Promise<CheckAttemptOutput> {
   const now = deps.now ?? (() => new Date());
-  const answer = input.answer.trim();
-  if (!answer || answer.length > MAX_ANSWER_LENGTH) {
+  const answer = input.gaveUp ? "" : input.answer.trim();
+  if ((!answer && !input.gaveUp) || answer.length > MAX_ANSWER_LENGTH) {
     throw new AppError("invalid_input", "Answer must be 1-500 characters");
   }
 
@@ -80,7 +83,10 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
   let feedback: CheckResult;
   let usage: TokenUsage = ZERO_USAGE;
 
-  if (matchesAccepted(answer, ex.acceptedAnswers)) {
+  if (input.gaveUp) {
+    checkedBy = "none";
+    feedback = { is_correct: false, used_tense: null, corrected_answer: ex.acceptedAnswers[0] ?? "", errors: [], summary: "" };
+  } else if (matchesAccepted(answer, ex.acceptedAnswers)) {
     checkedBy = "exact";
     feedback = { is_correct: true, used_tense: ex.tenseId, corrected_answer: answer, errors: [], summary: "" };
   } else {
@@ -90,13 +96,18 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
       checkedBy = "cache";
       feedback = inLearnersLanguage(cached.data, input.locale);
     } else {
-      await enforceAiLimits(deps, input.userId, now());
-      const outcome = await deps.checker.check({
+      const refund = await enforceAiLimits(deps, input.userId, now());
+      const task = {
         feedbackLocale: input.locale,
         targetTense: ex.tenseId,
         sourceText,
         acceptedAnswers: ex.acceptedAnswers,
         answer,
+      };
+      // A check that never happened does not count against the learner's day.
+      const outcome = await deps.checker.check(task).catch(async (err: unknown) => {
+        await refund().catch(() => {});
+        throw err;
       });
       checkedBy = "ai";
       feedback = inLearnersLanguage(outcome.result, input.locale);
@@ -116,7 +127,7 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
     normalizedAnswer: normalized,
     isCorrect: feedback.is_correct,
     errorTypes: feedback.errors.map((e) => e.type),
-    feedback: { ...feedback, ...(input.guessedTense && { guessed_tense: input.guessedTense }), ...(input.hinted && { hinted: true }) },
+    feedback: { ...feedback, ...(input.guessedTense && { guessed_tense: input.guessedTense }), ...(input.hinted && { hinted: true }), ...(input.gaveUp && { gave_up: true }) },
     feedbackLocale: input.locale,
     checkedBy,
     tokensIn: usage.inputTokens + usage.cacheReadTokens + usage.cacheWriteTokens,
@@ -138,12 +149,14 @@ export async function checkAttempt(deps: CheckDeps, input: CheckAttemptInput): P
   return { attemptId, isCorrect: feedback.is_correct, checkedBy, feedback, accepted: ex.acceptedAnswers };
 }
 
-async function enforceAiLimits(deps: CheckDeps, userId: string, now: Date): Promise<void> {
+/** Takes one check from the daily quota; the returned function gives it back. */
+async function enforceAiLimits(deps: CheckDeps, userId: string, now: Date): Promise<() => Promise<unknown>> {
   const rl = await deps.limiter.limit(userId);
   if (!rl.success) throw new AppError("rate_limited", "Too many checks", { resetAt: rl.resetAt });
 
   await assertWithinBudget(deps.store, deps.limits.dailyBudgetUsd, now);
-  const day = utcDay(now);
-  const used = await deps.store.incrBy(`quota:ai:${userId}:${day}`, 1, DAY_TTL_SECONDS);
+  const key = `quota:ai:${userId}:${utcDay(now)}`;
+  const used = await deps.store.incrBy(key, 1, DAY_TTL_SECONDS);
   if (used > deps.limits.dailyChecksPerUser) throw new AppError("quota_exceeded", "Daily check limit reached");
+  return () => deps.store.incrBy(key, -1, DAY_TTL_SECONDS);
 }

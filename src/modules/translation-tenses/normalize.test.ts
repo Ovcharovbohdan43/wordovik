@@ -36,6 +36,18 @@ describe("matchesAccepted", () => {
     expect(matchesAccepted("I already read this book", accepted)).toBe(false);
   });
 
+  it("reads 's and 'd in every way that fits", () => {
+    const known = ["She has been working here for two years.", "It is raining.", "I had already left.", "I would like some tea.", "What has he done?"];
+    for (const a of ["She's been working here for two years", "It's raining", "I'd already left.", "I'd like some tea", "What's he done?"]) expect(matchesAccepted(a, known)).toBe(true);
+  });
+
+  it("does not take a short form for the main verb have, or a known short form for anything", () => {
+    expect(matchesAccepted("She's a car", ["She has a car."])).toBe(false);
+    expect(matchesAccepted("She's to go", ["She has to go."])).toBe(false);
+    expect(matchesAccepted("They'd lunch at noon", ["They had lunch at noon."])).toBe(false);
+    expect(matchesAccepted("He is been there", ["He's been there."])).toBe(false);
+  });
+
   it("rejects empty answers", () => {
     expect(matchesAccepted("  . ", accepted)).toBe(false);
   });

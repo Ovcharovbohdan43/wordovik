@@ -8,6 +8,7 @@ it("the sitemap lists every page in both languages with hreflang links", async (
   const urls = pages.map((p) => p.url);
   expect(new Set(urls).size).toBe(urls.length);
   expect(urls).toContain("http://localhost:3000/uk/reference/present_perfect");
+  expect(urls).toContain("http://localhost:3000/uk/level");
   expect(urls.filter((u) => u.includes("/ru")).length).toBe(urls.filter((u) => u.includes("/uk")).length);
   expect(pages[0]!.alternates!.languages).toMatchObject({ ru: "http://localhost:3000/ru", uk: "http://localhost:3000/uk", "x-default": "http://localhost:3000/ru" });
 });

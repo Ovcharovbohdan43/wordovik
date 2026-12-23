@@ -38,17 +38,23 @@ test("sign up, train, get feedback with a rule link, open the rule", async ({ pa
   const ruleHref = await feedback.getByRole("link", { name: "Открыть правило" }).getAttribute("href");
   expect(ruleHref).toBe("/ru/reference/past_simple#formula");
 
-  // The mistake is corrected with the shown answer before moving on.
+  // The shown answer takes the place of the wrong one, with the missing words marked.
   await page.getByRole("button", { name: "Показать ответ" }).click();
-  await page.getByLabel("Исправьте предложение").fill(await page.getByTestId("right-answer").innerText());
-  await page.getByRole("button", { name: "Проверить исправление" }).click();
-  await expect(page.getByTestId("fixed")).toBeVisible();
+  await expect(page.getByTestId("right-answer").locator("mark").first()).toBeVisible();
+  await expect(page.getByLabel("Исправьте предложение")).toHaveCount(0);
 
   await page.getByRole("button", { name: "Следующее предложение" }).click();
   await expect(page.getByLabel("Ваш перевод")).toHaveValue("");
 
+  // Not knowing is fine: the answer and the reason are shown. A reload keeps the set.
+  await page.getByRole("button", { name: "Не знаю" }).click();
+  await expect(page.getByTestId("about-answer")).toContainText("Past Simple");
+  await page.reload();
+  await expect(page.getByText("2 из 10")).toBeVisible();
+  await expect(page.getByTestId("about-answer")).toBeVisible();
+
   await page.goto("/ru/progress");
-  await expect(page.getByTestId("tense-cell-past_simple")).toContainText("1 ответ");
+  await expect(page.getByTestId("tense-cell-past_simple")).toContainText("2 ответа");
   await expect(page.getByTestId("mistakes")).toContainText("Неверное время");
 });
 

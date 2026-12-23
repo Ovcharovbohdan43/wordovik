@@ -23,6 +23,9 @@ import type { CheckAttemptOutput } from "../service";
 import { ApiError, fetchNextExercise, submitAttempt } from "./api";
 import { FeedbackCard } from "./FeedbackCard";
 import { FixAnswer } from "./FixAnswer";
+import { Disagree } from "./Disagree";
+import { hasMouse } from "./has-mouse";
+import { loadSession, saveSession } from "./session";
 import { FocusPanel, ReasonBadge } from "./Coach";
 import { SetSummaryCard } from "./SetSummaryCard";
 import { SET_SIZE, type SetAnswer } from "../training-set";
@@ -50,9 +53,6 @@ function remember(key: string, value: string) {
   }
 }
 
-/** On a phone a focused field opens the keyboard over the text, so it is only done where there is a mouse. */
-const hasMouse = () => typeof window.matchMedia !== "function" || window.matchMedia("(pointer: fine)").matches;
-
 function savedSelection(): TenseId[] | null {
   try {
     const raw = window.localStorage.getItem(SELECTION_KEY);
@@ -67,12 +67,15 @@ export function Trainer({
   initialTenses,
   initialState = NO_STATE,
   fromLink = false,
+  userId,
 }: {
   initialTenses: TenseId[];
   /** Where the learner stopped: today's results and whether this is the first visit. */
   initialState?: TrainerState;
   /** Tenses came from a ?tenses= link: they win over the remembered selection. */
   fromLink?: boolean;
+  /** Whose unfinished set to keep in this tab; without it nothing is kept. */
+  userId?: string;
 }) {
   const t = useTranslations("train");
   const tr = useTranslations("reference");
@@ -95,6 +98,8 @@ export function Trainer({
   const [guesses, setGuesses] = useState({ right: 0, total: 0 });
   /** After a mistake: the right answer is shown on request or once the sentence is corrected. */
   const [fix, setFix] = useState<"open" | "revealed" | "done">("open");
+  /** The learner pressed "I don't know". */
+  const [gaveUp, setGaveUp] = useState(false);
   const [set, setSet] = useState<SetAnswer[]>([]);
   const [summary, setSummary] = useState(false);
   const [pickerOpen, setPickerOpen] = useState(false);
@@ -116,6 +121,9 @@ export function Trainer({
   const quiz = mode === "mixed" && options && (guess !== null || !tenseKnown) ? options : null;
   const guessing = quiz !== null && guess === null;
 
+  const ok = result?.feedback.is_correct;
+  /** Nothing left to do with this sentence. */
+  const settled = ok || fix === "done" || (fix === "revealed" && !gaveUp);
   const correctCount = history.filter(Boolean).length;
   const streak = history.length - 1 - history.lastIndexOf(false);
   const canLoad = !busy && selected.length > 0;
@@ -132,6 +140,25 @@ export function Trainer({
     } catch {
       // Private mode: start in the default mode.
     }
+    const saved = userId ? loadSession(userId, locale) : null;
+    const old = saved?.step.exercise;
+    if (saved && old && isTenseId(old.tenseId) && tenses.includes(old.tenseId)) {
+      setSet(saved.set);
+      setSummary(saved.summary);
+      setExercise(old);
+      setCoach({ focus: saved.step.focus, fixed: saved.step.fixed });
+      setAnswer(saved.answer);
+      setHintsOpen(saved.hintsOpen);
+      setGuess(saved.guess);
+      setGuesses(saved.guesses);
+      setResult(saved.result);
+      setGaveUp(saved.gaveUp);
+      setFix(saved.fix);
+      shown.current = [old.id];
+      return;
+    }
+    // Other tenses were chosen: the set goes on with a new sentence.
+    if (saved && saved.set.length < SET_SIZE) setSet(saved.set);
     if (tenses.length) void loadNext(tenses);
   });
   useEffect(() => {
@@ -139,6 +166,10 @@ export function Trainer({
     started.current = true;
     start();
   }, []);
+
+  useEffect(() => {
+    if (userId && exercise) saveSession(userId, locale, { set, summary, step: { exercise, ...coach }, answer, hintsOpen, guess, guesses, result, gaveUp, fix });
+  }, [userId, locale, set, summary, exercise, coach, answer, hintsOpen, guess, guesses, result, gaveUp, fix]);
 
   /** Changes the choice of tenses; a sentence that no longer fits it is replaced unless work on it has begun. */
   function select(next: TenseId[]) {
@@ -185,6 +216,7 @@ export function Trainer({
       setHintsOpen(0);
       setGuess(null);
       setFix("open");
+      setGaveUp(false);
       setSummary(false);
       if (setDone) setSet([]);
     } catch (err) {
@@ -200,20 +232,31 @@ export function Trainer({
     else void loadNext();
   }
 
-  async function check(e: React.FormEvent) {
+  function check(e: React.FormEvent) {
     e.preventDefault();
-    if (!exercise || !tenseId || !answer.trim() || busy) return;
+    if (answer.trim()) void submit(false);
+  }
+
+  async function submit(giveUp: boolean) {
+    if (!exercise || !tenseId || busy) return;
     setBusy(true);
     setError(null);
     try {
       const hinted = shownHints.some((h) => h !== "marker") || undefined;
-      const data = await submitAttempt(exercise.id, answer, locale, { guessedTense: guess ?? undefined, hinted });
+      const data = await submitAttempt(exercise.id, giveUp ? "" : answer, locale, { guessedTense: guess ?? undefined, hinted, ...(giveUp && { gaveUp: true }) });
       const { is_correct: correct, errors } = data.feedback;
       setResult(data);
+      if (giveUp) {
+        setAnswer("");
+        setGaveUp(true);
+        setFix("revealed");
+      }
       setHistory((h) => [...h, correct]);
       setSet((s) => [...s, { tenseId, correct, errors: errors.map((x) => x.type), fixed: false }]);
     } catch (err) {
       showError(err);
+      // The text is still there: Enter tries again.
+      if (hasMouse()) inputRef.current?.focus({ preventScroll: true });
     } finally {
       setBusy(false);
     }
@@ -233,18 +276,20 @@ export function Trainer({
   }, [exercise, result, guessing]);
 
   // The verdict and every new sentence start at the top of the card: bring it back under the header.
+  // On a phone a mistake moves the card up to it as well, so that the field for the correction is in sight.
   useEffect(() => {
     const card = cardRef.current;
-    if (card && card.getBoundingClientRect().top < HEADER_HEIGHT) card.scrollIntoView?.({ block: "start" });
+    const needsRoom = result && !result.feedback.is_correct && !summary && !hasMouse();
+    if (card && (needsRoom || card.getBoundingClientRect().top < HEADER_HEIGHT)) card.scrollIntoView?.({ block: "start" });
   }, [exercise?.id, result, summary]);
 
   useEffect(() => {
-    if (fix === "done") nextRef.current?.focus({ preventScroll: true });
-  }, [fix]);
+    if (fix === "done" || (fix === "revealed" && !gaveUp)) nextRef.current?.focus({ preventScroll: true });
+  }, [fix, gaveUp]);
 
-  // After feedback, Enter moves on to the next sentence.
+  // Enter moves on after a right, corrected or shown answer. After a mistake it does not: a second Enter would skip the correction.
   const onEnterAfterFeedback = useEffectEvent(() => {
-    if (canLoad && !summary) goOn();
+    if (canLoad && !summary && settled) goOn();
   });
   useEffect(() => {
     if (!result) return;
@@ -258,11 +303,10 @@ export function Trainer({
     return () => window.removeEventListener("keydown", onKey);
   }, [result]);
 
-  const ok = result?.feedback.is_correct;
 
   return (
     <div className="grid gap-6 lg:grid-cols-[260px_1fr]">
-      <Card className="h-fit rounded-3xl max-lg:gap-0 max-lg:py-0 lg:sticky lg:top-24">
+      <Card className="panel h-fit rounded-3xl max-lg:gap-0 max-lg:py-0 lg:sticky lg:top-24">
         <button
           type="button"
           aria-expanded={pickerOpen}
@@ -369,11 +413,37 @@ export function Trainer({
         >
           <Card
             className={cn(
-              "rounded-3xl transition-[box-shadow,border-color] duration-300",
-              result && (ok ? "border-success/60 shadow-lg shadow-success/10" : "border-destructive/40"),
+              "panel gap-0 rounded-3xl py-0 transition-shadow duration-300 sm:rounded-[2rem]",
+              result && !gaveUp && (ok ? "ring-2 ring-success/60" : "ring-2 ring-destructive/40"),
             )}
           >
-            <CardContent>
+            {exercise && !summary && (
+              <div className="dark ink px-5 pb-6 pt-5 text-foreground sm:px-8 sm:pb-8 sm:pt-7">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="text-sm font-medium text-muted-foreground">{t("translate")}</p>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <ReasonBadge reason={exercise.reason} />
+                    {tenseKnown && tenseId && (
+                      <Badge variant="secondary" className="h-6" data-testid="tense-hint">
+                        {getTense(tenseId).name}
+                      </Badge>
+                    )}
+                    <Badge variant="outline" className="h-6">{exercise.level}</Badge>
+                  </div>
+                </div>
+                <motion.p
+                  key={exercise.id}
+                  initial={{ opacity: 0, y: 14 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                  className="mt-3 text-balance text-[1.625rem] font-extrabold leading-tight tracking-[-0.03em] sm:mt-4 sm:text-4xl"
+                  data-testid="source-text"
+                >
+                  <SourceText text={exercise.sourceText} marker={shownHints.includes("marker") ? exercise.hints.marker : null} />
+                </motion.p>
+              </div>
+            )}
+            <CardContent className="px-5 py-5 sm:px-8 sm:py-7">
               {summary ? (
                 <SetSummaryCard answers={set} busy={!canLoad} onMore={() => void loadNext()} />
               ) : !exercise ? (
@@ -395,32 +465,10 @@ export function Trainer({
                       {t("firstTime")}
                     </p>
                   )}
-                  <div className="flex items-center justify-between gap-2">
-                    <p className="text-sm font-medium text-muted-foreground">{t("translate")}</p>
-                    <div className="flex flex-wrap items-center justify-end gap-1.5">
-                      <ReasonBadge reason={exercise.reason} />
-                      {tenseKnown && tenseId && (
-                        <Badge variant="secondary" className="h-6" data-testid="tense-hint">
-                          {getTense(tenseId).name}
-                        </Badge>
-                      )}
-                      <Badge variant="outline" className="h-6">{exercise.level}</Badge>
-                    </div>
-                  </div>
-                  <motion.p
-                    key={exercise.id}
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.2 }}
-                    className="mb-4 mt-2 text-2xl font-bold leading-snug sm:text-3xl"
-                    data-testid="source-text"
-                  >
-                    <SourceText text={exercise.sourceText} marker={shownHints.includes("marker") ? exercise.hints.marker : null} />
-                  </motion.p>
                   {quiz && tenseId && <TenseQuiz options={quiz} target={tenseId} guess={guess} score={guesses} onPick={pickTense} />}
                   {result ? (
                     <>
-                      <FeedbackCard feedback={result.feedback} answer={answer} hideAnswer={fix === "open"} />
+                      <FeedbackCard feedback={result.feedback} answer={answer} hideAnswer={!ok && fix === "open"} answerBelow={!ok && !gaveUp && fix === "revealed"} gaveUp={gaveUp} about={tenseId ? { tenseId, accepted: result.accepted } : undefined} />
                       {!ok && (
                         <FixAnswer
                           key={result.attemptId}
@@ -428,25 +476,27 @@ export function Trainer({
                           corrected={result.feedback.corrected_answer}
                           accepted={result.accepted}
                           revealed={fix !== "open"}
+                          done={fix === "done"}
+                          copying={gaveUp}
                           onReveal={() => setFix("revealed")}
                           onFixed={onFixed}
-                        />
-                      )}
-                      <div className="mt-5 flex flex-wrap items-center gap-3">
-                        <Button
-                          ref={nextRef}
-                          type="button"
-                          size="lg"
-                          variant={ok || fix === "done" ? "default" : "outline"}
-                          className="rounded-full px-8"
-                          onClick={goOn}
-                          disabled={!canLoad}
                         >
-                          {busy && <Loader2 className="animate-spin" />}
-                          {t(setDone ? "toSummary" : "next")}
-                        </Button>
-                        <KeyHints items={[["Enter", t("hintNext")]]} />
-                      </div>
+                          <Button type="button" size="lg" variant="ghost" className="h-11 rounded-full px-4" onClick={goOn} disabled={!canLoad}>
+                            {busy && <Loader2 className="animate-spin" />}
+                            {t(setDone ? "toSummary" : "next")}
+                          </Button>
+                        </FixAnswer>
+                      )}
+                      {settled && (
+                        <div className="mt-5 flex flex-wrap items-center gap-3">
+                          <Button ref={nextRef} type="button" size="lg" className="h-12 rounded-full px-8 text-base font-bold" onClick={goOn} disabled={!canLoad}>
+                            {busy && <Loader2 className="animate-spin" />}
+                            {t(setDone ? "toSummary" : "next")}
+                          </Button>
+                          <KeyHints items={[["Enter", t("hintNext")]]} />
+                        </div>
+                      )}
+                      {!ok && !gaveUp && <Disagree key={`disagree-${result.attemptId}`} attemptId={result.attemptId} />}
                     </>
                   ) : (
                     <form onSubmit={check} hidden={guessing}>
@@ -462,8 +512,8 @@ export function Trainer({
                         autoComplete="off"
                         maxLength={500}
                         value={answer}
-                        disabled={busy}
-                        className="rounded-2xl text-lg"
+                        readOnly={busy}
+                        className="min-h-20 rounded-2xl text-lg read-only:opacity-60"
                         onChange={(e) => setAnswer(e.target.value)}
                         onKeyDown={(e) => {
                           if (e.key === "Enter" && !e.shiftKey) {
@@ -482,13 +532,16 @@ export function Trainer({
                           inputRef.current?.focus({ preventScroll: true });
                         }}
                       />
-                      <div className="mt-4 flex flex-wrap items-center gap-3">
-                        <Button type="submit" size="lg" className="rounded-full px-8" disabled={busy || !answer.trim()}>
+                      <div className="mt-4 flex flex-wrap items-center gap-2 sm:gap-3">
+                        <Button type="submit" size="lg" className="h-12 rounded-full px-6 sm:px-8 text-base font-bold" disabled={busy || !answer.trim()}>
                           {busy && <Loader2 className="animate-spin" />}
                           {t("check")}
                         </Button>
-                        <Button type="button" variant="ghost" size="lg" className="rounded-full" disabled={!canLoad} onClick={() => void loadNext()}>
-                          {t("skip")} <ArrowRight aria-hidden="true" />
+                        <Button type="button" variant="outline" size="lg" className="h-12 rounded-full px-4 sm:px-5" disabled={busy} onClick={() => void submit(true)}>
+                          {t("dontKnow")}
+                        </Button>
+                        <Button type="button" variant="ghost" size="lg" className="h-12 rounded-full px-2 sm:px-3" disabled={!canLoad} onClick={() => void loadNext()}>
+                          {t("skip")} <ArrowRight className="max-sm:hidden" aria-hidden="true" />
                         </Button>
                         <KeyHints items={[["Enter", t("hintCheck")], ["Shift + Enter", t("hintNewline")]]} />
                       </div>
@@ -541,7 +594,7 @@ function HintRow({ steps, open, hints, tense, onMore }: { steps: HintStep[]; ope
 function SessionBar({ answered, correct, streak, set }: { answered: number; correct: number; streak: number; set: readonly SetAnswer[] }) {
   const t = useTranslations("train");
   return (
-    <div className="mb-4 flex flex-col gap-2.5 rounded-2xl border bg-card px-4 py-3 text-sm">
+    <div className="mb-4 flex flex-col panel gap-2.5 rounded-2xl border bg-card px-4 py-3 text-sm">
       <div className="flex items-center gap-3">
         <span className="shrink-0 font-semibold tabular-nums">{t("setProgress", { n: Math.min(set.length, SET_SIZE), total: SET_SIZE })}</span>
         <ol aria-label={t("sessionHistory")} className="flex flex-1 gap-1">

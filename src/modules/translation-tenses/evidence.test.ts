@@ -42,3 +42,8 @@ it("trusts a right answer less when the tense was shown, and says nothing withou
   expect(readEvidence(answer({ isCorrect: true, hinted: true })).tenseWeight).toBeLessThan(1);
   expect(readEvidence(answer({ usedTense: null, errors: [err("vocabulary", "x", "y")] }))).toMatchObject({ tense: null, words: false });
 });
+
+it("takes giving up as a weak sign about the tense and as no sign about words and details", () => {
+  expect(readEvidence(answer({ usedTense: null, gaveUp: true }))).toMatchObject({ tense: false, tenseWeight: 0.6, blank: true });
+  expect(readEvidence(answer({})).blank).toBe(false);
+});

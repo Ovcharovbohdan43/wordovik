@@ -458,5 +458,1396 @@
       "Have you ever thought about changing careers?",
       "Have you ever considered a career change?"
     ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Я только что закончил тренировку.",
+    "uk": "Я щойно закінчив тренування.",
+    "accepted": [
+      "I've just finished my workout.",
+      "I've just finished training.",
+      "I have just finished my training."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Олег уже сдал все экзамены.",
+    "uk": "Олег уже склав усі іспити.",
+    "accepted": [
+      "Oleg has already passed all his exams.",
+      "Oleg's already passed all his exams.",
+      "Oleg has passed all his exams already."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Ты когда-нибудь бегал марафон?",
+    "uk": "Ти колись бігав марафон?",
+    "accepted": [
+      "Have you ever run a marathon?",
+      "Have you ever done a marathon?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Мы ещё не получили результаты теста.",
+    "uk": "Ми ще не отримали результатів тесту.",
+    "accepted": [
+      "We haven't got the test results yet.",
+      "We haven't received the test results yet.",
+      "We haven't gotten the test results yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Я в этой команде уже три года.",
+    "uk": "Я в цій команді вже три роки.",
+    "accepted": [
+      "I've been in this team for three years.",
+      "I've been on this team for three years."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "На этой неделе Мария отправила резюме в пять компаний.",
+    "uk": "Цього тижня Марія надіслала резюме до п'яти компаній.",
+    "accepted": [
+      "Maria has sent her CV to five companies this week.",
+      "This week Maria has sent her CV to five companies.",
+      "Maria has sent her resume to five companies this week."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Сколько раз ты ходил в спортзал в этом месяце?",
+    "uk": "Скільки разів ти ходив до спортзалу цього місяця?",
+    "accepted": [
+      "How many times have you been to the gym this month?",
+      "How many times have you gone to the gym this month?",
+      "How often have you been to the gym this month?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Я ещё ни разу не опоздал на работу.",
+    "uk": "Я ще жодного разу не запізнився на роботу.",
+    "accepted": [
+      "I have never been late for work.",
+      "I haven't been late for work once.",
+      "I have never been late to work."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Начальник ещё не ответил на моё письмо.",
+    "uk": "Начальник ще не відповів на мій лист.",
+    "accepted": [
+      "My boss hasn't answered my email yet.",
+      "My boss hasn't replied to my email yet.",
+      "My boss hasn't answered my letter yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Они только что выиграли матч!",
+    "uk": "Вони щойно виграли матч!",
+    "accepted": [
+      "They've just won the match!",
+      "They've just won the game!"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Ты уже нашёл новую работу?",
+    "uk": "Ти вже знайшов нову роботу?",
+    "accepted": [
+      "Have you found a new job yet?",
+      "Have you already found a new job?",
+      "Have you found a new job already?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Учитель проверил наши тесты, и теперь мы знаем оценки.",
+    "uk": "Учитель перевірив наші тести, і тепер ми знаємо оцінки.",
+    "accepted": [
+      "The teacher has checked our tests, and now we know our marks.",
+      "The teacher has marked our tests, so now we know our grades.",
+      "The teacher has checked our tests and now we know our grades."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "На этой неделе мы уже написали три контрольные.",
+    "uk": "Цього тижня ми вже написали три контрольні.",
+    "accepted": [
+      "We have already written three tests this week.",
+      "We've already had three tests this week.",
+      "We've already taken three tests this week."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Вы когда-нибудь работали в большой компании?",
+    "uk": "Ви колись працювали у великій компанії?",
+    "accepted": [
+      "Have you ever worked for a big company?",
+      "Have you ever worked in a large company?",
+      "Have you ever worked at a big company?",
+      "Have you ever worked for a large company?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Я только что отправил тебе сообщение.",
+    "uk": "Я щойно надіслав тобі повідомлення.",
+    "accepted": [
+      "I've just sent you a message.",
+      "I've just texted you."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Ты уже установил новое приложение?",
+    "uk": "Ти вже встановив новий застосунок?",
+    "accepted": [
+      "Have you installed the new app yet?",
+      "Have you already installed the new app?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Елена никогда не водила машину.",
+    "uk": "Олена ніколи не водила машину.",
+    "accepted": [
+      "Elena has never driven a car.",
+      "Elena's never driven a car.",
+      "Olena has never driven a car."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "В этом году наша компания открыла три новых магазина.",
+    "uk": "Цього року наша компанія відкрила три нові магазини.",
+    "accepted": [
+      "Our company has opened three new shops this year.",
+      "Our company has opened three new stores this year.",
+      "This year our company has opened three new shops."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Мы ещё не ответили клиенту.",
+    "uk": "Ми ще не відповіли клієнтові.",
+    "accepted": [
+      "We haven't replied to the customer yet.",
+      "We have not answered the client yet.",
+      "We haven't answered the customer yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Ты когда-нибудь ездил на метро в Киеве?",
+    "uk": "Ти колись їздив на метро в Києві?",
+    "accepted": [
+      "Have you ever taken the metro in Kyiv?",
+      "Have you ever travelled by metro in Kyiv?",
+      "Have you ever ridden the subway in Kyiv?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Мой брат только что купил новую машину.",
+    "uk": "Мій брат щойно купив нову машину.",
+    "accepted": [
+      "My brother has just bought a new car.",
+      "My brother's just bought a new car."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Он уже выложил фотографии в Инстаграм.",
+    "uk": "Він уже виклав фотографії в Інстаграм.",
+    "accepted": [
+      "He has already posted the photos on Instagram.",
+      "He's already posted the photos on Instagram.",
+      "He has already uploaded the photos to Instagram."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Мы знакомы с этим клиентом уже десять лет.",
+    "uk": "Ми знайомі з цим клієнтом уже десять років.",
+    "accepted": [
+      "We have known this client for ten years.",
+      "We've known this customer for ten years."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Автобус ещё не пришёл.",
+    "uk": "Автобус ще не приїхав.",
+    "accepted": [
+      "The bus hasn't arrived yet.",
+      "The bus hasn't come yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Сколько клиентов вам сегодня позвонило?",
+    "uk": "Скільки клієнтів вам сьогодні зателефонувало?",
+    "accepted": [
+      "How many customers have called you today?",
+      "How many clients have called you today?",
+      "How many customers have phoned you today?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Я забыл пароль и не могу войти в почту.",
+    "uk": "Я забув пароль і не можу зайти в пошту.",
+    "accepted": [
+      "I've forgotten my password and can't log in to my email.",
+      "I have forgotten my password and I can't log into my email.",
+      "I've forgotten the password and can't get into my email."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Мой папа никогда не получал штраф за превышение скорости.",
+    "uk": "Мій тато ніколи не отримував штрафу за перевищення швидкості.",
+    "accepted": [
+      "My dad has never got a speeding ticket.",
+      "My father has never received a speeding ticket.",
+      "My dad's never had a speeding fine."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "A2",
+    "ru": "Мы уже обновили наш сайт.",
+    "uk": "Ми вже оновили наш сайт.",
+    "accepted": [
+      "We have already updated our website.",
+      "We've already updated our site."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Наш рейс задержали уже на два часа, и мы всё ещё сидим в аэропорту.",
+    "uk": "Наш рейс затримали вже на дві години, і ми досі сидимо в аеропорту.",
+    "accepted": [
+      "Our flight has already been delayed by two hours, and we are still sitting at the airport.",
+      "Our flight's already been delayed by two hours, and we're still sitting at the airport.",
+      "Our flight has been delayed by two hours already, and we are still at the airport."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Эта группа только что выпустила новый альбом.",
+    "uk": "Цей гурт щойно випустив новий альбом.",
+    "accepted": [
+      "This band has just released a new album.",
+      "This band's just released a new album.",
+      "The band has just put out a new album."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Максим уже написал три главы своего романа.",
+    "uk": "Максим уже написав три розділи свого роману.",
+    "accepted": [
+      "Maksym has already written three chapters of his novel.",
+      "Maxim has already written three chapters of his novel.",
+      "Maksym has written three chapters of his novel already."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Я ни разу в жизни не летал бизнес-классом.",
+    "uk": "Я жодного разу в житті не літав бізнес-класом.",
+    "accepted": [
+      "I have never flown business class in my life.",
+      "I have never travelled business class in my life."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Вы когда-нибудь видели этого певца вживую?",
+    "uk": "Ви коли-небудь бачили цього співака наживо?",
+    "accepted": [
+      "Have you ever seen this singer live?",
+      "Have you ever seen this singer perform live?",
+      "Have you ever watched this singer live?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Мы ещё не посмотрели последний сезон этого сериала, так что не рассказывай, чем он закончился.",
+    "uk": "Ми ще не подивилися останній сезон цього серіалу, тож не розповідай, чим він закінчився.",
+    "accepted": [
+      "We haven't watched the last season of this series yet, so don't tell us how it ends.",
+      "We haven't seen the final season of this show yet, so don't tell us how it ends."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Мой чемодан ещё не прибыл, хотя все пассажиры уже забрали свои.",
+    "uk": "Моя валіза ще не прибула, хоча всі пасажири вже забрали свої.",
+    "accepted": [
+      "My suitcase hasn't arrived yet, although all the passengers have already collected theirs.",
+      "My suitcase has not arrived yet, although all the passengers have already picked up theirs.",
+      "My suitcase hasn't come yet, even though all the passengers have already taken theirs."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Этот отель принадлежит нашей семье уже сорок лет.",
+    "uk": "Цей готель належить нашій родині вже сорок років.",
+    "accepted": [
+      "This hotel has belonged to our family for forty years.",
+      "This hotel has been owned by our family for forty years.",
+      "Our family has owned this hotel for forty years."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Сколько книг ты прочитал в этом году?",
+    "uk": "Скільки книжок ти прочитав цього року?",
+    "accepted": [
+      "How many books have you read this year?",
+      "How many books have you read so far this year?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "За этот отпуск мы побывали уже в пяти странах, а он ещё не закончился.",
+    "uk": "За цю відпустку ми побували вже в п'яти країнах, а вона ще не закінчилася.",
+    "accepted": [
+      "We have already been to five countries on this holiday, and it isn't over yet.",
+      "We've already visited five countries on this holiday, and it hasn't ended yet.",
+      "We have been to five countries this vacation, and it isn't over yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Этот режиссёр снял уже десять фильмов, но ни один из них не получил премию.",
+    "uk": "Цей режисер зняв уже десять фільмів, але жоден із них не отримав премії.",
+    "accepted": [
+      "This director has already made ten films, but none of them has won an award.",
+      "This director has made ten films already, but none of them has won an award.",
+      "This director has already shot ten movies, but none of them have received an award."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Моя сестра только что приземлилась в Киеве и сейчас ждёт такси.",
+    "uk": "Моя сестра щойно приземлилася в Києві й зараз чекає на таксі.",
+    "accepted": [
+      "My sister has just landed in Kyiv and is now waiting for a taxi.",
+      "My sister's just landed in Kyiv and is waiting for a taxi now.",
+      "My sister has just arrived in Kyiv and is now waiting for a cab."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Ты уже дописал статью для журнала? Редактор ждёт её сегодня.",
+    "uk": "Ти вже дописав статтю для журналу? Редактор чекає на неї сьогодні.",
+    "accepted": [
+      "Have you finished your article for the magazine yet? The editor is expecting it today.",
+      "Have you already finished the article for the magazine? The editor is waiting for it today.",
+      "Have you finished writing the magazine article yet? The editor expects it today."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Олег только что повесил новую картину в гостиной.",
+    "uk": "Олег щойно повісив нову картину у вітальні.",
+    "accepted": [
+      "Oleg has just hung a new painting in the living room.",
+      "Oleg has just hung a new picture in the living room.",
+      "Oleg has just put up a new painting in the living room."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Ты уже видел новую выставку в городском музее?",
+    "uk": "Ти вже бачив нову виставку в міському музеї?",
+    "accepted": [
+      "Have you seen the new exhibition at the city museum yet?",
+      "Have you already seen the new exhibition at the city museum?",
+      "Have you seen the new exhibition in the city museum yet?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "С начала года я сделал больше трёхсот фотографий птиц.",
+    "uk": "З початку року я зробив понад триста фотографій птахів.",
+    "accepted": [
+      "I've taken more than three hundred photos of birds since the beginning of the year.",
+      "I've taken over three hundred bird photos since the start of the year.",
+      "Since the beginning of the year, I've taken more than three hundred photographs of birds."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Люди из соседней квартиры ещё не закончили ремонт, поэтому каждый день шумно.",
+    "uk": "Люди із сусідньої квартири ще не закінчили ремонт, тому щодня галасливо.",
+    "accepted": [
+      "The people next door haven't finished the renovation yet, so it's noisy every day.",
+      "The people in the next flat have not finished the renovation yet, so it is noisy every day.",
+      "Our next-door neighbours haven't finished their renovation yet, so it's noisy every day."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Бабушка живёт в этой деревне всю жизнь.",
+    "uk": "Бабуся живе в цьому селі все життя.",
+    "accepted": [
+      "My grandmother has lived in this village all her life.",
+      "Grandma has lived in this village all her life.",
+      "My grandmother has lived in this village her whole life."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Дождя не было уже три недели, и огород совсем высох.",
+    "uk": "Дощу не було вже три тижні, і город зовсім висох.",
+    "accepted": [
+      "It hasn't rained for three weeks, and the vegetable garden has completely dried up.",
+      "It has not rained for three weeks, and the vegetable garden has dried up completely.",
+      "There hasn't been any rain for three weeks, and the vegetable garden has completely dried up."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Ты купил новое пальто? Оно тебе очень идёт.",
+    "uk": "Ти купив нове пальто? Воно тобі дуже пасує.",
+    "accepted": [
+      "Have you bought a new coat? It really suits you.",
+      "Have you bought a new coat? It suits you very well.",
+      "Have you got a new coat? It really suits you."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Я ни разу не надевала это платье, потому что оно мне мало.",
+    "uk": "Я жодного разу не вдягала цю сукню, бо вона мені замала.",
+    "accepted": [
+      "I've never worn this dress because it's too small for me.",
+      "I have never worn this dress because it is too small for me."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Ты слышал новости? Мэр объявил о строительстве нового моста.",
+    "uk": "Ти чув новини? Мер оголосив про будівництво нового мосту.",
+    "accepted": [
+      "Have you heard the news? The mayor has announced the construction of a new bridge.",
+      "Have you heard the news? The mayor has announced that a new bridge will be built.",
+      "Have you heard the news? The mayor's announced the building of a new bridge."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "В нашем районе открылась новая галерея, и я уже побывал там дважды.",
+    "uk": "У нашому районі відкрилася нова галерея, і я вже двічі там побував.",
+    "accepted": [
+      "A new gallery has opened in our area, and I've already been there twice.",
+      "A new gallery has opened in our neighbourhood, and I have already been there twice.",
+      "A new art gallery has opened in our district, and I've been there twice already."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Сосед сверху снова затопил нашу ванную, и теперь на потолке огромное пятно.",
+    "uk": "Сусід згори знову затопив нашу ванну кімнату, і тепер на стелі величезна пляма.",
+    "accepted": [
+      "The upstairs neighbour has flooded our bathroom again, and now there's a huge stain on the ceiling.",
+      "Our upstairs neighbour has flooded our bathroom again, and now there is a huge stain on the ceiling.",
+      "The neighbour upstairs has flooded our bathroom again, and now there's a huge mark on the ceiling."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "С тех пор как Ирина начала рисовать, она продала уже десять картин.",
+    "uk": "Відколи Ірина почала малювати, вона продала вже десять картин.",
+    "accepted": [
+      "Irina has sold ten paintings since she started painting.",
+      "Iryna has sold ten paintings since she started painting.",
+      "Irina has already sold ten pictures since she began painting."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Дедушка покрасил забор, так что теперь наш дом как новый.",
+    "uk": "Дідусь пофарбував паркан, тож тепер наш будинок як новий.",
+    "accepted": [
+      "Grandad has painted the fence, so now our house looks like new.",
+      "Grandpa has painted the fence, so our house looks brand new now.",
+      "My grandfather has painted the fence, so now our house looks like new."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Сколько раз ты уже участвовал в фотоконкурсах?",
+    "uk": "Скільки разів ти вже брав участь у фотоконкурсах?",
+    "accepted": [
+      "How many times have you taken part in photo competitions?",
+      "How many times have you already taken part in photography competitions?",
+      "How many photo contests have you entered?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B1",
+    "ru": "Полиция пока не сообщила, что случилось на площади.",
+    "uk": "Поліція поки що не повідомила, що сталося на площі.",
+    "accepted": [
+      "The police haven't reported what happened in the square yet.",
+      "The police have not said yet what happened in the square.",
+      "The police haven't announced what happened in the square yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Телескоп уже передал на Землю тысячи снимков далёких галактик.",
+    "uk": "Телескоп уже передав на Землю тисячі знімків далеких галактик.",
+    "accepted": [
+      "The telescope has already sent thousands of images of distant galaxies back to Earth.",
+      "The telescope has already transmitted thousands of pictures of distant galaxies to Earth.",
+      "The telescope has already sent thousands of photos of distant galaxies to Earth."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Ты когда-нибудь видел солнечное затмение своими глазами?",
+    "uk": "Ти коли-небудь бачив сонячне затемнення на власні очі?",
+    "accepted": [
+      "Have you ever seen a solar eclipse with your own eyes?",
+      "Have you ever seen a solar eclipse in person?",
+      "Have you ever watched a solar eclipse with your own eyes?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Музей ещё не открыл новый зал Древнего Египта.",
+    "uk": "Музей ще не відкрив нову залу Стародавнього Єгипту.",
+    "accepted": [
+      "The museum hasn't opened the new Ancient Egypt hall yet.",
+      "The museum hasn't yet opened the new hall of Ancient Egypt."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Елена побывала во всех музеях нашего города, кроме исторического.",
+    "uk": "Олена побувала в усіх музеях нашого міста, крім історичного.",
+    "accepted": [
+      "Elena has been to all the museums in our city except the history museum.",
+      "Olena has been to all the museums in our city except the history museum.",
+      "Elena has visited all the museums in our city except the history one."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Сколько экспонатов коллекционер уже подарил музею?",
+    "uk": "Скільки експонатів колекціонер уже подарував музею?",
+    "accepted": [
+      "How many exhibits has the collector already donated to the museum?",
+      "How many items has the collector already donated to the museum?",
+      "How many exhibits has the collector already given to the museum?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "С начала года моя бабушка связала уже двенадцать свитеров.",
+    "uk": "Від початку року моя бабуся вже зв'язала дванадцять светрів.",
+    "accepted": [
+      "My grandmother has already knitted twelve sweaters since the beginning of the year.",
+      "My grandmother has knitted twelve sweaters since the start of the year.",
+      "My grandma has already knitted twelve jumpers since the beginning of the year."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Я не брал в руки гитару с тех пор, как переехал.",
+    "uk": "Я не брав гітару до рук відтоді, як переїхав.",
+    "accepted": [
+      "I haven't picked up my guitar since I moved.",
+      "I have not picked up a guitar since I moved.",
+      "I haven't touched my guitar since I moved."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Максим только что закончил свою первую модель корабля.",
+    "uk": "Максим щойно закінчив свою першу модель корабля.",
+    "accepted": [
+      "Maxim has just finished his first model ship.",
+      "Maksym has just finished his first model ship.",
+      "Maxim has just completed his first ship model."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Этот ресторан уже получил две звезды Мишлен.",
+    "uk": "Цей ресторан уже отримав дві зірки Мішлен.",
+    "accepted": [
+      "This restaurant has already received two Michelin stars.",
+      "This restaurant has already earned two Michelin stars.",
+      "This restaurant has already got two Michelin stars."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Вы уже выбрали десерт или вам нужно ещё немного времени?",
+    "uk": "Ви вже обрали десерт чи вам потрібно ще трохи часу?",
+    "accepted": [
+      "Have you already chosen a dessert, or do you need a little more time?",
+      "Have you chosen your dessert yet, or do you need some more time?",
+      "Have you decided on a dessert yet, or do you need a bit more time?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Мы наконец-то покрасили стены в гостиной, и комната выглядит совсем иначе.",
+    "uk": "Ми нарешті пофарбували стіни у вітальні, і кімната має зовсім інший вигляд.",
+    "accepted": [
+      "We've finally painted the walls in the living room, and the room looks completely different.",
+      "We have finally painted the living room walls, and the room looks totally different.",
+      "We've finally painted the living room walls, and it looks completely different."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Сантехник ещё не починил кран на кухне, так что вода всё ещё капает.",
+    "uk": "Сантехнік ще не полагодив кран на кухні, тож вода досі капає.",
+    "accepted": [
+      "The plumber hasn't fixed the kitchen tap yet, so water is still dripping.",
+      "The plumber hasn't repaired the kitchen faucet yet, so water is still dripping.",
+      "The plumber has not fixed the tap in the kitchen yet, so it's still dripping."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Тарас с отцом уже заменили всю проводку в старом доме.",
+    "uk": "Тарас із батьком уже замінили всю електропроводку в старому будинку.",
+    "accepted": [
+      "Taras and his father have already replaced all the wiring in the old house.",
+      "Taras and his dad have already replaced all the wiring in the old house.",
+      "Taras and his father have already rewired the whole old house."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Мы только что испекли пирог по бабушкиному рецепту, и вся кухня пахнет корицей.",
+    "uk": "Ми щойно спекли пиріг за бабусиним рецептом, і вся кухня пахне корицею.",
+    "accepted": [
+      "We've just baked a pie using Grandma's recipe, and the whole kitchen smells of cinnamon.",
+      "We have just baked a pie from Grandma's recipe, and the whole kitchen smells of cinnamon.",
+      "We've just baked a pie following our grandmother's recipe, and the entire kitchen smells like cinnamon."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Я потратил почти всю зарплату, а до конца месяца ещё две недели.",
+    "uk": "Я витратив майже всю зарплату, а до кінця місяця ще два тижні.",
+    "accepted": [
+      "I've spent almost all my salary, and there are still two weeks until the end of the month.",
+      "I have spent nearly all my salary, and there are still two weeks left until the end of the month.",
+      "I've spent almost my entire salary, and it's still two weeks until the end of the month."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Ты когда-нибудь готовил ризотто сам?",
+    "uk": "Ти коли-небудь сам готував різото?",
+    "accepted": [
+      "Have you ever cooked risotto yourself?",
+      "Have you ever made risotto yourself?",
+      "Have you ever made your own risotto?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Мои родители женаты уже тридцать лет.",
+    "uk": "Мої батьки одружені вже тридцять років.",
+    "accepted": [
+      "My parents have been married for thirty years.",
+      "My parents have been married for thirty years now.",
+      "My mum and dad have been married for thirty years."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Наша собака ещё не привыкла к новому дому.",
+    "uk": "Наш пес ще не звик до нового дому.",
+    "accepted": [
+      "Our dog hasn't got used to the new house yet.",
+      "Our dog hasn't gotten used to the new house yet.",
+      "Our dog has not yet got used to the new home.",
+      "Our dog hasn't adjusted to the new house yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Марина знает Олега ещё со школы.",
+    "uk": "Марина знає Олега ще зі школи.",
+    "accepted": [
+      "Marina has known Oleg since school.",
+      "Marina has known Oleg since their school days.",
+      "Marina's known Oleg since school."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Сколько денег вы уже собрали на подарок для учителя?",
+    "uk": "Скільки грошей ви вже зібрали на подарунок для вчителя?",
+    "accepted": [
+      "How much money have you already collected for the teacher's present?",
+      "How much money have you raised for the teacher's gift so far?",
+      "How much money have you already collected for the teacher's gift?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Я ещё не решил, что приготовить на день рождения сестры.",
+    "uk": "Я ще не вирішив, що приготувати на день народження сестри.",
+    "accepted": [
+      "I haven't decided yet what to cook for my sister's birthday.",
+      "I haven't yet decided what to make for my sister's birthday.",
+      "I have not decided what to cook for my sister's birthday yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Кот опять разбил вазу, и теперь на полу везде осколки.",
+    "uk": "Кіт знову розбив вазу, і тепер на підлозі всюди уламки.",
+    "accepted": [
+      "The cat has broken the vase again, and now there are pieces all over the floor.",
+      "The cat's broken the vase again, and now there are shards all over the floor.",
+      "The cat has smashed the vase again, and now there are pieces everywhere on the floor."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Я ни разу не покупал одежду в интернете.",
+    "uk": "Я жодного разу не купував одяг в інтернеті.",
+    "accepted": [
+      "I have never bought clothes online.",
+      "I've never once bought clothes on the internet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Друзья Максима уже пришли, а сам он ещё не вернулся из магазина.",
+    "uk": "Друзі Максима вже прийшли, а сам він ще не повернувся з магазину.",
+    "accepted": [
+      "Maxim's friends have already arrived, but he hasn't come back from the shop yet.",
+      "Maxim's friends have already come, but he hasn't returned from the store yet.",
+      "Maxim's friends have arrived already, but he himself hasn't got back from the shop yet."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "За последний год наша семья значительно сократила расходы на еду.",
+    "uk": "За останній рік наша родина значно скоротила витрати на їжу.",
+    "accepted": [
+      "Over the past year, our family has significantly cut its spending on food.",
+      "Our family has considerably reduced its food expenses over the last year.",
+      "In the past year our family has cut down a lot on food spending."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Вы уже покормили рыбок сегодня?",
+    "uk": "Ви вже погодували рибок сьогодні?",
+    "accepted": [
+      "Have you already fed the fish today?",
+      "Have you fed the fish today yet?",
+      "Have you fed the fish yet today?"
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Мой младший брат вырос на целых десять сантиметров с прошлого лета.",
+    "uk": "Мій молодший брат виріс аж на десять сантиметрів з минулого літа.",
+    "accepted": [
+      "My younger brother has grown a whole ten centimetres since last summer.",
+      "My little brother has grown ten centimetres since last summer.",
+      "My younger brother has grown by as much as ten centimeters since last summer."
+    ]
+  },
+  {
+    "tenseId": "present_perfect",
+    "level": "B2",
+    "ru": "Кто-нибудь видел мой кошелёк? Я нигде не могу его найти.",
+    "uk": "Хтось бачив мій гаманець? Я ніде не можу його знайти.",
+    "accepted": [
+      "Has anyone seen my wallet? I can't find it anywhere.",
+      "Has anybody seen my wallet? I can't find it anywhere.",
+      "Has someone seen my purse? I can't find it anywhere."
+    ]
+  },
+  {
+    "ru": "Наш рейс только что приземлился.",
+    "uk": "Наш рейс щойно приземлився.",
+    "accepted": [
+      "Our flight has just landed.",
+      "Our plane has just landed.",
+      "Our flight's just landed."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Я ещё не забронировал отель на лето.",
+    "uk": "Я ще не забронював готель на літо.",
+    "accepted": [
+      "I haven't booked a hotel for the summer yet.",
+      "I haven't reserved a hotel for the summer yet."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Ты когда-нибудь летал бизнес-классом?",
+    "uk": "Ти колись літав бізнес-класом?",
+    "accepted": [
+      "Have you ever flown business class?",
+      "Have you ever flown in business class?",
+      "Have you ever travelled business class?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Они уже зарегистрировались на рейс.",
+    "uk": "Вони вже зареєструвалися на рейс.",
+    "accepted": [
+      "They have already checked in for the flight.",
+      "They've already checked in for their flight."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Авиакомпания потеряла мой чемодан, и теперь у меня нет одежды.",
+    "uk": "Авіакомпанія загубила мою валізу, і тепер у мене немає одягу.",
+    "accepted": [
+      "The airline has lost my suitcase, and now I have no clothes.",
+      "The airline has lost my suitcase and now I don't have any clothes.",
+      "The airline's lost my suitcase, and now I have no clothes."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Моя бабушка никогда не слушала рэп.",
+    "uk": "Моя бабуся ніколи не слухала реп.",
+    "accepted": [
+      "My grandmother has never listened to rap.",
+      "My grandma has never listened to rap.",
+      "My grandmother has never listened to rap music."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Сколько раз ты видел эту группу вживую?",
+    "uk": "Скільки разів ти бачив цей гурт наживо?",
+    "accepted": [
+      "How many times have you seen this band live?",
+      "How often have you seen this band live?",
+      "How many times have you seen this band in concert?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Группа только что выпустила новый альбом.",
+    "uk": "Гурт щойно випустив новий альбом.",
+    "accepted": [
+      "The band has just released a new album.",
+      "The band have just released a new album.",
+      "The band's just released a new album."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Я уже посмотрел все сезоны этого сериала.",
+    "uk": "Я вже переглянув усі сезони цього серіалу.",
+    "accepted": [
+      "I have already watched all the seasons of this series.",
+      "I've already watched all the seasons of this show."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Ты когда-нибудь плакал в кино?",
+    "uk": "Ти колись плакав у кіно?",
+    "accepted": [
+      "Have you ever cried at the cinema?",
+      "Have you ever cried in the cinema?",
+      "Have you ever cried at the movies?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Мы ещё не выбрали фильм на вечер.",
+    "uk": "Ми ще не обрали фільм на вечір.",
+    "accepted": [
+      "We haven't chosen a film for tonight yet.",
+      "We haven't picked a movie for tonight yet.",
+      "We have not chosen a film for this evening yet."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Мой друг написал уже три книги для детей.",
+    "uk": "Мій друг написав уже три книжки для дітей.",
+    "accepted": [
+      "My friend has already written three books for children.",
+      "My friend has written three children's books already.",
+      "My friend has already written three children's books."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Ира ещё не дописала свой рассказ.",
+    "uk": "Іра ще не дописала своє оповідання.",
+    "accepted": [
+      "Ira hasn't finished her story yet.",
+      "Ira has not finished writing her story yet."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "В этом году мы уже дважды отдыхали в Турции.",
+    "uk": "Цього року ми вже двічі відпочивали в Туреччині.",
+    "accepted": [
+      "We have already been on holiday in Turkey twice this year.",
+      "We've already had two holidays in Turkey this year."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Максим только что заселился в отель.",
+    "uk": "Максим щойно заселився в готель.",
+    "accepted": [
+      "Maksym has just checked into the hotel.",
+      "Maxim has just checked into the hotel.",
+      "Maksym has just checked in at the hotel."
+    ],
+    "tenseId": "present_perfect",
+    "level": "A2"
+  },
+  {
+    "ru": "Учёные только что обнаружили новую планету за пределами Солнечной системы.",
+    "uk": "Науковці щойно виявили нову планету за межами Сонячної системи.",
+    "accepted": [
+      "Scientists have just discovered a new planet outside the solar system.",
+      "Scientists have just found a new planet outside the solar system.",
+      "Scientists have just discovered a new planet beyond the solar system."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Ты когда-нибудь смотрел на Луну в телескоп?",
+    "uk": "Ти коли-небудь дивився на Місяць у телескоп?",
+    "accepted": [
+      "Have you ever looked at the Moon through a telescope?",
+      "Have you ever seen the Moon through a telescope?",
+      "Have you ever watched the Moon through a telescope?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Музей закрыт на реконструкцию уже полгода.",
+    "uk": "Музей закритий на реконструкцію вже пів року.",
+    "accepted": [
+      "The museum has been closed for renovation for six months.",
+      "The museum has been closed for reconstruction for half a year.",
+      "The museum has been closed for renovation for six months now."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Археологи нашли в этом районе уже больше ста древних монет.",
+    "uk": "Археологи знайшли в цьому районі вже понад сто давніх монет.",
+    "accepted": [
+      "Archaeologists have already found more than a hundred ancient coins in this area.",
+      "Archaeologists have found over a hundred ancient coins in this area already.",
+      "Archaeologists have already discovered more than one hundred ancient coins in this area."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Елена этой зимой связала уже четыре свитера.",
+    "uk": "Олена цієї зими зв'язала вже чотири светри.",
+    "accepted": [
+      "Olena has already knitted four sweaters this winter.",
+      "Elena has already knitted four sweaters this winter.",
+      "Olena has knitted four sweaters this winter already.",
+      "Elena has knitted four jumpers this winter already."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Ты уже закончил модель корабля, которую начал собирать весной?",
+    "uk": "Ти вже закінчив модель корабля, яку почав складати навесні?",
+    "accepted": [
+      "Have you finished the model ship you started building in the spring yet?",
+      "Have you already finished the model ship that you started building in spring?",
+      "Have you finished the ship model you started assembling in the spring yet?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Официант ещё не принёс наш заказ, а мы очень голодны.",
+    "uk": "Офіціант ще не приніс наше замовлення, а ми дуже голодні.",
+    "accepted": [
+      "The waiter hasn't brought our order yet, and we're very hungry.",
+      "The waiter hasn't brought our food yet, and we're really hungry."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "В этом кафе сменили меню, и теперь здесь нет моих любимых блинов.",
+    "uk": "У цьому кафе змінили меню, і тепер тут немає моїх улюблених млинців.",
+    "accepted": [
+      "This café has changed its menu, and now they don't have my favourite pancakes.",
+      "They've changed the menu at this café, and now there are no more of my favourite pancakes.",
+      "This cafe has changed the menu, and now my favorite pancakes aren't on it."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Мы уже заказали десерт, так что меню нам больше не нужно.",
+    "uk": "Ми вже замовили десерт, тож меню нам більше не потрібне.",
+    "accepted": [
+      "We've already ordered dessert, so we don't need the menu anymore.",
+      "We have already ordered dessert, so we don't need the menu any more.",
+      "We've ordered dessert already, so we no longer need the menu."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Я поменял все лампочки в квартире, и теперь здесь намного светлее.",
+    "uk": "Я замінив усі лампочки в квартирі, і тепер тут набагато світліше.",
+    "accepted": [
+      "I've changed all the light bulbs in the flat, and now it's much brighter here.",
+      "I have replaced all the light bulbs in the apartment, and now it's much lighter in here.",
+      "I've replaced all the bulbs in the flat, and it's much brighter now."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Ты уже вызвал сантехника? Кран на кухне всё ещё течёт.",
+    "uk": "Ти вже викликав сантехніка? Кран на кухні досі тече.",
+    "accepted": [
+      "Have you called the plumber yet? The kitchen tap is still dripping.",
+      "Have you already called the plumber? The tap in the kitchen is still leaking.",
+      "Have you called a plumber yet? The kitchen faucet is still leaking."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Мы ещё не выбрали плитку для ванной, поэтому мастера пока не могут начать работу.",
+    "uk": "Ми ще не обрали плитку для ванної, тому майстри поки не можуть почати роботу.",
+    "accepted": [
+      "We haven't chosen the tiles for the bathroom yet, so the workers can't start work.",
+      "We have not chosen the bathroom tiles yet, so the builders can't start working.",
+      "We haven't picked the tiles for the bathroom yet, so the workers can't begin yet."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Эти космонавты находятся на станции уже шесть месяцев.",
+    "uk": "Ці космонавти перебувають на станції вже шість місяців.",
+    "accepted": [
+      "These astronauts have been on the station for six months.",
+      "These astronauts have been on the space station for six months now.",
+      "These cosmonauts have been on the station for six months."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Сколько раз этот замок перестраивали за последние сто лет?",
+    "uk": "Скільки разів цей замок перебудовували за останні сто років?",
+    "accepted": [
+      "How many times has this castle been rebuilt over the last hundred years?",
+      "How many times has this castle been rebuilt in the past hundred years?",
+      "How many times have they rebuilt this castle over the last hundred years?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Я давно не вышивала, потому что у меня совсем нет свободного времени.",
+    "uk": "Я давно не вишивала, бо в мене зовсім немає вільного часу.",
+    "accepted": [
+      "I haven't done any embroidery for a long time because I have no free time at all.",
+      "I haven't embroidered for ages because I don't have any free time.",
+      "I have not done embroidery for a long time because I have no spare time at all."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B1"
+  },
+  {
+    "ru": "Уровень воды в реке поднялся на два метра, и набережная полностью затоплена.",
+    "uk": "Рівень води в річці піднявся на два метри, і набережну повністю затопило.",
+    "accepted": [
+      "The water level in the river has risen by two metres, and the embankment is completely flooded.",
+      "The river has risen by two metres, and the embankment is completely flooded.",
+      "The water level in the river has risen by two meters and the embankment is completely flooded."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "В этом году у нас почти не было дождей, и фермеры боятся за урожай.",
+    "uk": "Цього року в нас майже не було дощів, і фермери бояться за врожай.",
+    "accepted": [
+      "We have had hardly any rain this year, and the farmers are worried about the harvest.",
+      "We've had hardly any rain this year, and farmers are worried about the harvest.",
+      "We have had almost no rain this year, so the farmers are afraid for the harvest."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Из-за вырубки лесов многие виды птиц исчезли из нашего региона.",
+    "uk": "Через вирубку лісів багато видів птахів зникли з нашого регіону.",
+    "accepted": [
+      "Because of deforestation, many bird species have disappeared from our region.",
+      "Many species of birds have disappeared from our region because of deforestation.",
+      "Due to deforestation, many bird species have vanished from our region."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Врач уже выписал мне антибиотики, но мне пока не стало лучше.",
+    "uk": "Лікар уже виписав мені антибіотики, але мені поки що не покращало.",
+    "accepted": [
+      "The doctor has already prescribed me antibiotics, but I haven't felt any better yet.",
+      "The doctor has already prescribed antibiotics for me, but I haven't got any better yet.",
+      "The doctor's already prescribed me antibiotics, but I haven't felt better yet."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Вам уже сделали прививку от гриппа в этом сезоне?",
+    "uk": "Вам уже зробили щеплення від грипу цього сезону?",
+    "accepted": [
+      "Have you had your flu jab yet this season?",
+      "Have you had your flu shot yet this season?",
+      "Have you already had a flu vaccination this season?",
+      "Have you been vaccinated against flu yet this season?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Денис сломал ногу, так что сейчас он не может ходить без костылей.",
+    "uk": "Денис зламав ногу, тож зараз він не може ходити без милиць.",
+    "accepted": [
+      "Denis has broken his leg, so he can't walk without crutches now.",
+      "Denys has broken his leg, so now he can't walk without crutches.",
+      "Denis has broken his leg, so at the moment he cannot walk without crutches."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Благодаря утренним пробежкам я этой зимой ещё ни разу не простудилась.",
+    "uk": "Завдяки ранковим пробіжкам я цієї зими ще жодного разу не застудилася.",
+    "accepted": [
+      "Thanks to my morning runs, I haven't caught a cold once this winter.",
+      "Thanks to my morning runs, I haven't had a single cold this winter.",
+      "Thanks to running in the mornings, I have not caught a cold even once this winter."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Это первый раз, когда наша сборная выходит в финал чемпионата мира.",
+    "uk": "Це вперше наша збірна виходить у фінал чемпіонату світу.",
+    "accepted": [
+      "This is the first time our national team has reached the World Cup final.",
+      "It's the first time our national team has made it to the World Cup final.",
+      "This is the first time our team has got to the final of the World Cup."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "С сентября я сбросил пять килограммов благодаря тренировкам в спортзале.",
+    "uk": "З вересня я схуд на п'ять кілограмів завдяки тренуванням у спортзалі.",
+    "accepted": [
+      "I have lost five kilos since September thanks to my workouts at the gym.",
+      "I've lost five kilograms since September thanks to working out at the gym.",
+      "Since September I have lost five kilos thanks to my gym workouts."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Сколько марафонов ты уже пробежала в этом году?",
+    "uk": "Скільки марафонів ти вже пробігла цього року?",
+    "accepted": [
+      "How many marathons have you run this year?",
+      "How many marathons have you already run this year?",
+      "How many marathons have you run so far this year?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Тренер ещё не объявил состав команды на субботнюю игру.",
+    "uk": "Тренер ще не оголосив склад команди на суботню гру.",
+    "accepted": [
+      "The coach hasn't announced the line-up for Saturday's game yet.",
+      "The coach has not announced the team for Saturday's match yet.",
+      "The coach hasn't yet announced the squad for the Saturday game."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Учитель уже проверил наши контрольные, но оценки пока не выставил.",
+    "uk": "Учитель уже перевірив наші контрольні, але оцінок поки що не виставив.",
+    "accepted": [
+      "The teacher has already marked our tests but hasn't given out the grades yet.",
+      "The teacher has already checked our tests, but he hasn't put the marks in yet.",
+      "Our teacher has already marked the tests but hasn't given us our grades yet."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "Ты уже сдал все экзамены или у тебя остался ещё один?",
+    "uk": "Ти вже склав усі іспити чи в тебе залишився ще один?",
+    "accepted": [
+      "Have you passed all your exams yet, or do you have one more left?",
+      "Have you already passed all your exams, or have you got one more left?",
+      "Have you taken all your exams yet, or is there one more left?"
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
+  },
+  {
+    "ru": "За этот семестр профессор Мельник опубликовал три статьи об изменении климата.",
+    "uk": "Цього семестру професор Мельник опублікував три статті про зміну клімату.",
+    "accepted": [
+      "Professor Melnyk has published three articles on climate change this semester.",
+      "This semester Professor Melnyk has published three articles about climate change.",
+      "Professor Melnyk has published three papers on climate change this term."
+    ],
+    "tenseId": "present_perfect",
+    "level": "B2"
   }
 ]

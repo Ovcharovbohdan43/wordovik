@@ -28,7 +28,8 @@ npm run dev                   # http://localhost:3000
 | `npm run eval:checker [-- uk]` | Оценка качества проверки на реальном API (центы) |
 | `npm run content:reference` | Сгенерировать недостающие страницы справочника |
 | `npm run content:topics` | Сгенерировать недостающие статьи справочника по темам A1-C2 (сначала ru, затем uk из того же JSON) |
-| `npm run bank:generate` | Сгенерировать банк упражнений через Batch API |
+| `npm run bank:generate -- plan --round 4` | Бесплатно: сколько запросов будет отправлено и их предельная цена |
+| `npm run bank:generate -- run --round 4` | Платно: дополнить банк (генерация и проверка вторым проходом), не дороже `BANK_BUDGET_USD` (10) |
 | `npm run bank:audit` | Бесплатная проверка банка: форма времени, дубли, мусор (без БД и ИИ) |
 | `npm run bank:import` | Импортировать банк в БД (с PGlite сначала остановите dev-сервер) |
 | `npm run words:build` | Собрать списки слов из бесплатных CEFR-словарей в `data/cefr/` (нужен `pip install wordfreq`) |

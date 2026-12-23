@@ -20,7 +20,7 @@ export function SiteHeader() {
   const t = useTranslations("nav");
   const pathname = usePathname();
   const { data: session, isPending } = authClient.useSession();
-  const items = NAV_ITEMS.filter((i) => !i.auth || session);
+  const items = NAV_ITEMS.filter((i) => (i.guest ? !session && !isPending : !i.auth || session));
 
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/75 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60">
@@ -59,7 +59,10 @@ export function SiteHeader() {
         <div className="ml-auto flex items-center gap-1.5">
           {session && <TranslatorButton />}
           <LocaleSwitcher />
-          <ThemeToggle />
+          {/* No room on the narrowest phones: they follow the system theme. */}
+          <div className="max-[359px]:hidden">
+            <ThemeToggle />
+          </div>
           {!isPending && <UserMenu user={session?.user ?? null} />}
         </div>
       </div>

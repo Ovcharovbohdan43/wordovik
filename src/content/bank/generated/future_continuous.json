@@ -329,5 +329,1061 @@
       "He will be waiting for you at the entrance to the museum at two thirty, in a red jacket.",
       "At half past two he'll be waiting for you at the museum entrance, wearing a red jacket."
     ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра в семь утра я буду бегать в парке, так что позвони мне позже.",
+    "uk": "Завтра о сьомій ранку я бігатиму в парку, тож зателефонуй мені пізніше.",
+    "accepted": [
+      "I'll be running in the park at seven tomorrow morning, so call me later.",
+      "I will be running in the park at 7 a.m. tomorrow, so call me later.",
+      "Tomorrow at seven in the morning I'll be jogging in the park, so call me later."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В четверг с трёх до пяти студенты будут слушать лекцию по экономике.",
+    "uk": "У четвер з третьої до п'ятої студенти слухатимуть лекцію з економіки.",
+    "accepted": [
+      "On Thursday from three to five the students will be listening to a lecture on economics.",
+      "The students will be listening to an economics lecture on Thursday from three to five.",
+      "On Thursday between three and five, the students will be attending an economics lecture."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра Олег не будет работать в офисе, он весь день будет встречаться с клиентами.",
+    "uk": "Завтра Олег не працюватиме в офісі, він цілий день зустрічатиметься з клієнтами.",
+    "accepted": [
+      "Oleg won't be working in the office tomorrow, he'll be meeting clients all day.",
+      "Tomorrow Oleg won't be working at the office, he will be meeting clients all day.",
+      "Oleg will not be working in the office tomorrow because he'll be meeting with clients all day."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В это время в следующем году Мария будет учиться в университете в Лондоне.",
+    "uk": "Наступного року в цей час Марія навчатиметься в університеті в Лондоні.",
+    "accepted": [
+      "This time next year Maria will be studying at a university in London.",
+      "Maria will be studying at university in London this time next year.",
+      "At this time next year, Maria will be studying at a London university."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Через неделю в это время я уже буду работать в новой компании.",
+    "uk": "Через тиждень у цей час я вже працюватиму в новій компанії.",
+    "accepted": [
+      "This time next week I'll already be working at a new company.",
+      "A week from now I will already be working for a new company.",
+      "This time next week I'll be working at the new company already."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В субботу утром команда не будет тренироваться на стадионе, потому что там будет проходить концерт.",
+    "uk": "У суботу вранці команда не тренуватиметься на стадіоні, бо там проходитиме концерт.",
+    "accepted": [
+      "On Saturday morning the team won't be training at the stadium because a concert will be taking place there.",
+      "The team will not be training at the stadium on Saturday morning because a concert will be taking place there.",
+      "The team won't be practising at the stadium on Saturday morning because a concert will be happening there."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра с девяти до часу Денис будет сидеть на совещании, поэтому напиши ему сообщение.",
+    "uk": "Завтра з дев'ятої до першої Денис сидітиме на нараді, тому напиши йому повідомлення.",
+    "accepted": [
+      "Tomorrow from nine to one Denis will be sitting in a meeting, so send him a message.",
+      "Denis will be sitting in a meeting from nine to one tomorrow, so text him.",
+      "Tomorrow between nine and one o'clock Denis will be sitting in a meeting, so write him a message."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Вы будете проверять наши эссе на выходных? Нам нужны оценки к понедельнику.",
+    "uk": "Ви перевірятимете наші есе на вихідних? Нам потрібні оцінки до понеділка.",
+    "accepted": [
+      "Will you be checking our essays at the weekend? We need the grades by Monday.",
+      "Will you be marking our essays over the weekend? We need our marks by Monday.",
+      "Will you be grading our essays on the weekend? We need the grades by Monday."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В половине пятого я буду ждать тебя у главного входа в университет.",
+    "uk": "О пів на п'яту я чекатиму на тебе біля головного входу до університету.",
+    "accepted": [
+      "At half past four I'll be waiting for you at the main entrance of the university.",
+      "I will be waiting for you at the university's main entrance at half past four.",
+      "I'll be waiting for you by the main university entrance at four thirty."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В воскресенье в одиннадцать утра наши девушки будут играть финальный матч по волейболу.",
+    "uk": "У неділю об одинадцятій ранку наші дівчата гратимуть фінальний матч з волейболу.",
+    "accepted": [
+      "On Sunday at eleven a.m. our girls will be playing the volleyball final.",
+      "Our girls will be playing the final volleyball match at eleven on Sunday morning.",
+      "At 11 o'clock on Sunday morning, our girls will be playing in the volleyball final."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра весь день вы будете обсуждать бюджет на совещании? Тогда я перенесу встречу с клиентом.",
+    "uk": "Завтра цілий день ви обговорюватимете бюджет на нараді? Тоді я перенесу зустріч із клієнтом.",
+    "accepted": [
+      "Will you be discussing the budget at the meeting all day tomorrow? Then I'll reschedule the meeting with the client.",
+      "Will you be discussing the budget in the meeting all day tomorrow? In that case I'll move the client meeting.",
+      "Will you be discussing the budget at the meeting all day tomorrow? Then I'll postpone my meeting with the client."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра в десять утра я буду проводить презентацию для новых клиентов.",
+    "uk": "Завтра о десятій ранку я проводитиму презентацію для нових клієнтів.",
+    "accepted": [
+      "At ten tomorrow morning I'll be giving a presentation to new clients.",
+      "I will be giving a presentation to new clients at ten a.m. tomorrow.",
+      "Tomorrow at ten in the morning I'll be giving a presentation for new clients."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "С семи до девяти вечера мой брат будет устанавливать новую операционную систему на компьютер.",
+    "uk": "З сьомої до дев'ятої вечора мій брат встановлюватиме нову операційну систему на комп'ютер.",
+    "accepted": [
+      "From seven to nine p.m. my brother will be installing a new operating system on the computer.",
+      "My brother will be installing a new operating system on his computer from seven to nine this evening.",
+      "Between seven and nine in the evening my brother will be installing a new operating system on the computer."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра в это время вы будете ехать на метро или на автобусе?",
+    "uk": "Завтра в цей час ви їхатимете метро чи автобусом?",
+    "accepted": [
+      "Will you be taking the metro or the bus at this time tomorrow?",
+      "This time tomorrow, will you be travelling by metro or by bus?",
+      "Will you be going by subway or by bus this time tomorrow?"
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Не пиши мне в полдень: я буду вести машину по горной дороге.",
+    "uk": "Не пиши мені опівдні: я вестиму машину гірською дорогою.",
+    "accepted": [
+      "Don't text me at noon: I'll be driving on a mountain road.",
+      "Don't message me at midday, I will be driving along a mountain road.",
+      "Don't write to me at noon because I'll be driving on a mountain road."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра весь день наши менеджеры будут звонить постоянным покупателям и предлагать скидки.",
+    "uk": "Завтра весь день наші менеджери телефонуватимуть постійним покупцям і пропонуватимуть знижки.",
+    "accepted": [
+      "Tomorrow our managers will be calling regular customers and offering discounts all day.",
+      "Our managers will be phoning regular customers and offering them discounts all day tomorrow.",
+      "All day tomorrow our managers will be calling loyal customers and offering discounts."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В девять вечера я не буду сидеть в соцсетях: в это время я буду читать книгу.",
+    "uk": "О дев'ятій вечора я не сидітиму в соцмережах: у цей час я читатиму книжку.",
+    "accepted": [
+      "I won't be browsing social media at nine p.m.: I'll be reading a book at that time.",
+      "At nine in the evening I will not be scrolling through social media, I will be reading a book then.",
+      "I won't be using social media at nine tonight because I'll be reading a book at that time."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра в пять курьер будет ждать вас у главного входа с заказом.",
+    "uk": "Завтра о п'ятій кур'єр чекатиме на вас біля головного входу із замовленням.",
+    "accepted": [
+      "The courier will be waiting for you at the main entrance with your order at five tomorrow.",
+      "At five tomorrow the courier will be waiting for you by the main entrance with the order.",
+      "Tomorrow at five the courier will be waiting for you at the main entrance with your order."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В следующий вторник в это время механик будет менять масло в моей машине.",
+    "uk": "Наступного вівторка в цей час механік мінятиме оливу в моїй машині.",
+    "accepted": [
+      "This time next Tuesday the mechanic will be changing the oil in my car.",
+      "The mechanic will be changing my car's oil at this time next Tuesday.",
+      "At this time next Tuesday the mechanic will be changing the oil in my car."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра утром трамваи не будут ходить по центру города, потому что там будут ремонтировать рельсы.",
+    "uk": "Завтра вранці трамваї не ходитимуть центром міста, бо там ремонтуватимуть колії.",
+    "accepted": [
+      "Trams won't be running through the city centre tomorrow morning because they'll be repairing the tracks there.",
+      "Tomorrow morning the trams will not be running in the city centre because workers will be repairing the tracks.",
+      "The trams won't be running in the city center tomorrow morning because they'll be fixing the rails there."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Сегодня с трёх до пяти наша команда будет тестировать новое мобильное приложение.",
+    "uk": "Сьогодні з третьої до п'ятої наша команда тестуватиме новий мобільний застосунок.",
+    "accepted": [
+      "Today from three to five our team will be testing the new mobile app.",
+      "Our team will be testing the new mobile app from three to five today.",
+      "Between three and five today our team will be testing the new mobile application."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Кто будет встречать клиентов из Германии в аэропорту завтра в полдень?",
+    "uk": "Хто зустрічатиме клієнтів з Німеччини в аеропорту завтра опівдні?",
+    "accepted": [
+      "Who will be meeting the clients from Germany at the airport at noon tomorrow?",
+      "Who'll be meeting the German clients at the airport tomorrow at noon?",
+      "Who will be meeting the clients from Germany at the airport tomorrow at midday?"
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Завтра в шесть утра мы уже будем стоять в очереди на паспортный контроль.",
+    "uk": "Завтра о шостій ранку ми вже стоятимемо в черзі на паспортний контроль.",
+    "accepted": [
+      "At six tomorrow morning we'll already be standing in line for passport control.",
+      "At six a.m. tomorrow we will already be queuing for passport control.",
+      "We'll already be standing in the queue for passport control at six tomorrow morning."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Вы будете проходить мимо стойки регистрации? Передайте, пожалуйста, ключ администратору.",
+    "uk": "Ви проходитимете повз стійку реєстрації? Передайте, будь ласка, ключ адміністраторові.",
+    "accepted": [
+      "Will you be passing the reception desk? Please give the key to the receptionist.",
+      "Will you be going past the front desk? Please hand the key to the receptionist.",
+      "Will you be walking past reception? Please give the key to the receptionist."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "В восемь вечера, когда ты включишь трансляцию, группа уже будет играть свой самый известный хит.",
+    "uk": "О восьмій вечора, коли ти ввімкнеш трансляцію, гурт уже гратиме свій найвідоміший хіт.",
+    "accepted": [
+      "At eight p.m., when you turn on the stream, the band will already be playing its most famous hit.",
+      "At 8 pm, when you switch on the broadcast, the band will already be playing their biggest hit.",
+      "When you turn on the livestream at eight in the evening, the band will already be playing its most famous hit."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Не волнуйся, во время полёта я не буду работать: я буду спать всю дорогу до Токио.",
+    "uk": "Не хвилюйся, під час польоту я не працюватиму: я спатиму всю дорогу до Токіо.",
+    "accepted": [
+      "Don't worry, I won't be working during the flight: I'll be sleeping all the way to Tokyo.",
+      "Don't worry, I will not be working on the flight: I will be sleeping all the way to Tokyo.",
+      "Don't worry, I won't be working during the flight because I'll be sleeping all the way to Tokyo."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Всю следующую неделю писательница будет давать интервью и подписывать книги в Лондоне.",
+    "uk": "Увесь наступний тиждень письменниця даватиме інтерв'ю та підписуватиме книжки в Лондоні.",
+    "accepted": [
+      "All next week the writer will be giving interviews and signing books in London.",
+      "The author will be giving interviews and signing books in London all next week.",
+      "Throughout next week the writer will be giving interviews and signing books in London."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "В полночь Дмитрий всё ещё будет дописывать последнюю главу своего романа, так что не жди его звонка.",
+    "uk": "Опівночі Дмитро все ще дописуватиме останній розділ свого роману, тож не чекай від нього дзвінка.",
+    "accepted": [
+      "At midnight Dmitry will still be finishing the last chapter of his novel, so don't wait for his call.",
+      "At midnight Dmytro will still be finishing the final chapter of his novel, so don't expect a call from him.",
+      "Dmitry will still be writing the last chapter of his novel at midnight, so don't wait for him to call."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Пока гости будут заселяться в отель, гид будет рассказывать им об истории старого города.",
+    "uk": "Поки гості заселятимуться в готель, гід розповідатиме їм про історію старого міста.",
+    "accepted": [
+      "While the guests are checking into the hotel, the guide will be telling them about the history of the old town.",
+      "While the guests are checking in at the hotel, the guide will be talking to them about the history of the old town.",
+      "The guide will be telling the guests about the history of the old town while they are checking into the hotel."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Во сколько примерно ты будешь проходить досмотр? Я хочу позвонить тебе до посадки.",
+    "uk": "Приблизно о котрій ти проходитимеш огляд? Хочу зателефонувати тобі до посадки.",
+    "accepted": [
+      "Around what time will you be going through security? I want to call you before boarding.",
+      "Roughly what time will you be going through security? I'd like to call you before you board.",
+      "About what time will you be going through the security check? I want to call you before boarding."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Завтра в обед Катя не будет репетировать с оркестром, потому что будет записывать сольную партию в студии.",
+    "uk": "Завтра в обід Катя не репетируватиме з оркестром, бо записуватиме сольну партію в студії.",
+    "accepted": [
+      "Tomorrow at lunchtime Katya won't be rehearsing with the orchestra because she'll be recording her solo part in the studio.",
+      "Katya will not be rehearsing with the orchestra at lunchtime tomorrow because she will be recording her solo in the studio.",
+      "At lunchtime tomorrow Katia won't be rehearsing with the orchestra, as she'll be recording her solo part in the studio."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Через пару часов наши друзья будут загорать на пляже в Одессе, а мы всё ещё будем сидеть в офисе.",
+    "uk": "За кілька годин наші друзі засмагатимуть на пляжі в Одесі, а ми все ще сидітимемо в офісі.",
+    "accepted": [
+      "In a couple of hours our friends will be sunbathing on the beach in Odesa, while we'll still be sitting in the office.",
+      "In a couple of hours our friends will be sunbathing on a beach in Odessa, and we will still be sitting in the office.",
+      "A couple of hours from now our friends will be sunbathing on the beach in Odesa, but we'll still be sitting in the office."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Не беспокойте меня завтра после обеда: я буду смотреть все три части трилогии подряд.",
+    "uk": "Не турбуйте мене завтра після обіду: я дивитимуся всі три частини трилогії поспіль.",
+    "accepted": [
+      "Don't disturb me tomorrow afternoon: I'll be watching all three parts of the trilogy in a row.",
+      "Don't bother me tomorrow afternoon: I'll be watching all three films of the trilogy back to back.",
+      "Please don't disturb me tomorrow afternoon because I will be watching the whole trilogy in a row."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Когда ты будешь читать это письмо, я, наверное, уже буду лететь домой.",
+    "uk": "Коли ти читатимеш цього листа, я, мабуть, уже летітиму додому.",
+    "accepted": [
+      "When you're reading this letter, I'll probably already be flying home.",
+      "While you are reading this letter, I will probably already be flying home.",
+      "As you read this letter, I'll probably already be flying home."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Весь июль Марта будет гастролировать по Европе со своим джазовым квартетом.",
+    "uk": "Увесь липень Марта гастролюватиме Європою зі своїм джазовим квартетом.",
+    "accepted": [
+      "Marta will be touring Europe with her jazz quartet all July.",
+      "All through July Marta will be touring Europe with her jazz quartet.",
+      "Throughout July Marta will be touring around Europe with her jazz quartet."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Завтра в полдень фотограф будет снимать нашу улицу для городского календаря, так что не паркуйся у дома.",
+    "uk": "Завтра опівдні фотограф зніматиме нашу вулицю для міського календаря, тож не паркуйся біля будинку.",
+    "accepted": [
+      "At noon tomorrow the photographer will be photographing our street for the city calendar, so don't park near the house.",
+      "Tomorrow at noon the photographer will be shooting our street for the city calendar, so don't park by the house.",
+      "At midday tomorrow the photographer will be taking pictures of our street for the city calendar, so do not park near the house."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "В субботу утром мы с бабушкой будем сажать картошку в деревне, поэтому на звонки отвечать не сможем.",
+    "uk": "У суботу вранці ми з бабусею садитимемо картоплю в селі, тому не зможемо відповідати на дзвінки.",
+    "accepted": [
+      "On Saturday morning my grandmother and I will be planting potatoes in the village, so we won't be able to answer calls.",
+      "On Saturday morning Grandma and I will be planting potatoes in the village, so we won't be able to answer the phone.",
+      "My grandmother and I will be planting potatoes in the village on Saturday morning, so we will not be able to answer calls."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Соседи сверху опять будут сверлить стены всё воскресенье?",
+    "uk": "Сусіди згори знову свердлитимуть стіни всю неділю?",
+    "accepted": [
+      "Will the upstairs neighbours be drilling the walls all Sunday again?",
+      "Will the neighbours upstairs be drilling the walls all day Sunday again?",
+      "Will our upstairs neighbors be drilling the walls all Sunday again?"
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "В следующий четверг Ирина не будет работать в бутике: она будет помогать сестре на ярмарке винтажной одежды.",
+    "uk": "Наступного четверга Ірина не працюватиме в бутику: вона допомагатиме сестрі на ярмарку вінтажного одягу.",
+    "accepted": [
+      "Next Thursday Iryna won't be working at the boutique: she'll be helping her sister at the vintage clothing fair.",
+      "Next Thursday Irina won't be working in the boutique because she'll be helping her sister at the vintage clothes fair.",
+      "Iryna will not be working at the boutique next Thursday: she will be helping her sister at the vintage clothing fair."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Ты будешь выставлять свои акварели на осенней ярмарке, когда я приеду в октябре?",
+    "uk": "Ти виставлятимеш свої акварелі на осінньому ярмарку, коли я приїду в жовтні?",
+    "accepted": [
+      "Will you be exhibiting your watercolours at the autumn fair when I come in October?",
+      "Will you be showing your watercolors at the autumn fair when I arrive in October?",
+      "Will you be displaying your watercolours at the autumn fair when I come in October?"
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Всю следующую неделю дедушка будет обрезать яблони в саду, так что лестницу он нам не одолжит.",
+    "uk": "Увесь наступний тиждень дідусь обрізатиме яблуні в саду, тож драбину він нам не позичить.",
+    "accepted": [
+      "All next week Grandpa will be pruning the apple trees in the garden, so he won't lend us the ladder.",
+      "Grandad will be pruning the apple trees in the garden all next week, so he won't lend us his ladder.",
+      "For the whole of next week my grandfather will be pruning the apple trees in the garden, so he won't lend us the ladder."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Когда начнётся показ, модели будут переодеваться за сценой в бешеном темпе.",
+    "uk": "Коли почнеться показ, моделі перевдягатимуться за лаштунками в шаленому темпі.",
+    "accepted": [
+      "When the show starts, the models will be changing backstage at a frantic pace.",
+      "When the fashion show begins, the models will be changing clothes backstage at a crazy pace.",
+      "Once the show starts, the models will be getting changed backstage at a frantic pace."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Завтра с утра журналисты будут дежурить у здания суда в ожидании приговора.",
+    "uk": "Завтра зранку журналісти чергуватимуть біля будівлі суду в очікуванні вироку.",
+    "accepted": [
+      "Tomorrow morning journalists will be waiting outside the courthouse for the verdict.",
+      "From early tomorrow morning reporters will be keeping watch outside the courthouse, waiting for the verdict.",
+      "Tomorrow morning the journalists will be standing by outside the court building, waiting for the verdict."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Во сколько вы будете фотографировать молодожёнов в парке? Я хочу подойти посмотреть.",
+    "uk": "О котрій ви фотографуватимете молодят у парку? Я хочу підійти подивитися.",
+    "accepted": [
+      "What time will you be photographing the newlyweds in the park? I want to come and watch.",
+      "What time will you be taking photos of the newlyweds in the park? I'd like to come and watch.",
+      "When will you be photographing the newlyweds in the park? I want to come over and watch."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "В июле Николай будет косить траву и собирать мёд на пасеке у родителей в деревне.",
+    "uk": "У липні Микола коситиме траву й збиратиме мед на батьківській пасіці в селі.",
+    "accepted": [
+      "In July Mykola will be mowing grass and collecting honey at his parents' apiary in the village.",
+      "In July Nikolai will be cutting grass and gathering honey at his parents' apiary in the village.",
+      "Mykola will be mowing the grass and collecting honey at his parents' beehives in the village in July."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "В следующем месяце Елена уже не будет снимать эту квартиру, потому что хозяин поднял аренду.",
+    "uk": "Наступного місяця Олена вже не винайматиме цю квартиру, бо власник підняв орендну плату.",
+    "accepted": [
+      "Next month Olena won't be renting this flat anymore because the landlord has raised the rent.",
+      "Next month Elena won't be renting this apartment any more, because the landlord raised the rent.",
+      "Olena will no longer be renting this flat next month because the landlord has put up the rent."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Около полуночи художник всё ещё будет рисовать мурал на стене библиотеки, так что подсветку не выключайте.",
+    "uk": "Близько опівночі художник усе ще малюватиме мурал на стіні бібліотеки, тож підсвічування не вимикайте.",
+    "accepted": [
+      "Around midnight the artist will still be painting the mural on the library wall, so don't turn off the lights.",
+      "At about midnight the artist will still be painting the mural on the library wall, so don't switch off the lighting.",
+      "The artist will still be painting the mural on the library wall around midnight, so do not turn the lights off."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Вы будете освещать фестиваль в прямом эфире в субботу вечером?",
+    "uk": "Ви висвітлюватимете фестиваль у прямому ефірі в суботу ввечері?",
+    "accepted": [
+      "Will you be covering the festival live on Saturday evening?",
+      "Will you be reporting live from the festival on Saturday evening?",
+      "Will you be covering the festival live on Saturday night?"
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра в шесть утра мы будем стоять в очереди на регистрацию в аэропорту.",
+    "uk": "Завтра о шостій ранку ми стоятимемо в черзі на реєстрацію в аеропорту.",
+    "accepted": [
+      "At six tomorrow morning we'll be standing in line at check-in at the airport.",
+      "We will be queuing for check-in at the airport at six tomorrow morning.",
+      "At 6 a.m. tomorrow we'll be waiting in the check-in queue at the airport."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В субботу в восемь вечера Ирина будет петь на сцене городской филармонии.",
+    "uk": "У суботу о восьмій вечора Ірина співатиме на сцені міської філармонії.",
+    "accepted": [
+      "At eight on Saturday evening Irina will be singing on the stage of the city philharmonic.",
+      "Irina will be singing on the stage of the city philharmonic at eight p.m. on Saturday.",
+      "On Saturday at 8 p.m. Irina will be singing at the city philharmonic hall."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Всё лето Максим будет писать свой первый роман в домике у озера.",
+    "uk": "Усе літо Максим писатиме свій перший роман у будиночку біля озера.",
+    "accepted": [
+      "Maxim will be writing his first novel in a cabin by the lake all summer.",
+      "All summer Maxim will be writing his first novel in a little house by the lake.",
+      "Maxim will be writing his first novel in a lakeside cabin all summer long."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В следующие выходные мы не будем сидеть в отеле: мы будем гулять по горам.",
+    "uk": "Наступних вихідних ми не сидітимемо в готелі: ми ходитимемо горами.",
+    "accepted": [
+      "Next weekend we won't be sitting in the hotel; we'll be hiking in the mountains.",
+      "We won't be sitting in the hotel next weekend because we'll be walking in the mountains.",
+      "Next weekend we will not be staying in the hotel; we will be hiking in the mountains."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Когда вы приземлитесь в Киеве, я буду ждать вас в зале прилёта.",
+    "uk": "Коли ви приземлитеся в Києві, я чекатиму на вас у залі прильоту.",
+    "accepted": [
+      "When you land in Kyiv, I'll be waiting for you in the arrivals hall.",
+      "I will be waiting for you in the arrivals hall when you land in Kyiv.",
+      "When you land in Kyiv, I'll be waiting for you at arrivals."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра с десяти до двух съёмочная группа будет снимать сцену погони на нашей улице.",
+    "uk": "Завтра з десятої до другої знімальна група зніматиме сцену погоні на нашій вулиці.",
+    "accepted": [
+      "Tomorrow from ten to two the film crew will be shooting a chase scene on our street.",
+      "The film crew will be filming a chase scene on our street from ten to two tomorrow.",
+      "From ten till two tomorrow the film crew will be shooting a chase scene in our street."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Сегодня вечером я не буду смотреть сериал: я буду дописывать статью для журнала.",
+    "uk": "Сьогодні ввечері я не дивитимусь серіал: я дописуватиму статтю для журналу.",
+    "accepted": [
+      "I won't be watching the series tonight; I'll be finishing my article for the magazine.",
+      "Tonight I won't be watching the show because I'll be finishing an article for the magazine.",
+      "I will not be watching the series this evening; I will be finishing the article for the magazine."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "В это время в следующий четверг Ольга будет загорать на пляже в Турции.",
+    "uk": "Наступного четверга в цей час Ольга засмагатиме на пляжі в Туреччині.",
+    "accepted": [
+      "This time next Thursday Olga will be sunbathing on a beach in Turkey.",
+      "Olga will be sunbathing on a beach in Turkey at this time next Thursday.",
+      "This time next Thursday, Olga will be lying in the sun on a beach in Turkey."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Что вы будете делать в аэропорту шесть часов, пока будете ждать пересадку?",
+    "uk": "Що ви робитимете в аеропорту шість годин, поки чекатимете на пересадку?",
+    "accepted": [
+      "What will you be doing at the airport for six hours while you're waiting for your connection?",
+      "What will you be doing at the airport for six hours while you wait for your connecting flight?",
+      "What will you be doing for six hours at the airport while you're waiting for the transfer?"
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра в полдень писательница не будет раздавать автографы: она будет выступать на книжной ярмарке.",
+    "uk": "Завтра опівдні письменниця не роздаватиме автографів: вона виступатиме на книжковому ярмарку.",
+    "accepted": [
+      "At noon tomorrow the writer won't be signing autographs; she'll be speaking at the book fair.",
+      "The author won't be signing autographs at noon tomorrow because she'll be giving a talk at the book fair.",
+      "Tomorrow at midday the writer will not be signing autographs; she will be speaking at the book fair."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Через два часа мы будем пролетать над Альпами, так что приготовь камеру.",
+    "uk": "Через дві години ми пролітатимемо над Альпами, тож приготуй камеру.",
+    "accepted": [
+      "In two hours we'll be flying over the Alps, so get your camera ready.",
+      "We will be flying over the Alps in two hours, so have your camera ready.",
+      "In two hours' time we'll be flying over the Alps, so get your camera ready."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B1",
+    "ru": "Завтра весь день редактор будет читать твою рукопись, так что ответ будет только в среду.",
+    "uk": "Завтра цілий день редактор читатиме твій рукопис, тож відповідь буде лише в середу.",
+    "accepted": [
+      "The editor will be reading your manuscript all day tomorrow, so you'll only get an answer on Wednesday.",
+      "Tomorrow the editor will be reading your manuscript all day, so the answer won't come until Wednesday.",
+      "The editor will be reading your manuscript all day tomorrow, so there will only be an answer on Wednesday."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Сегодня около полуночи мы будем наблюдать звездопад с крыши, присоединяйся.",
+    "uk": "Сьогодні близько опівночі ми спостерігатимемо зорепад з даху, приєднуйся.",
+    "accepted": [
+      "Around midnight tonight we'll be watching the meteor shower from the roof, join us.",
+      "At about midnight tonight we will be watching the meteor shower from the roof, join us.",
+      "Tonight around midnight we'll be watching the shooting stars from the roof, come and join us."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Вы будете проводить эксперимент в лаборатории, когда к вам придёт комиссия?",
+    "uk": "Ви проводитимете експеримент у лабораторії, коли до вас прийде комісія?",
+    "accepted": [
+      "Will you be conducting the experiment in the lab when the commission comes?",
+      "Will you be carrying out the experiment in the laboratory when the commission arrives?",
+      "Will you be doing the experiment in the lab when the commission comes to see you?"
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Завтра с десяти до двенадцати экскурсовод будет показывать школьникам зал с древнеегипетскими мумиями.",
+    "uk": "Завтра з десятої до дванадцятої екскурсовод показуватиме школярам залу з давньоєгипетськими муміями.",
+    "accepted": [
+      "Tomorrow from ten to twelve the guide will be showing the schoolchildren the hall with the ancient Egyptian mummies.",
+      "From ten to twelve tomorrow the tour guide will be showing the pupils the hall with ancient Egyptian mummies.",
+      "Tomorrow between ten and twelve the guide will be showing the schoolchildren the room with the ancient Egyptian mummies."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "В понедельник музей не будет принимать посетителей, потому что реставраторы будут чистить фрески в главном зале.",
+    "uk": "У понеділок музей не прийматиме відвідувачів, бо реставратори чиститимуть фрески в головній залі.",
+    "accepted": [
+      "On Monday the museum won't be admitting visitors because the restorers will be cleaning the frescoes in the main hall.",
+      "The museum will not be receiving visitors on Monday because the restorers will be cleaning the frescoes in the main hall.",
+      "On Monday the museum won't be letting visitors in because the restorers will be cleaning the frescoes in the main hall."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Когда вы доберётесь до раскопа, археологи уже будут очищать найденные монеты.",
+    "uk": "Коли ви дістанетеся до розкопу, археологи вже очищатимуть знайдені монети.",
+    "accepted": [
+      "When you get to the dig site, the archaeologists will already be cleaning the coins they found.",
+      "By the time you reach the excavation, the archaeologists will already be cleaning the coins they have found.",
+      "When you arrive at the dig, the archaeologists will already be cleaning the coins they discovered."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Весь вечер пятницы Светлана будет вязать свитер для внука, так что в кино она не пойдёт.",
+    "uk": "Увесь вечір п'ятниці Світлана в'язатиме светр для онука, тож у кіно вона не піде.",
+    "accepted": [
+      "Svetlana will be knitting a sweater for her grandson all Friday evening, so she won't go to the cinema.",
+      "Svitlana will be knitting a sweater for her grandson all Friday evening, so she won't go to the cinema.",
+      "All Friday evening Svetlana will be knitting a jumper for her grandson, so she won't be going to the cinema."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "В эти выходные Игорь не будет собирать модель корабля, потому что будет красить забор на даче.",
+    "uk": "Цими вихідними Ігор не складатиме модель корабля, бо фарбуватиме паркан на дачі.",
+    "accepted": [
+      "This weekend Igor won't be building his model ship because he'll be painting the fence at the dacha.",
+      "Ihor won't be assembling his model ship this weekend because he will be painting the fence at the country house.",
+      "This weekend Igor will not be building the model ship because he'll be painting the fence at his summer house."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Вы будете обслуживать банкет в субботу или мне искать другого официанта?",
+    "uk": "Ви обслуговуватимете банкет у суботу чи мені шукати іншого офіціанта?",
+    "accepted": [
+      "Will you be serving at the banquet on Saturday, or should I look for another waiter?",
+      "Will you be working the banquet on Saturday, or should I find another waiter?",
+      "Will you be waiting at the banquet on Saturday, or do I need to look for another waiter?"
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Завтра утром бариста будет проводить дегустацию нового сорта кофе, приходи попробовать.",
+    "uk": "Завтра зранку бариста проводитиме дегустацію нового сорту кави, приходь скуштувати.",
+    "accepted": [
+      "Tomorrow morning the barista will be holding a tasting of a new coffee variety, come and try it.",
+      "The barista will be running a tasting of a new kind of coffee tomorrow morning, come and try it.",
+      "Tomorrow morning the barista will be hosting a tasting of a new coffee blend, so come and try it."
+    ]
+  },
+  {
+    "tenseId": "future_continuous",
+    "level": "B2",
+    "ru": "Завтра с восьми утра сантехник будет менять трубы в ванной, так что воды не будет до обеда.",
+    "uk": "Завтра з восьмої ранку сантехнік мінятиме труби у ванній, тож води не буде до обіду.",
+    "accepted": [
+      "From eight tomorrow morning the plumber will be replacing the pipes in the bathroom, so there will be no water until lunch.",
+      "Tomorrow from 8 a.m. the plumber will be changing the bathroom pipes, so there won't be any water until lunchtime.",
+      "The plumber will be replacing the pipes in the bathroom from eight tomorrow morning, so there will be no water until lunch."
+    ]
+  },
+  {
+    "ru": "Завтра в десять утра фотограф будет снимать нашу свадьбу в старом парке.",
+    "uk": "Завтра о десятій ранку фотограф зніматиме наше весілля в старому парку.",
+    "accepted": [
+      "Tomorrow at ten a.m. the photographer will be shooting our wedding in the old park.",
+      "At ten tomorrow morning the photographer will be photographing our wedding in the old park.",
+      "The photographer will be taking pictures at our wedding in the old park at 10 a.m. tomorrow."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Весь субботний вечер соседи сверху будут праздновать новоселье, так что выспаться не получится.",
+    "uk": "Увесь суботній вечір сусіди згори святкуватимуть новосілля, тож виспатися не вийде.",
+    "accepted": [
+      "The upstairs neighbours will be celebrating their housewarming all Saturday evening, so we won't get much sleep.",
+      "The neighbours upstairs will be having a housewarming party all Saturday evening, so we won't be able to sleep.",
+      "All Saturday evening the upstairs neighbors will be celebrating their housewarming, so we won't get any sleep."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Завтра в семь утра дедушка будет поливать огурцы на огороде, так что звони ему после обеда.",
+    "uk": "Завтра о сьомій ранку дідусь поливатиме огірки на городі, тож телефонуй йому після обіду.",
+    "accepted": [
+      "At seven tomorrow morning Grandpa will be watering the cucumbers in the vegetable garden, so call him in the afternoon.",
+      "Tomorrow at 7 a.m. Grandad will be watering the cucumbers in the vegetable patch, so phone him after lunch.",
+      "Grandpa will be watering the cucumbers in the garden at seven tomorrow morning, so call him after lunch."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "В воскресенье утром я не буду копать грядки: я буду фотографировать рассвет над рекой.",
+    "uk": "У неділю вранці я не копатиму грядки: я фотографуватиму світанок над річкою.",
+    "accepted": [
+      "On Sunday morning I won't be digging the beds: I'll be photographing the sunrise over the river.",
+      "I will not be digging the garden beds on Sunday morning; I'll be taking photos of the sunrise over the river.",
+      "I won't be digging the vegetable beds on Sunday morning because I'll be photographing the sunrise over the river."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "В восемь вечера все местные каналы будут показывать открытие нового моста в прямом эфире.",
+    "uk": "О восьмій вечора всі місцеві канали показуватимуть відкриття нового мосту в прямому ефірі.",
+    "accepted": [
+      "At eight p.m. all the local channels will be broadcasting the opening of the new bridge live.",
+      "At 8 p.m. all local channels will be showing the opening of the new bridge live.",
+      "All the local channels will be showing the new bridge opening live at eight in the evening."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Что ты будешь рисовать завтра на мастер-классе, пока мы будем гулять по выставке?",
+    "uk": "Що ти малюватимеш завтра на майстер-класі, поки ми гулятимемо виставкою?",
+    "accepted": [
+      "What will you be painting at the workshop tomorrow while we're walking around the exhibition?",
+      "What will you be drawing at the master class tomorrow while we're walking around the exhibition?",
+      "What will you be painting at tomorrow's workshop while we walk around the exhibition?"
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Завтра с девяти до пяти рабочие будут менять окна в нашей квартире, поэтому я останусь дома.",
+    "uk": "Завтра з дев'ятої до п'ятої робітники мінятимуть вікна в нашій квартирі, тому я залишуся вдома.",
+    "accepted": [
+      "Tomorrow from nine to five the workers will be replacing the windows in our flat, so I'll stay at home.",
+      "The workers will be changing the windows in our flat from nine to five tomorrow, so I'll stay home.",
+      "From nine to five tomorrow the workmen will be replacing the windows in our apartment, so I will stay at home."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Сегодня вечером Наталья не будет сидеть дома: она будет выбирать пальто в торговом центре.",
+    "uk": "Сьогодні ввечері Наталя не сидітиме вдома: вона вибиратиме пальто в торговому центрі.",
+    "accepted": [
+      "Natalia won't be staying at home tonight: she'll be choosing a coat at the shopping centre.",
+      "Tonight Natalya won't be sitting at home; she'll be picking out a coat at the mall.",
+      "This evening Natalia will not be staying in because she will be choosing a coat at the shopping centre."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Когда ты придёшь в галерею, художник уже будет рассказывать гостям о своих картинах.",
+    "uk": "Коли ти прийдеш до галереї, художник уже розповідатиме гостям про свої картини.",
+    "accepted": [
+      "When you get to the gallery, the artist will already be telling the guests about his paintings.",
+      "When you arrive at the gallery, the artist will already be talking to the guests about his paintings.",
+      "By the time you come to the gallery, the artist will already be telling the guests about his pictures."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "В пятницу вечером Андрей не будет снимать концерт: он будет монтировать видео для новостей.",
+    "uk": "У п'ятницю ввечері Андрій не зніматиме концерт: він монтуватиме відео для новин.",
+    "accepted": [
+      "On Friday evening Andriy won't be filming the concert: he'll be editing a video for the news.",
+      "Andrei won't be filming the concert on Friday evening; he'll be editing a video for the news.",
+      "On Friday night Andriy will not be shooting the concert because he will be editing a news video."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Через месяц в это время мы будем собирать яблоки в саду у бабушки в деревне.",
+    "uk": "Через місяць у цей час ми збиратимемо яблука в бабусиному саду в селі.",
+    "accepted": [
+      "This time next month we'll be picking apples in Grandma's garden in the village.",
+      "In a month's time we will be picking apples in our grandmother's orchard in the village.",
+      "A month from now we'll be picking apples in Granny's garden in the village."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Кто будет вести репортаж с фестиваля завтра в шесть вечера?",
+    "uk": "Хто вестиме репортаж із фестивалю завтра о шостій вечора?",
+    "accepted": [
+      "Who will be reporting from the festival at six tomorrow evening?",
+      "Who'll be covering the festival at 6 p.m. tomorrow?",
+      "Who will be reporting live from the festival tomorrow at six p.m.?"
+    ],
+    "tenseId": "future_continuous",
+    "level": "B1"
+  },
+  {
+    "ru": "Завтра в семь вечера я буду печь торт ко дню рождения мамы, так что позвони попозже.",
+    "uk": "Завтра о сьомій вечора я пектиму торт до маминого дня народження, тож зателефонуй пізніше.",
+    "accepted": [
+      "At seven tomorrow evening I'll be baking a cake for my mum's birthday, so call later.",
+      "Tomorrow at seven in the evening I will be baking a cake for my mother's birthday, so call me later.",
+      "At 7 p.m. tomorrow I'll be baking a cake for Mum's birthday, so ring me later."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда гости придут, Олег всё ещё будет жарить мясо на гриле.",
+    "uk": "Коли гості прийдуть, Олег усе ще смажитиме м'ясо на грилі.",
+    "accepted": [
+      "When the guests arrive, Oleg will still be grilling the meat.",
+      "When the guests come, Oleg will still be cooking the meat on the grill.",
+      "Oleg will still be grilling the meat when the guests arrive."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "В субботу вечером мы не будем сидеть дома: мы будем танцевать на свадьбе моего двоюродного брата.",
+    "uk": "У суботу ввечері ми не сидітимемо вдома: ми танцюватимемо на весіллі мого двоюрідного брата.",
+    "accepted": [
+      "On Saturday evening we won't be sitting at home: we'll be dancing at my cousin's wedding.",
+      "On Saturday evening we will not be staying at home because we will be dancing at my cousin's wedding.",
+      "We won't be sitting at home on Saturday evening, we'll be dancing at my cousin's wedding."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "В это же время на следующей неделе мои родители будут выбирать щенка в питомнике.",
+    "uk": "Наступного тижня в цей самий час мої батьки обиратимуть цуценя в розпліднику.",
+    "accepted": [
+      "This time next week my parents will be choosing a puppy at the kennel.",
+      "At this time next week my parents will be picking a puppy at the breeder's.",
+      "This time next week my parents will be choosing a puppy from the kennel."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "В пятницу вечером мы с Таней будем искать платье на выпускной, так что ужинай без меня.",
+    "uk": "У п'ятницю ввечері ми з Танею шукатимемо сукню на випускний, тож вечеряй без мене.",
+    "accepted": [
+      "On Friday evening Tanya and I will be looking for a prom dress, so have dinner without me.",
+      "On Friday evening Tanya and I will be shopping for a prom dress, so eat dinner without me.",
+      "Tanya and I will be looking for a graduation dress on Friday evening, so have dinner without me."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Ты будешь готовить свой фирменный плов на дне рождения у Сергея?",
+    "uk": "Ти готуватимеш свій фірмовий плов на дні народження у Сергія?",
+    "accepted": [
+      "Will you be cooking your signature pilaf at Sergey's birthday party?",
+      "Will you be making your famous pilaf at Sergei's birthday?",
+      "Will you be cooking your special pilaf at Sergey's birthday party?"
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "В следующем году мы уже не будем выплачивать ипотеку, потому что последний взнос вносим в декабре.",
+    "uk": "Наступного року ми вже не сплачуватимемо іпотеку, бо останній внесок робимо в грудні.",
+    "accepted": [
+      "Next year we won't be paying off the mortgage any more because we're making the last payment in December.",
+      "Next year we will no longer be paying off the mortgage because we make the final payment in December.",
+      "We won't be paying the mortgage any longer next year, as we're making the last payment in December."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Все выходные бабушка будет варить вишнёвое варенье, поэтому привези ей побольше сахара.",
+    "uk": "Усі вихідні бабуся варитиме вишневе варення, тому привези їй більше цукру.",
+    "accepted": [
+      "Grandma will be making cherry jam all weekend, so bring her some extra sugar.",
+      "My grandmother will be cooking cherry jam all weekend, so take her more sugar.",
+      "Grandma will be making cherry jam the whole weekend, so bring her plenty of sugar."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда ты вернёшься с работы, собака, как всегда, будет ждать тебя у двери.",
+    "uk": "Коли ти повернешся з роботи, собака, як завжди, чекатиме на тебе біля дверей.",
+    "accepted": [
+      "When you come back from work, the dog will be waiting for you at the door as always.",
+      "When you get home from work, the dog will be waiting for you by the door as usual.",
+      "As always, the dog will be waiting for you at the door when you come back from work."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Пока мы будем украшать зал воздушными шариками, Дима будет встречать гостей у входа.",
+    "uk": "Поки ми прикрашатимемо зал повітряними кульками, Діма зустрічатиме гостей біля входу.",
+    "accepted": [
+      "While we're decorating the hall with balloons, Dima will be meeting the guests at the entrance.",
+      "While we are decorating the hall with balloons, Dima will be greeting the guests at the entrance.",
+      "Dima will be welcoming the guests at the entrance while we're decorating the hall with balloons."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Вы будете расплачиваться картой или наличными, когда будете забирать заказ?",
+    "uk": "Ви розраховуватиметеся карткою чи готівкою, коли забиратимете замовлення?",
+    "accepted": [
+      "Will you be paying by card or in cash when you pick up the order?",
+      "Will you be paying by card or cash when you collect your order?",
+      "Will you be paying with a card or in cash when you pick up your order?"
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "В июле соседи не будут присматривать за нашим попугаем, потому что сами будут путешествовать по Грузии.",
+    "uk": "У липні сусіди не доглядатимуть нашого папугу, бо самі подорожуватимуть Грузією.",
+    "accepted": [
+      "In July the neighbours won't be looking after our parrot because they'll be travelling around Georgia themselves.",
+      "In July our neighbors will not be taking care of our parrot because they will be traveling around Georgia themselves.",
+      "The neighbours won't be looking after our parrot in July, as they'll be touring Georgia themselves."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Завтра в это время мой брат будет знакомить свою невесту с родителями.",
+    "uk": "Завтра в цей час мій брат знайомитиме свою наречену з батьками.",
+    "accepted": [
+      "This time tomorrow my brother will be introducing his fiancée to our parents.",
+      "At this time tomorrow my brother will be introducing his fiancée to the parents.",
+      "This time tomorrow my brother will be introducing his bride-to-be to our parents."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "В восемь вечера шеф-повар будет показывать в прямом эфире, как готовить настоящую пасту.",
+    "uk": "О восьмій вечора шеф-кухар у прямому ефірі показуватиме, як готувати справжню пасту.",
+    "accepted": [
+      "At eight in the evening the chef will be showing live on air how to cook real pasta.",
+      "At 8 p.m. the chef will be demonstrating live how to make real pasta.",
+      "At eight o'clock tonight the chef will be showing on a live broadcast how to cook authentic pasta."
+    ],
+    "tenseId": "future_continuous",
+    "level": "B2"
   }
 ]

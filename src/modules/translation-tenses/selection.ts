@@ -64,9 +64,10 @@ async function loadBank(db: Db): Promise<Map<string, BankSentence>> {
 
 async function loadAnswers(db: Db, userId: string): Promise<AnswerEvent[]> {
   const rows = await db.select(eventColumns).from(attempt).where(eq(attempt.userId, userId)).orderBy(desc(attempt.createdAt)).limit(HISTORY_LIMIT);
-  return rows.reverse().map(({ errorTypes, errorWrong, errorRight, hinted, ...row }) => ({
+  return rows.reverse().map(({ errorTypes, errorWrong, errorRight, hinted, gaveUp, ...row }) => ({
     ...row,
     hinted: hinted ?? false,
+    gaveUp: gaveUp ?? false,
     errors: (errorTypes ?? []).map((type, i) => ({ type, wrong: errorWrong?.[i] ?? "", right: errorRight?.[i] ?? "" })),
   }));
 }

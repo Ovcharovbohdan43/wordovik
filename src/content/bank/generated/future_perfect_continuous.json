@@ -36,7 +36,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "C1",
     "ru": "К концу этого месяца я буду учить испанский ровно год, а смотреть фильмы без субтитров всё ещё не могу.",
-    "uk": "До кінця цього місяця я вивчатиму іспанську рівно рік, а дивитися фільми без субтитрів досі не можу.",
+    "uk": "На кінець цього місяця я вивчатиму іспанську рівно рік, а дивитися фільми без субтитрів досі не можу.",
     "accepted": [
       "By the end of this month, I'll have been learning Spanish for exactly a year, and I still can't watch films without subtitles.",
       "By the end of this month, I will have been learning Spanish for exactly a year, but I still can't watch movies without subtitles.",
@@ -146,7 +146,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "C1",
     "ru": "К следующим выборам эта партия будет править страной уже двенадцать лет.",
-    "uk": "До наступних виборів ця партія керуватиме країною вже дванадцять років.",
+    "uk": "На момент наступних виборів ця партія керуватиме країною вже дванадцять років.",
     "accepted": [
       "By the next election, this party will have been ruling the country for twelve years.",
       "By the next election, this party will have been running the country for twelve years.",
@@ -168,7 +168,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "B2",
     "ru": "К следующему июню я буду работать в этой компании уже десять лет.",
-    "uk": "До наступного червня я працюватиму в цій компанії вже десять років.",
+    "uk": "Наступного червня я працюватиму в цій компанії вже десять років.",
     "accepted": [
       "By next June, I will have been working for this company for ten years.",
       "I'll have been working at this company for ten years by next June.",
@@ -190,7 +190,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "B2",
     "ru": "К концу месяца Анна будет учить японский уже полгода.",
-    "uk": "До кінця місяця Анна вивчатиме японську вже пів року.",
+    "uk": "На кінець місяця Анна вивчатиме японську вже пів року.",
     "accepted": [
       "By the end of the month, Anna will have been learning Japanese for six months.",
       "Anna will have been studying Japanese for half a year by the end of the month.",
@@ -201,7 +201,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "B2",
     "ru": "К восьми вечера он будет вести машину без остановки уже двенадцать часов.",
-    "uk": "До восьмої вечора він кермуватиме без зупинки вже дванадцять годин.",
+    "uk": "О восьмій вечора він кермуватиме без зупинки вже дванадцять годин.",
     "accepted": [
       "By eight p.m., he will have been driving non-stop for twelve hours.",
       "He'll have been driving without a break for twelve hours by 8 p.m.",
@@ -234,7 +234,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "B2",
     "ru": "К пятнице рабочие будут ремонтировать дорогу уже целый месяц.",
-    "uk": "До п'ятниці робітники ремонтуватимуть дорогу вже цілий місяць.",
+    "uk": "У п'ятницю робітники ремонтуватимуть дорогу вже цілий місяць.",
     "accepted": [
       "By Friday, the workers will have been repairing the road for a whole month.",
       "The workers will have been fixing the road for a month by Friday.",
@@ -267,7 +267,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "B2",
     "ru": "К полуночи ты будешь сидеть за компьютером уже десять часов подряд.",
-    "uk": "До опівночі ти сидітимеш за комп'ютером уже десять годин поспіль.",
+    "uk": "Опівночі ти сидітимеш за комп'ютером уже десять годин поспіль.",
     "accepted": [
       "By midnight, you will have been sitting at the computer for ten hours straight.",
       "You'll have been sitting at your computer for ten hours in a row by midnight.",
@@ -289,7 +289,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "B2",
     "ru": "К августу они будут путешествовать по Азии уже три месяца.",
-    "uk": "До серпня вони подорожуватимуть Азією вже три місяці.",
+    "uk": "У серпні вони подорожуватимуть Азією вже три місяці.",
     "accepted": [
       "By August, they will have been travelling around Asia for three months.",
       "They'll have been traveling around Asia for three months by August.",
@@ -300,7 +300,7 @@
     "tenseId": "future_perfect_continuous",
     "level": "B2",
     "ru": "К концу смены медсёстры будут работать без перерыва уже четырнадцать часов.",
-    "uk": "До кінця зміни медсестри працюватимуть без перерви вже чотирнадцять годин.",
+    "uk": "На кінець зміни медсестри працюватимуть без перерви вже чотирнадцять годин.",
     "accepted": [
       "By the end of the shift, the nurses will have been working without a break for fourteen hours.",
       "The nurses will have been working non-stop for fourteen hours by the end of their shift.",
@@ -328,5 +328,1134 @@
       "I'll have been saving up for a house for six years by the time you graduate from university.",
       "By the time you finish university, I will have been saving money for a house for six years."
     ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К моменту посадки в Токио мы будем лететь уже почти четырнадцать часов.",
+    "uk": "На момент посадки в Токіо ми летітимемо вже майже чотирнадцять годин.",
+    "accepted": [
+      "By the time we land in Tokyo, we will have been flying for almost fourteen hours.",
+      "By the time we land in Tokyo, we'll have been flying for nearly fourteen hours.",
+      "We will have been flying for almost fourteen hours by the time we land in Tokyo."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Сколько лет ты уже будешь водить машину, когда тебе исполнится тридцать?",
+    "uk": "Скільки років ти вже керуватимеш автомобілем, коли тобі виповниться тридцять?",
+    "accepted": [
+      "How long will you have been driving by the time you turn thirty?",
+      "How many years will you have been driving when you turn thirty?",
+      "How long will you have been driving a car by the time you are thirty?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда автобус наконец приедет, пассажиры будут мёрзнуть на остановке уже сорок минут.",
+    "uk": "Коли автобус нарешті приїде, пасажири мерзнутимуть на зупинці вже сорок хвилин.",
+    "accepted": [
+      "By the time the bus finally arrives, the passengers will have been freezing at the stop for forty minutes.",
+      "When the bus finally arrives, the passengers will have been freezing at the bus stop for forty minutes.",
+      "The passengers will have been freezing at the stop for forty minutes by the time the bus finally comes."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К концу тура группа будет выступать каждый вечер уже три месяца.",
+    "uk": "На кінець туру гурт виступатиме щовечора вже три місяці.",
+    "accepted": [
+      "By the end of the tour, the band will have been performing every night for three months.",
+      "By the end of the tour, the band will have been playing every night for three months.",
+      "The band will have been performing every evening for three months by the end of the tour."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда Николай выйдет на пенсию, он будет водить трамвай по улицам Одессы уже тридцать лет.",
+    "uk": "Коли Микола вийде на пенсію, він водитиме трамвай вулицями Одеси вже тридцять років.",
+    "accepted": [
+      "By the time Mykola retires, he will have been driving a tram through the streets of Odesa for thirty years.",
+      "By the time Nikolai retires, he will have been driving a tram through the streets of Odessa for thirty years.",
+      "When Mykola retires, he'll have been driving a tram around Odesa for thirty years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Сколько дней вы уже будете отдыхать на море, когда мы к вам присоединимся?",
+    "uk": "Скільки днів ви вже відпочиватимете на морі, коли ми до вас приєднаємося?",
+    "accepted": [
+      "How many days will you have been holidaying at the seaside by the time we join you?",
+      "How long will you have been vacationing by the sea when we join you?",
+      "How many days will you have been relaxing at the seaside by the time we join you?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда альбом наконец выйдет, музыканты будут работать над ним почти два года.",
+    "uk": "Коли альбом нарешті вийде, музиканти працюватимуть над ним майже два роки.",
+    "accepted": [
+      "By the time the album finally comes out, the musicians will have been working on it for almost two years.",
+      "When the album is finally released, the musicians will have been working on it for nearly two years.",
+      "The musicians will have been working on the album for almost two years by the time it finally comes out."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К открытию новой линии метро город будет строить её уже восемь лет.",
+    "uk": "На момент відкриття нової лінії метро місто будуватиме її вже вісім років.",
+    "accepted": [
+      "By the time the new metro line opens, the city will have been building it for eight years.",
+      "By the opening of the new metro line, the city will have been building it for eight years.",
+      "By the time the new subway line opens, the city will have been building it for eight years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда Елена выедет из отеля в воскресенье, она будет жить в нём уже целый месяц.",
+    "uk": "Коли Олена виїде з готелю в неділю, вона житиме в ньому вже цілий місяць.",
+    "accepted": [
+      "By the time Olena checks out of the hotel on Sunday, she will have been staying there for a whole month.",
+      "When Elena checks out of the hotel on Sunday, she'll have been staying there for a whole month.",
+      "By the time Olena checks out on Sunday, she will have been living in the hotel for a whole month."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда дирижёр поднимет палочку на премьере, оркестр будет репетировать эту симфонию уже шесть недель.",
+    "uk": "Коли диригент підніме паличку на прем'єрі, оркестр репетируватиме цю симфонію вже шість тижнів.",
+    "accepted": [
+      "By the time the conductor raises his baton at the premiere, the orchestra will have been rehearsing this symphony for six weeks.",
+      "When the conductor raises the baton at the premiere, the orchestra will have been rehearsing this symphony for six weeks.",
+      "The orchestra will have been rehearsing this symphony for six weeks by the time the conductor raises his baton at the premiere."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Сколько часов экипаж уже будет работать без отдыха, когда самолёт наконец сядет в Нью-Йорке?",
+    "uk": "Скільки годин екіпаж уже працюватиме без відпочинку, коли літак нарешті сяде в Нью-Йорку?",
+    "accepted": [
+      "How many hours will the crew have been working without a break when the plane finally lands in New York?",
+      "How long will the crew have been working without rest by the time the plane finally lands in New York?",
+      "How many hours will the crew have been working non-stop by the time the plane finally touches down in New York?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К выходу последнего сезона мы будем смотреть этот сериал уже восемь лет.",
+    "uk": "На момент виходу останнього сезону ми дивитимемося цей серіал уже вісім років.",
+    "accepted": [
+      "By the time the final season comes out, we will have been watching this series for eight years.",
+      "By the time the last season comes out, we'll have been watching this series for eight years.",
+      "By the release of the final season, we will have been watching this show for eight years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К следующей весне Марина будет писать свой роман уже три года.",
+    "uk": "Наступної весни Марина писатиме свій роман уже три роки.",
+    "accepted": [
+      "By next spring, Marina will have been writing her novel for three years.",
+      "Marina will have been writing her novel for three years by next spring."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Как долго ты будешь работать над этой картиной к открытию выставки?",
+    "uk": "Як довго ти працюватимеш над цією картиною на момент відкриття виставки?",
+    "accepted": [
+      "How long will you have been working on this painting by the time the exhibition opens?",
+      "How long will you have been working on this painting by the opening of the exhibition?",
+      "How long will you have been working on this picture by the time the exhibition opens?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда соседи наконец закончат ремонт, они будут сверлить стены уже четыре месяца.",
+    "uk": "Коли сусіди нарешті завершать ремонт, вони свердлитимуть стіни вже чотири місяці.",
+    "accepted": [
+      "By the time the neighbours finally finish the renovation, they will have been drilling the walls for four months.",
+      "By the time the neighbours finally finish the renovations, they'll have been drilling the walls for four months.",
+      "When the neighbors finally finish the renovation, they will have been drilling the walls for four months."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К июлю дедушка будет выращивать помидоры в этой деревне уже сорок лет.",
+    "uk": "У липні дідусь вирощуватиме помідори в цьому селі вже сорок років.",
+    "accepted": [
+      "By July, Grandad will have been growing tomatoes in this village for forty years.",
+      "By July, Grandpa will have been growing tomatoes in this village for forty years.",
+      "By July, my grandfather will have been growing tomatoes in this village for forty years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Как долго вы будете жить в этой квартире, когда закончится срок аренды?",
+    "uk": "Як довго ви житимете в цій квартирі, коли закінчиться строк оренди?",
+    "accepted": [
+      "How long will you have been living in this flat by the time the lease ends?",
+      "How long will you have been living in this apartment by the time the lease runs out?",
+      "How long will you have been living in this flat when the lease expires?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Сколько лет Ирина будет фотографировать птиц к выходу своего альбома?",
+    "uk": "Скільки років Ірина фотографуватиме птахів на момент виходу свого альбому?",
+    "accepted": [
+      "How many years will Irina have been photographing birds by the time her album comes out?",
+      "How long will Irina have been photographing birds by the time her album is released?",
+      "How many years will Irina have been taking photos of birds by the time her album comes out?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда мы доберёмся до деревни, дождь будет идти без остановки уже двое суток.",
+    "uk": "Коли ми доберемося до села, дощ ітиме без упину вже дві доби.",
+    "accepted": [
+      "By the time we get to the village, it will have been raining non-stop for two days.",
+      "By the time we reach the village, it'll have been raining nonstop for two days.",
+      "When we get to the village, it will have been raining without a break for two days."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К концу лета Тимур будет учиться рисовать маслом уже пять лет.",
+    "uk": "Наприкінці літа Тимур навчатиметься малювати олією вже п'ять років.",
+    "accepted": [
+      "By the end of the summer, Timur will have been learning to paint in oils for five years.",
+      "By the end of summer, Timur will have been learning oil painting for five years.",
+      "By the end of the summer, Timur'll have been learning to paint with oils for five years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "В субботу наш книжный клуб будет собираться каждую неделю уже десять лет.",
+    "uk": "У суботу наш книжковий клуб збиратиметься щотижня вже десять років.",
+    "accepted": [
+      "On Saturday, our book club will have been meeting every week for ten years.",
+      "By Saturday, our book club will have been meeting weekly for ten years.",
+      "On Saturday, our book club will have been getting together every week for ten years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда закончится фестиваль, жюри будет смотреть фильмы уже почти две недели.",
+    "uk": "Коли завершиться фестиваль, журі переглядатиме фільми вже майже два тижні.",
+    "accepted": [
+      "By the time the festival ends, the jury will have been watching films for almost two weeks.",
+      "By the time the festival is over, the jury will have been watching movies for nearly two weeks.",
+      "When the festival ends, the jury will have been watching films for almost two weeks."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К следующей осени соседка снизу будет жаловаться на наш шум уже три года.",
+    "uk": "Наступної осені сусідка знизу скаржитиметься на наш шум уже три роки.",
+    "accepted": [
+      "By next autumn, our downstairs neighbour will have been complaining about our noise for three years.",
+      "By next fall, our downstairs neighbor will have been complaining about our noise for three years.",
+      "By next autumn, the woman downstairs will have been complaining about our noise for three years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К следующей весне Ирина будет шить себе одежду сама уже пять лет, так что в магазины одежды она почти не ходит.",
+    "uk": "Наступної весни Ірина шитиме собі одяг сама вже п'ять років, тож до крамниць одягу вона майже не ходить.",
+    "accepted": [
+      "By next spring, Irina will have been sewing her own clothes for five years, so she hardly ever goes to clothes shops.",
+      "By next spring, Irina will have been making her own clothes for five years, so she rarely goes to clothing stores.",
+      "By next spring Irina will have been sewing her own clothes for five years, so she almost never goes to clothes shops."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К моменту прибытия к Юпитеру зонд будет лететь в космосе уже почти шесть лет.",
+    "uk": "На момент прибуття до Юпітера зонд летітиме в космосі вже майже шість років.",
+    "accepted": [
+      "By the time it reaches Jupiter, the probe will have been travelling through space for almost six years.",
+      "By the time it arrives at Jupiter, the probe will have been flying through space for nearly six years.",
+      "By the time the probe reaches Jupiter, it will have been traveling in space for almost six years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда музей откроет новый зал, реставраторы будут восстанавливать эту фреску уже четыре года.",
+    "uk": "Коли музей відкриє нову залу, реставратори відновлюватимуть цю фреску вже чотири роки.",
+    "accepted": [
+      "When the museum opens the new hall, the restorers will have been restoring this fresco for four years.",
+      "By the time the museum opens the new hall, the restorers will have been working on this fresco for four years.",
+      "When the museum opens the new gallery, the restorers will have been restoring this fresco for four years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Сколько часов журналисты будут вести прямой эфир с саммита к моменту объявления итогов?",
+    "uk": "Скільки годин журналісти вестимуть пряму трансляцію із саміту на момент оголошення підсумків?",
+    "accepted": [
+      "How many hours will the journalists have been broadcasting live from the summit by the time the results are announced?",
+      "How many hours will the reporters have been broadcasting live from the summit by the time the results are announced?",
+      "How many hours will the journalists have been reporting live from the summit when the results are announced?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К открытию ярмарки Денис не будет заниматься гончарным делом и года, так что шедевров от него не жди.",
+    "uk": "На момент відкриття ярмарку Денис не займатиметься гончарством і року, тож шедеврів від нього не чекай.",
+    "accepted": [
+      "By the time the fair opens, Denis won't have been doing pottery for even a year, so don't expect masterpieces from him.",
+      "By the time the fair opens, Denis will not have been doing pottery for even a year, so don't expect any masterpieces from him.",
+      "By the opening of the fair, Denis won't have been practising pottery for even a year, so don't expect masterpieces from him."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К следующему лету телескоп будет передавать на Землю снимки далёких галактик уже три года.",
+    "uk": "Наступного літа телескоп передаватиме на Землю знімки далеких галактик уже три роки.",
+    "accepted": [
+      "By next summer, the telescope will have been sending images of distant galaxies to Earth for three years.",
+      "By next summer, the telescope will have been transmitting images of distant galaxies back to Earth for three years.",
+      "By next summer the telescope will have been sending pictures of distant galaxies to Earth for three years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Неужели к концу сезона археологи будут копать на этом холме уже двадцать лет?",
+    "uk": "Невже на кінець сезону археологи копатимуть на цьому пагорбі вже двадцять років?",
+    "accepted": [
+      "Will the archaeologists really have been digging on this hill for twenty years by the end of the season?",
+      "By the end of the season, will the archaeologists really have been digging on this hill for twenty years?",
+      "Will the archaeologists really have been excavating this hill for twenty years by the end of the season?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда коллекция наконец появится в магазинах, дизайнеры будут работать над ней уже почти два года.",
+    "uk": "Коли колекція нарешті з'явиться в крамницях, дизайнери працюватимуть над нею вже майже два роки.",
+    "accepted": [
+      "By the time the collection finally appears in stores, the designers will have been working on it for almost two years.",
+      "When the collection finally hits the shops, the designers will have been working on it for nearly two years.",
+      "By the time the collection finally reaches the shops, the designers will have been working on it for almost two years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К выходным Тарас будет собирать модель парусника уже полгода, хотя рассчитывал управиться за месяц.",
+    "uk": "Коли настануть вихідні, Тарас збиратиме модель вітрильника вже пів року, хоча розраховував упоратися за місяць.",
+    "accepted": [
+      "By the weekend, Taras will have been building the model sailing ship for six months, although he expected to finish it in a month.",
+      "By the weekend, Taras will have been assembling the model sailboat for half a year, though he had planned to finish it in a month.",
+      "By the weekend Taras will have been putting together the model sailing ship for six months, even though he expected to be done in a month."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "В следующем году экскурсовод Ольга будет водить группы по этому замку уже четверть века.",
+    "uk": "Наступного року екскурсовод Ольга водитиме групи цим замком уже чверть століття.",
+    "accepted": [
+      "Next year, the guide Olga will have been taking groups around this castle for a quarter of a century.",
+      "Next year, Olga the tour guide will have been showing groups around this castle for twenty-five years.",
+      "By next year, the guide Olga will have been leading tours of this castle for a quarter of a century."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К открытию выставки художница не будет писать маслом и двух лет, но её работы уже сравнивают с классикой.",
+    "uk": "На момент відкриття виставки художниця не писатиме олією й двох років, але її роботи вже порівнюють із класикою.",
+    "accepted": [
+      "By the time the exhibition opens, the artist won't have been painting in oils for even two years, but her works are already being compared to the classics.",
+      "By the opening of the exhibition, the artist will not have been painting in oils for even two years, yet her work is already being compared to the classics.",
+      "By the time the exhibition opens, the artist won't have been working in oils for even two years, but people are already comparing her paintings to the classics."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда объявят победителя конкурса, жюри будет совещаться уже пять часов.",
+    "uk": "Коли оголосять переможця конкурсу, журі радитиметься вже п'ять годин.",
+    "accepted": [
+      "When the winner of the contest is announced, the jury will have been deliberating for five hours.",
+      "By the time the winner of the competition is announced, the jury will have been deliberating for five hours.",
+      "When they announce the winner of the contest, the judges will have been conferring for five hours."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Как долго Елена будет изучать архивы о той войне к моменту, когда наконец сдаст рукопись в издательство?",
+    "uk": "Як довго Олена вивчатиме архіви про ту війну на момент, коли нарешті здасть рукопис до видавництва?",
+    "accepted": [
+      "How long will Olena have been studying the archives on that war by the time she finally submits the manuscript to the publisher?",
+      "How long will Olena have been researching the archives about that war by the time she finally hands the manuscript to the publisher?",
+      "How long will Elena have been studying the war archives by the time she finally submits her manuscript to the publishers?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К открытию кафе бариста будет тренироваться рисовать латте-арт уже три месяца.",
+    "uk": "На момент відкриття кав'ярні бариста вже три місяці тренуватиметься малювати латте-арт.",
+    "accepted": [
+      "By the time the cafe opens, the barista will have been practising latte art for three months.",
+      "By the cafe's opening, the barista will have been practicing latte art for three months.",
+      "By the time the cafe opens, the barista will have been training to do latte art for three months."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Сколько часов этот суп будет томиться на плите к приходу гостей?",
+    "uk": "Скільки годин цей суп томитиметься на плиті на момент приходу гостей?",
+    "accepted": [
+      "How many hours will this soup have been simmering on the stove by the time the guests arrive?",
+      "How many hours will the soup have been simmering on the stove by the time the guests come?",
+      "How long will this soup have been simmering on the stove by the time the guests arrive?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда мы вернёмся из отпуска, мастера ещё не будут работать над кухней и недели, так что о новой плите пока можно не мечтать.",
+    "uk": "Коли ми повернемося з відпустки, майстри ще не працюватимуть над кухнею й тижня, тож про нову плиту поки можна не мріяти.",
+    "accepted": [
+      "When we get back from holiday, the workers won't have been working on the kitchen for even a week, so we can forget about a new stove for now.",
+      "By the time we return from vacation, the workmen will not have been working on the kitchen for even a week, so there's no point dreaming about a new cooker yet.",
+      "When we come back from our holiday, the builders won't have been working on the kitchen for even a week, so a new stove is out of the question for now."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К пятнице Ирина будет искать подходящий диван уже целый месяц, а её муж уже начинает терять терпение.",
+    "uk": "У п'ятницю Ірина шукатиме відповідний диван уже цілий місяць, а її чоловік уже починає втрачати терпіння.",
+    "accepted": [
+      "By Friday, Irina will have been looking for a suitable sofa for a whole month, and her husband is already starting to lose patience.",
+      "By Friday, Iryna will have been searching for the right sofa for an entire month, and her husband is already beginning to lose his patience.",
+      "By Friday, Irina will have been hunting for a suitable couch for a whole month, and her husband is already losing patience."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Как долго ты будешь выплачивать ипотеку к тому времени, когда дети окончат школу?",
+    "uk": "Як довго ти сплачуватимеш іпотеку на той час, коли діти закінчать школу?",
+    "accepted": [
+      "How long will you have been paying off the mortgage by the time the kids finish school?",
+      "How long will you have been paying off your mortgage by the time the children leave school?",
+      "How many years will you have been paying off the mortgage by the time the kids graduate from school?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда официант наконец принесёт счёт, мы будем сидеть в этом переполненном кафе уже больше двух часов.",
+    "uk": "Коли офіціант нарешті принесе рахунок, ми сидітимемо в цій переповненій кав'ярні вже понад дві години.",
+    "accepted": [
+      "By the time the waiter finally brings the bill, we'll have been sitting in this crowded cafe for over two hours.",
+      "When the waiter finally brings the check, we will have been sitting in this packed cafe for more than two hours.",
+      "By the time the waiter finally brings us the bill, we will have been sitting in this crowded cafe for more than two hours."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К тому времени, как бабушка позовёт всех к столу, она будет лепить вареники с самого утра.",
+    "uk": "Коли бабуся покличе всіх до столу, вона ліпитиме вареники від самого ранку.",
+    "accepted": [
+      "By the time Grandma calls everyone to the table, she will have been making dumplings since early morning.",
+      "By the time Grandma calls everyone to the table, she'll have been making varenyky since first thing in the morning.",
+      "By the time our grandmother calls everyone to the table, she will have been making dumplings since early in the morning."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К Новому году мы будем ремонтировать ванную уже четыре месяца, если плиточник так и не появится.",
+    "uk": "На Новий рік ми ремонтуватимемо ванну кімнату вже чотири місяці, якщо плиточник так і не з'явиться.",
+    "accepted": [
+      "By New Year, we will have been renovating the bathroom for four months if the tiler never shows up.",
+      "By New Year's, we'll have been redoing the bathroom for four months if the tiler doesn't turn up.",
+      "By the New Year, we will have been renovating our bathroom for four months if the tiler never appears."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К концу года Николай будет вести семейный бюджет в таблице уже десять лет, поэтому точно скажет, сколько мы тратим на продукты.",
+    "uk": "На кінець року Микола вестиме сімейний бюджет у таблиці вже десять років, тому точно скаже, скільки ми витрачаємо на продукти.",
+    "accepted": [
+      "By the end of the year, Nikolai will have been keeping the family budget in a spreadsheet for ten years, so he can tell exactly how much we spend on groceries.",
+      "By the end of the year, Mykola will have been keeping the family budget in a spreadsheet for ten years, so he'll know exactly how much we spend on food.",
+      "By the end of this year, Nikolai will have been tracking the family budget in a spreadsheet for ten years, so he can say exactly how much we spend on groceries."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда начнётся распродажа, мы будем откладывать на новый холодильник уже полгода, так что наконец сможем его купить.",
+    "uk": "Коли почнеться розпродаж, ми відкладатимемо на новий холодильник уже пів року, тож нарешті зможемо його купити.",
+    "accepted": [
+      "When the sale starts, we will have been saving for a new fridge for six months, so we'll finally be able to buy it.",
+      "By the time the sale begins, we'll have been putting money aside for a new refrigerator for half a year, so we can finally buy it.",
+      "When the sale starts, we'll have been saving up for a new fridge for six months, so we will finally be able to afford it."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда ты наконец вернёшься с рынка, мясо для шашлыка будет мариноваться уже четыре часа.",
+    "uk": "Коли ти нарешті повернешся з ринку, м'ясо для шашлику маринуватиметься вже чотири години.",
+    "accepted": [
+      "By the time you finally get back from the market, the meat for the kebabs will have been marinating for four hours.",
+      "When you finally return from the market, the shashlik meat will have been marinating for four hours.",
+      "By the time you finally come back from the market, the kebab meat will have been marinating for four hours."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Как долго соседи будут чинить крышу к тому времени, как начнутся дожди?",
+    "uk": "Як довго сусіди лагодитимуть дах на той час, коли почнуться дощі?",
+    "accepted": [
+      "How long will the neighbours have been fixing the roof by the time the rains start?",
+      "How long will the neighbors have been repairing the roof by the time the rainy season begins?",
+      "How long will our neighbours have been fixing their roof by the time the rains begin?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда наступит Новый год, бабушка будет вязать этот свитер для внука уже три месяца.",
+    "uk": "Коли настане Новий рік, бабуся в'язатиме цей светр для онука вже три місяці.",
+    "accepted": [
+      "By New Year, Grandma will have been knitting this sweater for her grandson for three months.",
+      "When the New Year comes, Grandma will have been knitting this sweater for her grandson for three months.",
+      "By the New Year, my grandmother will have been knitting this jumper for her grandson for three months."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "В октябре этот телескоп будет передавать снимки далёких галактик уже пять лет.",
+    "uk": "У жовтні цей телескоп передаватиме знімки далеких галактик уже п'ять років.",
+    "accepted": [
+      "By October, this telescope will have been sending images of distant galaxies for five years.",
+      "In October, this telescope will have been transmitting images of distant galaxies for five years.",
+      "By October, this telescope will have been sending back pictures of distant galaxies for five years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К шести вечера журналисты будут вести прямой репортаж с места наводнения уже десять часов.",
+    "uk": "О шостій вечора журналісти вестимуть прямий репортаж з місця повені вже десять годин.",
+    "accepted": [
+      "By six in the evening, the journalists will have been reporting live from the flood zone for ten hours.",
+      "By 6 p.m., the reporters will have been broadcasting live from the scene of the flood for ten hours.",
+      "By six o'clock in the evening, the journalists will have been reporting live from the flooded area for ten hours."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К началу показа молодой дизайнер будет работать над коллекцией не так уж долго, всего месяц.",
+    "uk": "На момент початку показу молодий дизайнер працюватиме над колекцією не так уже й довго, лише місяць.",
+    "accepted": [
+      "By the start of the show, the young designer won't have been working on the collection for very long, only a month.",
+      "By the time the show starts, the young designer will not have been working on the collection for very long, just a month.",
+      "By the start of the fashion show, the young designer won't have been working on the collection for long, only a month."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "В мае Дмитрий будет собирать модели кораблей уже двадцать лет.",
+    "uk": "У травні Дмитро збиратиме моделі кораблів уже двадцять років.",
+    "accepted": [
+      "By May, Dmytro will have been building model ships for twenty years.",
+      "In May, Dmytro will have been making model ships for twenty years.",
+      "By May, Dmitry will have been building model ships for twenty years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Как долго археологи будут вести раскопки на этом холме к моменту выхода их книги?",
+    "uk": "Як довго археологи вестимуть розкопки на цьому пагорбі на момент виходу їхньої книжки?",
+    "accepted": [
+      "How long will the archaeologists have been excavating on this hill by the time their book comes out?",
+      "How long will the archaeologists have been digging on this hill by the time their book is published?",
+      "How long will the archaeologists have been excavating this hill when their book comes out?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда ты включишь трансляцию, пресс-конференция будет идти ещё не так долго, так что ты почти ничего не пропустишь.",
+    "uk": "Коли ти ввімкнеш трансляцію, пресконференція йтиме ще не так довго, тож ти майже нічого не пропустиш.",
+    "accepted": [
+      "When you turn on the stream, the press conference won't have been going on for long, so you'll hardly miss anything.",
+      "By the time you turn on the broadcast, the press conference will not have been going on for very long, so you'll miss almost nothing.",
+      "When you switch on the stream, the press conference won't have been running for long, so you'll hardly miss anything."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "К концу года учёные будут наблюдать за таянием этого ледника уже четверть века.",
+    "uk": "На кінець року науковці спостерігатимуть за таненням цього льодовика вже чверть століття.",
+    "accepted": [
+      "By the end of the year, scientists will have been monitoring the melting of this glacier for a quarter of a century.",
+      "By the end of the year, scientists will have been observing this glacier melt for twenty-five years.",
+      "By the end of the year, the scientists will have been watching the melting of this glacier for a quarter of a century."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Когда откроется ярмарка, Оксана будет расписывать пасхальные яйца уже пятнадцать лет.",
+    "uk": "Коли відкриється ярмарок, Оксана розписуватиме писанки вже п'ятнадцять років.",
+    "accepted": [
+      "By the time the fair opens, Oksana will have been painting Easter eggs for fifteen years.",
+      "When the fair opens, Oksana will have been decorating Easter eggs for fifteen years.",
+      "By the time the fair opens, Oksana will have been painting Easter eggs for 15 years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "Сколько времени вы уже будете заниматься гончарным делом, когда откроете собственную мастерскую?",
+    "uk": "Скільки часу ви вже займатиметеся гончарством, коли відкриєте власну майстерню?",
+    "accepted": [
+      "How long will you have been doing pottery by the time you open your own workshop?",
+      "How long will you have been doing pottery when you open your own studio?",
+      "How long will you have been practising pottery by the time you open your own workshop?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "В сентябре этот экскурсовод будет водить группы по Эрмитажу уже тридцать лет.",
+    "uk": "У вересні цей екскурсовод водитиме групи Ермітажем уже тридцять років.",
+    "accepted": [
+      "By September, this guide will have been taking groups around the Hermitage for thirty years.",
+      "In September, this tour guide will have been showing groups around the Hermitage for thirty years.",
+      "By September, this guide will have been leading tours of the Hermitage for thirty years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "B2",
+    "ru": "В следующем году семья Коваленко будет шить пальто вручную уже сто лет.",
+    "uk": "Наступного року родина Коваленків шитиме пальта вручну вже сто років.",
+    "accepted": [
+      "Next year, the Kovalenko family will have been making coats by hand for a hundred years.",
+      "By next year, the Kovalenko family will have been sewing coats by hand for a century.",
+      "Next year, the Kovalenkos will have been making coats by hand for one hundred years."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда Саша наконец придёт на вечеринку, мы будем ждать его уже больше часа, так что торт начнём резать без него.",
+    "uk": "Коли Саша нарешті прийде на вечірку, ми чекатимемо на нього вже понад годину, тож торт почнемо різати без нього.",
+    "accepted": [
+      "By the time Sasha finally arrives at the party, we'll have been waiting for him for over an hour, so we'll cut the cake without him.",
+      "By the time Sasha finally gets to the party, we will have been waiting for him for more than an hour, so we'll start cutting the cake without him.",
+      "When Sasha finally comes to the party, we'll have been waiting for him for over an hour, so we'll cut the cake without him."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "В августе наш пёс будет жить с нами уже двенадцать лет, и ветеринар советует беречь его суставы.",
+    "uk": "У серпні наш пес житиме з нами вже дванадцять років, і ветеринар радить берегти його суглоби.",
+    "accepted": [
+      "In August our dog will have been living with us for twelve years, and the vet advises us to take care of his joints.",
+      "By August our dog will have been living with us for twelve years, and the vet recommends protecting his joints.",
+      "In August, our dog will have been living with us for twelve years, and the vet says we should look after his joints."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Сколько месяцев ты будешь принимать эти таблетки к тому моменту, когда врач наконец назначит повторное обследование?",
+    "uk": "Скільки місяців ти прийматимеш ці пігулки на той момент, коли лікар нарешті призначить повторне обстеження?",
+    "accepted": [
+      "How many months will you have been taking these pills by the time the doctor finally schedules a follow-up examination?",
+      "How many months will you have been taking these tablets by the time the doctor finally orders a follow-up check-up?",
+      "How many months will you have been taking these pills when the doctor finally schedules a follow-up exam?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К финишу марафона Катя будет бежать уже почти пять часов, так что встречайте её с водой и пледом.",
+    "uk": "На момент фінішу марафону Катя бігтиме вже майже п'ять годин, тож зустрічайте її з водою та пледом.",
+    "accepted": [
+      "By the time she finishes the marathon, Katya will have been running for almost five hours, so meet her with water and a blanket.",
+      "By the marathon finish, Katya will have been running for nearly five hours, so meet her with some water and a blanket.",
+      "When Katya reaches the finish line of the marathon, she'll have been running for almost five hours, so meet her with water and a blanket."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Разве к лету ты не будешь ходить в спортзал уже целый год?",
+    "uk": "Хіба влітку ти не ходитимеш до спортзалу вже цілий рік?",
+    "accepted": [
+      "Won't you have been going to the gym for a whole year by the summer?",
+      "By summer, won't you have been going to the gym for a whole year?",
+      "Won't you have been working out at the gym for a full year by summer?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда мы доберёмся до вершины, мы будем подниматься по этой тропе уже восемь часов, так что палатку поставим сразу.",
+    "uk": "Коли ми дістанемося вершини, ми підійматимемося цією стежкою вже вісім годин, тож намет поставимо одразу.",
+    "accepted": [
+      "By the time we reach the summit, we'll have been climbing this trail for eight hours, so we'll pitch the tent right away.",
+      "When we get to the top, we will have been climbing this path for eight hours, so we'll put up the tent straight away.",
+      "By the time we reach the peak, we'll have been hiking up this trail for eight hours, so we'll set up the tent right away."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда хирург выйдет из операционной, он будет оперировать уже девять часов подряд.",
+    "uk": "Коли хірург вийде з операційної, він оперуватиме вже дев'ять годин поспіль.",
+    "accepted": [
+      "When the surgeon comes out of the operating room, he will have been operating for nine hours straight.",
+      "By the time the surgeon leaves the operating theatre, he'll have been operating for nine hours in a row.",
+      "When the surgeon walks out of the operating room, he'll have been operating for nine straight hours."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К началу сезона Денис будет тренироваться с новым тренером не так уж долго, так что медалей от него пока не ждите.",
+    "uk": "На початок сезону Денис тренуватиметься з новим тренером не так уже й довго, тож медалей від нього поки не чекайте.",
+    "accepted": [
+      "By the start of the season, Denis won't have been training with his new coach for very long, so don't expect any medals from him yet.",
+      "By the beginning of the season, Denis will not have been training with his new coach for long, so don't expect medals from him yet.",
+      "When the season starts, Denis won't have been training with his new coach for very long, so don't expect him to win any medals yet."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К полуночи диджей будет играть без перерыва уже шесть часов, а гости всё ещё не захотят расходиться.",
+    "uk": "Опівночі діджей гратиме без перерви вже шість годин, а гості все ще не захочуть розходитися.",
+    "accepted": [
+      "By midnight the DJ will have been playing nonstop for six hours, and the guests still won't want to leave.",
+      "By midnight, the DJ will have been playing without a break for six hours, and the guests still won't want to go home.",
+      "At midnight the DJ will have been playing nonstop for six hours, but the guests still won't want to leave."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Как долго кот будет есть лечебный корм к следующему визиту к ветеринару?",
+    "uk": "Як довго кіт їстиме лікувальний корм на момент наступного візиту до ветеринара?",
+    "accepted": [
+      "How long will the cat have been eating medicated food by the next visit to the vet?",
+      "How long will the cat have been eating the prescription food by its next vet visit?",
+      "How long will the cat have been eating special medical food by the time of the next vet appointment?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "К утру снег будет идти без перерыва уже двое суток, так что дороги наверняка закроют.",
+    "uk": "Уранці сніг падатиме без перерви вже дві доби, тож дороги напевно закриють.",
+    "accepted": [
+      "By morning it will have been snowing nonstop for two days, so they'll probably close the roads.",
+      "By the morning, it'll have been snowing without a break for two days, so the roads will almost certainly be closed.",
+      "By morning it will have been snowing continuously for forty-eight hours, so they'll surely close the roads."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "В следующем сезоне Марк будет играть за этот клуб уже десять лет, и болельщики хотят, чтобы он стал капитаном.",
+    "uk": "Наступного сезону Марк гратиме за цей клуб уже десять років, і вболівальники хочуть, щоб він став капітаном.",
+    "accepted": [
+      "Next season Mark will have been playing for this club for ten years, and the fans want him to become captain.",
+      "By next season, Mark will have been playing for this club for ten years, and the fans want him to be made captain.",
+      "Next season, Mark will have been playing for this club for a decade, and the supporters want him to be captain."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда меня наконец вызовут в кабинет, я буду сидеть в очереди к терапевту уже три часа.",
+    "uk": "Коли мене нарешті викличуть до кабінету, я сидітиму в черзі до терапевта вже три години.",
+    "accepted": [
+      "By the time they finally call me in, I'll have been waiting in line to see the GP for three hours.",
+      "When I'm finally called into the office, I will have been sitting in the queue for the doctor for three hours.",
+      "By the time I'm finally called in, I'll have been waiting to see the GP for three hours."
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Сколько часов вы будете украшать зал к началу праздника, если начнёте прямо сейчас?",
+    "uk": "Скільки годин ви прикрашатимете зал на момент початку свята, якщо почнете просто зараз?",
+    "accepted": [
+      "How many hours will you have been decorating the hall by the time the party starts if you begin right now?",
+      "If you start right now, how many hours will you have been decorating the hall by the start of the party?",
+      "How many hours will you have been decorating the hall when the celebration begins if you start right now?"
+    ]
+  },
+  {
+    "tenseId": "future_perfect_continuous",
+    "level": "C1",
+    "ru": "Когда птенцы встанут на крыло, орлица будет кормить их уже почти три месяца.",
+    "uk": "Коли пташенята стануть на крило, орлиця годуватиме їх уже майже три місяці.",
+    "accepted": [
+      "By the time the chicks fledge, the eagle will have been feeding them for almost three months.",
+      "When the chicks are ready to fly, the mother eagle will have been feeding them for nearly three months.",
+      "By the time the chicks learn to fly, the eagle will have been feeding them for almost three months."
+    ]
+  },
+  {
+    "ru": "Когда официант наконец принесёт счёт, мы будем сидеть в этом кафе уже три часа.",
+    "uk": "Коли офіціант нарешті принесе рахунок, ми сидітимемо в цій кав'ярні вже три години.",
+    "accepted": [
+      "By the time the waiter finally brings the bill, we will have been sitting in this cafe for three hours.",
+      "When the waiter finally brings the check, we will have been sitting in this café for three hours."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "В ноябре мой отец будет ремонтировать нашу дачу уже два года.",
+    "uk": "У листопаді мій батько ремонтуватиме нашу дачу вже два роки.",
+    "accepted": [
+      "By November my father will have been renovating our country house for two years.",
+      "By November, my dad will have been repairing our summer house for two years.",
+      "In November my father will have been renovating our dacha for two years."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "К концу смены повар будет жарить блины без перерыва уже шесть часов.",
+    "uk": "На кінець зміни кухар смажитиме млинці без перерви вже шість годин.",
+    "accepted": [
+      "By the end of the shift, the cook will have been frying pancakes nonstop for six hours.",
+      "By the end of the shift, the chef will have been making pancakes without a break for six hours.",
+      "By the end of his shift, the cook will have been frying pancakes for six hours without a break."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда начнётся распродажа, я буду откладывать деньги совсем недолго, так что куплю только одну вещь.",
+    "uk": "Коли почнеться розпродаж, я відкладатиму гроші зовсім недовго, тож куплю лише одну річ.",
+    "accepted": [
+      "When the sale starts, I won't have been saving money for long, so I'll only buy one thing.",
+      "By the time the sale begins, I will not have been saving for very long, so I'll buy just one thing.",
+      "When the sale starts, I won't have been putting money aside for long, so I'll only buy one item."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда гости сядут за стол, мясо будет тушиться ещё недостаточно долго, так что давай начнём с салатов.",
+    "uk": "Коли гості сядуть за стіл, м'ясо тушкуватиметься ще недостатньо довго, тож почнімо з салатів.",
+    "accepted": [
+      "When the guests sit down at the table, the meat won't have been stewing long enough, so let's start with the salads.",
+      "By the time the guests sit down, the meat will not have been stewing long enough, so let's begin with the salads.",
+      "When the guests sit down to eat, the meat won't have been braising long enough, so let's start with salads."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда ты придёшь, мы будем ужинать ещё совсем недолго, так что успеешь к горячему.",
+    "uk": "Коли ти прийдеш, ми вечерятимемо ще зовсім недовго, тож устигнеш до гарячого.",
+    "accepted": [
+      "When you arrive, we won't have been having dinner for long, so you'll make it in time for the main course.",
+      "When you come, we will not have been eating dinner for long, so you'll be in time for the main course.",
+      "By the time you get here, we won't have been having dinner for very long, so you'll make it for the main course."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда сестра наконец выберет платье, мы будем ходить по торговому центру уже пять часов.",
+    "uk": "Коли сестра нарешті вибере сукню, ми ходитимемо торговельним центром уже п'ять годин.",
+    "accepted": [
+      "By the time my sister finally chooses a dress, we will have been walking around the mall for five hours.",
+      "By the time my sister finally picks a dress, we'll have been walking around the shopping centre for five hours.",
+      "When my sister finally chooses a dress, we will have been wandering around the mall for five hours."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "В следующем месяце мои бабушка и дедушка будут держать своё кафе уже тридцать лет.",
+    "uk": "Наступного місяця мої бабуся й дідусь триматимуть свою кав'ярню вже тридцять років.",
+    "accepted": [
+      "Next month my grandparents will have been running their cafe for thirty years.",
+      "By next month, my grandparents will have been running their café for thirty years."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Сколько часов сантехник уже будет возиться с трубами, когда мы вернёмся с работы?",
+    "uk": "Скільки годин сантехнік уже вовтузитиметься з трубами, коли ми повернемося з роботи?",
+    "accepted": [
+      "How many hours will the plumber have been working on the pipes by the time we get back from work?",
+      "How long will the plumber have been fixing the pipes when we come back from work?",
+      "How many hours will the plumber have been messing with the pipes by the time we get home from work?"
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "К Рождеству Максим будет выплачивать кредит за машину уже четыре года.",
+    "uk": "На Різдво Максим виплачуватиме кредит за машину вже чотири роки.",
+    "accepted": [
+      "By Christmas Maxim will have been paying off his car loan for four years.",
+      "By Christmas, Maxim will have been paying off the car loan for four years.",
+      "By Christmas Maksym will have been paying off his car loan for four years."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Сколько лет вы уже будете печь по бабушкиным рецептам, когда откроете свою пекарню?",
+    "uk": "Скільки років ви вже пектимете за бабусиними рецептами, коли відкриєте власну пекарню?",
+    "accepted": [
+      "How many years will you have been baking from your grandmother's recipes by the time you open your own bakery?",
+      "How long will you have been baking with your grandma's recipes when you open your own bakery?",
+      "How many years will you have been baking using your grandmother's recipes when you open your bakery?"
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда откроется новый супермаркет, мы будем ездить за продуктами в соседний город уже полгода.",
+    "uk": "Коли відкриється новий супермаркет, ми їздитимемо по продукти в сусіднє місто вже пів року.",
+    "accepted": [
+      "By the time the new supermarket opens, we will have been driving to the next town for groceries for six months.",
+      "When the new supermarket opens, we'll have been going to the neighbouring town for groceries for half a year.",
+      "By the time the new supermarket opens, we'll have been travelling to the next town to buy food for six months."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "Когда кафе закроется, Андрей будет стоять за барной стойкой уже с семи утра.",
+    "uk": "Коли кав'ярня зачиниться, Андрій стоятиме за барною стійкою вже з сьомої ранку.",
+    "accepted": [
+      "When the cafe closes, Andrei will have been standing behind the counter since seven in the morning.",
+      "By the time the café closes, Andriy will have been standing behind the bar since seven in the morning.",
+      "When the cafe closes, Andrei will have been standing behind the bar since 7 a.m."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "К началу сентября Наталья будет искать няню для сына уже два месяца.",
+    "uk": "На початок вересня Наталя шукатиме няню для сина вже два місяці.",
+    "accepted": [
+      "By the beginning of September, Natalia will have been looking for a nanny for her son for two months.",
+      "By early September, Natalia will have been searching for a nanny for her son for two months.",
+      "By the start of September, Natalya will have been looking for a babysitter for her son for two months."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "B2"
+  },
+  {
+    "ru": "К моменту экзамена по праву Аня будет готовиться к нему уже полгода, так что провалить его она просто не может себе позволить.",
+    "uk": "На момент іспиту з права Аня готуватиметься до нього вже пів року, тож провалити його вона просто не може собі дозволити.",
+    "accepted": [
+      "By the time of the law exam, Anya will have been preparing for it for six months, so she simply can't afford to fail it.",
+      "By the law exam, Anya will have been preparing for it for half a year, so she simply cannot afford to fail it.",
+      "By the time she takes the law exam, Anya will have been preparing for it for six months, so she just can't afford to fail it."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Когда начальник наконец утвердит отчёт, я буду переписывать его уже три недели.",
+    "uk": "Коли начальник нарешті затвердить звіт, я переписуватиму його вже три тижні.",
+    "accepted": [
+      "By the time my boss finally approves the report, I will have been rewriting it for three weeks.",
+      "When the boss finally approves the report, I will have been rewriting it for three weeks."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "В октябре наша компания будет обслуживать этого клиента уже пятнадцать лет, и мы хотим устроить для него особый приём.",
+    "uk": "У жовтні наша компанія обслуговуватиме цього клієнта вже п'ятнадцять років, і ми хочемо влаштувати для нього особливий прийом.",
+    "accepted": [
+      "In October our company will have been serving this client for fifteen years, and we want to throw a special reception for him.",
+      "By October our company will have been serving this client for fifteen years, and we want to organize a special reception for him.",
+      "In October, our company will have been working with this client for fifteen years, and we'd like to hold a special reception for him."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Когда Максим защитит диплом, он не будет учиться в этом университете и трёх лет, ведь перевёлся сюда только на старших курсах.",
+    "uk": "Коли Максим захистить диплом, він не навчатиметься в цьому університеті й трьох років, адже перевівся сюди лише на старших курсах.",
+    "accepted": [
+      "By the time Maxim defends his thesis, he won't have been studying at this university for even three years, since he only transferred here in his senior years.",
+      "By the time Maxim defends his thesis, he will not have been studying at this university for even three years, because he only transferred here in his final years.",
+      "When Maxim defends his thesis, he won't have been studying at this university for three years yet, as he transferred here only in his last years."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "К концу квартала отдел продаж будет работать без выходных уже два месяца, и люди начнут увольняться.",
+    "uk": "На кінець кварталу відділ продажів працюватиме без вихідних уже два місяці, і люди почнуть звільнятися.",
+    "accepted": [
+      "By the end of the quarter, the sales department will have been working without days off for two months, and people will start quitting.",
+      "By the end of the quarter, the sales team will have been working without a day off for two months, and people will start to quit.",
+      "By the end of the quarter the sales department will have been working with no days off for two months, and people will begin resigning."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Сколько часов абитуриенты будут писать тест к тому моменту, когда объявят перерыв?",
+    "uk": "Скільки годин абітурієнти писатимуть тест на той момент, коли оголосять перерву?",
+    "accepted": [
+      "How many hours will the applicants have been taking the test by the time the break is announced?",
+      "How many hours will the applicants have been writing the test by the time a break is announced?",
+      "How many hours will the candidates have been sitting the test by the time they announce a break?"
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Когда кадровик наконец перезвонит, Игорь будет ждать ответа после собеседования уже три недели.",
+    "uk": "Коли кадровик нарешті передзвонить, Ігор чекатиме відповіді після співбесіди вже три тижні.",
+    "accepted": [
+      "By the time the HR manager finally calls back, Igor will have been waiting for an answer after the interview for three weeks.",
+      "By the time HR finally calls back, Igor will have been waiting for a response after his interview for three weeks.",
+      "When the recruiter finally calls back, Igor will have been waiting to hear back after the interview for three weeks."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "В следующем сентябре Тамара Ивановна будет преподавать химию в нашей школе уже тридцать лет, и выпускники готовят ей сюрприз.",
+    "uk": "Наступного вересня Тамара Іванівна викладатиме хімію в нашій школі вже тридцять років, і випускники готують їй сюрприз.",
+    "accepted": [
+      "Next September Tamara Ivanovna will have been teaching chemistry at our school for thirty years, and former students are preparing a surprise for her.",
+      "By next September, Tamara Ivanovna will have been teaching chemistry at our school for thirty years, and the graduates are preparing a surprise for her.",
+      "Next September, Tamara Ivanovna will have been teaching chemistry at our school for thirty years, and her former students are planning a surprise for her."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Когда магазин откроет второй филиал, он не будет работать и года, поэтому инвесторы считают эту затею рискованной.",
+    "uk": "Коли магазин відкриє другу філію, він не працюватиме й року, тому інвестори вважають цю ідею ризикованою.",
+    "accepted": [
+      "By the time the shop opens a second branch, it won't have been operating for even a year, so investors consider the idea risky.",
+      "When the store opens its second branch, it will not have been operating for even a year, so the investors think the idea is risky.",
+      "By the time the shop opens a second location, it won't have been running for a full year, so investors see the plan as risky."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Когда начнётся совещание с заказчиком, программисты будут исправлять эту ошибку уже двое суток без сна.",
+    "uk": "Коли почнеться нарада із замовником, програмісти виправлятимуть цю помилку вже дві доби без сну.",
+    "accepted": [
+      "By the time the meeting with the client starts, the programmers will have been fixing this bug for two days without sleep.",
+      "By the time the client meeting begins, the developers will have been fixing this bug for two days without any sleep.",
+      "When the meeting with the customer starts, the programmers will have been fixing this error for forty-eight hours without sleep."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Разве к защите диссертации ты не будешь работать над ней уже пять лет?",
+    "uk": "Хіба на момент захисту дисертації ти не працюватимеш над нею вже п'ять років?",
+    "accepted": [
+      "Won't you have been working on your dissertation for five years by the time you defend it?",
+      "By the time you defend your dissertation, won't you have been working on it for five years?",
+      "Will you not have been working on your dissertation for five years by the time of the defense?"
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "К концу смены операторы колл-центра будут отвечать на жалобы клиентов уже двенадцать часов подряд.",
+    "uk": "На кінець зміни оператори кол-центру відповідатимуть на скарги клієнтів уже дванадцять годин поспіль.",
+    "accepted": [
+      "By the end of the shift, the call center operators will have been answering customer complaints for twelve hours straight.",
+      "By the end of their shift, the call center agents will have been handling customer complaints for twelve hours in a row.",
+      "By the end of the shift the call center operators will have been responding to customer complaints for twelve straight hours."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Когда Вика начнёт стажировку, она ещё не будет изучать бухгалтерию и полугода, поэтому ей назначат наставника.",
+    "uk": "Коли Віка почне стажування, вона ще не вивчатиме бухгалтерію й пів року, тому їй призначать наставника.",
+    "accepted": [
+      "When Vika starts her internship, she won't have been studying accounting for even six months, so she'll be assigned a mentor.",
+      "By the time Vika starts her internship, she will not have been studying accounting for even half a year, so they will assign her a mentor.",
+      "When Vika begins her internship, she won't have been learning accounting for six months yet, so she'll get a mentor."
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
+  },
+  {
+    "ru": "Сколько лет профессор Коваленко будет руководить кафедрой к юбилею университета?",
+    "uk": "Скільки років професор Коваленко керуватиме кафедрою на момент ювілею університету?",
+    "accepted": [
+      "How many years will Professor Kovalenko have been heading the department by the university's anniversary?",
+      "How many years will Professor Kovalenko have been running the department by the time of the university's anniversary?",
+      "How long will Professor Kovalenko have been chairing the department by the university's anniversary?"
+    ],
+    "tenseId": "future_perfect_continuous",
+    "level": "C1"
   }
 ]

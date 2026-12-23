@@ -55,10 +55,10 @@ export function SetSummaryCard({ answers, busy, onMore }: { answers: readonly Se
           </p>
         )}
         <div className="mt-5 flex flex-wrap gap-3">
-          <Button size="lg" className="rounded-full px-6" disabled={busy} onClick={onMore}>
+          <Button size="lg" className="h-11 rounded-full px-6 font-bold" disabled={busy} onClick={onMore}>
             {t("more")}
           </Button>
-          <Button asChild size="lg" variant="outline" className="rounded-full px-6">
+          <Button asChild size="lg" variant="outline" className="h-11 rounded-full px-6">
             <Link href="/dashboard">{t("finish")}</Link>
           </Button>
         </div>
