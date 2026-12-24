@@ -18,7 +18,7 @@ export function MobileNav({ items }: { items: NavItem[] }) {
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger asChild>
-        <Button variant="ghost" size="icon" className="rounded-full md:hidden" aria-label={t("menu")}>
+        <Button variant="ghost" size="icon" className="rounded-full lg:hidden" aria-label={t("menu")}>
           <Menu />
         </Button>
       </SheetTrigger>

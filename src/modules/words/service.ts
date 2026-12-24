@@ -31,6 +31,8 @@ export interface WordsDeps {
   limits: { dailyBudgetUsd: number; dailyWordAddsPerUser?: number };
   /** Only needed to add a learner's own words. */
   describer?: WordDescriber;
+  /** Transcription for words the dictionary has none for. */
+  phoneticFallback?: (lemma: string) => string | null;
   now?: () => Date;
 }
 
@@ -469,20 +471,22 @@ export const normalizeTypedWord = (text: string) => text.trim().replace(/\s+/g, 
  * Adds a word the learner typed. A word from the lists is reused as is; anything else is checked and
  * described by the AI (base form, part of speech, level, example), enriched like list words and kept
  * private to learners who add it. The word is due at once and is taught like a new word.
+ * `wordId` adds exactly that word, without guessing by its spelling.
  */
-export async function addMyWord(deps: WordsDeps, input: { userId: string; text: string; locale: Locale }): Promise<MyWord> {
+export async function addMyWord(deps: WordsDeps, input: { userId: string; locale: Locale } & ({ text: string } | { wordId: string })): Promise<MyWord> {
   const { db } = deps;
   const now = deps.now?.() ?? new Date();
-  const text = normalizeTypedWord(input.text);
-  if (!/^[A-Za-z][A-Za-z' -]{0,58}$/.test(text)) throw new AppError("invalid_input", "Type an English word");
+  const text = "text" in input ? normalizeTypedWord(input.text) : null;
+  if (text !== null && !/^[A-Za-z][A-Za-z' -]{0,58}$/.test(text)) throw new AppError("invalid_input", "Type an English word");
 
   const used = await deps.store.incrBy(`quota:words:add:${input.userId}:${utcDay(now)}`, 1, DAY_TTL_SECONDS);
   if (used > (deps.limits.dailyWordAddsPerUser ?? DEFAULT_DAILY_WORD_ADDS)) {
     throw new AppError("quota_exceeded", "Daily word limit reached");
   }
 
-  let target = await findWordByLemma(db, text);
-  if (!target) {
+  let target = "wordId" in input ? await findWordById(db, input.wordId) : await findWordByLemma(db, normalizeTypedWord(input.text));
+  if (!target && text === null) throw new AppError("not_found", "Word not found");
+  if (!target && text !== null) {
     if (!deps.describer) throw new AppError("ai_unavailable", "No describer configured");
     await assertWithinBudget(deps.store, deps.limits.dailyBudgetUsd, now);
     const dict = await deps.dictionary.lookup(text, "").catch(() => null);
@@ -503,6 +507,8 @@ export async function addMyWord(deps: WordsDeps, input: { userId: string; text: 
   if (!target) throw new AppError("unknown_word", "Not an English word");
 
   await ensureDictionary(deps, [target]);
+  const phonetic = target.phonetic ? null : deps.phoneticFallback?.(target.lemma);
+  if (phonetic) await db.update(word).set({ phonetic }).where(eq(word.id, target.id));
   await ensureTranslations(deps, [target], input.locale);
   await db
     .insert(userWord)
@@ -511,6 +517,11 @@ export async function addMyWord(deps: WordsDeps, input: { userId: string; text: 
 
   const mine = await listMyWords(db, input.userId, input.locale);
   return mine.find((w) => w.id === target.id)!;
+}
+
+async function findWordById(db: Db, id: string): Promise<WordRow | undefined> {
+  const [row] = await db.select().from(word).where(eq(word.id, id)).limit(1);
+  return row;
 }
 
 /** Case-insensitive lemma match; with several parts of speech the most basic (lowest level, list first) wins. */

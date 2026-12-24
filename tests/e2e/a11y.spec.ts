@@ -7,6 +7,7 @@ test.describe.configure({ mode: "parallel" });
 const GROUPS = [
   { name: "public pages", signedIn: false, paths: ["", "/level", "/sign-in", "/forgot-password", "/privacy", "/offline", "/nope"] },
   { name: "reference", signedIn: false, paths: ["/reference", "/reference/present_perfect", "/reference/to_be"] },
+  { name: "library", signedIn: false, paths: ["/library", "/library/texts/my-small-kitchen", "/library/videos/how-big-is-space"] },
   { name: "learner's pages", signedIn: true, paths: ["/dashboard", "/level", "/train", "/reference/to_be/test", "/words", "/words/my", "/progress"] },
 ];
 

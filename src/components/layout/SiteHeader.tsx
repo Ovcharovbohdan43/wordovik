@@ -26,11 +26,11 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/75 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center gap-2 px-4 max-[359px]:gap-1 sm:px-6">
         <MobileNav items={items} />
-        <Link href={session ? "/dashboard" : "/"} className="flex items-center rounded-full md:mr-4">
+        <Link href={session ? "/dashboard" : "/"} className="flex items-center rounded-full lg:mr-4">
           <span className="text-lg font-extrabold tracking-tight">Wordovik</span>
         </Link>
 
-        <nav aria-label={t("menu")} className="hidden items-center gap-1 md:flex">
+        <nav aria-label={t("menu")} className="hidden items-center gap-1 lg:flex">
           {items.map((item) => {
             const active = isActive(pathname, item.href);
             return (

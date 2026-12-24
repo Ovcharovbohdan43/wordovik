@@ -8,7 +8,10 @@ import { getWordsDeps } from "@/modules/words/deps";
 import { addMyWord, listMyWords } from "@/modules/words/service";
 
 const QuerySchema = z.object({ locale: z.enum(LOCALES) });
-const BodySchema = z.object({ text: z.string().min(1).max(60), locale: z.enum(LOCALES) });
+const BodySchema = z.union([
+  z.object({ text: z.string().min(1).max(60), locale: z.enum(LOCALES) }),
+  z.object({ wordId: z.string().min(1).max(60), locale: z.enum(LOCALES) }),
+]);
 
 export const GET = withErrorHandling(async (request: NextRequest) => {
   const user = await getSessionUser();

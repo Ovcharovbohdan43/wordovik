@@ -38,6 +38,7 @@ npm run dev                   # http://localhost:3000
 | `npm run words:reports` | Жалобы пользователей на карточки слов («Нашли ошибку?»): список открытых; `close <id,id> fixed` закрывает исправленные |
 | `npm run words:import [-- --prune]` | Импортировать списки слов в БД (`--prune` удаляет слова, которых больше нет в списках) |
 | `npm run words:enrich [-- A1]` | Заранее загрузить транскрипцию, озвучку (Free Dictionary API) и переводы ru/uk (Haiku) |
+| `npm run library:build [-- --offline]` | Бесплатно: субтитры и превью видео (NASA, Wikimedia Commons), транскрипции всех слов раздела «Чтение и видео» (CMU Pronouncing Dictionary). После нового текста хватит `--offline` |
 | `npm run report:preview -- --email <почта> [--week last] [--locale uk] [--delete]` | Написать отчёт за неделю сейчас, без порога активности (1 запрос к ИИ) |
 
 ## Структура
@@ -71,11 +72,17 @@ src/
     deepl.ts              порт TextTranslator: DeepL (ключи ":fx" идут на api-free) и фейк
     service.ts            направление по тексту (кириллица -> EN, иначе EN -> язык интерфейса), кеш 30 дней, лимиты
     ui/                   кнопка в шапке, Alt+T, перевод выделенного текста, «Добавить в мой словарь»
+  modules/library/        «Чтение и видео»: тексты и видео, где можно нажать на любое слово
+    text.ts               слова, предложения и полное предложение за каждой строкой субтитров
+    lemma.ts              начальная форма: went -> go, stopped -> stop, don't -> do
+    lookup.ts             перевод слова в контексте (DeepL, без ИИ) и слова словаря, формой которых оно может быть
+    ui/                   карточка слова, читалка, плеер с субтитрами и повтором фраз
   modules/billing/        тарифы free/pro и проверка доступа к платным функциям
   lib/{db,kv,ai,auth}     инфраструктура за интерфейсами
   content/reference/      справочник, валидируется Zod: {ru,uk}/*.json (12 времён) и {ru,uk}/topics/*.json (темы)
   modules/grammar/        каталог справочника: уровни A1-C2, темы и времена по порядку изучения
     ui/                   статья темы из блоков: текст, формулы, таблицы, примеры, шкала времени, схема выбора, превращения
+  content/library/        тексты A1-C1 (свои), список видео, субтитры cues/*.json, phonetics.json
   content/words/          списки слов {a1..c1}.json: лемма, часть речи, пример, источник
 data/cefr/                CEFR-J Wordlist 1.5 и Octanove C1 (лицензии в README папки)
   content/bank/           demo.json и generated/*.json

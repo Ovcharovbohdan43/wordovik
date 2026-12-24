@@ -13,7 +13,8 @@ export interface TextTranslation {
 
 /** Port: DeepL in production, a deterministic fake offline. */
 export interface TextTranslator {
-  translate(text: string, target: TargetLang, source: SourceLang): Promise<TextTranslation>;
+  /** `context` is the text around: it picks the right meaning but is not translated (and DeepL does not bill it). */
+  translate(text: string, target: TargetLang, source: SourceLang, context?: string): Promise<TextTranslation>;
 }
 
 const ResponseSchema = z.object({
@@ -31,14 +32,14 @@ export class DeepLTranslator implements TextTranslator {
     private readonly fetchImpl: typeof fetch = fetch,
   ) {}
 
-  async translate(text: string, target: TargetLang, source: SourceLang): Promise<TextTranslation> {
+  async translate(text: string, target: TargetLang, source: SourceLang, context?: string): Promise<TextTranslation> {
     let res: Response;
     try {
       res = await this.fetchImpl(`${deeplBaseUrl(this.apiKey)}/v2/translate`, {
         method: "POST",
         signal: AbortSignal.timeout(10_000),
         headers: { Authorization: `DeepL-Auth-Key ${this.apiKey}`, "Content-Type": "application/json" },
-        body: JSON.stringify({ text: [text], target_lang: target, ...(source ? { source_lang: source } : {}) }),
+        body: JSON.stringify({ text: [text], target_lang: target, ...(source ? { source_lang: source } : {}), ...(context ? { context } : {}) }),
       });
     } catch (err) {
       throw new AppError("translator_unavailable", `DeepL request failed: ${String(err)}`);
@@ -56,10 +57,10 @@ export class DeepLTranslator implements TextTranslator {
 
 /** Offline stand-in for tests and e2e: marks the text with the target language. */
 export class FakeTextTranslator implements TextTranslator {
-  public calls: Array<{ text: string; target: TargetLang; source: SourceLang }> = [];
+  public calls: Array<{ text: string; target: TargetLang; source: SourceLang; context?: string }> = [];
 
-  async translate(text: string, target: TargetLang, source: SourceLang): Promise<TextTranslation> {
-    this.calls.push({ text, target, source });
+  async translate(text: string, target: TargetLang, source: SourceLang, context?: string): Promise<TextTranslation> {
+    this.calls.push({ text, target, source, ...(context ? { context } : {}) });
     return { text: `[${target}] ${text}`, detected: source?.toLowerCase() ?? (target === "EN-US" ? "uk" : "en") };
   }
 }

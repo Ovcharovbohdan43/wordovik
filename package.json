@@ -34,7 +34,8 @@
     "words:reports": "tsx scripts/words/reports.ts",
     "talks:voice": "tsx scripts/voice-talks.ts",
     "trainer:reports": "tsx scripts/trainer-reports.ts",
-    "report:preview": "tsx scripts/report-preview.ts"
+    "report:preview": "tsx scripts/report-preview.ts",
+    "library:build": "tsx scripts/library/build.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0",
@@ -71,6 +72,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "@vitest/coverage-v8": "^5.1.2",
+    "cmu-pronouncing-dictionary": "^3.0.0",
     "dotenv": "^18.0.10",
     "drizzle-kit": "^0.31.11",
     "eslint": "^9.39.5",

@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-const PAGES = ["dashboard", "train", "progress", "words", "level", "reports", "reference", "reference/past_simple", "privacy"];
+const PAGES = ["dashboard", "train", "progress", "words", "level", "reports", "reference", "reference/past_simple", "library", "library/texts/the-translators-dilemma", "library/videos/exercise-in-space", "privacy"];
 
 test("no page is wider than a phone for a learner with answers", async ({ page }) => {
   test.setTimeout(150_000);

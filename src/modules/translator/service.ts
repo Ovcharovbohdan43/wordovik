@@ -33,7 +33,7 @@ export function pickDirection(text: string, locale: Locale): { target: TargetLan
 
 export async function translateText(
   deps: TranslatorDeps,
-  input: { userId: string; text: string; locale: Locale },
+  input: { userId: string; text: string; locale: Locale; /** The sentence around the text, to pick the right meaning. */ context?: string },
 ): Promise<TranslateResult> {
   const text = input.text.trim();
   if (!text || text.length > MAX_TRANSLATE_CHARS) throw new AppError("invalid_input", "Text length out of range");
@@ -42,7 +42,7 @@ export async function translateText(
   const { target, source } = pickDirection(text, input.locale);
   const to = target === "EN-US" ? "en" : input.locale;
   const canAddToDictionary = source === "EN" && DICTIONARY_CANDIDATE.test(text) && text.split(/\s+/).length <= 3;
-  const cacheKey = `tr:${target}:${createHash("sha256").update(text).digest("base64url")}`;
+  const cacheKey = `tr:${target}:${createHash("sha256").update(input.context ? `${text}\n${input.context}` : text).digest("base64url")}`;
 
   const cached = await deps.store.get<{ text: string; from: string }>(cacheKey);
   if (cached) return { ...cached, to, canAddToDictionary };
@@ -53,7 +53,7 @@ export async function translateText(
   const used = await deps.store.incrBy(`quota:translate:${input.userId}:${utcDay(now)}`, text.length, DAY_TTL_SECONDS);
   if (used > deps.limits.dailyCharsPerUser) throw new AppError("quota_exceeded", "Daily translation limit reached");
 
-  const out = await deps.translator.translate(text, target, source);
+  const out = await deps.translator.translate(text, target, source, input.context);
   const value = { text: out.text, from: out.detected };
   await deps.store.set(cacheKey, value, CACHE_TTL_SECONDS);
   return { ...value, to, canAddToDictionary };
